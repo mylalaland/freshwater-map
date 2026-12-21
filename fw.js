@@ -23,6 +23,7 @@
     '더 보기': ['More', 'もっと見る', '更多'], '← 목록': ['← List', '← 一覧', '← 列表'],
     '조사': ['Survey', '調査', '调查'], '표본': ['Specimen', '標本', '标本'], '시민 관찰': ['Citizen obs.', '市民観察', '公众观察'], '문헌': ['Literature', '文献', '文献'], '방류': ['Release', '放流', '放流'], '직접 관찰': ['Own obs.', '直接観察', '亲自观察'],
     '전체 연도': ['All years', '全期間', '全部年份'], '2015년 이후': ['Since 2015', '2015年以降', '2015年以后'], '2005년 이후': ['Since 2005', '2005年以降', '2005年以后'], '1990년 이후': ['Since 1990', '1990年以降', '1990年以后'],
+    '이 하천의 지점은 멸종위기종 기록뿐이거나 1990년 이전 기록뿐입니다.': ['Sites on this stream have only endangered-species or pre-1990 records.', 'この川の地点は絶滅危惧種か1990年以前の記録だけです。', '这条河的地点只有濒危物种或1990年以前的记录。'],
     '1990년 이전 기록': ['Records before 1990', '1990年以前の記録', '1990年以前的记录'], '1990년 이전 기록만 있습니다. 위의 단추로 켜 보세요.': ['Only records before 1990. Turn them on with the button above.', '1990年以前の記録だけです。上のボタンで表示できます。', '只有1990年以前的记录。可用上方按钮显示。'],
     '사는 하천': ['Streams recorded', '記録のある川', '有记录的河流'], '출처': ['Sources', '出典', '来源'],
     '정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.': ['Exact sites are hidden; enter the password to see them. Only stream names are public.', '正確な地点はパスワードで表示されます。公開画面では川の名前だけを示します。', '精确地点需输入密码才能查看，公开页面只显示河流名称。'],
@@ -83,7 +84,7 @@
     ui.map = $('.fw-map', root); ui.side = $('.fw-side', root); ui.busy = $('.fw-busy', root); ui.hint = $('.fw-hint', root); ui.foot = $('.fw-foot', root);
     ui.old = $('.fw-old', root);
     ui.old.onclick = function () { st.old = !st.old; ui.old.setAttribute('aria-pressed', st.old); try { sessionStorage.setItem('fw-old', st.old ? '1' : ''); } catch (e) {}
-      if (map && map.getSource('sites')) map.getSource('sites').setData(siteFeats()); if (st.pts) drawPts(); if (popup) popup.remove(); };
+      if (map && map.getSource('sites')) map.getSource('sites').setData(siteFeats()); if (st.pts) drawPts(); if (st.water >= 0) drawWater(st.water); if (popup) popup.remove(); };
     try { if (sessionStorage.getItem('fw-old')) { st.old = true; ui.old.setAttribute('aria-pressed', 'true'); } } catch (e) {}
   }
   // 1990년 앞 기록 (해를 모르는 기록은 늘 보임)
@@ -128,6 +129,11 @@
       map.addLayer({ id: 'site', type: 'circle', source: 'sites', filter: ['!', ['has', 'point_count']],
         paint: { 'circle-color': ['interpolate', ['linear'], ['get', 'n'], 1, '#d9c7a1', 8, '#b39a6b', 20, '#7a5a1d'],
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 3.5, 13, 7], 'circle-stroke-color': '#fff', 'circle-stroke-width': 1 } });
+      // 고른 하천의 지점
+      map.addSource('wsites', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addLayer({ id: 'wsite', type: 'circle', source: 'wsites',
+        paint: { 'circle-color': '#2b6f8f', 'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 3.5, 13, 7.5], 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.2 } });
+      map.on('click', 'wsite', function (e) { sitePopup(e.features[0].geometry.coordinates); });
       // 고른 종
       map.addSource('pts', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'pts-vague', type: 'circle', source: 'pts', filter: ['>', ['get', 'v'], 0],
@@ -143,13 +149,14 @@
       map.on('click', 'site', function (e) { if (st.sel < 0) sitePopup(e.features[0].geometry.coordinates); });
       map.on('click', 'pts', function (e) { ptPopup(e.features[0]); });
       map.on('click', 'pts-vague', function (e) { if (!map.queryRenderedFeatures(e.point, { layers: ['pts'] }).length) ptPopup(e.features[0]); });
-      ['cl', 'site', 'pts', 'pts-vague'].forEach(function (l) {
+      ['cl', 'site', 'wsite', 'pts', 'pts-vague'].forEach(function (l) {
         map.on('mouseenter', l, function () { map.getCanvas().style.cursor = 'pointer'; });
         map.on('mouseleave', l, function () { map.getCanvas().style.cursor = ''; });
       });
       route();
     });
   }
+  function clearW() { if (map && map.getSource('wsites')) map.getSource('wsites').setData({ type: 'FeatureCollection', features: [] }); }
   function showSites(on) { ['cl', 'cl-n', 'site'].forEach(function (l) { if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none'); }); }
 
   function kindOf(bits) { for (var i = 0; i < KIND_PRI.length; i++) if (bits & (1 << KIND_PRI[i])) return KINDS[KIND_PRI[i]]; return 'survey'; }
@@ -166,7 +173,7 @@
     });
     map.getSource('pts').setData({ type: 'FeatureCollection', features: feats });
     ui.hint.textContent = s ? spName(s) + ' · ' + fmt(feats.length) + ' ' + T('지점') + (!feats.length && P.length && !st.old ? ' — ' + T('1990년 이전 기록만 있습니다. 위의 단추로 켜 보세요.') : '') : '';
-    ui.hint.style.display = s ? 'block' : 'none';
+    ui.hint.style.display = s ? 'block' : 'none'; ui.hint.classList.remove('intro');
     return feats;
   }
   function fitPts(feats) {
@@ -230,8 +237,11 @@
           var s = D.species[i]; return '<li><span class="sp" data-sp="' + s.id + '">' + esc(spName(s)) + '</span> <span class="s">' + (o[i] || '') + '</span></li>';
         }).join('');
       }
-      var h = '<h4>' + esc(Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div><ul>' + li(here) + '</ul>' +
-        (Object.keys(near).length ? '<div class="s" style="margin-top:6px">' + T('1km 안') + ' (' + Object.keys(near).length + ')</div><ul>' + li(near) + '</ul>' : '') +
+      function grp(o) { // 물고기와 수초를 나눔
+        return ['fish', 'plants'].map(function (g) { var x = {}; Object.keys(o).forEach(function (k) { if (D.species[k].g === g) x[k] = o[k]; }); var n = Object.keys(x).length;
+          return n ? '<div class="s" style="margin-top:4px"><b>' + T(g === 'fish' ? '물고기' : '수초') + '</b> ' + n + '</div><ul>' + li(x) + '</ul>' : ''; }).join(''); }
+      var h = '<h4>' + esc(Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div>' + grp(here) +
+        (Object.keys(near).length ? '<div class="s" style="margin-top:6px">' + T('1km 안') + ' (' + Object.keys(near).length + ')</div>' + grp(near) : '') +
         goLinks(lat.toFixed(4), lon.toFixed(4), Object.keys(wn)[0] || '');
       popup.setLngLat(c).setHTML(h).addTo(map); popTop();
       Array.prototype.forEach.call(popup.getElement().querySelectorAll('[data-sp]'), function (a) { a.onclick = function () { popup.remove(); go('sp=' + a.getAttribute('data-sp')); }; });
@@ -263,8 +273,9 @@
     return res.filter(function (r) { return D.wSp[r[0]]; });
   }
   function listView() {
+    clearW(); st.water = -1;
     st.sel = -1; st.water = -1; st.pts = null;
-    if (map && map.getSource('pts')) { map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true); ui.hint.textContent = T('지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.'); ui.hint.style.display = 'block'; }
+    if (map && map.getSource('pts')) { map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true); ui.hint.textContent = T('지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.'); ui.hint.style.display = 'block'; ui.hint.classList.add('intro'); }
     var chips = [['e', '고유종'], ['d', '멸종위기'], ['m', '천연기념물'], ['a', '외래·교란'], ['kp', '북한 기록'], ['rel', '방류 기록']];
     ui.side.innerHTML =
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('종 이름이나 하천 이름 (예: 쉬리, 내성천, 함포천)')) + '" value="' + esc(st.q) + '">' +
@@ -298,6 +309,7 @@
 
   // ---------- 종 화면 ----------
   function spView(s) {
+    clearW(); st.water = -1;
     st.sel = s.i; st.water = -1; st.pts = null; st.koff = {}; popup && popup.remove();
     showSites(false);
     var locked = !!s.lock;
@@ -333,7 +345,7 @@
       var tryOpen = function () { unlock(pin.value).then(function (ok) { if (ok) spView(s); else $('.fw-pass .msg', ui.side).textContent = T('암호가 맞지 않습니다.'); }); };
       pb.onclick = tryOpen; pin.onkeydown = function (e) { if (e.key === 'Enter') tryOpen(); };
       map.getSource('pts').setData({ type: 'FeatureCollection', features: [] });
-      ui.hint.textContent = spName(s) + ' · ' + T('정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.'); ui.hint.style.display = 'block';
+      ui.hint.textContent = spName(s) + ' · ' + T('정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.'); ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
       if (s.waters[0]) { var b = null; s.waters.slice(0, 40).forEach(function (w) { var x = D.wbox[w[0]]; if (!x) return; b = b ? [Math.min(b[0], x[0]), Math.min(b[1], x[1]), Math.max(b[2], x[2]), Math.max(b[3], x[3])] : x.slice(); }); if (b) map.fitBounds([[b[1] / 1000, b[0] / 1000], [b[3] / 1000, b[2] / 1000]], { padding: 50, maxZoom: 10, duration: 600 }); }
       return;
     }
@@ -362,8 +374,9 @@
   // ---------- 하천 화면 ----------
   function waterView(w) {
     st.sel = -1; st.water = w; st.pts = null; popup && popup.remove();
-    map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true);
+    map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(false); clearW();
     var name = D.waters[w], al = D.alias[name];
+    drawWater(w);
     var L = (D.wSp[w] || []).slice().sort(function (a, b) { return b[1] - a[1]; });
     ui.side.innerHTML = '<button class="fw-back">' + T('← 목록') + '</button><div class="fw-sp"><h2>' + esc(name) + '</h2>' +
       (al ? '<div class="fw-note">' + T('옛 이름') + ': ' + esc(al.old.join(', ')) + (al.where ? ' · ' + esc(al.where) : '') + (al.when ? ' · ' + esc(al.when) : '') + '</div>' : '') +
@@ -376,6 +389,23 @@
     $('.fw-back', ui.side).onclick = function () { go(''); };
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-sp]'), function (li) { li.onclick = function () { go('sp=' + li.getAttribute('data-sp')); }; });
     fitWater(w);
+  }
+
+  // 하천 하나의 공개 지점 (1도 칸 파일에서 물 번호로 골라냄)
+  function drawWater(w) {
+    var b = D.wbox[w]; if (!b) { ui.hint.style.display = 'none'; return; }
+    var keys = [];
+    for (var a = Math.floor(b[0] / 1000); a <= Math.floor(b[2] / 1000); a++) for (var o = Math.floor(b[1] / 1000); o <= Math.floor(b[3] / 1000); o++) keys.push(a + '_' + o);
+    busy(true);
+    Promise.all(keys.map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
+      busy(false); if (st.water !== w) return;
+      var f = [];
+      tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return oldOk(x[1]); })) return;
+        f.push({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }); });
+      map.getSource('wsites').setData({ type: 'FeatureCollection', features: f });
+      ui.hint.textContent = D.waters[w] + ' · ' + fmt(f.length) + ' ' + T('지점') + (f.length ? '' : ' — ' + T('이 하천의 지점은 멸종위기종 기록뿐이거나 1990년 이전 기록뿐입니다.'));
+      ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
+    });
   }
 
   // ---------- 주소 (#sp=학명, #w=하천) ----------
