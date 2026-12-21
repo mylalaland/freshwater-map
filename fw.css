@@ -1,0 +1,78 @@
+/* 한반도 민물 지도. theme-v3 와 같은 색을 씁니다. 모든 선택자는 #fw 안에만 */
+#fw{--bg:#fdfbf7;--paper:#fff;--panel:#f4f0e4;--soft:#f2e9d8;--line:#e9e3d1;--line2:#d9c7a1;--ochre:#b39a6b;--ochre2:#997643;
+  --ink:#2f2a20;--ink2:#4a4335;--sub:#82785f;--water:#3f7f95;--red:#a4472f;--green:#4f6b2f;
+  --serif:"Hahmlet","Noto Serif KR",serif;--sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  color:var(--ink);font:15px/1.6 var(--sans);word-break:keep-all;-webkit-font-smoothing:antialiased;max-width:1200px;margin:0 auto}
+#fw *{box-sizing:border-box}
+#fw button,#fw input,#fw select{font:inherit;color:inherit}
+#fw h1{font-family:var(--serif);font-size:36px;line-height:1.2;margin:0;letter-spacing:-.02em}
+#fw .fw-lead{color:var(--sub);margin:6px 0 16px}
+#fw .fw-body{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);gap:20px;align-items:start}
+#fw .fw-mapbox{position:sticky;top:12px;height:calc(100vh - 24px);max-height:820px;min-height:460px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#eef3f2}
+#fw .fw-map{position:absolute;inset:0}
+#fw .fw-side{min-width:0}
+#fw .fw-search{display:flex;gap:8px;margin-bottom:10px}
+#fw .fw-search input{flex:1;min-width:0;border:1px solid var(--line2);border-radius:8px;padding:9px 12px;background:var(--paper);font-size:16px}
+#fw .fw-seg{display:inline-flex;border:1px solid var(--ink);border-radius:8px;overflow:hidden;flex:none}
+#fw .fw-seg button{border:0;background:var(--paper);padding:8px 14px;cursor:pointer}
+#fw .fw-seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+#fw .fw-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+#fw .chip{border:1px solid var(--line2);background:var(--paper);color:var(--ink2);border-radius:999px;padding:4px 11px;font-size:13.5px;cursor:pointer;line-height:1.35}
+#fw .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+#fw .fw-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding:4px 0 6px;margin-top:4px}
+#fw .fw-head b{font-family:var(--serif);font-size:19px}
+#fw .fw-head span{color:var(--sub);font-size:13px}
+#fw .fw-list{list-style:none;margin:0;padding:0}
+#fw .fw-list li{border-bottom:1px solid var(--line);padding:9px 2px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+#fw .fw-list li:hover{background:#faf6ec}
+#fw .fw-list .nm b{font-weight:700;font-size:16px}
+#fw .fw-list .nm i{color:var(--sub);font-size:13px;margin-left:6px}
+#fw .fw-list .ct{color:var(--sub);font-size:12.5px;white-space:nowrap;text-align:right}
+#fw .fw-more{display:block;width:100%;margin:10px 0;border:1px dashed var(--line2);background:none;padding:8px;border-radius:8px;cursor:pointer;color:var(--ink2)}
+#fw .b{display:inline-block;font-size:11px;line-height:1;padding:3px 5px 2px;border-radius:4px;margin:0 3px 0 0;white-space:nowrap;border:1px solid;vertical-align:2px}
+#fw .b.e{color:var(--green);border-color:#b9c99f;background:#f3f6ec}
+#fw .b.d{color:var(--red);border-color:#e0b4a6;background:#fbf0ec}
+#fw .b.m{color:#7a5a1d;border-color:var(--line2);background:var(--soft)}
+#fw .b.a{color:#6b6255;border-color:#d8d2c4;background:#f5f3ee}
+#fw .b.x{color:#fff;border-color:#8b5a4a;background:#8b5a4a}
+#fw .b.r{color:var(--water);border-color:#b9d3da;background:#eef5f7}
+#fw .b.k{color:#555;border-color:#ccc;background:#f4f4f4}
+#fw .fw-back{border:0;background:none;color:var(--sub);cursor:pointer;padding:0;margin:0 0 6px;font-size:14px}
+#fw .fw-sp h2{font-family:var(--serif);font-size:28px;margin:0;line-height:1.25}
+#fw .fw-sp h2 i{font-family:var(--sans);font-size:15px;color:var(--sub);font-weight:400;margin-left:8px}
+#fw .fw-stats{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0;font-size:13.5px;color:var(--ink2)}
+#fw .fw-stats b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px}
+#fw .fw-legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--ink2);margin:6px 0 10px}
+#fw .fw-legend span{display:inline-flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+#fw .fw-legend span.off{opacity:.35;text-decoration:line-through}
+#fw .dot{width:11px;height:11px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+#fw .fw-years{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink2);margin:4px 0 12px}
+#fw .fw-years select{border:1px solid var(--line2);border-radius:6px;padding:3px 6px;background:var(--paper)}
+#fw .fw-note{font-size:12.5px;color:var(--sub);margin:10px 0}
+#fw .fw-pass{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--ink2);background:#fbf0ec;border:1px solid #e0b4a6;border-radius:8px;padding:10px 12px;margin:8px 0 12px}
+#fw .fw-pass input{width:110px;border:1px solid var(--line2);border-radius:6px;padding:5px 8px;font-size:16px;background:#fff}
+#fw .fw-pass button{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:6px;padding:5px 12px;cursor:pointer}
+#fw .fw-pass .msg{color:var(--red);width:100%}
+#fw .fw-foot{font-size:12.5px;color:var(--sub);border-top:1px solid var(--line);margin-top:24px;padding:12px 0 30px}
+#fw .fw-foot a{color:var(--ink2)}
+#fw .fw-busy{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:rgba(47,42,32,.85);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;z-index:5;display:none}
+#fw .fw-old{position:absolute;left:10px;top:10px;z-index:4;font:inherit;font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--ink2);cursor:pointer}
+#fw .fw-old::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;border:1.5px solid currentColor;vertical-align:-1px}
+#fw .fw-old[aria-pressed="true"]{background:#2f2a20;color:#fff;border-color:#2f2a20}
+#fw .fw-old[aria-pressed="true"]::before{background:currentColor}
+#fw .fw-hint{position:absolute;left:10px;bottom:30px;z-index:4;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12.5px;color:var(--ink2);max-width:70%}
+/* 지도 위 말풍선 */
+.fw-pop .maplibregl-popup-content{font:13.5px/1.55 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#2f2a20;padding:12px 14px;border-radius:8px;max-width:330px;max-height:60vh;overflow:auto}
+.fw-pop h4{margin:0 0 2px;font-size:15px}
+.fw-pop .s{color:#82785f;font-size:12.5px}
+.fw-pop ul{margin:6px 0 0;padding-left:16px}
+.fw-pop li{margin:2px 0}
+.fw-pop a{color:#3f7f95}
+.fw-pop .go{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.fw-pop .go a{border:1px solid #d9c7a1;border-radius:6px;padding:2px 8px;text-decoration:none;color:#4a4335;font-size:12.5px}
+.fw-pop .sp{cursor:pointer;text-decoration:underline;text-decoration-color:#d9c7a1}
+@media (max-width:900px){
+  #fw .fw-body{grid-template-columns:1fr}
+  #fw .fw-mapbox{position:relative;top:0;height:58vh;min-height:340px}
+  #fw h1{font-size:27px}
+}
