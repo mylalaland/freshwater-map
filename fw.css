@@ -91,3 +91,10 @@
 #fw .fw-rng[hidden]{display:none}
 #fw .fw-rng input{width:4.6em;font:inherit;font-size:13px;padding:2px 4px;border:1px solid var(--line2);border-radius:5px;background:#fff;color:var(--ink)}
 #fw .fw-rng .chip{padding:2px 9px;font-size:12.5px}
+/* 긴 출처 제목·주소가 휴대폰 화면 밖으로 넘쳐 오른쪽에 흰 여백이 생기지 않게 (2026-12-23) */
+#fw .fw-list .nm{min-width:0;overflow-wrap:anywhere}
+#fw .fw-side,#fw .maplibregl-popup-content{overflow-wrap:anywhere}
+#fw{max-width:100%;overflow-x:hidden}
+#fw .fw-nat{margin:6px 0 8px;font-size:13px;color:var(--sub)}
+#fw .fw-nat summary{cursor:pointer}
+#fw .fw-nat .fw-pass{margin-top:6px}

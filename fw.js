@@ -32,6 +32,9 @@
     '지도에서 점을 누르면 그곳의 기록이 보입니다.': ['Tap a point to see its records.', '点を押すとその場所の記録が見られます。', '点击地点查看记录。'],
     '지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.': ['Tap a point to see what lives there, or choose a species to map it.', '点を押すとそこにいる種が、種を選ぶとその種の地点が見られます。', '点击地点查看那里的物种，选择物种查看其分布。'],
     '옛 이름': ['Former name', '旧名', '旧名'], '불러오는 중…': ['Loading…', '読み込み中…', '加载中…'],
+    '네이처링 관찰 기록 (비공개)': ['NATURING observations (private)', 'NATURING 観察記録(非公開)', 'NATURING 观察记录(不公开)'],
+    '네이처링 관찰 기록은 암호를 넣어야 보입니다.': ['NATURING observations are shown only with the password.', 'NATURING の観察記録はパスワードを入れると表示されます。', 'NATURING 观察记录需输入密码才能查看。'],
+    '네이처링 관찰 기록': ['NATURING observations', 'NATURING 観察記録', 'NATURING 观察记录'], '암호로 연 비공개 자료': ['private, opened with the password', 'パスワードで開いた非公開資料', '用密码打开的不公开资料'],
     '넓은 범위 기록(정확한 지점 아님)': ['Approximate record (not an exact site)', '広い範囲の記録(正確な地点ではない)', '大致范围记录(非精确地点)'],
     '카카오맵': ['Kakao Map', 'Kakao Map', 'Kakao 地图'], '네이버 지도': ['Naver Map', 'Naver 地図', 'Naver 地图'], '구글 지도': ['Google Maps', 'Google マップ', 'Google 地图'],
     '찾는 것이 없습니다.': ['Nothing found.', '見つかりません。', '未找到。'],
@@ -280,8 +283,8 @@
     var s = D.species[st.sel], p = st.pts[f.properties.i]; if (!p) return;
     var lat = (p[0] / 1000).toFixed(3), lon = (p[1] / 1000).toFixed(3);
     var kinds = []; for (var b = 0; b < KINDS.length; b++) if (p[6] & (1 << b)) kinds.push(T(KIND_KO[KINDS[b]]));
-    var yr = p[3] && p[3] !== p[4] ? p[3] + '–' + p[4] : (p[4] || '?');
-    var h = '<h4>' + esc(spName(s)) + '</h4><div class="s">' + esc(p[2] >= 0 ? D.waters[p[2]] : '') + (p[9] ? ' · ' + esc(p[9]) : '') + '</div>' +
+    var yr = p[3] && p[3] !== p[4] ? p[3] + '–' + p[4] : (p[4] || T('해 모름'));
+    var h = '<h4>' + esc(spName(s)) + '</h4><div class="s">' + [p[2] >= 0 ? D.waters[p[2]] : '', p[9] || ''].filter(Boolean).map(esc).join(' · ') + '</div>' +
       '<div>' + yr + ' · ' + fmt(p[5]) + ' ' + T('기록') + ' · ' + kinds.join(', ') + '</div>' +
       (p[8] ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(p[8] / 1000)) + 'km</div>' : '') +
       '<div class="s" style="margin-top:6px">' + T('출처') + '</div><ul>' + p[7].map(function (si) { return '<li>' + srcLine(si) + '</li>'; }).join('') + '</ul>' +
@@ -391,7 +394,10 @@
     st.sel = s.i; st.water = -1; st.pts = null; st.koff = {}; popup && popup.remove();
     showSites(false);
     var locked = !!s.lock;
-    var kinds = Object.keys(s.kinds || {}).sort(function (a, b) { return s.kinds[b] - s.kinds[a]; });
+    // 네이처링 기록(암호를 넣으면 보임, 2026-12-23 mia)
+    var natP = s.nat && st.unlocked && st.unlocked._nat ? st.unlocked._nat[s.id] || [] : [], natN = natP.reduce(function (a, p) { return a + p[5]; }, 0);
+    var sk = {}; Object.keys(s.kinds || {}).forEach(function (k) { sk[k] = s.kinds[k]; }); if (natN) sk.citizen = (sk.citizen || 0) + natN;
+    var kinds = Object.keys(sk).sort(function (a, b) { return sk[b] - sk[a]; });
     ui.side.innerHTML =
       '<button class="fw-back">' + T('← 목록') + '</button>' +
       '<div class="fw-sp"><h2>' + esc(spName(s)) + '<i>' + esc(s.sci) + '</i></h2><div>' + badges(s) + '</div>' +
@@ -400,7 +406,9 @@
       (s.g === 'fish' ? '<p class="fw-note"><a href="#nes=' + encodeURIComponent(s.ko || s.sci) + '">' + T('전국자연환경조사에서 보기') + ' →</a></p>' : '') +
       (locked && !st.unlocked ? '<div class="fw-pass">' + T('정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.') +
         '<label>' + T('암호') + ' <input type="password" inputmode="numeric" autocomplete="off"></label><button>' + T('보기') + '</button><span class="msg"></span></div>' : '') +
-      '<div class="fw-legend">' + kinds.map(function (k) { return '<span data-k="' + k + '"><i class="dot" style="background:' + KIND_COLOR[k] + '"></i>' + T(KIND_KO[k] || k) + ' ' + fmt(s.kinds[k]) + '</span>'; }).join('') + '</div>' +
+      (s.nat && !st.unlocked ? '<details class="fw-nat"><summary>' + T('네이처링 관찰 기록 (비공개)') + '</summary>' + passBox('네이처링 관찰 기록은 암호를 넣어야 보입니다.') + '</details>' : '') +
+      (natN ? '<p class="fw-note">' + T('네이처링 관찰 기록') + ' ' + fmt(natN) + ' ' + T('기록') + ' · ' + fmt(natP.length) + ' ' + T('지점') + ' (' + T('암호로 연 비공개 자료') + ')</p>' : '') +
+      '<div class="fw-legend">' + kinds.map(function (k) { return '<span data-k="' + k + '"><i class="dot" style="background:' + KIND_COLOR[k] + '"></i>' + T(KIND_KO[k] || k) + ' ' + fmt(sk[k]) + '</span>'; }).join('') + '</div>' +
       '<div class="fw-eras"></div>' +
       '<div class="fw-head"><b>' + T('사는 하천') + '</b><span>' + s.waters.length + '</span></div><ul class="fw-list fw-wl"></ul><button class="fw-more" hidden>' + T('더 보기') + '</button>' +
       '<div class="fw-head" style="margin-top:14px"><b>' + T('출처') + '</b><span></span></div><ul class="fw-list fw-src"></ul>' +
@@ -417,6 +425,7 @@
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-k]'), function (sp) {
       sp.onclick = function () { var k = sp.getAttribute('data-k'); st.koff[k] = !st.koff[k]; sp.classList.toggle('off', !!st.koff[k]); if (st.pts) drawPts(); };
     });
+    if (s.nat && !locked && !st.unlocked) wirePass(function () { spView(s); });
     if (locked && !st.unlocked) {
       var pin = $('.fw-pass input', ui.side), pb = $('.fw-pass button', ui.side);
       var tryOpen = function () { unlock(pin.value).then(function (ok) { if (ok) spView(s); else $('.fw-pass .msg', ui.side).textContent = T('암호가 맞지 않습니다.'); }); };
@@ -427,7 +436,7 @@
       return;
     }
     busy(true);
-    (locked ? Promise.resolve(st.unlocked[s.id] || []) : getJSON('sp/' + s.id + '.json')).then(function (P) {
+    (locked ? Promise.resolve(st.unlocked[s.id] || []) : getJSON('sp/' + s.id + '.json').then(function (P) { return natP.length ? P.concat(natP) : P; })).then(function (P) {
       busy(false); if (st.sel !== s.i) return;
       st.pts = P; fitPts(drawPts()); eraChips();
       var cnt = {}; P.forEach(function (p) { p[7].forEach(function (si, j) { cnt[si] = (cnt[si] || 0) + (j === 0 ? p[5] : 0) + 1; }); });
