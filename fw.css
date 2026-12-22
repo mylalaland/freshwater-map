@@ -99,3 +99,10 @@
 #fw .fw-nat summary{cursor:pointer}
 #fw .fw-nat .fw-pass{margin-top:6px}
 #fw [hidden]{display:none!important} /* 더 보기 단추 등 hidden 이 CSS 에 덮이지 않게 (2026-12-23) */
+
+/* 6차 조사 결과 칸 */
+#fw .fw-r6{margin:6px 0 12px;padding:10px 12px;border:1px solid var(--line2);background:var(--soft)}
+#fw .fw-r6 h3{margin:0 0 4px;font-size:16px}
+#fw .fw-r6 p{margin:0 0 8px;font-size:14px;line-height:1.6}
+#fw .fw-r6 ul{margin:0;padding-left:18px;font-size:14px;line-height:1.6}
+#fw .fw-r6 .fw-pass{margin:6px 0 0}

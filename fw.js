@@ -49,7 +49,13 @@
     '이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.': ['Sites on this stream have only endangered-species records, or none in the chosen period.', 'この川の地点は絶滅危惧種の記録だけか、選んだ時期の記録がありません。', '这条河的地点只有濒危物种记录，或所选时期没有记录。'],
     '전국자연환경조사': ['National survey', '全国自然環境調査', '全国自然环境调查'],
     '하천·지명·종 이름 (예: 내성천, 영주, 쉬리)': ['Stream, place or species', '川・地名・種名', '河流、地名或物种'],
-    '6차 조사(2024~2028) 자료는 아직 공개되지 않았습니다(2026년 12월 확인). 2024년 뒤 기록은 종 지도에서 생물측정망(2025년까지)·국립과학관 시민 조사·iNaturalist 등으로 볼 수 있습니다.': ['Round 6 (2024–2028) has not been released yet (checked Dec 2026). Records after 2024 are on the species maps, from the biological monitoring network (to 2025), museum citizen surveys and iNaturalist.', '第6次調査(2024~2028)の資料はまだ公開されていません(2026年12月確認)。2024年以降の記録は種の地図で見られます(生物測定網2025年まで、市民調査、iNaturalist など)。', '第6次调查(2024~2028)数据尚未公开(2026年12月确认)。2024年以后的记录可在物种地图中查看(生物监测网至2025年、市民调查、iNaturalist 等)。'],
+    '6차 조사(2024~2028)는 1·2차년도 보고서까지 나왔습니다. 지점별 자료는 아직 공개되지 않아(2026년 12월 확인) 보고서의 결과를 아래에 옮깁니다. 2024년 뒤 지점 기록은 종 지도에서 생물측정망·내륙습지와 하구 조사(2025년까지)·시민 조사 등으로 볼 수 있습니다.': ['Round 6 (2024–2028): the reports of its first two years are out. Site-level data are not released yet (checked Dec 2026), so the report results are summarised below. Site records after 2024 are on the species maps (monitoring network, wetland and estuary surveys to 2025, citizen surveys).', '第6次調査(2024~2028)は1・2年目の報告書まで出ています。地点ごとの資料はまだ公開されていないため(2026年12月確認)、報告書の結果を下に示します。2024年以降の地点記録は種の地図で見られます(生物測定網、内陸湿地・河口調査2025年まで、市民調査など)。', '第6次调查(2024~2028)已发布前两年的报告。各地点数据尚未公开(2026年12月确认)，下面列出报告结果。2024年以后的地点记录可在物种地图中查看(生物监测网、内陆湿地与河口调查至2025年、市民调查等)。'],
+    '6차 조사 결과 (보고서)': ['Round 6 results (reports)', '第6次調査の結果(報告書)', '第6次调查结果(报告)'],
+    '조사한 유역': ['catchments surveyed', '調査した流域', '调查流域'],
+    '유역마다 평균': ['Average per catchment', '流域ごとの平均', '每个流域平均'],
+    '종이 많은 유역': ['Most species', '種が多い流域', '物种最多的流域'],
+    '멸종위기종이 확인된 유역은 암호를 넣어야 보입니다.': ['Catchments with endangered species need the password.', '絶滅危惧種が確認された流域はパスワードが必要です。', '确认有濒危物种的流域需输入密码。'],
+    '멸종위기종이 확인된 유역': ['Catchments with endangered species', '絶滅危惧種が確認された流域', '确认有濒危物种的流域'],
     '국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.': ['Raw data of the National Institute of Ecology national freshwater fish survey, rounds 2–5 (1997–2023): when each site was surveyed and which fish were caught.', '国立生態院 全国自然環境調査 淡水魚類 第2~5次(1997~2023)の原資料です。地点ごとに調査年と採集された魚を示します。', '国立生态院全国自然环境调查淡水鱼类第2~5次(1997~2023)原始数据：各地点的调查年份和采集到的鱼类。'],
     '조사 지점': ['Survey sites', '調査地点', '调查地点'], '번': ['', '回', '次'],
     '어류 없음': ['No fish', '魚なし', '无鱼'], '어류가 잡히지 않았습니다.': ['No fish were caught.', '魚は採集されませんでした。', '未采集到鱼类。'],
@@ -80,7 +86,7 @@
   var KIND_PRI = [4, 3, 0, 5, 1, 2]; // 점 색을 정할 때 앞선 것: 방류 > 문헌 > 조사 > 직접 > 표본 > 시민
   var D, KINDS, ui = {}, map, popup;
   var st = { g: 'fish', q: '', f: {}, sel: -1, water: -1, ymin: 0, old: false, koff: {}, unlocked: null, shown: 60, pts: null,
-    nq: '', nr: { 2: 1, 3: 1, 4: 1, 5: 1 }, ny: 0, nshown: 80, nsite: -1, pass: '' };
+    nq: '', nr: { 2: 1, 3: 1, 4: 1, 5: 1, 6: 1 }, ny: 0, nshown: 80, nsite: -1, pass: '' };
 
   function badges(s) {
     var t = ' ' + s.tag + ' ', h = '';
@@ -499,6 +505,7 @@
     if (!NES || NES.unlocked) return Promise.resolve();
     return decryptFile('nes-lock.json', pass).then(function (L) {
       if (!L) return;
+      NES.lock6 = L._r6 || []; delete L._r6;
       Object.keys(L).forEach(function (si) { var s = NES.sites[si]; L[si].forEach(function (x) { var v = s[6][x[0]]; v[3] = v[3].concat(x[1]).sort(function (a, b) { return b[1] - a[1]; }); }); });
       NES.unlocked = true;
     });
@@ -546,12 +553,12 @@
     if (map.getSource('pts')) map.getSource('pts').setData({ type: 'FeatureCollection', features: [] });
     showSites(false); nesLayers(true);
     map.getSource('nes-sel').setData({ type: 'FeatureCollection', features: [] });
-    var years = []; for (var y = 2023; y >= 1997; y--) years.push(y);
-    var RC = { 2: '#c8b083', 3: '#a07c3f', 4: '#6f8f4a', 5: '#2f6f6a' };
+    var years = []; for (var y = 2025; y >= 1997; y--) years.push(y);
+    var RC = { 2: '#c8b083', 3: '#a07c3f', 4: '#6f8f4a', 5: '#2f6f6a', 6: '#a4503c' };
     ui.side.innerHTML =
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('하천·지명·종 이름 (예: 내성천, 영주, 쉬리)')) + '" value="' + esc(st.nq) + '">' +
       '<div class="fw-seg"><button data-g="fish" aria-pressed="false">' + T('물고기') + '</button><button data-g="plants" aria-pressed="false">' + T('수초') + '</button><button aria-pressed="true">' + T('전국자연환경조사') + '</button></div></div>' +
-      '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028) 자료는 아직 공개되지 않았습니다(2026년 12월 확인). 2024년 뒤 기록은 종 지도에서 생물측정망(2025년까지)·국립과학관 시민 조사·iNaturalist 등으로 볼 수 있습니다.') + '</p>' +
+      '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028)는 1·2차년도 보고서까지 나왔습니다. 지점별 자료는 아직 공개되지 않아(2026년 12월 확인) 보고서의 결과를 아래에 옮깁니다. 2024년 뒤 지점 기록은 종 지도에서 생물측정망·내륙습지와 하구 조사(2025년까지)·시민 조사 등으로 볼 수 있습니다.') + '</p>' +
       '<div class="fw-chips">' + NES.rounds.map(function (r) { return '<button class="chip" data-r="' + r[0] + '" aria-pressed="' + !!st.nr[r[0]] + '"><i class="dot" style="background:' + RC[r[0]] + ';width:9px;height:9px;margin-right:4px;vertical-align:0"></i>' + (LANG === 'ko' ? r[0] + '차 ' : 'R' + r[0] + ' ') + r[1] + '–' + r[2] + '</button>'; }).join('') + '</div>' +
       '<div class="fw-years"><select><option value="0">' + T('전체 연도') + '</option>' + years.map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join('') + '</select>' +
       '<button class="chip fw-csv">' + T('CSV 받기') + '</button></div>' +
@@ -567,6 +574,16 @@
     $('.fw-more', ui.side).onclick = function () { st.nshown += 150; nesFill(false); };
     $('.fw-csv', ui.side).onclick = function () { nesCsv(nesFilter()); };
     nesFill(true);
+  }
+  // 6차: 지점별 자료가 없어 연차 보고서의 결과만 보여 줌 (db/fish/nes6.json). 멸종위기종 유역은 nes-lock.json 의 _r6
+  function nes6Card(hidden) {
+    if (!st.nr[6] || !NES.r6 || hidden || st.nq) return '';
+    var rows = NES.r6.filter(function (y) { return !st.ny || st.ny === y.year; }); if (!rows.length) return '';
+    return '<div class="fw-r6"><h3>' + T('6차 조사 결과 (보고서)') + '</h3>' + rows.map(function (y) {
+      return '<p><b>' + y.year + '</b> · ' + y.sp + ' ' + T('종') + ' · ' + T('조사한 유역') + ' ' + y.units + '/' + y.all + '<br>' + T('유역마다 평균') + ' ' + y.avg + ' ' + T('종') + '<br>' +
+        T('종이 많은 유역') + ': ' + y.top.map(function (t) { return esc(t[0]) + ' ' + t[1]; }).join(', ') + '<br><a href="' + esc(y.url) + '" target="_blank" rel="noopener">' + esc(y.cite) + '</a></p>';
+    }).join('') + (NES.unlocked ? '<p><b>' + T('멸종위기종이 확인된 유역') + '</b></p><ul>' + (NES.lock6 || []).filter(function (x) { return !st.ny || st.ny === x[0]; }).map(function (x) { return '<li>' + x[0] + ' ' + esc(x[1]) + ': ' + esc(x[2]) + '</li>'; }).join('') + '</ul>'
+      : passBox('멸종위기종이 확인된 유역은 암호를 넣어야 보입니다.')) + '</div>';
   }
   function nesFill(fit) {
     var F = nesFilter(), sum = $('.fw-nsum', ui.side);
@@ -584,7 +601,8 @@
         '<div class="fw-note" style="margin:0">' + T('잡힌 해') + ': ' + (Object.keys(yrs).sort().map(function (y) { return y + '<span class="s">(' + yrs[y] + ')</span>'; }).join(' · ') || '—') + '</div></div>';
     }).join('') + (hidden ? passBox('멸종위기종 지점은 암호를 넣어야 보입니다.') : '') +
       F.plT.filter(function (t) { return t.via; }).map(function (t) { return '<div class="fw-note">' + T('옛 이름') + ' ' + esc(t.t) + ' → ' + esc(t.via.join(', ')) + '</div>'; }).join('');
-    if (hidden) wirePass(function () { nesFill(true); });
+    var r6 = nes6Card(hidden); if (r6) sum.insertAdjacentHTML('beforeend', r6);
+    if (hidden || (r6 && !NES.unlocked)) wirePass(function () { nesFill(hidden); });
     // 목록: 하천 이름 순, 같은 하천은 최근 조사 순
     F.res.sort(function (a, b) {
       var A = NES.sites[a[0]], B = NES.sites[b[0]], ra = A[2].length ? NES.rivers[A[2][0]] : '\uffff', rb = B[2].length ? NES.rivers[B[2][0]] : '\uffff';
