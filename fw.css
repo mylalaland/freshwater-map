@@ -85,3 +85,9 @@
 #fw .fw-note a{color:var(--water)}
 #fw .fw-old{cursor:default;display:inline-flex;align-items:center;gap:4px}
 #fw .fw-old select{border:0;background:transparent;font-size:12.5px;padding:0 2px;cursor:pointer;color:var(--ink)}
+#fw .fw-old{flex-wrap:wrap;max-width:calc(100% - 70px)}
+#fw .fw-old label{display:inline-flex;align-items:center;gap:4px;cursor:default}
+#fw .fw-rng{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+#fw .fw-rng[hidden]{display:none}
+#fw .fw-rng input{width:4.6em;font:inherit;font-size:13px;padding:2px 4px;border:1px solid var(--line2);border-radius:5px;background:#fff;color:var(--ink)}
+#fw .fw-rng .chip{padding:2px 9px;font-size:12.5px}
