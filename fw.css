@@ -98,3 +98,4 @@
 #fw .fw-nat{margin:6px 0 8px;font-size:13px;color:var(--sub)}
 #fw .fw-nat summary{cursor:pointer}
 #fw .fw-nat .fw-pass{margin-top:6px}
+#fw [hidden]{display:none!important} /* 더 보기 단추 등 hidden 이 CSS 에 덮이지 않게 (2026-12-23) */
