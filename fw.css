@@ -57,9 +57,6 @@
 #fw .fw-foot a{color:var(--ink2)}
 #fw .fw-busy{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:rgba(47,42,32,.85);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;z-index:5;display:none}
 #fw .fw-old{position:absolute;left:10px;top:10px;z-index:4;font:inherit;font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--ink2);cursor:pointer}
-#fw .fw-old::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;border:1.5px solid currentColor;vertical-align:-1px}
-#fw .fw-old[aria-pressed="true"]{background:#2f2a20;color:#fff;border-color:#2f2a20}
-#fw .fw-old[aria-pressed="true"]::before{background:currentColor}
 #fw .fw-hint{position:absolute;left:10px;bottom:30px;z-index:4;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12.5px;color:var(--ink2);max-width:70%}
 /* 지도 위 말풍선 */
 .fw-pop .maplibregl-popup-content{font:13.5px/1.55 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#2f2a20;padding:12px 14px;border-radius:8px;max-width:330px;max-height:60vh;overflow:auto}
@@ -79,3 +76,12 @@
   #fw .fw-old{font-size:12px;padding:4px 9px}
   #fw h1{font-size:27px}
 }
+/* 전국자연환경조사 */
+#fw .fw-search{flex-wrap:wrap}
+#fw .fw-search input{min-width:200px}
+#fw .fw-go .go{display:flex;gap:8px;margin:6px 0 4px;flex-wrap:wrap}
+#fw .fw-go .go a{border:1px solid var(--line2);border-radius:6px;padding:2px 8px;text-decoration:none;color:var(--ink2);font-size:12.5px}
+#fw .fw-nsum .s{color:var(--sub);font-size:11.5px;margin-left:1px}
+#fw .fw-note a{color:var(--water)}
+#fw .fw-old{cursor:default;display:inline-flex;align-items:center;gap:4px}
+#fw .fw-old select{border:0;background:transparent;font-size:12.5px;padding:0 2px;cursor:pointer;color:var(--ink)}
