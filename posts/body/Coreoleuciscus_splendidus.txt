@@ -2,13 +2,13 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="쉬리 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_splendidus-kr5-side.jpg" width="1600" height="685"/></figure>
 <!--more-->
 
-<h2>여울의 유선형</h2>
+<h2>여울에 맞는 몸</h2>
 <p>쉬리를 보려면 물소리가 큰 쪽으로 가야 합니다. 자갈 위로 물이 하얗게 부서지는 여울, 그 바닥 가까이에 쉬리가 있습니다. 대여섯 마리씩 모여 물살을 거스르며 거의 제자리에 떠 있습니다.</p>
 <p>몸이 그렇게 생겼습니다. 앞은 뾰족하고 허리는 둥근 대롱 같고 뒤로 갈수록 납작해집니다. 비늘은 큼직하고 물기를 머금은 듯 반들거립니다. 가슴지느러미는 옆으로 길어서 바닥에 붙을 때 받침이 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 내려다본 쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_splendidus-kr4-front.jpg" width="1400" height="934"/></figure>
 <p>위에서 보면 펼친 지느러미가 부채 네 장 같습니다. 바탕이 투명하고 검은 막대가 줄지어 있어, 자갈 그림자 위에서는 몸의 테두리가 사라집니다. 화려한 물고기가 여울에서는 도리어 찾기 어렵습니다.</p>
 
-<h2>몇 가지 색일까</h2>
+<h2>쉬리의 몸 색과 이름</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_splendidus-kr5-oblique.jpg" width="1600" height="677"/></figure>
 <p>주둥이에서 눈을 지나 아가미까지 검은 줄이 하나 있습니다. 옆구리 한가운데에는 노란 줄이 넓게 지나가고, 그 위로 주황과 보라와 검푸른 줄이 겹칩니다. 등은 검고 배는 은백색입니다. 종소명 <i>splendidus</i>는 '눈부신'이라는 뜻입니다. 속명 <i>Coreoleuciscus</i>를 '한국의 황어'로 읽기 쉽지만, 앞의 'kore'를 소녀나 눈동자를 뜻하는 그리스 말로 푸는 사람도 있습니다.</p>
 <p>수염은 없습니다. 옆줄 비늘은 39~42개, 등지느러미와 뒷지느러미의 갈라진 살은 7개와 6개입니다. 보통 10cm 안팎이고 15cm까지 자랍니다.</p>
@@ -19,11 +19,11 @@
 <p>예외가 있습니다. 태백에서 낙동강으로 흘러드는 황지천에는 둘이 함께 살고, 그 사이에서 난 잡종도 있습니다. 2017년에 유전자를 살펴보니 지느러미 무늬가 두 어버이의 중간인 물고기가 정말로 두 종 사이에서 난 것이었습니다. 산줄기를 사이에 두고 오래 갈라져 살던 두 종이 왜 이 냇물에서 만났는지는 아직 이야깃거리입니다.</p>
 <p>강마다 다른 이름도 재미있습니다. 기생피리, 여울각시처럼 고운 이름이 많습니다.</p>
 
-<h2>주먹돌 밑의 알</h2>
+<h2>돌 밑에 낳는 알</h2>
 <p>4월과 5월, 진달래가 지고 물이 조금 따뜻해지면 쉬리는 주먹만 한 돌 밑에 알을 붙입니다. 돌과 돌 사이로 물이 드나들어야 알이 숨을 쉽니다. 공사장에서 흘러온 흙이 이 틈을 메우면 겉보기에 물이 맑아도 알은 죽습니다. 쉬리가 있는 여울은 바닥의 틈까지 살아 있는 여울입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 사이를 헤엄치는 쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_splendidus-kr4-water.jpg" width="1400" height="856"/></figure>
 
-<h2>알에서 49일</h2>
+<h2>알에서 어린 쉬리까지</h2>
 <p>가평 조종천에서 2020년 5월에 산란장을 살핀 연구가 있습니다. 알은 자갈과 조약돌 틈에 덩어리로, 또는 한 알씩 떨어져 끼어 있었습니다. 지름은 평균 2.13mm입니다. <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a> 알의 네 배나 되니, 몸집에 견주어 큰 알입니다.</p>
 <p>금강의 알을 길러 본 다른 연구에서는 갓 깬 새끼가 6~8mm였습니다. 배의 노른자를 거의 다 쓴 채로 나왔지만 입은 아직 열리지 않았습니다. 이레가 지나자 부지런히 먹기 시작했고, 49일째에 15mm 가까운 몸으로 지느러미 살을 모두 갖추었습니다. 이 일곱 주 동안 새끼는 아직 여울에서 버틸 힘이 없습니다. 여울 옆에 물이 느린 가장자리가 함께 있어야 쉬리가 이어집니다.</p>
 <p>물벌레와 작은 동물을 먹고 삽니다. 어항에서 오래 기르기는 어렵습니다. 차고 산소가 많은 물, 쉬지 않는 물살이 있어야 하기 때문입니다. 가장 아름다운 쉬리는 여울 옆 바위에 엎드려서 보는 쉬리입니다.</p>
