@@ -3,7 +3,7 @@
 <!--more-->
 
 <h2>배스는 무엇을 먹을까</h2>
-<p>2006년과 2007년에 이루어진 이 조사의 목록은 옥정호의 물고기 도감 같습니다. 치리 141마리, <a href="/2026/12/zacco-platypus.html">피라미</a> 137마리, 밀어 30마리, <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리 15마리, 은어 15마리, 블루길 14마리, <a href="/2026/12/carassius-auratus.html">붕어</a> 8마리, <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>, 쏘가리, 줄종개까지. 무게와 횟수를 함께 따지는 지수로는 피라미가 절반, 치리가 3분의 1을 차지했습니다. 맛있는 것을 골라 먹기보다 눈앞에 많은 것을 먹었다는 뜻입니다.</p>
+<p>2006년과 2007년에 이루어진 이 조사의 목록은 옥정호의 물고기 도감 같습니다. 치리 141마리, <a href="/2026/12/zacco-platypus.html">피라미</a> 137마리, 밀어 30마리, <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리 15마리, <a href="/2026/12/plecoglossus-altivelis.html">은어</a> 15마리, <a href="/2026/12/lepomis-macrochirus.html">블루길</a> 14마리, <a href="/2026/12/carassius-auratus.html">붕어</a> 8마리, <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>, 쏘가리, 줄종개까지. 무게와 횟수를 함께 따지는 지수로는 피라미가 절반, 치리가 3분의 1을 차지했습니다. 맛있는 것을 골라 먹기보다 눈앞에 많은 것을 먹었다는 뜻입니다.</p>
 <p>먹는 것은 크면서 바뀝니다. 손톱만 한 1~2cm 때는 물벼룩류가 먹이의 80%를 넘습니다. 3~5cm가 되면 하루살이나 깔따구 같은 벌레와 새끼 물고기를 섞어 먹습니다. 5cm를 넘기면 이미 물고기 사냥꾼입니다. 30cm가 넘는 배스는 평균 9cm짜리 먹이를 삼켰고, 가장 큰 먹이는 18.5cm였습니다. 다 자란 피라미보다 긴 물고기입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 어린 배스" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropterus_salmoides-kr4-two.jpg" width="1300" height="964"/></figure>
 
