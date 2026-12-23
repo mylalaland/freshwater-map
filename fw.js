@@ -49,7 +49,8 @@
     '이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.': ['Sites on this stream have only endangered-species records, or none in the chosen period.', 'この川の地点は絶滅危惧種の記録だけか、選んだ時期の記録がありません。', '这条河的地点只有濒危物种记录，或所选时期没有记录。'],
     '전국자연환경조사': ['National survey', '全国自然環境調査', '全国自然环境调查'],
     '하천·지명·종 이름 (예: 내성천, 영주, 쉬리)': ['Stream, place or species', '川・地名・種名', '河流、地名或物种'],
-    '6차 조사(2024~2028)는 1·2차년도 보고서까지 나왔습니다. 지점별 자료는 아직 공개되지 않아(2026년 12월 확인) 보고서의 결과를 아래에 옮깁니다. 2024년 뒤 지점 기록은 종 지도에서 생물측정망·내륙습지와 하구 조사(2025년까지)·시민 조사 등으로 볼 수 있습니다.': ['Round 6 (2024–2028): the reports of its first two years are out. Site-level data are not released yet (checked Dec 2026), so the report results are summarised below. Site records after 2024 are on the species maps (monitoring network, wetland and estuary surveys to 2025, citizen surveys).', '第6次調査(2024~2028)は1・2年目の報告書まで出ています。地点ごとの資料はまだ公開されていないため(2026年12月確認)、報告書の結果を下に示します。2024年以降の地点記録は種の地図で見られます(生物測定網、内陸湿地・河口調査2025年まで、市民調査など)。', '第6次调查(2024~2028)已发布前两年的报告。各地点数据尚未公开(2026年12月确认)，下面列出报告结果。2024年以后的地点记录可在物种地图中查看(生物监测网、内陆湿地与河口调查至2025年、市民调查等)。'],
+    '6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 보고서에 좌표가 없어 위치는 약 4km 도엽 격자 안에서 하천과 동·리로 정한 대략의 자리이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.': ['Round 6 (2024–2028): site tables from 132 catchment fish reports of 2024 and 2025. The reports give no coordinates, so positions are approximate (placed by stream and village inside a map-grid cell of about 4 km). Counts add up two visits in the year.', '第6次調査(2024~2028)は2024・2025年の流域別魚類報告書132件の表を地点ごとに移しました。報告書に座標がないため、位置は約4kmの図葉格子内で河川と集落から定めたおよその場所です。個体数は年2回の調査の合計です。', '第6次调查(2024~2028)录入了2024、2025年132份流域鱼类报告的各地点表格。报告没有坐标，位置是在约4公里图幅网格内按河流和村庄确定的大致地点。数量为当年两次调查之和。'],
+    '위치는 대략': ['approximate position', 'およその位置', '大致位置'], '오차': ['error', '誤差', '误差'], '두 번 조사한 수를 더함': ['two visits added up', '2回の調査の合計', '两次调查合计'], '유역 보고서 보기': ['Catchment report', '流域報告書', '流域报告'], '유역': ['catchment', '流域', '流域'], '6차는 유역 보고서': ['Round 6: catchment reports', '第6次は流域報告書', '第6次为流域报告'],
     '6차 조사 결과 (보고서)': ['Round 6 results (reports)', '第6次調査の結果(報告書)', '第6次调查结果(报告)'],
     '조사한 유역': ['catchments surveyed', '調査した流域', '调查流域'],
     '유역마다 평균': ['Average per catchment', '流域ごとの平均', '每个流域平均'],
@@ -558,7 +559,7 @@
     ui.side.innerHTML =
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('하천·지명·종 이름 (예: 내성천, 영주, 쉬리)')) + '" value="' + esc(st.nq) + '">' +
       '<div class="fw-seg"><button data-g="fish" aria-pressed="false">' + T('물고기') + '</button><button data-g="plants" aria-pressed="false">' + T('수초') + '</button><button aria-pressed="true">' + T('전국자연환경조사') + '</button></div></div>' +
-      '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028)는 1·2차년도 보고서까지 나왔습니다. 지점별 자료는 아직 공개되지 않아(2026년 12월 확인) 보고서의 결과를 아래에 옮깁니다. 2024년 뒤 지점 기록은 종 지도에서 생물측정망·내륙습지와 하구 조사(2025년까지)·시민 조사 등으로 볼 수 있습니다.') + '</p>' +
+      '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 보고서에 좌표가 없어 위치는 약 4km 도엽 격자 안에서 하천과 동·리로 정한 대략의 자리이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.') + '</p>' +
       '<div class="fw-chips">' + NES.rounds.map(function (r) { return '<button class="chip" data-r="' + r[0] + '" aria-pressed="' + !!st.nr[r[0]] + '"><i class="dot" style="background:' + RC[r[0]] + ';width:9px;height:9px;margin-right:4px;vertical-align:0"></i>' + (LANG === 'ko' ? r[0] + '차 ' : 'R' + r[0] + ' ') + r[1] + '–' + r[2] + '</button>'; }).join('') + '</div>' +
       '<div class="fw-years"><select><option value="0">' + T('전체 연도') + '</option>' + years.map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join('') + '</select>' +
       '<button class="chip fw-csv">' + T('CSV 받기') + '</button></div>' +
@@ -575,7 +576,7 @@
     $('.fw-csv', ui.side).onclick = function () { nesCsv(nesFilter()); };
     nesFill(true);
   }
-  // 6차: 지점별 자료가 없어 연차 보고서의 결과만 보여 줌 (db/fish/nes6.json). 멸종위기종 유역은 nes-lock.json 의 _r6
+  // 6차 연차 보고서의 요약(지점 자료는 build-nes.mjs 가 유역 보고서에서 넣음) (db/fish/nes6.json). 멸종위기종 유역은 nes-lock.json 의 _r6
   function nes6Card(hidden) {
     if (!st.nr[6] || !NES.r6 || hidden || st.nq) return '';
     var rows = NES.r6.filter(function (y) { return !st.ny || st.ny === y.year; }); if (!rows.length) return '';
@@ -627,6 +628,12 @@
       map.fitBounds(b, { padding: 40, maxZoom: 12, duration: 600 });
     } else if (fit && !st.nq) map.fitBounds([[124.2, 33.0], [130.9, 38.9]], { padding: 10, duration: 600 });
   }
+  // 6차 지점: 보고서의 주소·유역·조사한 날, 위치가 대략이라는 것, 보고서 링크
+  function nes6Note(x) {
+    if (!x) return '';
+    var d = x[3].split(' ').map(function (a) { return a.slice(0, 4) + '-' + a.slice(4, 6) + '-' + a.slice(6); }).join(', ');
+    return '<div class="fw-note" style="margin:2px 0 6px">' + esc(x[0]) + '<br>' + esc(x[1]) + ' ' + T('유역') + ' · ' + T('지점') + ' ' + x[2] + '<br>' + d + ' (' + T('두 번 조사한 수를 더함') + ')<br>' + T('위치는 대략') + ' (' + T('오차') + ' ~' + (x[4] / 1000) + 'km) · <a href="https://library.mcee.go.kr/#/search/detail/' + x[5] + '" target="_blank" rel="noopener">' + T('유역 보고서 보기') + '</a></div>';
+  }
   function nesSiteView(i) {
     var s = NES.sites[i]; if (!s) { go('nes'); return; }
     clearW(); st.sel = -1; st.water = -1; st.pts = null; popup && popup.remove(); showSites(false); nesLayers(true);
@@ -642,13 +649,13 @@
       '<div class="fw-go">' + goLinks(lat.toFixed(5), lon.toFixed(5), nesRiv(s)) + '</div>' +
       (!NES.unlocked ? passBox('멸종위기종 지점은 암호를 넣어야 보입니다.') : '') +
       sv.map(function (v) {
-        return '<div class="fw-head" style="margin-top:14px"><b>' + nesDate(v) + '</b><span>' + (LANG === 'ko' ? v[2] + '차 조사 · ' : 'Round ' + v[2] + ' · ') + (v[4] && !v[3].length ? T('어류 없음') : v[3].length + ' ' + T('종')) + '</span></div><ul class="fw-list">' +
+        return '<div class="fw-head" style="margin-top:14px"><b>' + nesDate(v) + '</b><span>' + (LANG === 'ko' ? v[2] + '차 조사 · ' : 'Round ' + v[2] + ' · ') + (v[4] && !v[3].length ? T('어류 없음') : v[3].length + ' ' + T('종')) + '</span></div>' + nes6Note(v[5]) + '<ul class="fw-list">' +
           (v[3].length ? v[3].map(function (x) {
             var p = NES.sp[x[0]], db = p[2] && D.byId[p[2]];
             return '<li' + (db ? ' data-sp="' + esc(db.id) + '"' : ' style="cursor:default"') + '><span class="nm"><b>' + esc(nesSpName(p)) + '</b>' + (p[1] ? '<i>' + esc(p[1]) + '</i>' : '') + (db ? '<br>' + badges(db) : '') + '</span><span class="ct">' + (x[1] ? fmt(x[1]) + (LANG === 'ko' ? '마리' : ' ' + T('마리')) : '') + '</span></li>';
           }).join('') : '<li style="cursor:default">' + T('어류가 잡히지 않았습니다.') + '</li>') + '</ul>';
       }).join('') +
-      '<p class="fw-note"><a href="' + esc(NES.url) + '" target="_blank" rel="noopener">' + esc(NES.cite) + '</a> (' + esc(NES.license) + ')</p></div>';
+      '<p class="fw-note"><a href="' + esc(NES.url) + '" target="_blank" rel="noopener">' + esc(NES.cite) + '</a> (' + esc(NES.license) + ')' + (s[6].some(function (v) { return v[5]; }) ? '. ' + T('6차는 유역 보고서') : '') + '</p></div>';
     $('.fw-back', ui.side).onclick = function () { go('nes' + (st.nq ? '=' + encodeURIComponent(st.nq) : '')); };
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-sp]'), function (li) { li.onclick = function () { go('sp=' + li.getAttribute('data-sp')); }; });
     if (!NES.unlocked) wirePass(function () { nesSiteView(i); });
@@ -661,13 +668,14 @@
   }
   function nesCsv(F) {
     var q = function (x) { x = String(x == null ? '' : x); return /[",\n]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x; };
-    var L = ['위도,경도,하천,주소,도엽명,조사지코드,조사연도,조사일,차수,국명,학명,개체수'];
+    var L = ['위도,경도,하천,주소,도엽명,조사지코드,조사연도,조사일,차수,국명,학명,개체수,위치오차_m,보고서'];
     F.res.forEach(function (r) {
       var s = NES.sites[r[0]];
       r[1].forEach(function (j) {
-        var v = s[6][j], base = [(s[0] / 1e5).toFixed(5), (s[1] / 1e5).toFixed(5), nesRiv(s), s[3], s[4], s[5], v[0], v[1] ? nesDate(v) : '', v[2] + '차'];
-        if (!v[3].length) L.push(base.concat([v[4] ? '어류 없음' : '', '', '']).map(q).join(','));
-        v[3].forEach(function (x) { var p = NES.sp[x[0]]; L.push(base.concat([p[0], p[1], x[1] || '']).map(q).join(',')); });
+        var v = s[6][j], base = [(s[0] / 1e5).toFixed(5), (s[1] / 1e5).toFixed(5), nesRiv(s), s[3], s[4], s[5], v[0], v[1] ? nesDate(v) : v[5] ? v[5][3] : '', v[2] + '차'], x6 = v[5] ? [v[5][4], v[5][1] + ' ' + v[5][2] + ' https://library.mcee.go.kr/#/search/detail/' + v[5][5]] : ['', ''];
+        if (v[5]) base[3] = v[5][0];
+        if (!v[3].length) L.push(base.concat([v[4] ? '어류 없음' : '', '', ''], x6).map(q).join(','));
+        v[3].forEach(function (x) { var p = NES.sp[x[0]]; L.push(base.concat([p[0], p[1], x[1] || ''], x6).map(q).join(',')); });
       });
     });
     var a = el('a', { href: URL.createObjectURL(new Blob(['\ufeff' + L.join('\r\n')], { type: 'text/csv;charset=utf-8' })), download: '전국자연환경조사_담수어류' + (st.nq ? '_' + st.nq.replace(/\s+/g, '_') : '') + (st.ny ? '_' + st.ny : '') + '.csv' });
