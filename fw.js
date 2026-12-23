@@ -110,11 +110,13 @@
       '<h1>' + T('한반도 민물 지도') + '</h1>' +
       '<p class="fw-lead">' + T('어느 하천의 어느 지점에 어떤 민물고기와 수초가 사는지, 조사 보고서·논문·관찰 기록을 모아 지점으로 보여 줍니다.') + '</p>' +
       '<div class="fw-body"><div class="fw-mapbox"><div class="fw-map"></div><div class="fw-busy">' + T('불러오는 중…') + '</div>' +
-      '<div class="fw-hint"></div><div class="fw-old"><label><span>' + T('시기') + '</span> <select></select></label>' +
-      '<span class="fw-rng" hidden><input type="number" inputmode="numeric" min="1800" step="1" class="y0"> ' + T('년부터') + ' <input type="number" inputmode="numeric" min="1800" step="1" class="y1"> ' + T('년까지') + ' <button type="button" class="chip">' + T('보기') + '</button></span></div></div><div class="fw-side"></div></div>' +
+      '<div class="fw-top"><div class="fw-old"><label><span>' + T('시기') + '</span> <select></select></label>' +
+      '<span class="fw-rng" hidden><input type="number" inputmode="numeric" min="1800" step="1" class="y0"> ' + T('년부터') + ' <input type="number" inputmode="numeric" min="1800" step="1" class="y1"> ' + T('년까지') + ' <button type="button" class="chip">' + T('보기') + '</button></span></div><div class="fw-hint"></div></div></div><div class="fw-side"></div></div>' +
       '<div class="fw-foot"></div>';
     ui.map = $('.fw-map', root); ui.side = $('.fw-side', root); ui.busy = $('.fw-busy', root); ui.hint = $('.fw-hint', root); ui.foot = $('.fw-foot', root);
-    ui.old = $('.fw-old', root);
+    ui.old = $('.fw-old', root); ui.box = $('.fw-mapbox', root);
+    // 블로그 쪽 제목과 같은 제목이 두 번 나오지 않게
+    var h1 = $('h1', root); Array.prototype.forEach.call(document.querySelectorAll('h1'), function (h) { if (h !== h1 && h.textContent.trim() === h1.textContent.trim()) h1.hidden = true; });
     try { st.era = sessionStorage.getItem('fw-era') || 'new'; } catch (e) { st.era = 'new'; }
   }
   // 시기 고르기: 'new'(2000년 이후, 기본), 'all'(전체), 또는 D.eras 번호(연대). 해를 모르는 기록은 늘 보임
@@ -177,7 +179,7 @@
       bounds: [[124.2, 33.0], [130.9, 43.1]], fitBoundsOptions: { padding: 10 }, attributionControl: { compact: true }
       // 휴대폰에서도 한 손가락으로 지도를 움직임 (두 손가락 요구는 불편하다는 의견, 2026-12-23). 쪽 스크롤은 지도 밖 여백과 목록에서
     });
-    map.addControl(new maplibregl.FullscreenControl(), 'top-right');
+    map.addControl(new maplibregl.FullscreenControl({ container: ui.box }), 'top-right');
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true } }), 'top-right');
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left');
@@ -197,7 +199,6 @@
       map.addSource('wsites', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'wsite', type: 'circle', source: 'wsites',
         paint: { 'circle-color': '#2b6f8f', 'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 3.5, 13, 7.5], 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.2 } });
-      map.on('click', 'wsite', function (e) { sitePopup(e.features[0].geometry.coordinates); });
       // 고른 종
       map.addSource('pts', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'pts-vague', type: 'circle', source: 'pts', filter: ['>', ['get', 'v'], 0],
@@ -206,6 +207,10 @@
       map.addLayer({ id: 'pts', type: 'circle', source: 'pts', filter: ['==', ['get', 'v'], 0],
         paint: { 'circle-color': ['get', 'c'], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 5, 3.5, 10, 5.5, 14, 8],
           'circle-stroke-color': '#fff', 'circle-stroke-width': 1.3 } });
+      // 말풍선이 가리키는 점
+      map.addSource('pick', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addLayer({ id: 'pick', type: 'circle', source: 'pick', paint: { 'circle-color': 'rgba(0,0,0,0)', 'circle-radius': 12, 'circle-stroke-color': '#a4472f', 'circle-stroke-width': 3 } });
+      popup.on('close', function () { pick(null); });
       // 전국자연환경조사 지점 (그 칸에 들어갈 때만 보임)
       map.addSource('nes', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, cluster: true, clusterRadius: 34, clusterMaxZoom: 9 });
       map.addLayer({ id: 'nes-cl', type: 'circle', source: 'nes', filter: ['has', 'point_count'], layout: { visibility: 'none' },
@@ -214,34 +219,47 @@
       map.addLayer({ id: 'nes-cl-n', type: 'symbol', source: 'nes', filter: ['has', 'point_count'],
         layout: { visibility: 'none', 'text-field': ['get', 'point_count_abbreviated'], 'text-size': 11, 'text-font': ['Noto Sans Regular'] }, paint: { 'text-color': '#fff' } });
       map.addLayer({ id: 'nes-pt', type: 'circle', source: 'nes', filter: ['!', ['has', 'point_count']], layout: { visibility: 'none' },
-        paint: { 'circle-color': ['match', ['get', 'r'], 2, '#c8b083', 3, '#a07c3f', 4, '#6f8f4a', '#2f6f6a'],
+        paint: { 'circle-color': ['match', ['get', 'r'], 2, '#c8b083', 3, '#a07c3f', 4, '#6f8f4a', 6, '#a4503c', '#2f6f6a'],
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 3.5, 13, 7.5], 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.2 } });
       map.addSource('nes-sel', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'nes-sel', type: 'circle', source: 'nes-sel', layout: { visibility: 'none' },
         paint: { 'circle-color': 'rgba(0,0,0,0)', 'circle-radius': 13, 'circle-stroke-color': '#a4472f', 'circle-stroke-width': 3 } });
-      map.on('click', 'nes-cl', function (e) {
-        var f = e.features[0];
-        map.getSource('nes').getClusterExpansionZoom(f.properties.cluster_id).then(function (z) { map.easeTo({ center: f.geometry.coordinates, zoom: z + .3 }); });
-      });
-      map.on('click', 'nes-pt', function (e) { go('nes-site=' + e.features[0].properties.i); });
       ['nes-cl', 'nes-pt'].forEach(function (l) {
         map.on('mouseenter', l, function () { map.getCanvas().style.cursor = 'pointer'; });
         map.on('mouseleave', l, function () { map.getCanvas().style.cursor = ''; });
       });
-      map.on('click', 'cl', function (e) {
-        var f = e.features[0];
-        map.getSource('sites').getClusterExpansionZoom(f.properties.cluster_id).then(function (z) { map.easeTo({ center: f.geometry.coordinates, zoom: z + .3 }); });
+      // 누르기: 바로 밑에 점이 없으면 손가락 너비 안에서 가장 가까운 점을 엽니다
+      map.on('click', function (e) {
+        var L = ['nes-pt', 'nes-cl', 'pts', 'wsite', 'site', 'cl'], p = e.point, f = map.queryRenderedFeatures(p, { layers: L })[0];
+        if (!f) {
+          var r = window.matchMedia && matchMedia('(pointer:coarse)').matches ? 16 : 3, best = r * r * 2;
+          map.queryRenderedFeatures([[p.x - r, p.y - r], [p.x + r, p.y + r]], { layers: L }).forEach(function (x) { var q = map.project(x.geometry.coordinates), dd = (q.x - p.x) * (q.x - p.x) + (q.y - p.y) * (q.y - p.y); if (dd < best) { best = dd; f = x; } });
+        }
+        if (!f) f = map.queryRenderedFeatures(p, { layers: ['pts-vague'] })[0];
+        if (f) setTimeout(function () { openFeat(f); }, 0); // 먼저 열린 말풍선이 닫힌 뒤에
       });
-      map.on('click', 'site', function (e) { if (st.sel < 0) sitePopup(e.features[0].geometry.coordinates); });
-      map.on('click', 'pts', function (e) { ptPopup(e.features[0]); });
-      map.on('click', 'pts-vague', function (e) { if (!map.queryRenderedFeatures(e.point, { layers: ['pts'] }).length) ptPopup(e.features[0]); });
       ['cl', 'site', 'wsite', 'pts', 'pts-vague'].forEach(function (l) {
         map.on('mouseenter', l, function () { map.getCanvas().style.cursor = 'pointer'; });
         map.on('mouseleave', l, function () { map.getCanvas().style.cursor = ''; });
       });
+      // 휴대폰에서 지도 출처 띠가 아래를 가리지 않게 6초 뒤 접음 (i 단추로 다시 폄)
+      if (narrow()) setTimeout(function () { var a = $('.maplibregl-ctrl-attrib', ui.map); if (a) { a.classList.remove('maplibregl-compact-show'); a.removeAttribute('open'); } }, 6000);
       busy(false); route();
     });
   }
+  function openFeat(f) {
+    var l = f.layer.id, c = f.geometry.coordinates;
+    if (l === 'cl' || l === 'nes-cl') map.getSource(l === 'cl' ? 'sites' : 'nes').getClusterExpansionZoom(f.properties.cluster_id).then(function (z) { map.easeTo({ center: c, zoom: z + .3 }); });
+    else if (l === 'nes-pt') go('nes-site=' + f.properties.i);
+    else if (l === 'pts' || l === 'pts-vague') ptPopup(f);
+    else if (l === 'wsite' || st.sel < 0) sitePopup(c);
+  }
+  function pick(c) { if (map && map.getSource('pick')) map.getSource('pick').setData({ type: 'FeatureCollection', features: c ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: c } }] : [] }); }
+  function narrow() { return window.innerWidth <= 900; }
+  // 좁은 화면에서는 목록에서 고른 것이 보이도록 지도까지 올라감
+  function showMap() { if (narrow() && ui.box.getBoundingClientRect().top < -40) ui.box.scrollIntoView({ block: 'start' }); }
+  // 전체 화면이면 끔 (자세한 내용은 지도 밖에 나오므로)
+  function exitFull() { var b = $('.maplibregl-ctrl-shrink', ui.box); if (b) b.click(); return !!b; }
   function clearW() { if (map && map.getSource('wsites')) map.getSource('wsites').setData({ type: 'FeatureCollection', features: [] }); }
   function showSites(on) { ['cl', 'cl-n', 'site'].forEach(function (l) { if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none'); }); }
 
@@ -299,7 +317,12 @@
     popup.setLngLat([p[1] / 1000, p[0] / 1000]).setHTML(h).addTo(map); popTop();
   }
   // 말풍선을 지도 안에 맞추고 맨 위부터 보이게
-  function popTop() { var c = popup.getElement() && popup.getElement().querySelector('.maplibregl-popup-content'); if (!c) return; c.style.maxHeight = Math.max(160, Math.round(ui.map.clientHeight * .55)) + 'px'; c.scrollTop = 0; }
+  function popTop() {
+    var c = popup.getElement() && popup.getElement().querySelector('.maplibregl-popup-content'); if (!c) return;
+    var H = ui.map.clientHeight, at = popup.getLngLat(); c.style.maxHeight = Math.max(160, Math.round(H * (narrow() ? .5 : .55))) + 'px'; c.scrollTop = 0; pick([at.lng, at.lat]);
+    // 좁은 화면: 말풍선은 지도 아래쪽에 붙고(fw.css), 누른 점이 그 밑에 가리면 지도를 올림
+    if (narrow()) { var y = map.project(at).y, free = H - c.offsetHeight - 30; if (y > free) map.panBy([0, y - Math.max(60, free / 2)], { duration: 300 }); }
+  }
   // 지점 하나를 누르면: 1km 안 지점들의 종
   function sitePopup(c) {
     var lat = c[1], lon = c[0];
@@ -417,15 +440,15 @@
       (natN ? '<p class="fw-note">' + T('네이처링 관찰 기록') + ' ' + fmt(natN) + ' ' + T('기록') + ' · ' + fmt(natP.length) + ' ' + T('지점') + ' (' + T('암호로 연 비공개 자료') + ')</p>' : '') +
       '<div class="fw-legend">' + kinds.map(function (k) { return '<span data-k="' + k + '"><i class="dot" style="background:' + KIND_COLOR[k] + '"></i>' + T(KIND_KO[k] || k) + ' ' + fmt(sk[k]) + '</span>'; }).join('') + '</div>' +
       '<div class="fw-eras"></div>' +
-      '<div class="fw-head"><b>' + T('사는 하천') + '</b><span>' + s.waters.length + '</span></div><ul class="fw-list fw-wl"></ul><button class="fw-more" hidden>' + T('더 보기') + '</button>' +
-      '<div class="fw-head" style="margin-top:14px"><b>' + T('출처') + '</b><span></span></div><ul class="fw-list fw-src"></ul>' +
+      '<div class="fw-head"><b>' + T('사는 하천') + '</b><span class="nw">' + s.waters.length + '</span></div><ul class="fw-list fw-wl"></ul><button class="fw-more" hidden>' + T('더 보기') + '</button>' +
+      '<div class="fw-head" style="margin-top:14px"><b>' + T('출처') + '</b><span class="ns"></span></div><ul class="fw-list fw-src"></ul>' +
       '<p class="fw-note">' + T('방류 기록도 서식지로 보고 따로 표시합니다. 같은 곳·같은 해 기록은 하나로 묶었습니다.') + '</p></div>';
     $('.fw-back', ui.side).onclick = function () { go(''); };
     var wshown = 25;
     function wl() {
       var ul = $('.fw-wl', ui.side);
       ul.innerHTML = s.waters.slice(0, wshown).map(function (w) { return '<li data-w="' + w[0] + '"><span class="nm"><b>' + esc(D.waters[w[0]]) + '</b></span><span class="ct">' + fmt(w[1]) + ' ' + T('기록') + '</span></li>'; }).join('');
-      Array.prototype.forEach.call(ul.querySelectorAll('[data-w]'), function (li) { li.onclick = function () { fitWater(+li.getAttribute('data-w')); }; });
+      Array.prototype.forEach.call(ul.querySelectorAll('[data-w]'), function (li) { li.onclick = function () { fitWater(+li.getAttribute('data-w')); showMap(); }; });
       var mb = ul.nextElementSibling; mb.hidden = s.waters.length <= wshown; mb.onclick = function () { wshown += 50; wl(); };
     }
     wl();
@@ -449,7 +472,7 @@
       var cnt = {}; P.forEach(function (p) { p[7].forEach(function (si, j) { cnt[si] = (cnt[si] || 0) + (j === 0 ? p[5] : 0) + 1; }); });
       var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; });
       $('.fw-src', ui.side).innerHTML = top.slice(0, 40).map(function (si) { return '<li style="cursor:default"><span class="nm">' + srcLine(+si) + '</span></li>'; }).join('');
-      ui.side.querySelectorAll('.fw-head span')[1].textContent = top.length;
+      $('.fw-head .ns', ui.side).textContent = top.length;
     }).catch(function (e) { busy(false); console.error(e); });
   }
   // 잠근 파일 하나 풀기 (틀리면 null)
@@ -721,7 +744,19 @@
   }
 
   // ---------- 주소 (#sp=학명, #w=하천) ----------
-  function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
+  var isList = function (h) { return !/^(sp|w|nes-site)=/.test(h); }, pos = {}, last = null; // pos: 목록마다 보던 높이
+  function go(h) {
+    var cur = location.hash.slice(1); if (isList(cur) && !isList(h)) pos[cur] = window.pageYOffset;
+    var f = function () { if (location.hash.slice(1) === h) route(); else location.hash = h; };
+    if (exitFull()) setTimeout(f, 350); else f();
+  }
+  // 화면을 바꾼 뒤 보일 자리: 목록으로 돌아오면 보던 높이로, 좁은 화면에서 종·하천·지점을 열면 지도로
+  function settle(h) {
+    var back = last !== null && !isList(last) && isList(h); last = h;
+    if (back && pos[h] != null) { window.scrollTo(0, pos[h]); return; }
+    if (narrow() && !isList(h)) { showMap(); return; }
+    if (h && ui.side.getBoundingClientRect().top < 0) ui.side.scrollIntoView({ block: 'start' });
+  }
   function route() {
     // 지도가 다 뜨기 전에 종·하천을 누르면 기다렸다가(지도 load 때 다시 부름) 엽니다
     if (!map || !map.getSource('nes-sel')) { busy(true); return; }
@@ -732,14 +767,14 @@
       loadNes().then(function () {
         if ((m = /^nes-site=(\d+)$/.exec(h))) nesSiteView(+m[1]);
         else { var q = h.slice(4); try { q = decodeURIComponent(q); } catch (e) { } if (q !== st.nq) { st.nq = q; st.nshown = 80; } nesView(); }
-        var t = ui.side.getBoundingClientRect().top; if (t < 0) ui.side.scrollIntoView({ block: 'start' });
+        settle(h);
       }).catch(function (e) { busy(false); ui.side.textContent = 'error: ' + e.message; });
       return;
     }
     if ((m = /^sp=(.+)$/.exec(h)) && D.byId[decodeURIComponent(m[1])]) { var s = D.byId[decodeURIComponent(m[1])]; st.g = s.g; spView(s); }
     else if ((m = /^w=(.+)$/.exec(h)) && D.wByName[decodeURIComponent(m[1])] != null) waterView(D.wByName[decodeURIComponent(m[1])]);
     else listView();
-    var top = ui.side.getBoundingClientRect().top; if (top < 0 && h) ui.side.scrollIntoView({ block: 'start' });
+    settle(h);
   }
 
   function foot() {
