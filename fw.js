@@ -238,7 +238,7 @@
         map.on('mouseenter', l, function () { map.getCanvas().style.cursor = 'pointer'; });
         map.on('mouseleave', l, function () { map.getCanvas().style.cursor = ''; });
       });
-      route();
+      busy(false); route();
     });
   }
   function clearW() { if (map && map.getSource('wsites')) map.getSource('wsites').setData({ type: 'FeatureCollection', features: [] }); }
@@ -715,6 +715,8 @@
   // ---------- 주소 (#sp=학명, #w=하천) ----------
   function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
   function route() {
+    // 지도가 다 뜨기 전에 종·하천을 누르면 기다렸다가(지도 load 때 다시 부름) 엽니다
+    if (!map || !map.getSource('nes-sel')) { busy(true); return; }
     var h = location.hash.slice(1), m;
     var isNes = /^nes(-site)?(=|$)/.test(h);
     nesLayers(isNes);
