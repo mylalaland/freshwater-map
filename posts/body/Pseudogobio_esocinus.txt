@@ -1,11 +1,12 @@
 <p>맑은 강의 모래밭을 걷다 보면 발 앞에서 모래가 풀썩 일고 무언가 화살처럼 튀어 나갑니다. 멈춘 자리를 봐도 아무것도 없습니다. 모래 위로 눈 두 개만 나와 있을 뿐입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래무지 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudogobio_esocinus-kr-side.jpg" width="1600" height="528"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래무지 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudogobio_esocinus-kr3-side.jpg" width="1600" height="603"/></figure>
 <!--more-->
 
 <h2>모래 속에 숨는 몸</h2>
 <p>머리는 크고 뒤로 갈수록 가늘어지는 몸, 납작한 배, 부채처럼 펼쳐지는 가슴지느러미. 하나같이 바닥에 붙어살기 좋은 모양입니다. 놀라면 주둥이부터 모래에 박고 몸을 떨어 순식간에 파묻힙니다. 눈은 머리 위쪽에 붙어 있어서 묻힌 채로도 바깥을 살핍니다.</p>
 <p>등에는 큼직한 얼룩이, 옆구리에는 둥근 점이 여섯 개쯤 줄지어 있고 지느러미에도 깨알 같은 점이 박혀 있습니다. 젖은 모래의 알갱이와 그림자를 그대로 옮겨 놓은 무늬입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래무지 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudogobio_esocinus-kr-oblique.jpg" width="1600" height="670"/></figure>
+<p>이 점은 등지느러미, 가슴지느러미, 배지느러미, 꼬리지느러미에 모두 있는데 뒷지느러미에만 없습니다. 모래 바닥에 사는 다른 물고기와 헷갈릴 때 들여다볼 만한 곳입니다. 뒤집어 보면 가슴에 비늘이 없고, 주둥이 밑에 열린 입은 우툴두툴한 돌기로 덮였으며, 입가에 수염 한 쌍이 있습니다. 옆줄 비늘은 40~44개입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래무지 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudogobio_esocinus-kr3-oblique.jpg" width="1600" height="782"/></figure>
 
 <h2>모래를 부는 물고기</h2>
 <p>옛 책에서는 취사어(吹沙魚)라고 했습니다. 모래를 분다는 뜻입니다. 긴 주둥이를 아래로 쭉 뽑아 모래를 한입 빨아들인 다음, 물벌레 애벌레 같은 먹이만 남기고 모래는 아가미 뚜껑 밖으로 뿜어냅니다. 모래만 걸러 내는 솜씨가 진공청소기보다 낫습니다.</p>
@@ -15,10 +16,14 @@
 <p>『난호어목지』에는 사람을 보면 모래를 파고든다고 하여 사매어(沙埋魚)라는 이름이 보입니다. 『임원경제지』에는 잡는 법까지 적혀 있습니다. 손뼉을 치며 쫓으면 모래무지가 모래로 숨는데, 숨은 자리를 발로 더듬어 밟는 것입니다. 도망치지 않고 숨는 버릇을 거꾸로 이용한 셈입니다.</p>
 
 <h2>이레를 기다리는 알</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래무지" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudogobio_esocinus-kr-photo.jpg" width="1600" height="359"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래무지" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudogobio_esocinus-kr3-photo.jpg" width="1600" height="367"/></figure>
 <p>오뉴월이면 수컷의 머리와 가슴지느러미에 좁쌀 같은 돌기가 납니다. 보성강 모래무지로 살펴본 기록에서 알은 지름 2mm가 조금 못 되고 물에 가라앉아 바닥에 붙었습니다. 깨어나는 데는 164시간, 꼬박 이레 가까이 걸렸습니다. 사흘이면 깨는 피라미보다 두 배 넘게 느립니다. 갓 나온 새끼는 4.6mm입니다. 어미가 되는 데 한 해에서 세 해, 사는 햇수는 네 해에서 여섯 해쯤으로 봅니다.</p>
+
+<h2>아직 안 풀린 이야기 둘</h2>
+<p><b>알을 어디에 낳나.</b> 모래 바닥에 낳고 모래로 덮는다고 적은 책이 많습니다. 그런데 일본에서 실제로 알 낳는 모습을 지켜본 2016년 논문에는 수면 가까이에서 알을 흩뿌린다고 나옵니다. 가라앉은 알이 모래에 달라붙어 있으니 바닥에 낳은 것처럼 보였을 수도 있습니다.</p>
+<p><b>정말 한 종인가.</b> 일본 사람들은 모래무지를 오래도록 한 종으로 알았습니다. 유전자를 따라가 보니 핏줄이 갈렸고, 2019년에 새로운 종 둘이 떨어져 나왔습니다. 우리 강의 모래무지를 같은 눈으로 샅샅이 들여다본 연구는 아직 찾지 못했습니다.</p>
 
 <h2>모래가 사라지면</h2>
 <p>모래무지에게 모래는 밥상이고 이불이고 숨을 곳입니다. 물이 더러워져 모래 틈이 진흙으로 막히거나, 강바닥 모래를 퍼내면 갈 데가 없습니다. 모래무지가 산다는 것은 아직 깨끗한 모래가 흐르고 있다는 뜻입니다. 금강, 낙동강, 섬진강, 남한강에서 많이 만났습니다. 한여름 무릎 깊이의 모래 여울이라면 천천히 걸어 보세요. 발소리에 먼저 놀라는 쪽은 언제나 모래무지입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Pseudogobio_esocinus">모래무지가 숨어 있는 강, 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">한국민족문화대백과사전, 보성강 모래무지의 발생을 다룬 논문(2008), 일본어 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">한국민족문화대백과사전, 보성강 모래무지의 발생을 다룬 논문(2008), Nakajima·Onikura(2016)와 일본산 모래무지속의 신종 논문(2019)을 소개한 자료, 어류도감(fishillust.com), 일본어 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>

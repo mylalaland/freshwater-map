@@ -1,16 +1,16 @@
 <p>아이 팔뚝만 한 물고기가 도심 하천의 다리 밑을 느릿느릿 돌아다닌다면 열에 아홉은 잉어입니다. 청계천, 안양천, 탄천은 지도에서 잉어 기록이 손꼽히게 많은 곳입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr-side.jpg" width="1600" height="755"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr3-side.jpg" width="1600" height="713"/></figure>
 <!--more-->
 
 <h2>수염으로 맛보는 물고기</h2>
 <p>잉어를 알아보는 가장 빠른 방법은 입가를 보는 것입니다. 윗입술 가장자리에 짧은 수염 한 쌍, 입꼬리에 조금 긴 수염 한 쌍, 모두 두 쌍이 있습니다. 붕어에게는 없습니다.</p>
 <p>이 수염은 장식이 아닙니다. 잘라서 현미경으로 본 연구에 따르면 속에는 신경 다발과 핏줄이 지나가고 겉에는 맛봉오리가 박혀 있습니다. 사람 혀에 있는 것과 같은 구실을 하는 것입니다. 잉어는 흙탕물 바닥을 수염으로 더듬어 먹을 것과 못 먹을 것을 가립니다.</p>
-<p>입은 자바라처럼 앞으로 쭉 나옵니다. 바닥의 흙을 통째로 빨아들여 먹이만 남기고 도로 뱉습니다. 단단한 것은 목구멍 안쪽에 있는 어금니 같은 이빨로 부숩니다. 그다음에 갈 위는 없습니다. 잉어의 배 속은 입부터 끝까지 긴 창자 하나로 이어집니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr-oblique.jpg" width="1600" height="864"/></figure>
+<p>입은 자바라처럼 앞으로 쭉 나옵니다. 바닥의 흙을 통째로 빨아들여 먹이만 남기고 도로 뱉습니다. 단단한 것은 목구멍 안쪽에 있는 어금니 같은 이빨로 부숩니다. 이 이빨을 인두치라고 합니다. 양쪽에 세 줄씩, 안에서부터 3개, 1개, 1개가 나며 학자들은 1,1,3-3,1,1이라고 적습니다. 잉어과는 턱에 이가 없는 대신 이 숫자가 종마다 달라서, 뼈만 남은 물고기의 이름도 인두치로 알아냅니다. 그다음에 갈 위는 없습니다. 잉어의 배 속은 입부터 끝까지 긴 창자 하나로 이어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr3-oblique.jpg" width="1600" height="878"/></figure>
 
 <h2>오월의 물보라</h2>
 <p>봄비가 지나간 오월 아침, 물가의 풀숲이 철썩거리면 잉어가 알을 낳는 중일 때가 많습니다. 물이 18℃쯤 되면 암컷 하나를 수컷 여럿이 따라다니며 얕은 곳으로 몰려들고, 등이 물 밖으로 드러날 만큼 날뛰면서 물풀에 알을 뿌립니다. 새벽부터 오전 사이에 가장 요란합니다. 알은 끈적끈적해서 풀잎에 달라붙고, 사흘에서 엿새면 깨어납니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="어린 잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr-young.jpg" width="1600" height="528"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="어린 잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr3-young.jpg" width="1600" height="532"/></figure>
 <p>새끼는 처음에 물에 떠다니는 아주 작은 동물을 먹습니다. 조금 크면 무엇이든 가리지 않습니다. 손가락만 한 어린 잉어는 따로 '발강이'라고 부릅니다. 비늘이 얇아 속이 비치고 등이 덜 솟아서 처음 보면 붕어와 헷갈립니다.</p>
 
 <h2>한 해의 온도표</h2>
@@ -20,8 +20,11 @@
 <h2>이천오백 년을 함께 산 물고기</h2>
 <p>사람이 기른 물고기 가운데 잉어보다 오래된 것은 없다고 합니다. 기원전 500년 무렵 중국에서 쓴 『양어경』에 벌써 잉어 기르는 법이 자세히 나옵니다. 우리말 '잉어'는 한자 이어(鯉魚)에서 왔는데, 1489년에 나온 의학책 『구급간이방언해』에 옛 한글 표기가 보입니다.</p>
 <p>옛 그림 속 잉어는 비늘이 듬성듬성 크게 그려지곤 합니다. 진짜 잉어의 옆줄 비늘은 30개에서 33개 사이인데, 큰 비늘을 돋보이게 하려고 수를 줄여 그린 것입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr-photo.jpg" width="1600" height="763"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr3-photo.jpg" width="1600" height="768"/></figure>
 <p>연못의 비단잉어도 잉어입니다. 19세기 초 일본 니가타의 농가에서 색이 다른 잉어를 골라 기른 데서 시작했습니다. 하얀 바탕에 붉은 무늬가 든 것도 풀어놓고 몇 세대가 지나면 차츰 강가의 누런 잉어로 돌아갑니다.</p>
+
+<h2>염색체가 두 배</h2>
+<p>버들치 같은 잉어과 물고기는 염색체가 대개 50개입니다. 잉어는 100개입니다. 아득한 옛날 조상의 염색체가 통째로 두 벌이 되었기 때문입니다. 붕어도 같은 조상에게서 100개를 물려받았고, 그래서 잉어와 붕어는 드물게 잡종을 만듭니다. 수염이 있는 듯 없는 듯 짧거나 한 쌍뿐이면 그런 물고기일 수 있습니다.</p>
 
 <h2>환영받지 못하는 곳</h2>
 <p>미국에서 잉어는 골칫거리로 꼽힙니다. 바닥을 파헤치는 버릇 때문에 물이 흐려지고, 뜬 흙이 물풀을 덮어 버리기 때문입니다. 우리나라 강에서도 양어장에서 기른 어린 잉어를 오랫동안 풀어 왔습니다. 그래서 지금 만나는 잉어가 본디 그 강에 살던 핏줄인지는 겉모습만으로 알기 어렵습니다. 요즘 학자들은 동아시아 잉어를 유럽 잉어와 떼어 <i>Cyprinus rubrofuscus</i>라고 부르기도 합니다.</p>
