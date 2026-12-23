@@ -1,9 +1,10 @@
 <p>핫도그를 닮은 갈색 방망이 하나에 씨가 많게는 34만 개까지 들어 있습니다. 겨울 물가에서 부들 이삭을 손가락으로 꾹 누르면 솜이 끝도 없이 부풀어 나오는 까닭입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부들 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr3-plate.jpg" width="987" height="1600"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못가에 선 부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr4-plate.jpg" width="1200" height="1569"/></figure>
 <!--more-->
 
 <h2>사월의 싹에서 칠월의 꽃까지</h2>
 <p>사월 초, 지난해의 마른 잎 사이로 연둣빛 싹이 납작하게 올라옵니다. 씨에서 난 것이 아니라 진흙 속을 옆으로 기는 뿌리줄기에서 나온 싹입니다. 부들밭의 부들 여러 대가 알고 보면 한 포기인 경우가 많습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한 무더기로 자란 부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr4-clump.jpg" width="1200" height="1409"/></figure>
 <p>칠월이면 키를 넘긴 줄기 끝에 꽃이 핍니다. 꽃잎은 없습니다. 위쪽의 가는 이삭이 수꽃, 바로 밑의 굵은 이삭이 암꽃입니다. 처음에는 둘 다 풀빛인데, 수꽃이 노란 꽃가루를 한꺼번에 쏟아 내고 나면 말라 떨어져 꼬챙이만 남습니다. 그 아래 암꽃 이삭이 굵어지면서 우리가 아는 갈색 방망이가 됩니다.</p>
 <p>꽃가루가 날릴 때 부들부들 떨어서 부들이라는 이야기가 전합니다. 바람이 꽃가루를 나르니 떨수록 좋은 일이기는 합니다.</p>
 
@@ -23,6 +24,7 @@
 <table><tbody><tr><th>부들</th><td>수꽃과 암꽃 이삭이 딱 붙어 있음</td></tr><tr><th>애기부들</th><td>두 이삭 사이에 맨줄기가 보임, 방망이가 가늚</td></tr><tr><th>좀부들</th><td>전체가 작고 방망이가 짧음</td></tr></tbody></table>
 <p>수꽃이 다 떨어진 가을에는 꼬챙이 아래쪽을 봅니다. 방망이 바로 위까지 수꽃이 붙었던 흔적이 있으면 부들입니다.</p>
 <p>식물학자는 더 작은 것을 봅니다. 애기부들의 암꽃에는 실 같은 작은 포가 하나씩 딸려 있는데 부들에는 없습니다. 북반구에 널리 퍼진 큰잎부들은 부들처럼 두 이삭이 붙어 있어 헷갈리지만, 현미경으로 꽃가루를 보면 네 알씩 뭉쳐 있습니다. 부들의 꽃가루는 한 알씩 흩어집니다. 애기부들은 한때 <i>Typha angustifolia</i>와 <i>T. angustata</i> 두 이름으로 불렸는데, 2001년에 우리나라 표본을 재어 보니 작은 포의 길이가 한 포기 안에서도 들쭉날쭉해서 한 종으로 합쳤습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부들이 늘어선 못" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr4-pond.jpg" width="1600" height="1080"/></figure>
 <p>물가에 부들이 서 있으면 그 밑동도 한번 들여다보세요. 잠긴 줄기 사이에 참붕어와 새우와 잠자리 애벌레가 숨어 있습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Typha_orientalis">부들이 서 있는 물가, 지도에서 찾기 →</a></p>
-<p style="font-size:.85em;opacity:.75">PROSEA의 부들 항목, 우리나라 애기부들을 다룬 논문(2001), 한국민족문화대백과사전, 일본어 위키백과를 읽었고, 세밀화는 1885년 토메의 독일 식물도감 그림을 부들에 맞게 고친 것입니다. 이 자료들을 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">PROSEA의 부들 항목, 우리나라 애기부들을 다룬 논문(2001), 한국민족문화대백과사전, 일본어 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>

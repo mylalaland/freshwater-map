@@ -1,20 +1,21 @@
 <p>꽃 한 송이는 하루밖에 살지 못합니다. 그런데도 여름 내내 못이 노랗습니다. 날마다 다른 꽃이 차례를 기다렸다가 올라오기 때문입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노랑어리연꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_peltata-kr-flower.jpg" width="1600" height="900"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노랑어리연꽃이 덮은 못" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_peltata-kr4-pond.jpg" width="1600" height="1200"/></figure>
 <!--more-->
 
 <h2>하루의 시간표</h2>
 <p><b>전날 밤.</b> 꽃봉오리는 아직 물속에 있습니다. 잎 밑에서 자라며 때를 기다립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노랑어리연꽃 봉오리" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_peltata-kr-bud.jpg" width="1600" height="1000"/></figure>
 <p><b>아침.</b> 꽃자루가 봉오리를 물 위로 밀어 올립니다. 접혀 있던 꽃잎이 펴지면 가장자리에 속눈썹 같은 술이 드러납니다. 봉오리 때 안으로 말려 있던 부분입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노랑어리연꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_peltata-kr-flower.jpg" width="1600" height="900"/></figure>
 <p><b>한낮.</b> 벌과 파리가 드나듭니다. 꽃은 지름 3~4cm이고 다섯 갈래로 갈라졌습니다.</p>
 <p><b>저녁.</b> 꽃잎이 물러지며 닫히고, 다시 열리지 않습니다. 꽃자루가 구부러져 물속으로 들어가면 거기서 열매가 익습니다.</p>
 
 <h2>연꽃이 아닌 연꽃</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노랑어리연꽃 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_peltata-kr3-plate.jpg" width="1007" height="1600"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노랑어리연꽃 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_peltata-kr4-plate.jpg" width="1600" height="1066"/></figure>
 <p>둥근 잎이 물에 떠 있어서 연꽃이나 수련의 동생쯤으로 보입니다. 실은 조름나물 집안으로, 족보를 따지면 국화에 더 가깝습니다. 수련이 꽃을 한 송이씩 올리는 데 비해 노랑어리연꽃은 한자리에서 두 송이에서 다섯 송이가 나옵니다. 잎은 어른 손바닥보다 작고 가장자리가 물결처럼 살짝 굽어 있으며, 뒷면은 자줏빛이 도는 갈색입니다. 하얀 꽃이 피고 꽃잎 안쪽까지 털이 북슬북슬하면 노랑이 빠진 그냥 어리연꽃입니다.</p>
 
 <h2>꽃에도 두 가지가 있다</h2>
-<p>포기마다 꽃 속이 다릅니다. 어떤 포기는 암술이 길고 수술이 짧습니다. 어떤 포기는 암술이 짧고 수술이 깁니다. 앞의 것을 장주화, 뒤의 것을 단주화라고 하고 이런 성질을 이형화주성이라고 합니다. 다윈이 앵초에서 알아보고 책까지 쓴 바로 그 현상입니다. 위 세밀화의 왼쪽 아래, 반으로 가른 꽃에서 암술과 수술의 높이를 견주어 볼 수 있습니다. 긴 암술에는 긴 수술의 꽃가루가 묻어야 씨가 잘 맺힙니다. 자기 꽃가루로 때우지 않고 다른 포기를 만나려는 장치입니다.</p>
+<p>포기마다 꽃 속이 다릅니다. 어떤 포기는 암술이 길고 수술이 짧습니다. 어떤 포기는 암술이 짧고 수술이 깁니다. 앞의 것을 장주화, 뒤의 것을 단주화라고 하고 이런 성질을 이형화주성이라고 합니다. 다윈이 앵초에서 알아보고 책까지 쓴 바로 그 현상입니다. 꽃 속을 들여다보고 암술머리가 꽃밥보다 위에 있는지 아래에 있는지만 보면 됩니다. 긴 암술에는 긴 수술의 꽃가루가 묻어야 씨가 잘 맺힙니다. 자기 꽃가루로 때우지 않고 다른 포기를 만나려는 장치입니다.</p>
 <p>문제는 이 풀이 뿌리줄기로도 잘 퍼진다는 데 있습니다. 한 포기가 못을 다 덮으면 꽃은 수천 송이라도 모두 같은 쪽입니다. 그러면 온 못이 노란데 씨는 거의 없는 일이 생깁니다.</p>
 
 <h2>오리를 타는 씨</h2>
@@ -26,4 +27,4 @@
 <h2>한쪽에서는 귀하고 한쪽에서는 넘치고</h2>
 <p>스페인과 체코, 벨라루스에서는 곧 사라질지 모르는 풀이고, 독일과 일본에서도 지켜야 할 풀로 꼽습니다. 미국에서는 1882년 매사추세츠에서 처음 눈에 띈 뒤 스물아홉 주로 퍼졌고, 뉴질랜드에서는 해로운 잡초로 다룹니다. 연못에 심으려고 산 화분 하나가 강으로 흘러간 결과입니다. 우리 못에서는 제자리에 있는 풀입니다. 예쁘다고 캐어 다른 못에 옮기지만 않으면 됩니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Nymphoides_peltata">노랑어리연꽃 피는 못, 지도에서 찾기 →</a></p>
-<p style="font-size:.85em;opacity:.75">노랑어리연꽃의 번식을 다룬 Wang 외(2005)의 논문과 위키백과, 1885년 토메의 독일 식물도감(세밀화)을 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">노랑어리연꽃의 번식을 다룬 Wang 외(2005)의 논문과 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
