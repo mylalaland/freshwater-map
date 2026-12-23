@@ -1,0 +1,33 @@
+<p>추어탕집 앞에서 묻습니다. "이거 미꾸라지예요, 미꾸리예요?" 둘은 다른 물고기입니다. 손으로 쥐어 보아 연필처럼 둥글면 미꾸리, 자처럼 납작하면 미꾸라지입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미꾸리 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-side.jpg" width="1600" height="427"/></figure>
+<!--more-->
+
+<h2>둥근 쪽이 미꾸리</h2>
+<table><tbody><tr><th></th><th>미꾸리</th><th>미꾸라지</th></tr><tr><th>몸통</th><td>둥긂</td><td>옆으로 납작함</td></tr><tr><th>가장 긴 수염</th><td>짧은 편</td><td>길게 늘어짐</td></tr><tr><th>꼬리자루</th><td>위아래가 밋밋함</td><td>위아래로 칼날 같은 살이 섬</td></tr><tr><th>꼬리 시작점 위쪽</th><td>작고 또렷한 검은 점</td><td>점이 없거나 흐림</td></tr></tbody></table>
+<p>네 가지 가운데 냇가에서 가장 쓸모 있는 것은 꼬리의 점입니다. 미끄러워서 오래 들고 볼 수 없으니 한곳만 보는 편이 낫습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-oblique.jpg" width="1600" height="517"/></figure>
+<p>그런데도 답이 안 나오는 개체가 있습니다. 두 종은 섞이기도 해서, 겉모습만으로 가를 수 없는 잡종을 유전자로 가려내는 연구가 따로 있을 정도입니다.</p>
+
+<h2>수염 여섯 가닥으로 보는 세상</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미꾸리의 머리와 수염" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-head.jpg" width="1400" height="915"/></figure>
+<p>눈은 좁쌀만 하지만 입 둘레에 수염이 세 쌍 있습니다. 흙탕물에서는 눈보다 수염이 낫습니다. 바닥을 더듬으며 실지렁이, 장구벌레, 돌말과 썩은 풀 부스러기를 찾아 먹습니다. 모기의 애벌레를 먹어 주니 논과 웅덩이에서는 고마운 물고기입니다.</p>
+<p>같은 집안의 참종개나 기름종개는 눈 밑에 접었다 펴는 가시가 있습니다. 미꾸리에는 그 가시가 없습니다. 대신 위험하면 진흙으로 파고듭니다.</p>
+
+<h2>방귀 뀌는 물고기</h2>
+<p>미꾸리는 가끔 물 위로 올라와 공기를 꿀꺽 삼키고 내려갑니다. 그러고는 꽁무니로 공기 방울을 내보냅니다. 삼킨 공기에서 산소를 얻는 곳이 창자입니다. 아가미로도 숨 쉬고 창자로도 숨 쉬는 덕분에, 여름 논물이 뜨거워져 산소가 모자라도 견딥니다. '밑이 구리다'고 해서 미꾸리라는 우스갯소리도 여기에서 나왔습니다.</p>
+<p>서양에서는 날씨 물고기(weather loach)라고 합니다. 비바람이 오기 전 공기의 압력이 달라지면 부산하게 헤엄친다고 해서 붙은 이름입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="진흙 위의 미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-mud.jpg" width="1400" height="1049"/></figure>
+<p>물이 마르면 진흙 속으로 들어갑니다. 몸을 덮은 점액이 마르는 것을 늦추고, 공기로 숨을 쉬며 비를 기다립니다. 겨울도 진흙 속에서 납니다. 가을걷이가 끝난 논바닥을 파면 살 오른 미꾸리가 나왔던 까닭이고, 추어탕이 가을 음식이 된 사정이기도 합니다.</p>
+
+<h2>허리띠를 두른 듯한 짝짓기</h2>
+<p>6월과 7월, 물이 찬 논과 도랑에서 수컷은 암컷의 허리를 제 몸으로 한 바퀴 감아 조입니다. 그 힘으로 암컷이 알을 쏟고 수컷이 정액을 뿌립니다. 암컷 한 마리가 낳는 알은 2천 개에서 1만 5천 개입니다. 알은 이삼일에서 엿새면 깨어나고, 한두 해가 지나면 새끼가 어미가 됩니다.</p>
+<p>암수는 가슴지느러미로 압니다. 수컷 것은 길고 끝이 뾰족하며 밑동에 단단한 뼈판이 있습니다. 암컷 것은 짧고 둥급니다. 몸은 대개 암컷이 더 큽니다. 보통 15cm쯤이고 30cm까지 자란 기록이 있습니다.</p>
+
+<h2>어미와 똑같은 새끼</h2>
+<p>미꾸리는 염색체를 연구하는 사람들에게도 이름난 물고기입니다. 염색체가 두 벌(50개)인 것이 보통인데 세 벌, 네 벌인 것도 있습니다. 일본의 몇몇 곳에는 어미가 저와 똑같은 새끼를 낳는 무리가 삽니다. 정자는 알을 깨우는 일만 하고 사라져서, 새끼는 어미의 유전자만 물려받습니다. 진흙 속의 흔한 물고기가 복제 실험실을 품고 있는 셈입니다.</p>
+
+<h2>미꾸리를 기다리는 새</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미꾸리를 문 백로" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-egret.jpg" width="1600" height="1080"/></figure>
+<p>백로와 황새, 따오기가 논을 찾는 까닭도 미꾸리입니다. 봄에 논에 물을 대면 미꾸리는 도랑에서 논으로 올라와 알을 낳고, 물을 뺄 때 다시 도랑으로 내려갑니다. 콘크리트로 깊게 만든 수로는 이 길을 끊습니다. 논과 도랑 사이에 작은 비탈길을 놓아 주는 물고기길이 여러 곳에 생긴 것은 그래서입니다. 길이 이어지면 새도 돌아옵니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Misgurnus_anguillicaudatus">미꾸리가 사는 들판을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">어류도감(fishillust.com), 한국어와 영어 위키백과, 미꾸리와 미꾸라지의 잡종 구별을 다룬 논문을 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
