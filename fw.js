@@ -791,7 +791,7 @@
     ui.foot.innerHTML = (LANG === 'ko' ?
       '자료: 국립생태원 전국자연환경조사, 국립환경과학원 생물측정망, GBIF(네이처링·국립생물자원관·국립중앙과학관 등), iNaturalist, 논문·보고서, 방류 기사. 기록마다 출처와 이용 조건을 적었습니다. ' +
       '비상업 조건(CC BY-NC) 자료가 들어 있어 이 페이지는 광고 없이 운영합니다. 지도: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html" target="_blank" rel="noopener">자연 글의 사진을 찍은 분들</a>. 자료 정리일 ' + esc(D.made) + '.' :
-      'Data: National Institute of Ecology, NIER biological monitoring, GBIF, iNaturalist, papers and reports. Each record keeps its source and licence. Non-commercial (CC BY-NC) data is included, so this page carries no ads. Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>. Updated ' + esc(D.made) + '.');
+      'Data: National Institute of Ecology, NIER biological monitoring, GBIF, iNaturalist, papers and reports. Each record keeps its source and licence. Non-commercial (CC BY-NC) data is included, so this page carries no ads. Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html" target="_blank" rel="noopener">Photo credits</a>. Updated ' + esc(D.made) + '.');
   }
 
   function start() {
