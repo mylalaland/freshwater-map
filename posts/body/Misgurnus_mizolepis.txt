@@ -14,6 +14,11 @@
 <p>눈 밑을 만져 보아도 가시가 없습니다. 미꾸리 집안의 물고기는 대부분 여기에 접이식 가시를 숨기고 있는데 미꾸리와 미꾸라지는 드물게 그것이 없습니다.</p>
 <p>빛깔은 믿을 것이 못 됩니다. 누런 것, 놋쇠처럼 번쩍이는 것, 점이 거의 없는 것, 드물게는 하얀 것까지 나옵니다.</p>
 
+<h2>숨 쉬는 곳이 셋</h2>
+<p>미꾸라지는 아가미와 살갗, 창자로 숨을 쉽니다. 물속 산소가 넉넉하면 아가미로 충분합니다. 산소가 줄면 물 위로 올라와 공기를 삼키고, 창자 뒤쪽에 촘촘히 깔린 실핏줄로 산소를 받아들입니다. 이 부분의 창자는 벽이 종이처럼 얇습니다. 앞쪽은 먹이를 삭이고 뒤쪽은 숨을 쉬니 한 창자가 두 가지 일을 나누어 맡은 것입니다. 물 밖에서는 젖은 살갗이 거듭니다.</p>
+<p>한여름에 물이 고인 논은 새벽마다 산소가 바닥납니다. <a href="/2026/12/carassius-auratus.html">붕어</a>가 입을 뻐끔거릴 때 미꾸라지는 한 번 올라왔다가 도로 진흙으로 내려갑니다. 미꾸라지가 다른 물고기 없는 웅덩이를 혼자 차지할 수 있는 까닭입니다.</p>
+<p>2022년에는 미꾸라지의 유전체 초안이 나왔습니다. 9억 7천만 글자쯤으로, 미꾸리과에서 핵 유전체가 읽힌 첫 물고기로 소개되었습니다. 양식하는 사람에게는 빨리 자라는 핏줄을 고르는 자료가 되고, 생물학자에게는 진흙 속에서 견디는 법을 유전자로 물을 수 있는 자료가 됩니다.</p>
+
 <h2>비 오는 날 시작되는 일</h2>
 <p>6월과 7월, 큰비로 물이 불면 짝짓기가 시작됩니다. 수컷이 암컷의 몸을 감아 조이고, 쏟아진 알은 물풀에 붙습니다. 이틀이면 새끼가 깨어납니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="어린 미꾸라지" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_mizolepis-kr4-young.jpg" width="1600" height="428"/></figure>
@@ -26,4 +31,4 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미꾸라지를 잡은 황로" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_mizolepis-kr4-egret.jpg" width="1600" height="1063"/></figure>
 <p>논이 살아 있으면 황로와 백로가 먼저 압니다. 써레질한 논을 따라다니는 황로의 부리에는 미꾸라지가 자주 걸려 있습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Misgurnus_mizolepis">미꾸라지가 사는 들판을 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">어류도감(fishillust.com), 한국어 위키백과의 미꾸라지 항목을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">미꾸라지의 유전체를 다룬 논문(Frontiers in Marine Science, 2022), 미꾸리의 창자 호흡을 다룬 논문(2016), 어류도감(fishillust.com), 한국어 위키백과의 미꾸라지 항목을 읽고 썼습니다.</p>
