@@ -129,3 +129,6 @@
   #fw .fw-nat summary{padding:6px 0}
   #fw .maplibregl-ctrl-group button{width:36px;height:36px}
 }
+
+#fw .fw-about{white-space:nowrap}
+#fw .b+.fw-about,#fw a+.fw-about{margin-left:10px}

@@ -64,6 +64,7 @@
     '← 전국자연환경조사': ['← National survey', '← 全国自然環境調査', '← 全国自然环境调查'],
     '조사한 해': ['Years surveyed', '調査年', '调查年份'], '잡힌 해': ['Years caught', '採集年', '采集年份'],
     '전국자연환경조사에서 보기': ['See in national survey', '全国自然環境調査で見る', '在全国自然环境调查中查看'],
+    '에 대하여': ['About', 'について', '介绍'],
     '이 종의 지도': ['Map of this species', 'この種の地図', '此物种地图'],
     '멸종위기종 지점은 암호를 넣어야 보입니다.': ['Enter the password to see endangered-species sites.', '絶滅危惧種の地点はパスワードで表示されます。', '濒危物种地点需输入密码。'],
     '종 이름이 db 목록에 없는 것(바닷물고기 등)도 원문대로 둡니다. 2차 조사는 조사 기간만 있어 날짜 대신 해를 적습니다.': ['Names outside the species list (marine fish etc.) are kept as written. Round 2 has only the survey season, so the year is shown.', '種リストにない名前(海水魚など)も原文のまま示します。第2次は調査期間のみのため年を示します。', '物种列表以外的名称(海鱼等)保留原文。第2次只有调查期间，故显示年份。']
@@ -103,6 +104,15 @@
     return h;
   }
   function spName(s) { return (s.ko || s.sci); }
+
+  // 종 소개 글(data/posts.json). 글이 이 블로그에 올라간 종만 링크를 보입니다. on: new(시험 블로그), slowi(www.slowi.com)
+  var POSTS = {};
+  function aboutLink(id, name) {
+    var isNew = /\.blogspot\.com$/.test(location.hostname), p = POSTS[id];
+    if (!p || p.on.indexOf(isNew ? 'new' : 'slowi') < 0) return '';
+    var text = LANG === 'ko' ? name + '에 대하여' : LANG === 'en' ? T('에 대하여') + ' ' + name : LANG === 'ja' ? name + T('에 대하여') : T('에 대하여') + ' ' + name;
+    return '<a class="fw-note fw-about" href="' + esc((isNew ? '' : 'https://www.slowi.com') + p.path) + '">' + esc(text) + ' →</a>';
+  }
 
   // ---------- 화면 틀 ----------
   function frame(root) {
@@ -430,7 +440,7 @@
     var kinds = Object.keys(sk).sort(function (a, b) { return sk[b] - sk[a]; });
     ui.side.innerHTML =
       '<button class="fw-back">' + T('← 목록') + '</button>' +
-      '<div class="fw-sp"><h2>' + esc(spName(s)) + '<i>' + esc(s.sci) + '</i></h2><div>' + badges(s) + '</div>' +
+      '<div class="fw-sp"><h2>' + esc(spName(s)) + '<i>' + esc(s.sci) + '</i></h2><div>' + badges(s) + ' ' + aboutLink(s.id, spName(s)) + '</div>' +
       '<div class="fw-stats"><span><b>' + fmt(s.n) + '</b>' + T('기록') + '</span><span><b>' + fmt(s.np) + '</b>' + T('지점') + '</span>' +
       (s.years[0] ? '<span><b>' + s.years[0] + '–' + s.years[1] + '</b></span>' : '') + (s.rel ? '<span><b>' + fmt(s.rel) + '</b>' + T('방류') + '</span>' : '') + '</div>' +
       (s.g === 'fish' ? '<p class="fw-note"><a href="#nes=' + encodeURIComponent(s.ko || s.sci) + '">' + T('전국자연환경조사에서 보기') + ' →</a></p>' : '') +
@@ -614,12 +624,12 @@
     // 종을 찾았으면: 잡힌 조사 수, 지점 수, 잡힌 해
     var hidden = F.spT.some(function (t) { return Object.keys(t.sp).some(function (i) { return NES.locked[i]; }); }) && !NES.unlocked;
     sum.innerHTML = F.spT.map(function (t) {
-      if (t.none) return '<div class="fw-pass" style="background:var(--soft);border-color:var(--line2)">' + esc(t.t) + ': ' + T('전국자연환경조사 공개 자료에 이 종의 기록이 없습니다. 공개 자료에는 멸종위기종이 대부분 빠져 있습니다.') + ' <a href="#sp=' + esc(t.none.id) + '">' + T('이 종의 지도') + ' →</a></div>';
+      if (t.none) return '<div class="fw-pass" style="background:var(--soft);border-color:var(--line2)">' + esc(t.t) + ': ' + T('전국자연환경조사 공개 자료에 이 종의 기록이 없습니다. 공개 자료에는 멸종위기종이 대부분 빠져 있습니다.') + ' <a href="#sp=' + esc(t.none.id) + '">' + T('이 종의 지도') + ' →</a> ' + aboutLink(t.none.id, spName(t.none)) + '</div>';
       var ids = Object.keys(t.sp).map(Number), yrs = {}, nsv = 0, ns = 0;
       F.res.forEach(function (r) { var s = NES.sites[r[0]], hit = 0; r[1].forEach(function (j) { var v = s[6][j]; if (v[3].some(function (x) { return t.sp[x[0]]; })) { yrs[v[0]] = (yrs[v[0]] || 0) + 1; nsv++; hit = 1; } }); ns += hit; });
       var p = NES.sp[ids[0]], db = p && p[2] && D.byId[p[2]];
       return '<div class="fw-sp" style="margin:4px 0 10px"><h2 style="font-size:22px">' + esc(ids.length === 1 ? nesSpName(p) : t.t + '…') + (ids.length === 1 && p[1] ? '<i>' + esc(p[1]) + '</i>' : '') + '</h2>' +
-        (db ? '<div>' + badges(db) + ' <a class="fw-note" href="#sp=' + esc(db.id) + '">' + T('이 종의 지도') + ' →</a></div>' : '') +
+        (db ? '<div>' + badges(db) + ' <a class="fw-note" href="#sp=' + esc(db.id) + '">' + T('이 종의 지도') + ' →</a> ' + aboutLink(db.id, spName(db)) + '</div>' : '') +
         (ids.length > 1 ? '<div class="fw-note">' + ids.map(function (i) { return esc(nesSpName(NES.sp[i])); }).join(', ') + '</div>' : '') +
         '<div class="fw-stats"><span><b>' + fmt(ns) + '</b>' + T('지점') + '</span><span><b>' + fmt(nsv) + '</b>' + T('조사') + (LANG === 'ko' ? '' : '') + '</span></div>' +
         '<div class="fw-note" style="margin:0">' + T('잡힌 해') + ': ' + (Object.keys(yrs).sort().map(function (y) { return y + '<span class="s">(' + yrs[y] + ')</span>'; }).join(' · ') || '—') + '</div></div>';
@@ -788,7 +798,8 @@
     var root = document.getElementById('fw'); if (!root) return;
     frame(root);
     busy(true);
-    getJSON('index.json').then(function (d) {
+    Promise.all([getJSON('index.json'), getJSON('posts.json').catch(function () { return {}; })]).then(function (r) {
+      var d = r[0]; POSTS = r[1];
       D = d; if (!D.eras) D.eras = [[0, 0, '해 모름']]; prepare(); foot(); eraMenu(); busy(false);
       var saved = ''; try { saved = sessionStorage.getItem('fw-pass') || ''; } catch (e) { }
       (saved ? unlock(saved) : Promise.resolve()).then(function () {
