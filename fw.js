@@ -1,4 +1,4 @@
-/* 한반도 민물 지도 (slowi.com). 자료: site/data (src/build-data.mjs 가 만듦)
+/* 민물고기 분포 지도 (slowi.com). 자료: site/data (src/build-data.mjs 가 만듦)
  * 페이지에 <div id="fw"></div> 를 두고 maplibre-gl 과 이 파일을 부릅니다. 자료 주소는 window.FW_BASE (없으면 이 파일 옆 data/).
  * 언어는 사이트 설정(window.slwLang 또는 localStorage 'slw-lang')을 따릅니다. 종 이름은 국명과 학명으로 보여 줍니다. */
 (function () {
@@ -12,7 +12,7 @@
   try { LANG = LANG || localStorage.getItem('slw-lang') || ''; } catch (e) { }
   if (!/^(ko|en|ja|zh)$/.test(LANG)) { var m0 = /^(ko|ja|zh)/i.exec((navigator.languages && navigator.languages[0]) || navigator.language || 'ko'); LANG = m0 ? m0[1].toLowerCase() : 'en'; }
   var DICT = {
-    '한반도 민물 지도': ['Freshwater Map of Korea', '朝鮮半島 淡水マップ', '朝鲜半岛淡水地图'],
+    '민물고기 분포 지도': ['Freshwater Fish Map of Korea', '朝鮮半島 淡水魚分布マップ', '朝鲜半岛淡水鱼分布地图'],
     '어느 하천의 어느 지점에 어떤 민물고기와 수초가 사는지, 조사 보고서·논문·관찰 기록을 모아 지점으로 보여 줍니다.': ['Where each freshwater fish and aquatic plant has been recorded in Korea, point by point, from surveys, papers and observations.', '調査報告・論文・観察記録から、どの川のどの地点にどの淡水魚と水草がいるかを地点で示します。', '汇集调查报告、论文和观察记录，按地点显示各河流中的淡水鱼和水草。'],
     '물고기': ['Fish', '魚', '鱼'], '수초': ['Plants', '水草', '水草'],
     '종 이름이나 하천 이름 (예: 쉬리, 내성천, 함포천)': ['Species or stream name', '種名または川の名前', '物种或河流名称'],
@@ -107,7 +107,7 @@
   // ---------- 화면 틀 ----------
   function frame(root) {
     root.innerHTML =
-      '<h1>' + T('한반도 민물 지도') + '</h1>' +
+      '<h1>' + T('민물고기 분포 지도') + '</h1>' +
       '<p class="fw-lead">' + T('어느 하천의 어느 지점에 어떤 민물고기와 수초가 사는지, 조사 보고서·논문·관찰 기록을 모아 지점으로 보여 줍니다.') + '</p>' +
       '<div class="fw-body"><div class="fw-mapbox"><div class="fw-map"></div><div class="fw-busy">' + T('불러오는 중…') + '</div>' +
       '<div class="fw-top"><div class="fw-old"><label><span>' + T('시기') + '</span> <select></select></label>' +
