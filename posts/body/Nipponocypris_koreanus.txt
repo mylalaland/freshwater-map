@@ -1,4 +1,4 @@
-<p>2005년까지 이 물고기에게는 제 이름이 없었습니다. 전국의 거의 모든 맑은 냇물에 떼 지어 살았는데도 모두가 '갈겨니'라고 불렀습니다.</p>
+<p>2005년까지 이 물고기에게는 제 이름이 없었습니다. 전국의 거의 모든 맑은 냇물에 떼 지어 살았는데도 모두가 '<a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>'라고 불렀습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="참갈겨니 수컷 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_koreanus-kr4-side.jpg" width="1600" height="621"/></figure>
 <!--more-->
 
@@ -8,7 +8,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="맑은 물속의 참갈겨니" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_koreanus-kr4-water.jpg" width="1600" height="1200"/></figure>
 
 <h2>냇가에서 해 보는 세 번의 확인</h2>
-<ol><li><b>옆구리의 줄이 가로인가 세로인가.</b> 푸른 무늬가 등에서 배 쪽으로 여러 개 내려오면 피라미입니다. 머리에서 꼬리로 굵고 검푸른 띠가 하나 지나가면 갈겨니 무리입니다.</li><li><b>눈이 붉은가.</b> 동자 위에 붉은 점이 있으면 갈겨니, 없으면 참갈겨니입니다. 단, 피라미 수컷도 눈이 붉으니 1번을 먼저 합니다.</li><li><b>배가 노란가.</b> 참갈겨니는 몸 앞쪽과 배가 노란빛을 띱니다. 특히 여름 수컷은 레몬 껍질 같습니다.</li></ol>
+<ol><li><b>옆구리의 줄이 가로인가 세로인가.</b> 푸른 무늬가 등에서 배 쪽으로 여러 개 내려오면 <a href="/2026/12/zacco-platypus.html">피라미</a>입니다. 머리에서 꼬리로 굵고 검푸른 띠가 하나 지나가면 갈겨니 무리입니다.</li><li><b>눈이 붉은가.</b> 동자 위에 붉은 점이 있으면 갈겨니, 없으면 참갈겨니입니다. 단, 피라미 수컷도 눈이 붉으니 1번을 먼저 합니다.</li><li><b>배가 노란가.</b> 참갈겨니는 몸 앞쪽과 배가 노란빛을 띱니다. 특히 여름 수컷은 레몬 껍질 같습니다.</li></ol>
 <p>사는 곳도 실마리입니다. 갈겨니는 동진강, 영산강, 섬진강, 탐진강, 낙동강 같은 남쪽 물줄기에만 삽니다. 한강에서 만났다면 참갈겨니로 보면 됩니다. 반대로 영산강에는 참갈겨니가 없습니다. 둘이 함께 사는 강에서는 물살 센 곳에 참갈겨니가, 느린 곳에 갈겨니가 많습니다.</p>
 <p>비늘까지 셀 수 있다면 더 확실합니다. 하지만 물 밖에 오래 두면 금세 약해지는 물고기이니, 투명한 통에 물과 함께 담아 옆에서 잠깐 보고 놓아주는 것이 좋습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 참갈겨니 수컷" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_koreanus-kr4-oblique.jpg" width="1600" height="643"/></figure>
@@ -27,4 +27,4 @@
 <h2>피라미보다 한 걸음 위</h2>
 <p>참갈겨니와 피라미는 한 냇물에 살면서도 자리가 조금 다릅니다. 햇볕이 드는 넓은 여울이 피라미의 자리라면, 참갈겨니는 나무 그늘이 드리운 더 위쪽의 차고 맑은 물에 많습니다. 물에 떨어진 벌레와 물속 벌레를 주로 먹습니다. 냇가의 나무를 베어 내면 그늘과 먹이가 함께 줄어듭니다. 걷다가 피라미 대신 참갈겨니가 보이기 시작했다면 꽤 위쪽까지 올라온 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Nipponocypris_koreanus">우리 동네 참갈겨니를 지도에서 찾기 →</a></p>
-<p style="font-size:.85em;opacity:.75">참갈겨니를 신종으로 알린 논문(2005), 참갈겨니의 지역별 형태를 다룬 논문(2006), 낙동강 두 형의 서식지를 다룬 논문(2010), 어류도감(fishillust.com), 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">참갈겨니를 신종으로 알린 논문(2005), 참갈겨니의 지역별 형태를 다룬 논문(2006), 낙동강 두 형의 서식지를 다룬 논문(2010), 어류도감(fishillust.com), 위키백과를 읽고 썼습니다.</p>

@@ -1,23 +1,23 @@
 <p>고구려의 신하들이 사냥터에서 갈댓잎을 하나씩 모자에 꽂았습니다. "나와 뜻이 같은 사람은 나를 따라 하라." 국상 창조리의 말이었습니다. 모두가 잎을 꽂은 그날 봉상왕은 왕위에서 쫓겨났고, 소금 장수로 떠돌던 을불이 미천왕이 되었습니다. 『삼국사기』에 적힌 300년 가을의 일입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갯벌에 선 갈대 무더기" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr4-whole.jpg" width="1600" height="1200"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갯벌에 선 갈대 무더기" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-whole.jpg" width="1600" height="1198"/></figure>
 <!--more-->
 <p>손만 뻗으면 잎을 딸 수 있을 만큼 갈대가 흔했기에 가능했던 신호입니다. 지금도 물가에 서면 가장 먼저 보이는 풀이 갈대입니다. 그런데 우리가 갈대라고 부르는 풀의 절반은 갈대가 아닐지도 모릅니다.</p>
 
 <h2>산에는 갈대가 없다</h2>
 <p>가을 산등성이를 하얗게 덮은 것은 갈대가 아니라 억새입니다. 갈대는 물을 떠나서는 살지 않습니다. 문제는 물가입니다. 비슷한 풀 넷이 섞여 있습니다.</p>
-<table><tbody><tr><th>갈대</th><td>이삭이 크고 덥수룩하며 갈색. 하구와 갯벌, 고인 물가</td></tr><tr><th>달뿌리풀</th><td>이삭이 엉성함. 기는줄기가 땅 위로 뻗음. 자갈 많은 냇물의 가운데와 위쪽</td></tr><tr><th>물억새</th><td>이삭이 은빛 흰색. 잎 가운데 흰 줄이 뚜렷함. 강가의 둔치</td></tr><tr><th>억새</th><td>물억새와 닮았으나 포기로 뭉쳐남. 산과 들</td></tr></tbody></table>
+<table><tbody><tr><th>갈대</th><td>이삭이 크고 덥수룩하며 갈색. 하구와 갯벌, 고인 물가</td></tr><tr><th><a href="/2026/12/phragmites-japonicus.html">달뿌리풀</a></th><td>이삭이 엉성함. 기는줄기가 땅 위로 뻗음. 자갈 많은 냇물의 가운데와 위쪽</td></tr><tr><th>물억새</th><td>이삭이 은빛 흰색. 잎 가운데 흰 줄이 뚜렷함. 강가의 둔치</td></tr><tr><th>억새</th><td>물억새와 닮았으나 포기로 뭉쳐남. 산과 들</td></tr></tbody></table>
 <p>멀리서는 빛깔을, 가까이에서는 잎을 봅니다. 잎 한가운데 흰 줄이 또렷하면 억새 무리입니다. 갈대와 달뿌리풀 사이에서 망설여지면 발밑을 봅니다. 자갈밭 위로 붉은빛 도는 줄기가 몇 미터씩 달려가고 있으면 달뿌리풀입니다. 갈대는 그 줄기를 진흙 속에 숨겨 둡니다.</p>
 
 <h2>자줏빛에서 은회색으로</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="막 나온 갈대 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr4-flower.jpg" width="1600" height="1200"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="막 나온 갈대 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-flower.jpg" width="1600" height="1200"/></figure>
 <p>8월과 9월, 줄기 끝에서 이삭이 나옵니다. 처음에는 짙은 자줏빛이고 한쪽으로 숙여 바람에 흔들립니다. 이삭 하나의 길이가 15~50cm입니다. 작은 꽃이 수없이 달리지만 꽃잎이 없어 꽃인 줄 모르고 지나칩니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="솜털이 부푼 겨울 갈대" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr4-winter.jpg" width="1600" height="1200"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="솜털이 부푼 겨울 갈대" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-winter.jpg" width="1600" height="1200"/></figure>
 <p>씨가 익으면 꽃마다 붙은 긴 비단털이 부풀어 이삭 전체가 잿빛 솜처럼 됩니다. 겨우내 이 털이 씨를 매달고 날아갑니다. 예전에는 이삭을 묶어 빗자루를 만들고 털은 솜 대신 썼습니다. 잎이 다 떨어진 뒤에도 줄기는 봄까지 서 있습니다. 속이 비고 마디가 있어 가벼우면서도 잘 꺾이지 않습니다.</p>
 
 <h2>한 해에 5미터</h2>
 <p>키는 보통 1.5~4m이고 여름이 덥고 땅이 기름지면 6m까지 자랍니다. 그러나 갈대의 진짜 힘은 땅속에 있습니다. 뿌리줄기가 옆으로 뻗으며 마디마다 새 줄기를 올리는데, 조건이 맞으면 한 해에 5m 넘게 나아갑니다. 갯벌에 둥글게 선 갈대 무더기는 이렇게 가운데에서 바깥으로 넓어진 것이 많습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가을 갈대밭" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr4-field.jpg" width="1600" height="1068"/></figure>
-<p>짠물이 드나드는 곳에서도 버틴다는 점이 부들이나 줄과 다릅니다. 순천만처럼 강이 바다와 만나는 자리에 갈대밭이 펼쳐지는 까닭입니다. 뿌리 둘레에는 작은 생물이 모여 살며 더러운 물의 찌꺼기를 분해합니다. 그래서 하수를 맑게 하는 인공 습지에 갈대를 심습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가을 갈대밭" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-field.jpg" width="1600" height="1067"/></figure>
+<p>짠물이 드나드는 곳에서도 버틴다는 점이 <a href="/2026/12/typha-orientalis.html">부들</a>이나 줄과 다릅니다. 순천만처럼 강이 바다와 만나는 자리에 갈대밭이 펼쳐지는 까닭입니다. 뿌리 둘레에는 작은 생물이 모여 살며 더러운 물의 찌꺼기를 분해합니다. 그래서 하수를 맑게 하는 인공 습지에 갈대를 심습니다.</p>
 
 <h2>갈대밭에 세 들어 사는 이웃</h2>
 <p>개개비는 갈대 줄기 서너 대를 엮어 그 사이에 둥지를 답니다. 여름 갈대밭이 떠나갈 듯 시끄럽다면 개개비입니다. 밑동에는 말똥게와 도둑게가 굴을 파고, 물에 잠긴 줄기 사이에는 어린 물고기가 숨습니다. 겨울에는 오리와 고니가 바람을 피합니다. 갈대를 한꺼번에 베지 않고 구역을 나누어 베는 것은 이들이 옮겨 갈 자리를 남겨 두려는 것입니다.</p>
@@ -26,4 +26,4 @@
 <p>갈대는 남극을 뺀 모든 대륙에 있습니다. 생김새는 비슷해도 유전자는 여러 갈래입니다. 북아메리카에서는 유럽에서 건너간 갈대가 토박이 갈대를 밀어내어 골칫거리가 되었습니다. 둘은 눈으로 거의 가릴 수 없어 2002년에 유전자를 견주어 보고서야 침입자의 정체가 밝혀졌습니다.</p>
 <p>우리나라 갈대를 조사한 2011년 연구에서는 30개체가 두 갈래로 나뉘었습니다. 그 가운데 둘은 다른 갈래끼리 섞여 태어난 잡종이었습니다. 바람에 한 방향으로 눕는 갈대밭도 속을 들여다보면 한 식구가 아닌 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Phragmites_australis">갈대가 자라는 물가를 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">『삼국사기』 고구려본기, 우리나라 갈대의 유전자를 다룬 논문(2011), 억새와 갈대의 구별을 다룬 서울신문 기사(2007), 영어와 한국어 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">『삼국사기』 고구려본기, 우리나라 갈대의 유전자를 다룬 논문(2011), 억새와 갈대의 구별을 다룬 서울신문 기사(2007), 영어와 한국어 위키백과를 읽고 썼습니다.</p>

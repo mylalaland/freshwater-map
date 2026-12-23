@@ -29,4 +29,4 @@
 <h2>맑은 물이라는 말</h2>
 <p>버들치가 있으면 1급수라고 흔히 말합니다. 대체로 맞지만, 버들치는 맑은 물의 물고기치고 꽤 끈질깁니다. 차고 산소가 넉넉하면 웬만한 도랑에서도 버팁니다. 거꾸로 버들치마저 사라졌다면 그 계곡에는 무언가 큰일이 있었던 것입니다. 돌을 들추지 않고 물가에 쪼그려 앉아 5분만 기다려 보세요. 흩어졌던 버들치들이 하나둘 돌아와 발치에 모입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Rhynchocypris_oxycephalus">뒷산 계곡에도 버들치가 있을까? 지도에서 확인하기 →</a></p>
-<p style="font-size:.85em;opacity:.75">한국민족문화대백과사전, 고성의 버들개와 버들치를 견준 논문(1988), 버들치를 실내에서 기른 논문(1999), 어류도감(fishillust.com)을 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">한국민족문화대백과사전, 고성의 버들개와 버들치를 견준 논문(1988), 버들치를 실내에서 기른 논문(1999), 어류도감(fishillust.com)을 읽고 썼습니다.</p>

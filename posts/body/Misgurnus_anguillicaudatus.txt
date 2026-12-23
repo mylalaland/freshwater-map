@@ -1,4 +1,4 @@
-<p>추어탕집 앞에서 묻습니다. "이거 미꾸라지예요, 미꾸리예요?" 둘은 다른 물고기입니다. 손으로 쥐어 보아 연필처럼 둥글면 미꾸리, 자처럼 납작하면 미꾸라지입니다.</p>
+<p>추어탕집 앞에서 묻습니다. "이거 미꾸라지예요, 미꾸리예요?" 둘은 다른 물고기입니다. 손으로 쥐어 보아 연필처럼 둥글면 미꾸리, 자처럼 납작하면 <a href="/2026/12/misgurnus-mizolepis.html">미꾸라지</a>입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미꾸리 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-side.jpg" width="1600" height="427"/></figure>
 <!--more-->
 
@@ -30,4 +30,4 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미꾸리를 문 백로" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr4-egret.jpg" width="1600" height="1080"/></figure>
 <p>백로와 황새, 따오기가 논을 찾는 까닭도 미꾸리입니다. 봄에 논에 물을 대면 미꾸리는 도랑에서 논으로 올라와 알을 낳고, 물을 뺄 때 다시 도랑으로 내려갑니다. 콘크리트로 깊게 만든 수로는 이 길을 끊습니다. 논과 도랑 사이에 작은 비탈길을 놓아 주는 물고기길이 여러 곳에 생긴 것은 그래서입니다. 길이 이어지면 새도 돌아옵니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Misgurnus_anguillicaudatus">미꾸리가 사는 들판을 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">어류도감(fishillust.com), 한국어와 영어 위키백과, 미꾸리와 미꾸라지의 잡종 구별을 다룬 논문을 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">어류도감(fishillust.com), 한국어와 영어 위키백과, 미꾸리와 미꾸라지의 잡종 구별을 다룬 논문을 읽고 썼습니다.</p>

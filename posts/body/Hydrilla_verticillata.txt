@@ -1,12 +1,12 @@
 <p>수꽃이 거품을 타고 물 위로 올라가 터집니다. 물속에서만 사는 풀이 꽃가루를 나르려고 찾아낸 방법입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 우거진 검정말" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr4-plate.jpg" width="1200" height="1379"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 우거진 검정말" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr5-plate.jpg" width="1200" height="1379"/></figure>
 <!--more-->
 
 <h2>거품을 타는 꽃</h2>
 <p>검정말은 온몸이 물에 잠겨 삽니다. 그런데 꽃가루는 물에 젖으면 곤란합니다. 그래서 암꽃과 수꽃이 저마다 물 위로 나갈 길을 마련했습니다.</p>
 <p>암꽃은 실처럼 가는 대롱을 길게 뽑아 올려 물 위에 투명하고 하얀 꽃잎을 폅니다. 수꽃은 아예 줄기를 떠납니다. 잎겨드랑이에서 자란 작은 봉오리에 공기 방울이 맺히고, 방울이 3.3mm쯤으로 커지면 그 힘으로 톡 떨어져 떠오릅니다. 물 위에 닿은 수꽃은 튕기듯 벌어지며 꽃가루를 뿌립니다. 2022년에 나온 연구에서 방울을 없애 보았더니 수꽃은 빽빽한 줄기에 걸려 올라가지 못했습니다.</p>
 <p>하나하나가 몇 밀리미터에 지나지 않아서, 물가에 엎드려 보아야 겨우 하얀 티끌처럼 보입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 드러난 검정말 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr4-shoot.jpg" width="1600" height="1256"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 드러난 검정말 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr5-shoot.jpg" width="1600" height="1255"/></figure>
 
 <h2>잎 한 장을 현미경에</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="현미경으로 본 검정말 잎 끝" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr-leaf.jpg" width="1600" height="1000"/></figure>
@@ -23,10 +23,10 @@
 <h2>암수한그루와 암수딴그루</h2>
 <p>검정말에는 암꽃과 수꽃이 한 포기에 피는 것과 따로 피는 것이 있습니다. 겉보기에는 비슷해도 유전자로는 서로 다른 갈래입니다. 플로리다에 버려진 것은 암수딴그루였습니다. 그런데 나중에 미국 북쪽에서 암수한그루 검정말이 따로 나타났습니다. DNA를 견주어 보니 가장 가까운 쪽으로 우리나라 검정말이 꼽혔습니다. 다만 중국 것과도 섞여 나와서 고향이 꼭 한국이라고 못 박지는 못합니다.</p>
 <p>더 뜻밖의 일도 있었습니다. 미국 남부의 호수에서 흰머리수리와 물새가 비틀거리다 죽어 갔는데, 범인은 검정말 잎에 붙어사는 남세균(<i>Aetokthonos hydrillicola</i>)이 만드는 독이었습니다. 검정말을 먹은 물새가 쓰러지고, 그 물새를 먹은 수리까지 쓰러진 것입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 바닥의 검정말" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr4-stream.jpg" width="1600" height="1200"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 바닥의 검정말" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrilla_verticillata-kr5-stream.jpg" width="1600" height="1200"/></figure>
 <p>고향인 이곳에서 검정말은 침입자가 아닙니다. 어린 물고기와 새우가 숨는 숲이고, 낮 동안 물에 산소를 풀어 줍니다. 너무 빽빽해지면 밤에 산소를 도로 써 버린다는 점만 두 얼굴입니다.</p>
 
 <h2>비슷한 물풀 앞에서</h2>
 <p>어항 가게에서 파는 물풀 가운데 닮은 것이 많습니다. 남아메리카에서 온 에게리아 덴사가 특히 그런데, 잎이 더 크고 톱니는 맨눈에 잘 보이지 않습니다. 손끝으로 잎 가장자리를 훑어 까끌까끌하면 검정말 쪽입니다. 확실히 하려면 흙을 조금 파서 작은 감자를 찾아봅니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Hydrilla_verticillata">검정말이 자라는 못과 강, 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">수꽃의 공기 방울을 다룬 논문(American Journal of Botany, 2022), 동아시아 검정말의 유전 구조를 다룬 논문(2015, 2017), 플로리다대학교 자료, 위키백과를 읽고 썼습니다. <a href="https://mylalaland.github.io/freshwater-map/posts/credits.html">사진 정보</a></p>
+<p style="font-size:.85em;opacity:.75">수꽃의 공기 방울을 다룬 논문(American Journal of Botany, 2022), 동아시아 검정말의 유전 구조를 다룬 논문(2015, 2017), 플로리다대학교 자료, 위키백과를 읽고 썼습니다.</p>
