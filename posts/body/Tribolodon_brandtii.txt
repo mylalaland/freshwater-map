@@ -1,0 +1,36 @@
+<p>대황어는 동해와 동해로 흐르는 강을 오가며 사는 큰 물고기입니다. 바다에서 자라다가 봄에 알을 낳으러 강으로 올라옵니다. <a href="/2026/11/pseudaspius-hakonensis.html">황어</a>와 닮았지만 다른 종이며, 우리나라에서는 강원도와 경상북도의 동해안에서 주로 만날 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="대황어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Tribolodon_brandtii-kr6-side.jpg" width="1400" height="570"/></figure>
+<!--more-->
+
+<h2>대황어의 생김새</h2>
+<p>몸은 길고 통통하며 꼬리 쪽으로 가면서 가늘어집니다. 등은 검푸르고 배는 은백색입니다. 등지느러미와 꼬리지느러미는 짙은 갈색이고, 배지느러미와 뒷지느러미는 노르스름하거나 분홍빛이 돕니다. 비늘은 작고 촘촘합니다. 길이는 30~40cm가 흔하고 60cm까지 자랍니다. 큰 것은 무게가 1.5kg쯤 됩니다.</p>
+<p>입은 주둥이 아래쪽에 있습니다. 위턱이 아래턱보다 조금 앞으로 나와서, 옆에서 보면 코끝이 뭉툭하게 튀어나온 것처럼 보입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주둥이가 앞으로 나온 대황어의 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Tribolodon_brandtii-kr6-head.jpg" width="1400" height="857"/></figure>
+
+<h2>황어와 대황어의 구별</h2>
+<p>두 물고기는 크기와 몸매가 비슷합니다. 같은 하천에 함께 올라오기도 해서 낚시하는 사람도 자주 헷갈립니다. 알 낳는 철에는 옆구리의 붉은 줄로 구별할 수 있습니다.</p>
+<table><tr><th>견준 것</th><th>대황어</th><th>황어</th></tr><tr><td>산란기의 붉은 줄</td><td>배 쪽에 굵은 줄 하나</td><td>옆구리에 줄 세 개</td></tr><tr><td>우리나라에서 사는 곳</td><td>동해로 흐르는 강과 앞바다</td><td>동해와 남해로 흐르는 강과 앞바다</td></tr><tr><td>다 자란 크기</td><td>30~40cm, 큰 것은 60cm</td><td>30cm 안팎, 큰 것은 50cm</td></tr></table>
+<p>산란기의 대황어는 주황색 띠가 뺨에서 시작해 배 옆을 따라 꼬리까지 이어집니다. 가슴지느러미와 배지느러미도 같은 빛으로 물듭니다. 철이 지나면 붉은빛이 사라지므로 그때는 구별하기가 훨씬 어렵습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="배 옆에 주황색 띠가 나타난 산란기의 대황어" src="https://mylalaland.github.io/freshwater-map/posts/img/Tribolodon_brandtii-kr6-red.jpg" width="1400" height="1032"/></figure>
+<p>일본에서 불에 굽거나 회로 먹는 마루타라는 물고기도 대황어입니다. 마루타는 통나무라는 뜻입니다. 굵고 둥근 몸을 보고 붙인 이름입니다.</p>
+
+<h2>강과 바다를 오가는 생활</h2>
+<p><a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리의 물고기는 거의 모두 민물에서만 삽니다. 소금물에 들어가면 몸속의 물이 빠져나가 오래 버티지 못합니다. 대황어와 황어는 그 가운데 바다에 나가 사는 몇 안 되는 종입니다.</p>
+<p>봄에 강으로 올라온 어미가 여울의 자갈에 알을 낳습니다. 태어난 새끼는 한 해쯤 강어귀에서 지내다가 7~9cm가 되면 바다로 나갑니다. 바다에서는 해안 가까이와 강물이 섞이는 곳에 머물며 조개, 갯지렁이, 새우, 작은 물고기를 먹습니다. 물고기로는 오래 사는 편이어서 10년쯤 삽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등지느러미와 꼬리지느러미가 짙은 대황어의 뒷모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Tribolodon_brandtii-kr6-fin.jpg" width="1400" height="934"/></figure>
+
+<h2>대황어의 알과 새끼</h2>
+<p>2018년에 우리나라 연구진이 대황어의 알이 깨어나 자라는 과정을 처음부터 지켜보고 논문으로 냈습니다. 알은 노란색이고 지름이 2.4mm쯤입니다. 약하게 끈적여서 물에 가라앉아 바닥에 붙습니다. 물 온도 20도에서 60시간이 지나자 절반이 깨어났습니다.</p>
+<table><tr><th>깨어난 뒤</th><th>길이</th><th>모습</th></tr><tr><td>바로 뒤</td><td>6.4mm</td><td>배에 노른자를 달고 있음</td></tr><tr><td>10일</td><td>11.7mm</td><td>노른자를 거의 다 씀</td></tr><tr><td>46일</td><td>19.6mm</td><td>지느러미 살의 수가 어미와 같아짐</td></tr><tr><td>125일</td><td>54.9mm</td><td>생김새가 어미와 비슷해짐</td></tr><tr><td>236일</td><td>62.2mm</td><td>몸빛까지 어미와 비슷해짐</td></tr></table>
+<p>여덟 달이 지나도 6cm 남짓입니다. 어른 손바닥만큼 자라 바다로 나가기까지 한 해 가까이 걸리는 셈입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 대황어" src="https://mylalaland.github.io/freshwater-map/posts/img/Tribolodon_brandtii-kr6-water.jpg" width="1400" height="872"/></figure>
+
+<h2>대황어의 학명</h2>
+<p>학명 brandtii는 독일에서 태어나 러시아에서 일한 동물학자 브란트를 기려 붙인 이름입니다. 폴란드 출신의 디보프스키가 1872년에 처음 이름을 붙였고, 그때 표본은 중국과 러시아 사이에 있는 한카호에서 나왔습니다.</p>
+<p>우리나라 책에는 오래도록 Tribolodon brandtii로 적혀 있습니다. 2020년에 속 이름이 Pseudaspius로 바뀌어서 요즘 자료에는 새 이름이 함께 쓰입니다. 2014년에는 도쿄만에서 이와테현까지의 태평양 쪽에 사는 무리를 따로 떼어 아종으로 나누었습니다. 우리나라 동해안의 대황어는 러시아 연해주, 홋카이도의 대황어와 같은 무리입니다.</p>
+<p>1939년에 나온 우치다 게이타로의 책은 우리나라의 황어를 한 종으로만 적었습니다. 지금은 황어와 대황어 두 종으로 나눕니다.</p>
+
+<h2>대황어가 올라오는 하천</h2>
+<p>민물고기 분포 지도에는 속초 청초천, 양양 물치천과 남대천, 강릉 연곡천과 남대천, 주수천, 삼척 오십천, 울진 왕피천, 영덕 오십천에 기록이 있습니다. 양양 남대천이 가장 많습니다. 더 남쪽인 포항의 냉천과 청하천에서도 나왔습니다. 황어가 흔한 남해안에는 요즘 기록이 없습니다. 부산에서 잡힌 오래된 표본이 하나 있을 뿐입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Tribolodon_brandtii">대황어가 나온 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">대황어의 알과 새끼를 다룬 논문(2018), 황어의 초기 성장을 다룬 논문(2021), 일본어 위키백과를 읽고 썼습니다.</p>

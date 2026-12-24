@@ -1,0 +1,33 @@
+<p>동해날망둑은 동해로 흐르는 작은 강의 어귀에 사는 망둑어입니다. <a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a>나 <a href="/2026/11/gymnogobius-breunigii.html">날망둑</a>과 많이 닮아서 오래도록 알아보지 못하다가 2011년에야 우리나라 물고기 목록에 올랐습니다. 다 자라도 6cm 안팎입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="동해날망둑 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_taranetzi-kr6-side.jpg" width="1400" height="348"/></figure>
+<!--more-->
+
+<h2>동해날망둑의 생김새</h2>
+<p>몸은 가늘고 긴 원통 모양이며 꼬리 쪽은 옆으로 납작합니다. 누런 갈색 바탕에 그물 같은 검은 무늬가 등과 옆구리를 덮고, 배는 밝은 노란빛입니다. 눈은 머리 위쪽에 있고 입은 비스듬히 위를 향합니다. 꼬리지느러미에는 점줄이 희미하게 있습니다.</p>
+<p>2011년에 이 물고기를 알린 연구진은 삼척과 양양의 강어귀에서 25마리를 잡았습니다. 꼬리지느러미를 뺀 길이가 4.1~5.8cm였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주둥이가 둥근 동해날망둑의 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_taranetzi-kr6-head.jpg" width="1400" height="749"/></figure>
+
+<h2>눈 사이의 감각 구멍</h2>
+<p>동해날망둑을 다른 종과 가르는 특징은 두 눈 사이에 있습니다. 물고기의 머리에는 물의 떨림을 느끼는 가는 관이 지나가고, 관이 밖으로 열린 자리가 작은 구멍으로 보입니다. 꾹저구와 날망둑은 이 관이 두 눈 사이를 지나 앞쪽까지 이어집니다. 동해날망둑은 이 자리에 관이 없고, 그 대신 좁쌀 같은 감각 돌기가 줄지어 있습니다.</p>
+<table><tr><th>이름</th><th>두 눈 사이</th><th>주로 사는 곳</th></tr><tr><td>동해날망둑</td><td>관이 없고 감각 돌기가 줄지어 있음</td><td>동해로 흐르는 강의 어귀</td></tr><tr><td>날망둑</td><td>큰 구멍이 한 쌍 있음</td><td>서해·남해·동해의 강어귀와 석호</td></tr><tr><td>꾹저구</td><td>관과 구멍이 있음</td><td>강어귀에서 중류까지</td></tr></table>
+<p>구멍은 바늘 끝보다 작아서 맨눈으로는 보기 어렵습니다. 현미경 아래에 놓아야 확인할 수 있으니, 강가에서 잡아 보고 이름을 바로 정하기는 쉽지 않습니다. 이 물고기가 늦게 알려진 데에는 이런 사정이 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="점줄이 희미한 꼬리지느러미와 옆구리의 무늬" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_taranetzi-kr6-tail.jpg" width="1400" height="525"/></figure>
+
+<h2>노란 띠가 생기는 암컷</h2>
+<p>산란기가 되면 암컷의 옆구리에 노란 띠가 여러 줄 나타납니다. 물고기는 수컷이 화려해지는 종이 많은데, 이 무리는 암컷이 더 눈에 띕니다. 날망둑과 꾹저구도 알 낳는 철에 암컷의 빛깔이 바뀝니다.</p>
+<p>암컷이 꾸미는 물고기에서는 대개 수컷이 알을 돌봅니다. 가까운 날망둑이 그렇습니다. 수컷은 쏙이 버린 굴에 알을 받아 새끼가 깨어날 때까지 지킵니다. 동해날망둑이 어디에 알을 낳고 누가 돌보는지는 우리나라에서 아직 자세히 조사하지 않았습니다. 처음 보고한 논문도 생김새와 빛깔을 적는 데에서 그쳤습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 올라온 동해날망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_taranetzi-kr6-net.jpg" width="1400" height="376"/></figure>
+
+<h2>러시아와 일본에서 붙인 이름</h2>
+<p>학명은 1978년에 소련의 핀추크가 지었습니다. taranetzi는 극동의 물고기를 연구한 타라네츠를 기린 이름입니다. 처음에는 Chaenogobius라는 속에 넣었다가, 2002년에 미국의 스티븐슨이 이 무리를 다시 정리한 뒤로 Gymnogobius에 넣습니다.</p>
+<p>일본에서는 신지호에서 많이 나와 신지코하제라고 부릅니다. 신지호는 시마네현에 있는 호수로, 바닷물이 조금 섞여 재첩이 많이 나는 곳입니다. 일본에서도 처음에는 학명을 정하지 못해 1986년에 이름 없는 종으로 소개했습니다.</p>
+<p>우리 이름은 2011년에 동해안에 산다는 점을 따서 지었습니다. 2010년에 우리나라의 꾹저구 무리를 일곱 종으로 정리한 논문이 나왔는데, 바로 이듬해에 동해날망둑이 더해졌습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 엎드린 동해날망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_taranetzi-kr6-second.jpg" width="1400" height="457"/></figure>
+
+<h2>민물과 바닷물이 섞이는 강어귀</h2>
+<p>동해안의 강은 짧고 가파릅니다. 서해처럼 넓은 갯벌은 없고, 바다와 만나는 자리에 모래가 쌓여 물길이 좁아집니다. 모래 둑 안쪽에는 민물과 바닷물이 섞인 잔잔한 물이 고입니다. 동해날망둑은 이런 곳에서 삽니다. 비가 많이 오면 민물이 되고 파도가 높으면 바닷물이 들어오니, 소금기가 바뀌어도 견디는 몸입니다. 같은 강어귀에는 꾹저구와 <a href="/2026/11/gymnogobius-petschiliensis.html">검정꾹저구</a>, 날망둑도 함께 삽니다. 꾹저구는 강을 따라 중류까지 올라가지만 동해날망둑이 상류에서 잡힌 기록은 없습니다. 크기도 달라서 꾹저구는 10cm 안팎까지 자라고 동해날망둑은 그 절반 남짓에서 멈춥니다. 어린 꾹저구와 다 자란 동해날망둑이 한 그물에 들면 길이가 비슷해서 더 헷갈립니다.</p>
+
+<h2>동해날망둑이 나온 하천</h2>
+<p>민물고기 분포 지도에는 네 곳이 있습니다. 북쪽부터 고성 북천, 영덕 오십천과 상직천, 경주 하서천입니다. 처음 보고한 논문의 삼척과 양양까지 넣으면 강원도 북쪽 끝에서 경주까지 동해안을 따라 이어집니다. 날망둑이나 꾹저구로 적힌 기록 가운데에도 섞여 있을 수 있어서, 실제로는 더 많은 하천에 살 것으로 보입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Gymnogobius_taranetzi">동해날망둑이 나온 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">동해날망둑을 처음 보고한 논문(2011), 한국산 꾹저구속을 정리한 논문(2010), 일본어 위키백과를 읽고 썼습니다.</p>
