@@ -6,7 +6,7 @@
 <p>가는 땅속줄기가 진흙에 얕게 뻗고, 마디에서 줄기와 뿌리가 나옵니다. 줄기는 여러 번 갈라집니다. 잎은 실처럼 좁고 길며, 밑동이 넓어져 줄기를 감쌉니다. 물이 깊은 곳에서는 길게 자라고, 썰물 때 바닥이 드러나는 갯벌에서는 한 뼘에도 못 미칩니다.</p>
 <p>낙동강 하구에서 2023년에 잰 줄말은 길이가 평균 8.2cm, 잎의 너비가 0.7mm였습니다. 한 포기에 잎은 서너 장씩 달려 있었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="여러 갈래로 갈라진 줄말 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_maritima-kr6-draw.jpg" width="1043" height="1500"/></figure>
-<p>민물에 사는 <a href="/2026/10/potamogeton-pusillus.html">실말</a>이나 <a href="/2026/10/potamogeton-maackianus.html">솔잎가래</a>와 생김새가 비슷합니다. 열매가 있으면 구별하기 쉽습니다. 줄말의 열매는 긴 자루 끝에 하나씩 달려 우산살처럼 퍼지고, 실말과 솔잎가래의 열매는 짧은 이삭에 붙어 있습니다.</p>
+<p>민물에 사는 <a href="/2026/10/potamogeton-pusillus.html">실말</a>이나 <a href="/2026/10/stuckenia-pectinata.html">솔잎가래</a>와 생김새가 비슷합니다. 열매가 있으면 구별하기 쉽습니다. 줄말의 열매는 긴 자루 끝에 하나씩 달려 우산살처럼 퍼지고, 실말과 솔잎가래의 열매는 짧은 이삭에 붙어 있습니다.</p>
 
 <h2>꽃과 열매의 생김새</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃 두 송이가 붙은 꽃대와 다 자란 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_maritima-kr6-detail.jpg" width="1042" height="1000"/></figure>
