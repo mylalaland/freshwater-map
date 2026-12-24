@@ -1,0 +1,32 @@
+<p>꼬치동자개는 낙동강 물줄기에만 사는 작은 <a href="/2026/11/silurus-asotus.html">메기</a> 무리의 물고기입니다. <a href="/2026/12/tachysurus-fulvidraco.html">동자개</a>의 친척이지만 다 자라도 10cm 안팎입니다. 멸종위기 야생생물 I급이고 천연기념물입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈색과 노란색 무늬가 번갈아 있는 꼬치동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreobagrus_brevicorpus-kr6-side.jpg" width="1400" height="647"/></figure>
+<!--more-->
+
+<h2>꼬치동자개의 생김새</h2>
+<p>몸이 짧고 통통합니다. 학명 brevicorpus도 짧은 몸이라는 뜻입니다. 몸은 노란 바탕이고, 넓은 갈색 무늬가 등에서 옆구리로 내려옵니다. 무늬가 등지느러미 앞뒤와 꼬리 쪽에서 끊어져 노란 띠가 생깁니다. 비늘은 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손가락 위에 놓인 꼬치동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreobagrus_brevicorpus-kr6-belly.jpg" width="1173" height="1100"/></figure>
+<p>입가의 수염은 네 쌍이고 모두 깁니다. 등지느러미와 가슴지느러미에는 단단한 가시가 하나씩 있습니다. 가슴지느러미 가시 안쪽에는 톱니가 8~10개 나 있습니다.</p>
+
+<h2>동자개와 꼬치동자개 구별하기</h2>
+<p>낙동강에는 동자개도 삽니다. 어린 동자개는 꼬치동자개와 크기도 무늬도 비슷해서 꼬리를 보아야 합니다.</p>
+<table><tr><th>견준 것</th><th>꼬치동자개</th><th>동자개</th></tr><tr><td>다 자란 길이</td><td>10cm 안팎</td><td>15~20cm</td></tr><tr><td>꼬리지느러미</td><td>가운데가 얕게 파임</td><td>깊게 갈라짐</td></tr><tr><td>사는 곳</td><td>자갈과 큰 돌이 있는 맑은 하천</td><td>물이 느린 강과 저수지</td></tr><tr><td>분포</td><td>낙동강 물줄기</td><td>서해와 남해로 흐르는 강</td></tr></table>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미가 얕게 파인 꼬치동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreobagrus_brevicorpus-kr6-palm.jpg" width="937" height="1100"/></figure>
+<p>처음 이름을 붙인 사람은 일본의 모리 다메조로, 1936년의 일입니다. 속 이름은 여러 번 바뀌어 Coreobagrus, Pseudobagrus, Tachysurus로 적은 자료가 모두 있습니다. Coreobagrus는 한국의 동자개라는 뜻입니다.</p>
+
+<h2>밤에 움직이는 꼬치동자개</h2>
+<p>낮에는 돌 밑에 숨어 있습니다. 2017년 9월에 낙동강의 지류인 대가천에서 움직이는 시간을 조사했더니, 해가 진 바로 다음과 해가 뜨기 전에 한 번씩 활발했습니다. 밤새 계속 돌아다니는 것이 아니라 두 번 나와서 먹이를 찾는 것입니다.</p>
+<p>메기 무리는 바닥을 더듬으며 다닌다고 생각하기 쉽지만, 꼬치동자개는 물의 중간 높이에서 헤엄치다가 먹이를 보면 다가가 빨아들였습니다. 먹이는 물속 곤충의 애벌레였습니다. 중요도를 따진 값으로 하루살이가 81%, 파리 무리와 날도래가 각각 9%쯤이었습니다. 몸이 클수록 큰 먹이를 먹었습니다.</p>
+
+<h2>꼬치동자개의 산란과 새끼</h2>
+<p>알은 5~7월에 낳고, 그 뒤에는 수컷이 알 낳은 자리를 지킵니다. 오랫동안 산란기조차 정확히 몰랐는데, 2007년에 사람 손으로 기르면서 알을 낳는 과정이 알려졌습니다. 수조에서는 가는 줄기가 있는 물풀에 알을 붙였습니다.</p>
+<p>암컷 한 마리가 낳는 알은 200~250개입니다. <a href="/2026/12/hemibarbus-labeo.html">누치</a>나 <a href="/2026/12/cyprinus-carpio.html">잉어</a>가 수만 개를 낳는 것과 견주면 매우 적습니다. 새끼의 성장은 다음과 같습니다.</p>
+<ul><li>50시간: 알에서 깨어납니다.</li><li>3일째: 배에 있던 노른자를 거의 다 씁니다.</li><li>8일째: 올챙이 모양이 되어 한데 모여 지냅니다.</li><li>30일째: 어미와 같은 모습이 됩니다.</li></ul>
+<p>2년 가까이 기른 연구에서는 수컷이 암컷보다 빨리 자랐습니다. 663일째에 수컷은 8.7cm, 암컷은 7.8cm였습니다. 네 마리에 세 마리꼴로 살아남았고, 암수의 수는 거의 같았습니다. 물고기 가운데는 암컷이 더 큰 종이 많은데, 꼬치동자개는 알을 지키는 수컷이 더 큽니다. 동자개도 그렇습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 밖에서 본 꼬치동자개의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreobagrus_brevicorpus-kr6-hand.jpg" width="1157" height="1100"/></figure>
+
+<h2>꼬치동자개의 복원과 방류</h2>
+<p>낙동강 중류와 상류의 몇몇 하천에만 남아 있습니다. 보로 막힌 짧은 구간에 1제곱미터에 한 마리가 넘게 모여 살기도 합니다. 많아 보이지만, 그 구간에 공사나 오염이 생기면 한꺼번에 사라질 수 있습니다. 1998년에 멸종위기종 I급이 되었고 2005년에 천연기념물 제455호로 지정되었습니다.</p>
+<p>복원은 새끼를 길러 놓아주는 방식입니다. 2021년 5월에는 자호천의 꼬치동자개에게서 받은 새끼를 10개월 동안 5~7cm로 길러 성주 대가천과 고령 가야천에 2,000마리쯤 풀었습니다. 갓 깬 새끼 대신 다 자란 물고기를 놓은 것은 살아남는 비율을 높이기 위해서였습니다.</p>
+<p>최근에는 포항과 경주의 하천에서도 나왔다는 보고가 있습니다. 낙동강과 이어지지 않은, 동해로 흐르는 하천입니다. 원래 살던 무리인지 사람이 옮긴 무리인지는 앞으로 밝혀야 합니다. 오래 떨어져 산 무리라면 낙동강의 꼬치동자개와 유전자가 다를 것이므로, 유전자를 비교하면 알 수 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Coreobagrus_brevicorpus">꼬치동자개 기록을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">생태와 초기 생활사(2007), 성장과 성숙(2009), 대가천의 활동과 먹이(2019) 논문과 한국민족문화대백과사전, 2021년 방류 기사를 읽고 썼습니다.</p>

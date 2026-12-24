@@ -1,0 +1,34 @@
+<p>빙어는 겨울 얼음낚시로 잘 알려진 작은 물고기입니다. 전국의 큰 호수와 저수지에 살지만, 내륙의 빙어는 대부분 1920년대에 함경남도에서 가져온 알에서 시작되었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 빙어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypomesus_nipponensis-kr6-side.jpg" width="1400" height="272"/></figure>
+<!--more-->
+
+<h2>빙어의 생김새</h2>
+<p>길이는 보통 10cm 안팎이고 큰 것은 15cm쯤 됩니다. 몸은 가늘고 길며 옆으로 납작합니다. 살아 있을 때는 속이 비칠 만큼 투명합니다. 옆구리 가운데에 은빛 띠가 머리부터 꼬리까지 이어지고, 눈이 크며 아래턱이 조금 나와 있습니다.</p>
+<p>등지느러미와 꼬리지느러미 사이에는 아주 작은 기름지느러미가 있습니다. 뼈나 줄기가 없는 지느러미로, <a href="/2026/10/oncorhynchus-keta.html">연어</a>와 <a href="/2026/12/plecoglossus-altivelis.html">은어</a>에게도 있습니다. <a href="/2026/12/zacco-platypus.html">피라미</a> 새끼와 헷갈릴 때 이것을 찾으면 됩니다. 피라미에게는 기름지느러미가 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="은빛 띠가 보이는 빙어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypomesus_nipponensis-kr6-heap.jpg" width="1400" height="639"/></figure>
+
+<h2>빙어와 공어, 과어라는 이름</h2>
+<p>빙어(氷魚)는 얼음 물고기라는 뜻입니다. 여름에는 깊은 곳에 있다가 얼음이 어는 겨울에 수면 가까이 올라와서 이렇게 부릅니다. 제천에서는 공어라고 합니다. 속이 비어 보인다고 빌 공(空) 자를 씁니다. 일본에서는 같은 물고기를 공어(公魚)라고 적는데, 가스미가우라의 빙어를 쇼군에게 바친 데서 온 표기라고 합니다. 소리는 같고 한자는 다릅니다.</p>
+<p>『세종실록지리지』에는 함경도 정평과 고원의 산물로 과어(瓜魚)가 나옵니다. 과(瓜)는 오이입니다. 『오주연문장전산고』에는 오이 맛이 나서 붙은 이름이라고 적혀 있습니다. 한국민족문화대백과사전은 이 과어를 빙어 무리의 물고기로 짐작합니다. 동해 북부에 사는 바다빙어에서 오이 냄새가 나기 때문입니다.</p>
+
+<h2>용흥강에서 가져온 빙어 알</h2>
+<p>빙어는 본래 바다와 강어귀에서 자라 봄에 강으로 올라와 알을 낳던 물고기입니다. 우리나라에서는 동해 북부의 바닷가와 그 둘레의 하천, 석호에 살았습니다.</p>
+<p>1925년 3월에 함경남도 용흥강 하류에서 빙어 알 960만 개를 받아 수원 서호와 제천 의림지에 풀었습니다. 이듬해에는 임실 운암호에도 넣었습니다. 바다로 나가지 못해도 호수에서 잘 자라는 것이 확인되자 여러 곳으로 퍼졌습니다. 소양호와 대청호, 안동호 같은 큰 댐에는 1980년대에 들어갔습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한곳에 모인 빙어들" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypomesus_nipponensis-kr6-pile.jpg" width="1400" height="745"/></figure>
+<p>미국 캘리포니아에도 같은 일이 있었습니다. 1959년에 일본 스와호의 빙어 알을 가져다 저수지에 넣었습니다. 송어의 먹이로 쓰려는 것이었습니다. 그런데 빙어가 강을 따라 하류까지 내려가, 그곳에만 사는 가까운 종과 섞이는 문제가 생겼습니다.</p>
+
+<h2>호수의 빙어와 바다를 오가는 빙어</h2>
+<p>2008년 겨울부터 이듬해 봄까지 소양호와 강릉 향호의 빙어를 비교한 연구가 있습니다. 소양호의 빙어는 평생 호수에서 살고, 향호의 빙어는 바다를 오갑니다. 생김새는 다르지 않았지만 크기와 알의 수가 달랐습니다.</p>
+<table><tr><th>견준 것</th><th>소양호</th><th>향호</th></tr><tr><td>사는 방식</td><td>호수에서만 삶</td><td>바다를 오감</td></tr><tr><td>알 낳는 때</td><td>3월</td><td>2월 말</td></tr><tr><td>암컷이 품은 알</td><td>평균 4,902개</td><td>평균 7,325개</td></tr><tr><td>몸 크기</td><td>작음</td><td>큼</td></tr></table>
+<p>두 곳 모두 6cm가 넘으면 알을 낳을 수 있었습니다. 먹이는 물에 떠다니는 작은 동물과 물속 곤충이었습니다.</p>
+
+<h2>봄에 개울로 올라가는 빙어</h2>
+<p>알 낳을 때가 되면 빙어는 떼를 지어 호수로 흘러드는 작은 개울로 올라갑니다. 물 깊이가 50cm도 안 되고 모래와 자갈이 깔린 곳입니다. 큰 호수에서 흩어져 살던 빙어를 물가에서 볼 수 있는 때입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="밤에 개울로 올라온 빙어 떼" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypomesus_nipponensis-kr6-night.jpg" width="1400" height="680"/></figure>
+<p>알은 지름 1mm쯤으로 투명하고 끈끈해서 자갈에 붙습니다. 16.5℃에서는 170시간, 이레쯤이면 깨어나고, 물이 차면 한 달 가까이 걸립니다. 갓 나온 새끼는 4mm이고 두 달 가까이 지나 2cm가 되면 지느러미가 다 갖추어집니다. 빙어는 대부분 한 해를 살고, 알을 낳은 다음 죽습니다. 강원도의 큰 호수에는 한 해를 더 살아 18cm까지 자라는 것도 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 바닥을 헤엄치는 빙어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypomesus_nipponensis-kr6-river.jpg" width="668" height="1100"/></figure>
+
+<h2>겨울철 빙어와 얼음낚시</h2>
+<p>우리나라 민물고기는 거의 따뜻한 물을 좋아해서 겨울이면 움직임이 줄어듭니다. 빙어는 찬물에 사는 물고기라 이때 오히려 활발합니다. 여름에는 수면이 너무 따뜻해 깊은 곳에 머물다가, 겨울이 되면 위로 올라와 떼 지어 다니며 먹이를 찾습니다. 얼음에 구멍을 뚫고 짧은 줄을 내려도 잡히는 것은 이 때문입니다. 2월이 지나 얼음이 녹으면 빙어 떼는 다시 개울 쪽으로 움직입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Hypomesus_nipponensis">빙어가 사는 호수와 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">소양호와 향호의 비교(2010), 난발생(1996, 2024), 빙어속의 분류(1999) 논문과 국립수산과학원 연구관의 글, 한국민족문화대백과사전을 읽고 썼습니다.</p>
