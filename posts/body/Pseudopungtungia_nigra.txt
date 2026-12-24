@@ -9,7 +9,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 감돌고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudopungtungia_nigra-kr4-oblique.jpg" width="1600" height="647"/></figure>
 
 <h2>감돌고기의 이름과 생김새</h2>
-<p>이름의 '감'은 검다는 뜻의 옛말 '감다'에서 왔습니다. 가물치의 '가물'과 뿌리가 같습니다. <a href="/2026/12/pungtungia-herzi.html">돌고기</a>의 '돌'은 돼지를 뜻하는 옛말 '돝'에서 왔다고 하니, 풀어 쓰면 '검은 돼지 고기'입니다.</p>
+<p>이름의 '감'은 검다는 뜻의 옛말 '감다'에서 왔습니다. <a href="/2026/11/channa-argus.html">가물치</a>의 '가물'과 뿌리가 같습니다. <a href="/2026/12/pungtungia-herzi.html">돌고기</a>의 '돌'은 돼지를 뜻하는 옛말 '돝'에서 왔다고 하니, 풀어 쓰면 '검은 돼지 고기'입니다.</p>
 <p>몸보다 확실한 표시는 지느러미에 있습니다. 등지느러미, 배지느러미, 뒷지느러미, 꼬리지느러미에 검은 띠가 두 줄씩 있습니다. 물 위에서 내려다보면 몸은 돌 색에 묻히고 꼬리의 띠만 깜박이듯 보입니다. 돌고기의 지느러미에는 이런 띠가 없습니다. <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>도 지느러미에 띠가 있지만 쉬리는 몸이 가늘고 옆구리에 노란 줄이 지나갑니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="함께 모인 감돌고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudopungtungia_nigra-kr4-group.jpg" width="1400" height="409"/></figure>
 <p>다 크면 10cm 안팎, 큰 것이 13cm입니다. 수염이 한 쌍 있는데 눈의 지름보다 짧아 맨눈에는 거의 안 보입니다. 산란기가 되면 온몸이 먹빛으로 짙어지고 주둥이가 길어집니다.</p>

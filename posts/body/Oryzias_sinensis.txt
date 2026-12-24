@@ -1,4 +1,4 @@
-<p>대륙송사리는 논과 농수로의 물 위쪽을 떼 지어 다니는 3~4cm의 작은 물고기입니다. 오랫동안 그냥 송사리라고 불렀습니다. 1992년에 서해 쪽의 송사리가 동해 쪽의 송사리와 다르다는 것이 밝혀져 대륙송사리라는 이름을 얻었습니다.</p>
+<p>대륙송사리는 논과 농수로의 물 위쪽을 떼 지어 다니는 3~4cm의 작은 물고기입니다. 오랫동안 그냥 <a href="/2026/11/oryzias-latipes.html">송사리</a>라고 불렀습니다. 1992년에 서해 쪽의 송사리가 동해 쪽의 송사리와 다르다는 것이 밝혀져 대륙송사리라는 이름을 얻었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="대륙송사리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr4-side.jpg" width="1400" height="413"/></figure>
 <!--more-->
 

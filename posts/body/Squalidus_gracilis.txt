@@ -1,4 +1,4 @@
-<p>냇가에서 족대를 들면 <a href="/2026/12/zacco-platypus.html">피라미</a> 다음으로 자주 나오는데 이름을 아는 사람은 드뭅니다. 긴몰개는 그런 물고기입니다. 전국 하천 조사 기록을 모으면 만 번 넘게 등장하는 단골인데도 "송사리네" 하고 지나치기 일쑤입니다.</p>
+<p>냇가에서 족대를 들면 <a href="/2026/12/zacco-platypus.html">피라미</a> 다음으로 자주 나오는데 이름을 아는 사람은 드뭅니다. 긴몰개는 그런 물고기입니다. 전국 하천 조사 기록을 모으면 만 번 넘게 등장하는 단골인데도 "<a href="/2026/11/oryzias-latipes.html">송사리</a>네" 하고 지나치기 일쑤입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="긴몰개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr4-side.jpg" width="1600" height="723"/></figure>
 <!--more-->
 
