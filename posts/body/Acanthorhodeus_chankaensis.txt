@@ -35,6 +35,6 @@
 <p>물 흐름이 느리고 바닥에 모래와 펄이 섞인 강의 중류와 하류, 큰 저수지에 삽니다. 서해와 남해로 흐르는 강에서 두루 나옵니다. 가장자리의 물풀 둘레에서 여러 마리가 함께 다닙니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 가시납지리" src="https://mylalaland.github.io/freshwater-map/posts/img/Acanthorhodeus_chankaensis-kr6-hand.jpg" width="1304" height="1100"/></figure>
 <p>학명 뒤의 chankaensis는 러시아와 중국 국경에 걸쳐 있는 한카호에서 온 말입니다. 1872년에 디보프스키가 이 호수의 물고기로 처음 발표했습니다.</p>
-<p>우리나라에서는 납지리와 납자루 무리를 따로 나누지 않고 <a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>, 꽃붕어, 넙치라고 부른 곳이 많습니다. 납작한 모양이나 봄에 고와지는 몸빛을 보고 붙인 이름입니다. 순천에는 가시붕어라는 말도 있었습니다.</p>
+<p>우리나라에서는 납지리와 납자루 무리를 따로 나누지 않고 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>, 꽃붕어, 넙치라고 부른 곳이 많습니다. 납작한 모양이나 봄에 고와지는 몸빛을 보고 붙인 이름입니다. 순천에는 가시붕어라는 말도 있었습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Acanthorhodeus_chankaensis">가시납지리가 사는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">추령천의 가시납지리 개체군(2021), 학명 정리(2009), 숙주 조개(2023)를 다룬 논문, 경상북도 민물고기연구센터의 방언과 이름 유래 글을 읽고 썼습니다.</p>

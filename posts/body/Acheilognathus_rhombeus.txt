@@ -4,7 +4,7 @@
 
 <h2>납지리의 생김새</h2>
 <p>몸이 옆으로 납작하고 등이 높아서 마름모에 가깝습니다. 학명의 rhombeus도 마름모꼴이라는 뜻입니다. 다 자라면 10cm쯤 됩니다. 옆구리에는 꼬리에서 몸 가운데까지 청록색 줄이 있고, 아가미 뒤 어깨에도 푸른빛 무늬가 있습니다.</p>
-<p>수컷은 가을에 색이 가장 곱습니다. 눈이 붉어지고 배와 등지느러미, 뒷지느러미에 분홍빛이 듭니다. 봄에 색이 드는 <a href="/2026/12/rhodeus-ocellatus.html">흰줄납줄개</a>나 <a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>와는 철이 반대입니다. 암컷은 은빛 바탕에 지느러미가 옅은 노란색입니다. 9월에 배에서 산란관이 나온 납자루 무리를 만났다면 납지리일 가능성이 큽니다.</p>
+<p>수컷은 가을에 색이 가장 곱습니다. 눈이 붉어지고 배와 등지느러미, 뒷지느러미에 분홍빛이 듭니다. 봄에 색이 드는 <a href="/2026/12/rhodeus-ocellatus.html">흰줄납줄개</a>나 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와는 철이 반대입니다. 암컷은 은빛 바탕에 지느러미가 옅은 노란색입니다. 9월에 배에서 산란관이 나온 납자루 무리를 만났다면 납지리일 가능성이 큽니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="은빛이 도는 납지리" src="https://mylalaland.github.io/freshwater-map/posts/img/Acheilognathus_rhombeus-kr4-female.jpg" width="1400" height="720"/></figure>
 
 <h2>가을에 알을 낳는 이유</h2>
