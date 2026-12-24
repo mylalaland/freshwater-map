@@ -2,7 +2,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 생이가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-whole.jpg" width="1400" height="1050"/></figure>
 <!--more-->
 
-<h2>잎 세 장과 없는 뿌리</h2>
+<h2>생이가래의 잎</h2>
 <p>생이가래는 줄기의 마디마다 잎이 세 장씩 납니다. 두 장은 물 위에 떠서 초록색 타원으로 마주 봅니다. 나머지 한 장은 물속으로 늘어져 갈색 실처럼 잘게 갈라집니다. 건져 보면 영락없는 뿌리지만 이것도 잎입니다. 생이가래에는 진짜 뿌리가 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="건져 놓은 생이가래. 갈색 실 같은 것이 물속 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-root.jpg" width="1200" height="1152"/></figure>
 <p>물속 잎은 뿌리가 할 일을 대신합니다. 물에 녹은 양분을 빨아들이고, 아래로 늘어져 바람이 불어도 뒤집히지 않게 중심을 잡아 줍니다. 작은 물벌레와 새끼 물고기는 이 갈색 잎 사이에 숨습니다.</p>
@@ -24,7 +24,7 @@
 <p>가을에 익은 포자는 바닥에서 겨울을 나고, 봄에 물이 따뜻해지면 싹이 틉니다. 5월쯤 수면에 새끼손톱보다 작은 잎이 나타나고, 여름이 되면 다시 못을 덮습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎이 갈색으로 변해 가는 생이가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-late.jpg" width="1400" height="945"/></figure>
 
-<h2>논과 못에서 달라진 처지</h2>
+<h2>생이가래가 자라는 곳</h2>
 <p>예전에는 논과 둠벙에 흔했습니다. 제초제에 약해서 농약을 많이 쓰는 논에서는 사라졌습니다. 일본에서는 전국 목록에 멸종위기 식물로 올라 있습니다. 교토의 자료에는 흙을 파 뒤집은 뒤 묻혀 있던 포자에서 싹이 트는 일이 있다고 적혀 있습니다. 오래 보이지 않던 못에서 갑자기 나타나는 것은 그 때문일 수 있습니다.</p>
 <p>우리나라에서는 저수지와 늪, 천천히 흐르는 강 가장자리에서 지금도 볼 수 있습니다. 낙동강 아래쪽의 늪에서는 <a href="/2026/12/trapa-natans.html">마름</a>, <a href="/2026/12/hydrocharis-dubia.html">자라풀</a>과 섞여 넓게 퍼집니다. 수족관에서도 파는데, 가게에서 파는 것은 열대에서 온 다른 종인 때가 많습니다. 열대의 종은 자라는 힘이 훨씬 세서 여러 나라에서 해로운 풀로 다룹니다. 어항에서 기르던 것을 밖에 버리면 안 됩니다.</p>
 <p>생이가래를 만나면 한 줄기만 손바닥에 올려 보세요. 초록 잎 두 장과 갈색 잎 한 장이 한 마디에서 나온 것을 확인할 수 있습니다. 가을이라면 갈색 잎이 시작되는 곳에 매달린 포자 주머니도 보입니다. 물방울을 하나 떨어뜨려 구르는 모습까지 보고 나서 물에 돌려놓으면, 생이가래는 한 번도 젖지 않은 것처럼 다시 떠오릅니다.</p>
