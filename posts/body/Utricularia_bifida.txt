@@ -1,0 +1,37 @@
+<p>땅귀개는 습지의 젖은 흙에서 자라는 아주 작은 식충식물입니다. 손가락만 한 꽃줄기에 노란 꽃이 피지만, 벌레를 잡는 주머니는 땅속에 숨어 있습니다. 꽃이 진 뒤의 모양이 귀이개를 닮아 땅귀개라고 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노란 꽃과 열매를 단 땅귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-flower.jpg" width="1400" height="1080"/></figure>
+<!--more-->
+
+<h2>땅귀개의 꽃과 잎</h2>
+<p>꽃은 7월에서 10월 사이에 핍니다. 높이 5~15cm인 가는 꽃줄기 끝에 노란 꽃이 몇 송이 달립니다. 꽃은 길이 1cm가 되지 않습니다. 위아래 두 입술로 갈라졌고 뒤쪽에 뾰족한 꿀주머니가 아래로 뻗어 있습니다.</p>
+<p>잎은 길이 1cm도 안 되는 주걱 모양입니다. 흙이나 이끼에 붙어 있어 꽃이 피지 않으면 거의 찾을 수 없습니다. 꽃이 피는 철에 맞추어 가야 만날 수 있습니다. 뿌리는 없고, 실처럼 가늘고 흰 줄기가 흙 속을 이리저리 뻗어 나갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="땅귀개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-draw.jpg" width="855" height="885"/></figure>
+<p>이 세밀화는 1898년에 일본의 『식물학잡지』에 실렸습니다. 오른쪽에 그린 것이 꽃받침에 싸인 열매입니다.</p>
+
+<h2>귀이개를 닮은 열매</h2>
+<p>꽃이 지면 꽃받침 두 장이 자라 열매를 감쌉니다. 숟가락처럼 오목하고 긴 자루에 매달려 있어 옛날에 쓰던 귀이개와 비슷합니다. 익으면 붉은 갈색으로 바뀝니다. 일본 이름인 미미카키구사도 귀이개풀이라는 뜻입니다. 두 나라 사람이 같은 모양을 보고 같은 이름을 지었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아래쪽부터 차례로 열매가 맺힌 꽃줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-stem.jpg" width="734" height="1100"/></figure>
+<p>한 꽃줄기에서 아래쪽 꽃이 먼저 피고 위쪽 꽃이 나중에 핍니다. 그래서 아래에는 귀이개 모양의 열매가, 위에는 노란 꽃이 함께 달린 때가 많습니다.</p>
+
+<h2>땅속에서 벌레를 잡는 주머니</h2>
+<p>흙 속의 줄기와 잎에 지름 0.5~1mm의 주머니가 달려 있습니다. 주머니는 안의 물을 밖으로 퍼내어 벽이 안쪽으로 오그라든 상태로 기다립니다. 흙 사이의 물을 헤엄치던 작은 동물이 입구의 털을 건드리면 문이 열리고, 주머니가 부풀면서 물과 함께 빨아들입니다. 문이 다시 닫히기까지 100분의 1초 남짓 걸립니다.</p>
+<p>잡힌 동물은 소화액에 녹습니다. 주머니는 15~30분이면 다시 물을 퍼내고 다음 먹이를 기다립니다. 원생동물과 선충, 물벼룩 무리의 새끼처럼 눈에 보이지 않을 만큼 작은 것이 먹이입니다.</p>
+<p>땅귀개가 사는 습지의 흙에는 질소와 인이 모자랍니다. 다른 풀이 잘 자라지 못하는 땅에서 벌레로 모자란 양분을 채웁니다. 거름기가 많은 땅에서는 키 큰 풀에 가려 살지 못합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 잠긴 이끼 사이의 땅귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-wet.jpg" width="1400" height="933"/></figure>
+
+<h2>땅귀개·이삭귀개·자주땅귀개</h2>
+<p>우리나라 습지의 젖은 흙에서 자라는 <a href="/2026/10/utricularia-japonica.html">통발</a> 무리는 세 종입니다. 꽃 색으로 먼저 나눕니다.</p>
+<table><tr><th></th><th>땅귀개</th><th><a href="/2026/10/utricularia-caerulea.html">이삭귀개</a></th><th>자주땅귀개</th></tr><tr><th>꽃 색</th><td>노란색</td><td>보라색</td><td>연한 보라색</td></tr><tr><th>꽃이 달린 모양</th><td>자루가 있어 드문드문 달림</td><td>자루가 거의 없어 이삭처럼 붙음</td><td>자루가 있고 수가 적음</td></tr><tr><th>보호</th><td>지정되지 않음</td><td>지정되지 않음</td><td>멸종위기 야생생물 II급</td></tr></table>
+<p>땅귀개와 이삭귀개는 같은 습지에서 함께 나올 때가 많습니다. 끈끈이주걱도 이런 곳에서 자랍니다. 노란 꽃을 찾았으면 둘레에서 다른 식충식물도 살펴볼 만합니다.</p>
+
+<h2>빙하기가 끝난 뒤에 온 식물</h2>
+<p>땅귀개는 아시아의 더운 지방에 널리 퍼진 식물입니다. 우리나라는 그 북쪽 끝입니다. 2017년에 나온 논문은 남부 지방 열 곳의 땅귀개와 이삭귀개를 모아 효소의 종류를 견주었습니다. 두 종 모두 어느 습지의 것이나 똑같았습니다.</p>
+<p>연구자들은 빙하기에는 이 식물들이 한반도에 없었을 것으로 봅니다. 날씨가 따뜻해진 뒤 남쪽의 작은 무리 하나가 들어와 퍼졌다면 유전적으로 다른 것이 거의 없는 까닭이 설명됩니다. 함께 견준 일본의 물에 뜨는 통발 무리에서는 못마다 다른 유전 변이가 나왔습니다. 서로 비슷한 무리는 병이나 환경의 변화에 약할 수 있어 습지 하나하나가 중요합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="습지 가장자리에 무리 지어 핀 땅귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-group.jpg" width="1400" height="758"/></figure>
+
+<h2>땅귀개가 남아 있는 습지</h2>
+<p>민물고기 분포 지도에는 77건이 있습니다. 전남 신안의 섬에 가장 많고 진도, 완도, 고흥, 함평 같은 남서쪽 바닷가에도 있습니다. 울산의 무제치늪과 양산의 산지 습지, 제주도와 연천에도 기록이 있습니다. 1900년대 초의 표본에는 논에서 채집했다고 적힌 것도 있습니다.</p>
+<p>산속의 작은 습지는 물길을 돌리거나 임도를 내면 금방 마릅니다. 나무가 들어와 그늘이 져도 땅귀개가 사라집니다. 울산 무제치늪처럼 보호지역으로 정한 곳에는 나무 길이 놓여 있어, 습지를 밟지 않고 8월과 9월에 핀 꽃을 볼 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="귀이개를 닮은 땅귀개의 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-fruit.jpg" width="1385" height="1100"/></figure>
+<p><a href="/p/freshwater-map.html#sp=Utricularia_bifida">땅귀개가 기록된 습지를 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">땅귀개와 이삭귀개의 유전 변이를 다룬 논문(2017), 『식물학잡지』(1898), 한국어·일본어·영어 위키백과를 읽고 썼습니다.</p>
