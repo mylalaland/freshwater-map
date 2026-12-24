@@ -1,0 +1,31 @@
+<p>좀구굴치는 논 옆 수로나 저수지 가장자리의 물풀 사이에 사는 작은 물고기입니다. 다 자라도 4~5cm밖에 되지 않습니다. 봄이 되면 수컷의 배와 꼬리가 주황색으로 물들고, 알을 혼자 지킵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="배와 꼬리지느러미가 주황색으로 물든 좀구굴치" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropercops_swinhonis-kr6-side.jpg" width="1400" height="428"/></figure>
+<!--more-->
+
+<h2>좀구굴치의 생김새</h2>
+<p>머리가 크고 몸은 옆으로 조금 납작합니다. 누런 갈색 바탕에 짙은 가로무늬가 여러 개 있고, 눈 밑으로 검은 줄이 하나 내려옵니다. 등지느러미는 앞뒤 두 장이며 꼬리지느러미는 부채처럼 둥급니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등지느러미 두 장을 편 좀구굴치" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropercops_swinhonis-kr6-spread.jpg" width="1400" height="834"/></figure>
+<p>망둑어와 닮았지만 배를 보면 다릅니다. 망둑어는 배지느러미 두 개가 붙어 빨판이 되었고, 좀구굴치는 두 개가 따로 떨어져 있습니다. 그래서 좀구굴치는 <a href="/2026/12/odontobutis-platycephala.html">동사리</a>, 얼룩동사리와 함께 동사리과에 넣습니다. 바닥에 붙어 있기보다 물풀 사이에 떠서 천천히 헤엄치는 때가 많습니다.</p>
+<table><tr><th>이름</th><th>다 자란 길이</th><th>사는 곳</th></tr><tr><td>좀구굴치</td><td>4~5cm</td><td>물풀이 많은 수로와 저수지</td></tr><tr><td>동사리</td><td>10~15cm</td><td>강과 하천의 돌 밑</td></tr></table>
+
+<h2>좀구굴치라는 이름과 학명</h2>
+<p>동사리를 구구리나 구굴무치라고 부르는 곳이 있습니다. 구굴치도 여기서 나온 말로 보입니다. 앞에 붙은 좀은 작다는 뜻입니다. 동사리를 닮은 작은 물고기라는 이름입니다. 학명 swinhonis는 영국 사람 로버트 스윈호에서 왔습니다. 스윈호는 19세기 중국에서 외교관으로 일하면서 새와 물고기를 모아 영국에 보낸 사람입니다. 1873년에 귄터가 중국에서 온 표본을 보고 이 이름을 붙였습니다. 새 이름에도 스윈호가 여럿 남아 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가로무늬가 또렷한 좀구굴치" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropercops_swinhonis-kr6-male.jpg" width="1400" height="732"/></figure>
+
+<h2>좀구굴치의 산란 행동</h2>
+<p>1995년 봄에 전라북도 두 곳에서 산란 행동을 관찰한 연구가 있습니다. 순서는 이렇습니다.</p>
+<p>먼저 수컷이 돌 밑이나 속이 빈 물풀 줄기를 골라 자기 자리로 삼습니다. 다른 수컷이 오면 쫓아냅니다. 암컷이 다가오면 지그재그로 헤엄치고 머리를 흔들면서 자리로 이끕니다. 암컷은 돌 아랫면이나 줄기 안쪽 벽에 알을 붙이고 떠납니다.</p>
+<p>알은 수컷이 혼자 돌봅니다. 지느러미로 부채질을 해 알에 새 물을 보내고, 자리를 치우고, 다가오는 물고기를 막습니다. 돌이 없는 진흙 바닥에서도 방동사니 같은 물풀의 줄기 속을 쓸 수 있으니 수로에서도 새끼를 칠 수 있습니다. 수컷이 알을 지키는 습성은 동사리와 같습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 올라온 좀구굴치" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropercops_swinhonis-kr6-net.jpg" width="1400" height="760"/></figure>
+
+<h2>타원형 알과 새끼의 성장</h2>
+<p>알은 길이 1.2mm, 폭 0.85mm쯤 되는 타원형이고 속이 비칩니다. 한강으로 흘러드는 보통천의 좀구굴치를 길러 보니 20.6℃에서 179시간, 일주일 남짓 걸려 깨어났습니다. 전라북도에서 잰 알은 길이 1.4mm, 폭 0.9mm로 조금 더 컸고, 16~20℃에서 열흘쯤 걸렸습니다. 물이 차면 더 오래 걸립니다. 알 크기가 다른 것은 잰 물고기가 살던 곳이 달라서일 수 있습니다.</p>
+<p>알 속에는 노란 노른자와 기름방울이 많이 들어 있습니다. 갓 나온 새끼는 4mm 안팎이고, 부레와 꼬리 아래쪽에 검은 색소가 먼저 나타납니다. 18일째에 8mm, 29일째에 1cm가 되면서 지느러미가 다 갖추어집니다. 2023년 연구는 이 과정을 동사리 무리의 다른 종과 견주었습니다. 알과 갓 난 새끼의 크기, 헤엄치는 모습이 서로 달랐고, 첫째 등지느러미가 생기는 때는 견준 종 가운데 좀구굴치가 가장 늦었습니다.</p>
+<p>우리나라의 좀구굴치를 기른 다른 연구에서는 암컷 한 마리가 4월 중순부터 7월 초까지 여러 번 알을 낳았습니다. 봄 한철에 끝나지 않고 석 달 가까이 이어지는 것입니다. 그동안 수컷도 새 알을 받아 지키는 일을 되풀이할 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통에 담은 어린 좀구굴치" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropercops_swinhonis-kr6-young.jpg" width="1400" height="652"/></figure>
+
+<h2>좀구굴치가 사는 곳</h2>
+<p>우리나라에서는 서해와 남해로 흐르는 하천의 하류와 저수지에 드문드문 삽니다. 전라북도에서 많이 알려졌고 경기도 시흥의 저수지와 한강 물줄기에서도 나왔습니다. 나라 밖에서는 중국에 널리 삽니다.</p>
+<p>물살이 없는 곳을 좋아하고 물풀이 있어야 합니다. 논의 흙 수로를 콘크리트로 바꾸면 물풀이 뿌리내릴 자리가 없어지고 알을 붙일 줄기도 사라집니다. 몸이 작아 그물코가 굵은 족대로는 잘 잡히지 않고, 동사리의 새끼로 잘못 알기도 쉽습니다. 동사리 새끼는 머리가 위아래로 납작하고 바닥에 붙어 있습니다. 좀구굴치는 머리와 몸이 옆으로 납작하고, 4월이면 5cm도 안 되는 수컷이 벌써 주황색을 띱니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Micropercops_swinhonis">좀구굴치가 사는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">전라북도의 산란 행동과 알(1996), 발생(2001), 보통천의 난발생(2023) 논문을 읽고 썼습니다.</p>

@@ -1,0 +1,33 @@
+<p>버들개는 강원도 동해안의 맑은 하천에 많은 물고기입니다. <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>와 너무 닮아서 낚시꾼도 연구자도 자주 헷갈렸습니다. 비늘을 세어 보면 두 물고기는 분명히 다릅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 버들개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-side.jpg" width="1400" height="543"/></figure>
+<!--more-->
+
+<h2>버들개의 생김새</h2>
+<p>길이는 10cm 안팎이 흔합니다. 몸은 버들잎처럼 길쭉하고 주둥이가 조금 뾰족합니다. 등은 누런 갈색, 배는 은백색이며 옆구리에 어두운 띠가 희미하게 지나갑니다. 온몸에 깨알 같은 검은 점이 흩어져 있습니다. 비늘은 아주 잘아서 손으로 만지면 매끄럽습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등지느러미와 꼬리지느러미를 편 버들개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-tan.jpg" width="1400" height="563"/></figure>
+<p>몸빛은 사는 곳에 따라 다릅니다. 같은 날 같은 하천에서 잡은 것도 어떤 것은 붉은 갈색이고 어떤 것은 검은 점이 짙습니다. 그래서 색깔로는 버들치와 구별하기 어렵습니다.</p>
+
+<h2>버들개와 버들치 구별하기</h2>
+<p>1988년에 고성의 한 하천에서 두 물고기를 함께 잡아 비교한 연구가 나왔습니다. 두 종이 같은 곳에 사는 것이 막 알려진 때였습니다. 가장 뚜렷한 차이는 옆줄에서 등지느러미 쪽으로 센 비늘 수였습니다.</p>
+<table><tr><th>견준 것</th><th>버들개</th><th>버들치</th></tr><tr><td>옆줄 위 비늘 수</td><td>평균 25개</td><td>평균 17개</td></tr><tr><td>많이 사는 자리</td><td>하천 본류</td><td>지류</td></tr></table>
+<p>버들개의 비늘이 더 잘고 촘촘합니다. 눈으로 세기 어려우니 사진을 크게 찍어 등지느러미 앞에서 옆줄까지 세어 보면 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆구리가 은빛으로 빛나는 버들개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-silver.jpg" width="1400" height="659"/></figure>
+<p>연구자들은 유전자도 견주었습니다. 살펴본 유전자 26개 가운데 6개가 두 종 사이에 완전히 달랐습니다. 두 종의 특징이 섞인 잡종은 한 마리도 없었습니다. 한곳에 살면서도 서로 짝을 짓지 않는다는 뜻이니, 닮았어도 다른 종이라는 결론이 났습니다.</p>
+<p>재미있는 점은 비늘 수의 차이가 함께 사는 곳에서 더 크게 벌어졌다는 것입니다. 연구자들은 두 종이 한곳에서 살면서 서로 달라지는 쪽으로 바뀐 것으로 보았습니다. 이런 변화를 형질 치환이라고 합니다.</p>
+
+<h2>버들개라는 이름과 학명</h2>
+<p>조선 후기의 『임원경제지』에는 유어(柳魚)라는 물고기가 버들치라는 한글 이름과 함께 나옵니다. 강가의 버들 밑에서 놀기를 좋아해 그렇게 불렀다고 합니다. 몸이 둥글고 입이 뾰족하며 비늘이 잘다고 적었고, 지렁이를 미끼로 낚는다고 했습니다. 옛사람이 버들치와 버들개를 나누어 보지는 않았을 테니, 강원도 동해안에서 버들치라고 부른 물고기에는 버들개가 들어 있었을 것입니다.</p>
+<p>학명도 여러 번 바뀌었습니다. 1988년 논문은 Moroco lagowskii로 적었고, 그 뒤 <a href="/2026/10/phoxinus-phoxinus.html">연준모치</a> 무리로 넣기도 했습니다. 지금은 Rhynchocypris steindachneri로 많이 씁니다. steindachneri는 오스트리아의 물고기 학자 슈타인다흐너의 이름입니다. 속 이름 Rhynchocypris는 주둥이가 있는 <a href="/2026/12/cyprinus-carpio.html">잉어</a>라는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉은 갈색이 도는 버들개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-side2.jpg" width="1400" height="650"/></figure>
+
+<h2>동해안 북부의 버들개</h2>
+<p>강릉 남대천을 기준으로 북쪽의 하천에는 버들개가 많고, 남쪽 하천과 서해, 남해로 흐르는 강에는 버들치가 많습니다. 고성처럼 두 종이 함께 사는 곳도 있습니다. 버들개는 나라 밖에서는 일본을 비롯한 동북아시아에 삽니다.</p>
+<p>고성에는 한 종이 더 있습니다. <a href="/2026/10/phoxinus-semotilus.html">버들가지</a>입니다. 버들가지는 몸이 짧고 굵으며 등지느러미 아래쪽에 검은 점이 있습니다. 고성과 그 북쪽의 동해안 하천에만 사는 멸종위기종입니다. 고성에서는 버들치, 버들개, 버들가지를 모두 볼 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="바위 위를 지나는 버들개 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-water.jpg" width="1400" height="992"/></figure>
+
+<h2>버들개의 먹이와 산란</h2>
+<p>맑고 찬 물에서 여러 마리가 무리를 지어 다닙니다. 물속 곤충을 많이 먹고 돌에 붙은 조류와 물에 떨어진 벌레도 먹습니다. 사람이 다가가면 돌 밑으로 흩어졌다가 조금 지나면 다시 모입니다.</p>
+<p>버들개의 산란을 따로 조사한 우리나라 논문은 찾기 어렵습니다. 가까운 버들치는 5~6월에 모래와 자갈에 끈끈한 알을 붙입니다. 알은 1.8mm이고 19℃에서 88시간이 지나면 깨어나기 시작합니다. 버들개도 봄에서 초여름 사이에 비슷하게 알을 낳을 것으로 짐작합니다. 흔한 물고기인데도 한살이가 덜 알려진 것은, 늘 버들치와 함께 묶어 다루었기 때문일 것입니다.</p>
+<p>설악산이나 오대산에서는 동쪽으로 흐르는 계곡에 버들개가, 서쪽으로 흐르는 계곡에 버들치가 많습니다. 이름을 찾을 때 물이 어느 바다로 가는지를 먼저 보고, 그다음에 비늘을 세면 됩니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Rhynchocypris_steindachneri">버들개가 사는 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">고성의 버들개와 버들치 비교(1988), 버들치의 초기 생활사(1999) 논문과 한국민족문화대백과사전을 읽고 썼습니다.</p>

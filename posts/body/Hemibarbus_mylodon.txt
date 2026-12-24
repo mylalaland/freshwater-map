@@ -1,0 +1,33 @@
+<p>어름치는 한강과 임진강, 금강의 맑은 상류에 사는 우리나라 고유종입니다. 알을 낳은 자리에 자갈을 물어다 돌무더기를 쌓는 물고기로 유명합니다. 천연기념물이면서 멸종위기 야생생물 II급으로도 지정되어 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆구리에 검은 점이 줄지어 있는 어름치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-side.jpg" width="1400" height="436"/></figure>
+<!--more-->
+
+<h2>어름치의 생김새</h2>
+<p>다 자라면 20~30cm가 됩니다. 몸은 길고 꼬리자루가 가늘며 눈이 큽니다. 입가에는 수염이 한 쌍 있습니다. 옅은 갈색 바탕의 옆구리에 눈동자보다 조금 작은 검은 점이 7~8줄로 늘어서 있습니다. 등지느러미와 꼬리지느러미, 뒷지느러미에는 검은 줄무늬가 서너 줄 있습니다. 이 줄무늬만 보아도 <a href="/2026/12/hemibarbus-labeo.html">누치</a>나 <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>와 바로 구별할 수 있습니다.</p>
+<p>어린 어름치는 점이 고르게 이어지지 않고 군데군데 뭉쳐 얼룩처럼 보입니다. 꼬리의 줄무늬는 이때부터 또렷합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리 줄무늬가 또렷한 어린 어름치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-young.jpg" width="1400" height="549"/></figure>
+
+<h2>어름치의 옛 이름 반어</h2>
+<p>『아언각비』와 『평창군신지지』, 『춘천읍지속지』에 반어(斑魚)라는 물고기가 나옵니다. 어름치를 가리키는 이름입니다. 반(斑)은 얼룩이라는 뜻이니 몸의 점무늬를 보고 붙인 이름일 것입니다. 『아언각비』는 정약용이 잘못 쓰이는 말을 바로잡으려고 1819년에 쓴 책입니다. 정약용의 고향은 한강 가인 남양주 마재입니다.</p>
+<p>학명은 1907년에 러시아의 베르크가 발표했습니다. 종 이름 mylodon은 맷돌 같은 이빨이라는 뜻의 그리스말에서 왔습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통에 담은 어린 어름치 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-pair.jpg" width="1400" height="867"/></figure>
+
+<h2>자갈로 쌓는 산란탑</h2>
+<p>물이 15~18℃가 되는 4월 말에서 5월 중순이 알 낳는 때입니다. 어름치는 여울이 시작되는 곳의 바닥을 파고 알을 낳은 다음, 잔자갈을 입으로 물어다 그 위에 덮습니다. 알이 떠내려가지 않게 막는 것입니다. 이 돌무더기를 산란탑이라고 부릅니다.</p>
+<p>2024년에 무주 남대천에서 산란탑 35개를 찾아 크기를 쟀습니다.</p>
+<table><tr><th>잰 것</th><th>범위</th><th>평균</th></tr><tr><td>길이</td><td>35~48cm</td><td>40.7cm</td></tr><tr><td>폭</td><td>25~37cm</td><td>34.5cm</td></tr><tr><td>높이</td><td>5~12cm</td><td>8.6cm</td></tr><tr><td>물 깊이</td><td>30~60cm</td><td>48.2cm</td></tr></table>
+<p>강원도 인제에는 산란탑으로 그해 날씨를 점치는 이야기가 전해 옵니다. 어름치가 탑을 강 가장자리에 쌓으면 비가 많이 오고, 강 가운데에 쌓으면 가뭄이 든다고 했습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 바닥 위의 어린 어름치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-stream.jpg" width="1400" height="1039"/></figure>
+
+<h2>어름치 알과 새끼의 성장</h2>
+<p>알은 지름 2.2mm로 <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리에서는 큰 편이고, 겉이 끈끈해 돌에 붙습니다. 20℃ 물에서 78시간이면 절반이 깨어납니다. 갓 나온 새끼는 6.6mm이고 2주 동안 먹이를 먹지 않고 배에 있는 노른자로 삽니다. 21일이 지나면 지느러미가 다 갖추어지고, 100일째에는 3.3cm가 되어 수염과 점무늬가 나타납니다.</p>
+<p>같은 속의 누치와 견주면 알의 크기는 거의 같습니다. 누치는 22~24℃에서 110시간쯤 걸려 8mm로 깨어나니, 어름치 새끼가 조금 더 일찍 더 작게 나옵니다. 누치는 산란탑을 쌓지 않습니다.</p>
+<p>한 살이 지나면 10cm 안팎이고 세 살이 넘으면 25cm까지 자랍니다. 물속 곤충을 주로 먹고 돌에 붙은 조류도 먹습니다.</p>
+
+<h2>금강의 어름치 복원</h2>
+<p>어름치는 처음에 한강에만 산다고 알려졌는데 금강에서도 발견되었습니다. 두 강에 같은 물고기가 산다는 것은 옛날에 두 강이 이어져 있었다는 증거가 됩니다. 1972년에 옥천의 금강 어름치 서식지가 천연기념물이 되었고, 1978년에는 어름치라는 종 전체가 천연기념물이 되었습니다.</p>
+<p>그런데 1990년대가 지나면서 금강의 어름치는 보이지 않게 되었습니다. 연구자들은 사람 손으로 알을 받아 기른 새끼를 무주 남대천에 놓아주었습니다. 2021년부터 2024년까지 조사했더니 그곳에서 태어난 새끼 1,592마리가 잡혔고 산란탑도 여러 곳에서 나왔습니다. 풀어 준 물고기가 스스로 알을 낳아 늘고 있다는 뜻입니다. 새끼들은 바위와 모래가 깔린 완만한 여울이나 소에 있었고, 깊이는 30cm에서 1.5m까지였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수조의 돌 틈에 있는 어름치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-tank.jpg" width="1400" height="895"/></figure>
+<p>북한도 예성강에 있는 어름치와 <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>의 산란장을 천연기념물 제187호로 정했습니다. 남한과 북한이 모두 천연기념물로 보호하는 민물고기입니다. 한강에서는 춘천, 가평, 화천, 인제, 홍천, 횡성, 영월, 정선에 살고, 금강에서는 다시 놓아준 무주 남대천에서 볼 수 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Hemibarbus_mylodon">어름치가 사는 강을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">난발생(2017), 무주 남대천의 복원과 산란탑(2024) 논문과 한국민족문화대백과사전을 읽고 썼습니다.</p>
