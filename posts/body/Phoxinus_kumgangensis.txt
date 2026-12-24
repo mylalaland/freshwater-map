@@ -1,0 +1,35 @@
+<p>금강모치는 강 상류의 찬 계곡에 사는 작은 물고기로, 우리나라에만 있습니다. 옆구리에 주황색 띠가 두 줄 지나고 등지느러미 아래에 검은 점이 하나 있습니다. 금강산에서 처음 알려져 이름에 금강이 들어갔습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주황색 띠가 선명한 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-side.jpg" width="1400" height="447"/></figure>
+<!--more-->
+
+<h2>금강모치의 생김새</h2>
+<p>몸길이는 6~10cm이고 옆으로 조금 납작합니다. 등은 누런 갈색, 배는 은백색입니다. 주황 띠 하나는 아가미 뒤에서 꼬리 쪽으로 길게 이어지고, 다른 하나는 배 가까이에서 짧게 끊어지며 지나갑니다. 알 낳을 때가 되면 빛깔이 짙어집니다.</p>
+<p>비늘이 아주 잘아서 손에 올리면 매끈합니다. 등지느러미가 시작되는 자리의 검은 점은 물 밖에서 내려다봐도 보입니다. 계곡에서 만난 작은 물고기가 금강모치인지 버들치인지 알고 싶다면 이 점부터 찾으면 됩니다. <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>에는 이 점과 주황 띠가 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손 위에서 등지느러미 점이 보이는 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-hand.jpg" width="1400" height="705"/></figure>
+
+<h2>옛 책에 따로 적히지 않은 금강모치</h2>
+<p>서유구가 쓴 『난호어목지』와 『전어지』에는 버들치가 나옵니다. 금강모치로 볼 만한 이름은 보이지 않습니다. 크기와 사는 곳이 비슷하니 옛사람들은 둘을 함께 버들치로 불렀을 수 있습니다.</p>
+<p>학명도 여러 번 바뀌었습니다. 예전에는 <a href="/2026/10/phoxinus-phoxinus.html">연준모치</a>와 같은 속에 넣어 Phoxinus라고 적었고, 지금은 버들치와 같은 속에 넣어 Rhynchocypris로 적는 일이 많습니다. 종 이름 kumgangensis는 금강산에서 온 말입니다.</p>
+
+<h2>금강모치가 사는 강</h2>
+<p>한강 상류와 북쪽의 대동강과 압록강 상류에 삽니다. 여름에도 물이 차고 바닥에 자갈이 깔린 곳입니다. 금강에서는 무주 남대천 상류에만 있습니다. 한강과 금강은 하구가 멀리 떨어져 있어서, 이 작은 물고기가 바다를 거쳐 옮겨 갔다고 보기는 어렵습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="계곡 바위 사이를 헤엄치는 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-stone.jpg" width="1400" height="656"/></figure>
+<p>동해로 흐르는 고성 남강에도 삽니다. 연구자들은 하천쟁탈로 설명합니다. 물이 땅을 깎다가 옆 강의 상류를 빼앗아 오는 일입니다. 물길이 바뀔 때 그 안에 살던 금강모치도 함께 넘어갔다는 것입니다. 작은 물고기가 사는 곳을 보고 옛날 강이 어떻게 흘렀는지 짐작할 수 있습니다.</p>
+
+<h2>봄에 자갈 속으로 들어가는 산란</h2>
+<p>남한강과 북한강 상류를 조사한 연구가 산란 모습을 자세히 적었습니다. 때는 4월 초에서 5월 중순, 물은 11~14℃였습니다. 깊이 35cm쯤 되고 지름 2~6cm 자갈이 깔린 여울이었습니다.</p>
+<p>금강모치는 자갈 위에 알을 뿌리지 않습니다. 여러 마리가 바닥 속 5~15cm까지 파고들어 그 안에서 알을 낳습니다. 한 무리에 암컷이 하나면 수컷은 일곱쯤이었습니다. 암컷 한 마리의 알은 평균 1,616개였습니다. 자갈 틈에는 찬물이 흐르고, 알은 떠내려가거나 다른 물고기에게 먹힐 걱정이 줄어듭니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-oblique.jpg" width="1400" height="539"/></figure>
+<p>물 온도가 다르면 때도 달라집니다. 강원도 어천에는 땅에서 솟는 물이 흘러드는 곳이 있습니다. 2019년에 나온 연구를 보면 이곳은 한 해 내내 10~14℃입니다. 여기 금강모치는 5월부터 8월까지 알을 낳고 6~7월에 가장 많이 낳았습니다. 물이 천천히 데워지는 만큼 늦게 시작해 오래 이어진 셈입니다. 알은 지름 1.34mm, 한 마리에 1,006개쯤이었습니다.</p>
+
+<h2>금강모치의 나이와 크기</h2>
+<p>수정된 알은 16℃에서 닷새쯤 지나 깨어났습니다. 갓 나온 새끼는 5.3mm입니다. 자라는 속도는 느립니다.</p>
+<table><tr><th>나이</th><th>몸길이</th></tr><tr><td>1년</td><td>4cm 이하</td></tr><tr><td>2년</td><td>4~6.5cm</td></tr><tr><td>3년</td><td>6.5~8cm</td></tr><tr><td>4년 이상</td><td>8cm 넘음</td></tr></table>
+<p>계곡에서 본 손가락 길이의 금강모치는 적어도 서너 해를 산 것입니다.</p>
+
+<h2>무주 구천동의 금강모치</h2>
+<p>2020년에 나온 무주 구천동 연구에서는 잡힌 물고기의 56%가 버들치, 28%가 금강모치였습니다. 금강모치는 물살이 빠른 여울보다 물이 고여 도는 소에 모여 있었습니다. 뱃속에는 하루살이 애벌레가 많았습니다. 하루살이 애벌레는 돌 겉에 붙어 조류를 갉아 먹고 살다가 날이 풀리면 물 위로 올라와 날개를 폅니다. 돌이 깨끗해야 하루살이가 살고, 하루살이가 있어야 금강모치도 먹고 삽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 물에서 만난 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-stream.jpg" width="1400" height="705"/></figure>
+<p>금강 물줄기에서 이 물고기가 사는 곳은 이렇게 좁습니다. 여름 물이 미지근해지거나 자갈 틈이 흙으로 메워지면 옮겨 갈 데가 없습니다. 바로 아래에 다른 계곡이 있어도 더운 강을 지나야 하기 때문입니다. 같은 찬물에 사는 <a href="/2026/11/brachymystax-lenok.html">열목어</a>, <a href="/2026/11/cottus-koreanus.html">둑중개</a>와 함께 상류의 물이 얼마나 차고 맑은지 보여 주는 물고기로 꼽힙니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Phoxinus_kumgangensis">금강모치가 사는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">한강 상류의 생활사(2000), 어천의 생태(2019), 무주 구천동의 개체군(2020) 논문을 읽고 썼습니다.</p>

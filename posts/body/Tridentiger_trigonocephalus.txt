@@ -1,0 +1,37 @@
+<p>두줄망둑은 옆구리에 검은 줄 두 개가 머리부터 꼬리까지 이어지는 바닷가 망둑어입니다. 항구 벽, 갯바위 웅덩이, 강어귀의 돌 틈에서 볼 수 있습니다. 우리나라와 일본, 중국 바닷가가 고향인데 지금은 미국과 호주의 항구에도 삽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 두줄망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_trigonocephalus-kr6-side.jpg" width="1400" height="426"/></figure>
+<!--more-->
+
+<h2>두줄망둑의 생김새</h2>
+<p>다 자라면 7~8cm가 흔하고 큰 것은 11cm까지 자랍니다. 머리는 위아래로 조금 눌렸고 볼이 볼록합니다. 줄 하나는 등 가까이를 지나고, 다른 하나는 눈에서 시작해 가슴지느러미 위를 거쳐 꼬리까지 갑니다. 뺨에는 작은 흰 점이 흩어져 있습니다.</p>
+<p>배지느러미 두 개는 붙어서 둥근 빨판이 되었습니다. 파도가 치는 곳에서도 이 빨판으로 돌에 붙어 버팁니다. 등지느러미는 앞뒤 두 장입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물 위에서 검은 줄이 또렷한 두줄망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_trigonocephalus-kr6-net.jpg" width="1400" height="790"/></figure>
+
+<h2>줄이 사라지기도 하는 두줄망둑</h2>
+<p>이름은 두줄망둑이지만 줄이 늘 보이는 것은 아닙니다. 몸빛이 금세 바뀌어서, 줄이 흐려지고 구름 같은 얼룩만 남을 때가 있습니다. 온몸이 검붉게 어두워지면 다른 물고기처럼 보입니다. 영어로는 카멜레온 망둑(chameleon goby)이라고 부릅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸빛이 검붉게 어두워진 두줄망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_trigonocephalus-kr6-dark.jpg" width="1400" height="520"/></figure>
+<p>몸빛만 보고 이름을 붙이면 틀리기 쉽습니다. 가장 많이 헷갈리는 것은 <a href="/2026/11/tridentiger-bifasciatus.html">민물두줄망둑</a>입니다. 두줄망둑은 가슴지느러미의 맨 위 살 하나가 실처럼 떨어져 있고, 머리 아래쪽에는 흰 점이 없습니다. 민물두줄망둑은 그 살이 떨어져 있지 않고 머리 아래쪽까지 흰 점이 퍼져 있습니다. 두 종은 한동안 한 종으로 다루어졌기 때문에, 옛 자료에 적힌 두줄망둑에는 민물두줄망둑이 섞여 있을 수 있습니다.</p>
+
+<h2>두줄망둑이라는 이름과 학명</h2>
+<p>우리 이름은 무늬를 그대로 옮긴 것입니다. 학명은 머리와 이빨을 보고 지었습니다. 속 이름 Tridentiger는 이빨 끝이 세 갈래라는 뜻이고, 종 이름 trigonocephalus는 세모난 머리라는 뜻입니다. 위에서 내려다보면 주둥이 쪽이 좁고 볼 쪽이 넓습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="바닥에 붙어 있는 두줄망둑을 앞에서 본 모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_trigonocephalus-kr6-bottom.jpg" width="1400" height="992"/></figure>
+
+<h2>배를 타고 건너간 두줄망둑</h2>
+<p>1960년에 미국 로스앤젤레스 항에서 두줄망둑이 발견되었습니다. 태평양을 헤엄쳐 건널 수 있는 물고기가 아닙니다. 배 바닥에 붙은 굴 껍데기 틈에 알을 붙였거나, 배가 균형을 잡으려고 싣는 바닷물에 새끼가 섞여 들어갔을 것으로 봅니다. 그 뒤 호주의 항구와 지중해의 이스라엘 바닷가에서도 나왔습니다.</p>
+<p>돌 틈이나 조개껍데기 안에 알을 붙이는 습성, 짠물과 싱거운 물을 모두 견디는 몸이 이런 이동을 도왔을 것입니다. 미국의 조사 자료는 샌프란시스코만에서 같은 무리인 민물두줄망둑이 뒤에 크게 늘었다고 적었습니다. 그래서 그곳에서는 두 종을 가려내는 일이 중요한 문제가 되었습니다.</p>
+
+<h2>밤에 나오는 먹이와 습성</h2>
+<p>낮에는 돌 밑이나 굴 껍데기 사이에 숨어 있다가 어두워지면 많이 움직입니다. 갯지렁이, 바다대벌레 같은 작은 갑각류, 게의 새끼를 먹습니다. 큰 물고기를 쫓기보다 바닥에서 가까이 지나가는 것을 잡습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 사이로 들어가는 두줄망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_trigonocephalus-kr6-hole.jpg" width="1400" height="1030"/></figure>
+<p>수명은 길어야 3년쯤입니다. 작은 망둑어 가운데 한 해만 사는 것이 많으니 짧은 편은 아닙니다.</p>
+
+<h2>수컷이 지키는 알</h2>
+<p>수컷은 돌 밑이나 빈 조개껍데기에 자리를 잡습니다. 암컷이 천장에 알을 한 겹으로 붙이면 수컷이 남아서 지킵니다. 부산과 경남 일광에서 모은 두줄망둑의 알을 기른 연구가 1990년에 나왔습니다. 수정된 알은 긴 쪽이 1.40~1.58mm, 짧은 쪽이 0.50~0.66mm로 길쭉했습니다. 22.5℃에서 158시간, 그러니까 엿새 반쯤 지나 깨어났고 갓 나온 새끼는 3mm 안팎이었습니다.</p>
+<table><tr><th>항목</th><th>두줄망둑</th></tr><tr><td>다 자란 길이</td><td>7~8cm, 최대 11cm</td></tr><tr><td>사는 곳</td><td>갯바위, 항구, 강어귀</td></tr><tr><td>알</td><td>1.40~1.58 × 0.50~0.66mm</td></tr><tr><td>깨어나는 데 걸린 시간</td><td>22.5℃에서 158시간</td></tr><tr><td>수명</td><td>3년쯤</td></tr></table>
+
+<h2>두줄망둑을 볼 수 있는 곳</h2>
+<p>썰물 때 갯바위 웅덩이를 들여다보면 바닥에 붙어 있는 두줄망둑이 보입니다. 물속 해조류 위에 나와 있을 때는 검은 줄 덕분에 물 밖에서도 알아볼 수 있습니다. 강을 거슬러 멀리 올라가지는 않으므로, 강에서는 바닷물이 드나드는 아래쪽에서 나옵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="녹색 해조류 위에 앉은 두줄망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_trigonocephalus-kr6-algae.jpg" width="1400" height="985"/></figure>
+<p>같은 웅덩이에 <a href="/2026/11/tridentiger-obscurus.html">검정망둑</a>이나 점망둑이 함께 있을 때도 많습니다. 줄이 없고 온몸이 거무스름하면 검정망둑일 가능성이 높습니다. 바닥을 천천히 훑어보면 한 웅덩이에서 두세 종을 견주어 볼 수 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Tridentiger_trigonocephalus">두줄망둑이 사는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">두줄망둑의 난발생(1990), 미국에 들어온 외래 생물 자료를 읽고 썼습니다.</p>
