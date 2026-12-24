@@ -19,7 +19,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_lanceolata-kr6-hand.jpg" width="1400" height="943"/></figure>
 
 <h2>납자루의 생김새</h2>
-<p>납자루 무리에서는 날씬한 편입니다. 어른이 5~9cm쯤이고, 입가에 수염이 한 쌍 있으며 옆줄이 꼬리까지 이어집니다. <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>나 흰줄납줄개는 몸이 둥글고 수염이 없습니다. 산란기의 수컷은 등이 푸른 갈색으로 짙어지고 등지느러미와 뒷지느러미의 가장자리가 붉어집니다. 뒷지느러미 끝의 이 붉은 띠가 좋은 표시입니다. <a href="/2026/12/tanakia-koreensis.html">칼납자루</a>는 몸이 더 높고 어두운 갈색이며, 지느러미 가장자리 색이 노란빛에 가깝습니다. 납지리는 봄이 아니라 가을에 알을 낳습니다.</p>
+<p>납자루 무리에서는 날씬한 편입니다. 어른이 5~9cm쯤이고, 입가에 수염이 한 쌍 있으며 옆줄이 꼬리까지 이어집니다. <a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>나 흰줄납줄개는 몸이 둥글고 수염이 없습니다. 산란기의 수컷은 등이 푸른 갈색으로 짙어지고 등지느러미와 뒷지느러미의 가장자리가 붉어집니다. 뒷지느러미 끝의 이 붉은 띠가 좋은 표시입니다. <a href="/2026/12/tanakia-koreensis.html">칼납자루</a>는 몸이 더 높고 어두운 갈색이며, 지느러미 가장자리 색이 노란빛에 가깝습니다. 납지리는 봄이 아니라 가을에 알을 낳습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_lanceolata-kr6-oblique.jpg" width="1400" height="1009"/></figure>
 <p>서해와 남해로 흐르는 하천에 살고 일본에도 있습니다. 물살이 느리고 바닥에 모래와 자갈이 깔린 곳, 무엇보다 조개가 있는 곳에 삽니다.</p>
 

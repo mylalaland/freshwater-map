@@ -29,6 +29,6 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 칼납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_koreensis-kr6-hand.jpg" width="1400" height="799"/></figure>
 <p>칼납자루가 살려면 물만 맑아서는 안 됩니다. 조개도 함께 살아야 합니다. 하천 공사로 바닥을 긁어내면 조개가 먼저 사라지고, 몇 해 뒤에는 칼납자루도 보이지 않게 됩니다. 어른 물고기는 그대로 있어도 알을 낳을 곳이 없기 때문입니다.</p>
 <p>속 이름 Tanakia는 일본의 어류학자 다나카 시게호의 이름에서 왔습니다. 칼납자루는 1990년에 우리나라 학자들이 새 종으로 발표했습니다. koreensis는 한국에 산다는 뜻입니다.</p>
-<p>학자들이 이름을 짓기 훨씬 전부터 불러 온 이름도 있습니다. 구례와 순천에서는 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>나 비단붕어, 청송에서는 납조래기와 납쭈리, 청주에서는 밴댕이라고 했습니다. 바다에서 나는 밴댕이도 몸이 납작하고 은빛입니다.</p>
+<p>학자들이 이름을 짓기 훨씬 전부터 불러 온 이름도 있습니다. 구례와 순천에서는 <a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>나 비단붕어, 청송에서는 납조래기와 납쭈리, 청주에서는 밴댕이라고 했습니다. 바다에서 나는 밴댕이도 몸이 납작하고 은빛입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Tanakia_koreensis">칼납자루가 사는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">칼납자루의 산란관(2006)과 재생산(2011), 낙동납자루의 초기생활사(2018)를 다룬 논문, 경상북도 민물고기연구센터의 방언과 이름 유래 글을 읽고 썼습니다.</p>

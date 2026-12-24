@@ -1,0 +1,41 @@
+<p><a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>는 우리나라의 얕은 냇물과 저수지에 사는 작고 납작한 민물고기입니다. 이름에 <a href="/2026/12/carassius-auratus.html">붕어</a>가 들어가지만 붕어보다는 <a href="/2026/12/tanakia-lanceolata.html">납자루</a>에 가깝습니다. 봄이면 수컷의 몸에 분홍빛과 푸른빛이 함께 돌고, 암컷은 민물조개 속에 알을 낳습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="봄철 각시붕어 수컷" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_uyekii-kr6-side.jpg" width="1400" height="656"/></figure>
+<!--more-->
+
+<h2>각시붕어의 생김새</h2>
+<p>다 자란 길이는 4~5cm입니다. 몸은 옆으로 납작하고 등이 높아 달걀 모양입니다. 입은 작고 수염이 없습니다. 비늘은 옆으로 32~34개가 늘어서는데, 옆줄은 앞쪽 비늘 서너 개에만 있습니다.</p>
+<p>옆구리에는 푸른 줄이 하나 있습니다. 등지느러미가 시작되는 자리 바로 아래에서 시작해 꼬리까지 이어집니다. 꼬리지느러미 한가운데에는 주황색 줄이 있습니다. 푸른 줄과 주황 줄이 꼬리에서 이어져 보이면 각시붕어로 볼 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란히 있는 각시붕어 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_uyekii-kr6-pair.jpg" width="1173" height="1100"/></figure>
+
+<h2>수컷과 암컷 구별하기</h2>
+<p>봄에는 수컷과 암컷이 다른 물고기처럼 보입니다.</p>
+<table><tr><th>살펴볼 곳</th><th>수컷</th><th>암컷</th></tr><tr><td>몸빛</td><td>분홍빛과 푸른빛이 돌고 배가 노래짐</td><td>옅은 갈색</td></tr><tr><td>등지느러미</td><td>가장자리가 붉음</td><td>앞쪽에 검은 무늬가 있음</td></tr><tr><td>뒷지느러미</td><td>붉은 띠가 있음</td><td>옅은 노란색</td></tr><tr><td>주둥이</td><td>하얀 돌기가 오돌토돌하게 남</td><td>돌기가 없음</td></tr><tr><td>배 밑</td><td>산란관이 없음</td><td>회갈색의 긴 산란관이 나옴</td></tr></table>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="긴 산란관이 나온 각시붕어 암컷" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_uyekii-kr6-female.jpg" width="1400" height="984"/></figure>
+
+<h2>떡납줄갱이, 흰줄납줄개와 구별하기</h2>
+<p>세 물고기는 크기도 비슷하고 한 하천에 함께 사는 일도 많습니다. 푸른 줄이 시작되는 자리를 먼저 봅니다. <a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a>는 줄이 등지느러미보다 앞에서 시작해 길게 이어지고, 몸도 더 길쭉합니다. 각시붕어는 줄이 등지느러미 바로 아래에서 시작합니다. <a href="/2026/12/rhodeus-ocellatus.html">흰줄납줄개</a>는 등이 훨씬 높고 더 크게 자랍니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자 옆에서 헤엄치는 각시붕어" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_uyekii-kr6-ruler.jpg" width="1400" height="895"/></figure>
+
+<h2>각시붕어의 산란관이 길어지는 때</h2>
+<p>암컷의 산란관은 늘 길게 나와 있지 않습니다. 늘었다가 줄기를 되풀이합니다. 2001년에 나온 논문은 어떤 때에 길어지는지를 수조에서 조사했습니다.</p>
+<p>조개만 있어도, 수컷만 있어도 산란관은 길어졌습니다. 둘 다 없이 암컷끼리 둔 수조에서도 길어지는 일이 많았습니다. 큰 수조에 암컷 한 마리만 두었을 때는 길어지지 않았습니다. 조개가 있어야만 알 낳을 준비를 하는 것은 아니었습니다.</p>
+<p>길어진 산란관은 몸길이의 68~100%나 되었고, 그 상태는 하루에서 사흘 동안 이어졌습니다. 다시 길어지기까지는 짧으면 나흘, 길면 보름이 걸렸습니다. 암컷은 이 짧은 기간에 알맞은 조개를 찾아 알을 낳습니다.</p>
+
+<h2>조개 하나에 낳는 알의 수</h2>
+<p>수컷은 조개 한 마리를 골라 둘레를 지키고 다른 수컷을 쫓아냅니다. 암컷이 조개의 물이 나오는 구멍에 산란관을 꽂아 알을 넣으면, 수컷이 바로 정액을 뿌립니다.</p>
+<p>강원도의 하천에서 작은말조개 속을 조사한 연구가 있습니다. 조개 하나에 든 알과 새끼는 각시붕어가 평균 9.3마리였습니다. 함께 사는 <a href="/2026/11/tanakia-signifer.html">묵납자루</a>는 2.9마리, <a href="/2026/12/acheilognathus-yamatsutae.html">줄납자루</a>는 2.5마리였습니다. 다른 두 종이 여러 조개에 조금씩 나누어 낳을 때 각시붕어는 한 조개에 몰아서 낳는 편입니다.</p>
+
+<h2>달마다 다른 각시붕어의 알 상태</h2>
+<p>낙동강 지류에서 두 해 동안 각시붕어를 조사한 논문이 1995년에 나왔습니다. 알과 정소의 크기로 나눈 한 해는 이렇습니다.</p>
+<ul><li>1~2월: 물이 따뜻해지기 시작하면서 알이 다시 자랍니다.</li><li>3~6월: 알을 낳습니다. 4월 하순과 5월에 가장 많이 낳습니다.</li><li>7~8월: 알 낳기를 마치고 쉽니다.</li><li>9~11월: 다음 봄에 낳을 알이 자라기 시작합니다.</li><li>12월: 알이 자라는 것을 잠시 멈춥니다.</li></ul>
+<p>봄에 낳을 알을 전해 가을부터 준비하는 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 각시붕어 수컷" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_uyekii-kr6-hand.jpg" width="1400" height="752"/></figure>
+
+<h2>각시붕어의 두 가지 학명</h2>
+<p>각시붕어는 1935년에 모리가 Rhodeus uyekii라는 학명으로 발표했습니다. 지금도 많은 책이 이 이름을 쓰고 우리나라 고유종이라고 적습니다. 최근의 유전 연구는 각시붕어를 중국의 물고기와 같은 Rhodeus sinensis로 적습니다. 이 이름을 따르면 각시붕어는 고유종이 아닙니다.</p>
+<p>2023년에는 우리나라 여덟 곳에서 잡은 255마리를 조사한 논문이 나왔습니다. 우리나라 무리는 하나로 묶였고, 300만 년 전쯤에 갈라졌다고 계산되었습니다. 연구자들은 Rhodeus sinensis라는 이름 아래에 여러 종이 섞여 있을 가능성도 적었습니다. 학명은 앞으로 또 바뀔 수 있습니다. 관찰 기록을 찾을 때는 두 학명을 모두 넣어 보아야 빠뜨리지 않습니다.</p>
+
+<h2>각시붕어가 사는 곳</h2>
+<p>서해와 남해로 흐르는 하천과 그 둘레의 저수지에 삽니다. 물살이 느리고 물풀이 많은 얕은 곳을 좋아하며, 물풀에 붙은 조류와 작은 동물플랑크톤을 먹습니다. 민물고기 분포 지도에는 4,000건이 넘는 기록이 모여 있습니다. 납줄개 무리 가운데 가장 많습니다. 흔한 물고기이지만 알을 낳으려면 민물조개가 있어야 합니다. 바닥에 말조개가 사는 저수지의 물풀 가장자리가 각시붕어를 찾기 좋은 자리입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Rhodeus_uyekii">각시붕어가 사는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">각시붕어의 생식주기(1995), 산란관의 신장(2001), 납자루 무리의 산란 양상(2019), 유전 구조(2023)를 다룬 논문과 한국민족문화대백과사전을 읽고 썼습니다.</p>

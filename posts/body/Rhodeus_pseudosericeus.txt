@@ -5,7 +5,7 @@
 <h2>한강납줄개의 생김새</h2>
 <p>길이는 5~8cm이고 몸이 옆으로 납작합니다. 몸높이가 높아 위아래로 볼록한 나뭇잎 모양입니다. 등은 갈색이고 배 쪽으로 갈수록 밝아집니다. 옆구리 가운데에서 꼬리까지 푸른빛이 도는 가는 줄이 이어집니다. 수염은 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통에 담은 한강납줄개 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_pseudosericeus-kr6-three.jpg" width="1400" height="781"/></figure>
-<p>같은 납줄개 무리에는 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와 <a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a>가 있습니다. 세 종은 크기가 비슷하고 푸른 줄도 모두 있어서 헷갈리기 쉽습니다. 한강납줄개는 이 가운데 몸집이 큰 편이고 등지느러미가 넓습니다.</p>
+<p>같은 납줄개 무리에는 <a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>와 <a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a>가 있습니다. 세 종은 크기가 비슷하고 푸른 줄도 모두 있어서 헷갈리기 쉽습니다. 한강납줄개는 이 가운데 몸집이 큰 편이고 등지느러미가 넓습니다.</p>
 
 <h2>한강납줄개의 학명과 이름</h2>
 <p>처음 기준으로 삼은 물고기는 강원도 횡성의 금계천에서 잡은 4.5cm짜리입니다. 그전까지는 유럽과 아무르강 쪽에 사는 납줄개와 같은 종으로 여겼습니다. 2001년에 일본의 아라이와 우리나라의 연구자들이 다른 점을 밝혀 새 이름을 붙였습니다. 학명 pseudosericeus는 납줄개(sericeus)와 비슷하지만 다르다는 뜻입니다.</p>

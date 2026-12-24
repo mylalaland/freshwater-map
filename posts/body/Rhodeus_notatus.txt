@@ -3,7 +3,7 @@
 <!--more-->
 
 <h2>떡납줄갱이의 생김새</h2>
-<p>몸은 옆으로 납작하지만 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>나 <a href="/2026/12/rhodeus-ocellatus.html">흰줄납줄개</a>보다 낮고 길쭉합니다. 등은 연한 갈색, 배는 은빛입니다. 입은 작고 입가에 수염이 없습니다.</p>
+<p>몸은 옆으로 납작하지만 <a href="/2026/10/rhodeus-sinensis.html">각시붕어</a>나 <a href="/2026/12/rhodeus-ocellatus.html">흰줄납줄개</a>보다 낮고 길쭉합니다. 등은 연한 갈색, 배는 은빛입니다. 입은 작고 입가에 수염이 없습니다.</p>
 <p>푸른 줄은 아가미 끝과 등지느러미가 시작되는 곳의 가운데쯤을 지나서 나타나 꼬리까지 곧게 이어집니다. 죽은 뒤나 놀랐을 때는 이 줄이 검게 보입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆줄무늬가 뚜렷한 떡납줄갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_notatus-kr4-stripe.jpg" width="1400" height="605"/></figure>
 <p>알 낳는 철이 되면 수컷은 눈 위쪽과 주둥이 끝, 뒷지느러미가 붉어집니다. 암컷은 빛깔이 수수하고, 배 쪽에서 알을 낳는 긴 관이 나옵니다.</p>

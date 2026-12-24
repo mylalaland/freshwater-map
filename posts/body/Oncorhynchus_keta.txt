@@ -1,0 +1,41 @@
+<p>연어는 강에서 태어나 북태평양에서 자란 뒤, 알을 낳으러 태어난 강으로 돌아오는 물고기입니다. 우리나라에서는 10월과 11월에 동해안의 하천으로 올라옵니다. 식탁에 자주 오르는 노르웨이 연어와는 다른 종입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="산란기의 붉은 무늬가 나타난 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-side.jpg" width="1400" height="619"/></figure>
+<!--more-->
+
+<h2>연어의 생김새</h2>
+<p>몸길이는 70cm까지 자랍니다. 몸은 길고 둥근 통 모양이며 머리는 원뿔처럼 뾰족합니다. 등지느러미와 꼬리지느러미 사이에 작은 기름지느러미가 있습니다. 송어, 산천어, <a href="/2026/11/brachymystax-lenok.html">열목어</a>도 가지고 있는 연어 무리의 특징입니다.</p>
+<p>바다에서는 등이 검푸르고 배가 은빛입니다. 강에 들어오면 은빛이 없어지고 검은색, 노란색, 붉은색이 섞인 구름 모양의 세로무늬가 나타납니다. 수컷은 위턱과 아래턱이 갈고리처럼 굽고 이빨이 커집니다. 학명의 앞부분인 Oncorhynchus는 갈고리 주둥이라는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아직 은빛이 남아 있는 연어의 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-head.jpg" width="1400" height="788"/></figure>
+
+<h2>노르웨이 연어와 다른 점</h2>
+<table><tr><th>견준 것</th><th>연어</th><th>대서양연어</th></tr><tr><td>학명</td><td>Oncorhynchus keta</td><td>Salmo salar</td></tr><tr><td>사는 바다</td><td>북태평양</td><td>북대서양</td></tr><tr><td>알을 낳은 뒤</td><td>모두 죽음</td><td>살아남아 다시 낳기도 함</td></tr><tr><td>우리나라에서 만나는 곳</td><td>가을의 동해안 하천</td><td>수입한 양식 연어</td></tr></table>
+<p>연어의 살이 붉은 것은 먹이로 먹은 갑각류의 색소 때문입니다. 분류로는 흰살생선에 듭니다. 양식 연어에게는 같은 색소를 사료에 넣어 줍니다.</p>
+
+<h2>자갈 속에서 보내는 겨울</h2>
+<p>암컷은 물이 얕고 자갈이 깔린 곳에서 꼬리를 쳐서 구덩이를 팝니다. 구덩이에 알을 낳으면 수컷이 정액을 뿌리고, 암컷이 자갈로 덮습니다. 알은 지름 7~8mm로 민물고기의 알 가운데 매우 큽니다. 암컷 한 마리가 3,000개쯤 낳습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥에 올린 연어알" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-egg.jpg" width="1354" height="1100"/></figure>
+<p>알은 겨울 동안 자갈 속에 있다가 깨어납니다. 갓 나온 새끼는 배에 주황색 노른자를 달고 있습니다. 노른자를 다 쓸 때까지 자갈 틈에서 나오지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노른자를 단 연어 새끼" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-alevin.jpg" width="1400" height="467"/></figure>
+<p>봄이 되면 자갈 밖으로 나와 물속 곤충을 먹습니다. 강에 있을 때는 옆구리에 타원형 무늬가 줄지어 있는데, 6cm쯤 자라 바다로 갈 무렵이면 무늬가 없어지고 은빛이 됩니다. 산천어나 송어의 새끼가 한 해 넘게 강에 머무는 것과 달리, 연어는 태어난 봄에 바로 바다로 내려갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸이 은빛으로 바뀐 어린 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-young.jpg" width="1400" height="586"/></figure>
+
+<h2>태어난 강으로 돌아오는 시기</h2>
+<p>바다에서 3~5년을 자란 연어가 강으로 돌아옵니다. 2022년 울산 태화강으로 돌아온 암컷의 나이를 조사했더니 세 살이 68.3%, 네 살이 18.3%, 두 살이 13.3%였습니다.</p>
+<p>나이는 이석이라는 귓속의 작은 돌로 압니다. 나무의 나이테처럼 줄이 생기기 때문입니다. 부화장에서는 물의 온도를 바꾸어 이석에 정해진 무늬를 만든 뒤 놓아줍니다. 몇 해 뒤 돌아온 연어의 이석을 보면 어느 부화장에서 언제 나왔는지 알 수 있습니다.</p>
+<p>강에 들어온 연어는 거의 먹지 않습니다. 몸에 쌓아 둔 지방으로 강을 오르고, 알을 낳은 다음 암수 모두 죽습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강을 거슬러 올라온 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-net.jpg" width="1400" height="829"/></figure>
+
+<h2>돌아오는 연어가 줄어든 하천</h2>
+<p>우리나라에 돌아오는 연어는 많은 수가 부화장에서 태어나 놓아준 것입니다. 어미를 잡아 알을 받고, 겨울 동안 길러 봄에 강으로 보냅니다. 1990년대에는 놓아준 연어의 1.04%가 돌아왔는데 2010년대 이후에는 0.6%로 떨어졌습니다. 1,000마리를 보내면 여섯 마리가 돌아온다는 뜻입니다.</p>
+<p>가장 많이 오던 양양 남대천은 2013년 무렵 2만 6천 마리가 넘었으나 2022년에는 3천1백여 마리였습니다. 같은 기간 강릉 연곡천은 92%, 울산 태화강은 90%가 줄었습니다. 북쪽에 있는 고성 북천은 오히려 24배쯤 늘었습니다. 한국수산자원공단의 연구원은 북천의 물이 남대천보다 1~2℃ 차가운 것을 까닭으로 짐작했습니다.</p>
+<p>어린 연어가 바다까지 가는 길도 쉽지 않습니다. 태화강에서 놓아준 뒤를 살핀 연구에서는 <a href="/2026/12/micropterus-salmoides.html">배스</a>와 <a href="/2026/12/opsariichthys-uncirostris.html">끄리</a>, <a href="/2026/12/coreoperca-herzi.html">꺽지</a>, <a href="/2026/11/pseudaspius-hakonensis.html">황어</a>처럼 새끼를 먹는 물고기가 모든 조사 지점에서 나왔습니다. 연구자들은 이런 물고기가 덜 움직이는 1월 초순이나 밤에 놓아주는 것이 낫다고 보았습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 물에서 등을 드러낸 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-river.jpg" width="1400" height="699"/></figure>
+
+<h2>옛 기록에 나오는 연어</h2>
+<p>한자로는 年魚, 鰱魚, 連魚로 적었습니다. 『세종실록지리지』는 연어가 나는 고을로 함경도의 여러 곳과 강원도, 경상도의 몇 곳을 들었습니다. 말리거나 소금에 절여 먹었고 알로는 젓을 담갔습니다. 허균은 『성소부부고』에 연어의 알젓이 좋은 안주라고 썼습니다.</p>
+<p>1890년대 초의 조사에는 함경도 영흥만으로 흐르는 하천에서 작살만으로 하루에 2,000~3,000마리를 잡았다는 기록이 있습니다. 2022년 가을 내내 남대천으로 돌아온 수와 비슷합니다.</p>
+
+<h2>가을에 연어를 볼 수 있는 하천</h2>
+<p>민물고기 분포 지도에는 고성에서 양양, 강릉, 삼척, 울진, 영덕을 거쳐 울산까지 동해안을 따라 기록이 이어집니다. 2023년에는 낙동강 하굿둑의 물고기 길에서도 나왔고, 남해군에도 기록이 있습니다. 10월 하순부터 11월 중순 사이에 하천 하류의 얕은 여울에서 등지느러미를 물 밖으로 내놓고 오르는 연어를 볼 수 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Oncorhynchus_keta">연어가 올라오는 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">태화강 어린 연어의 성장(2021)과 한국·일본 연어의 유전 비교(2007)를 다룬 논문, 한국민족문화대백과사전, 경상북도 민물고기연구센터와 울주군의 조사 결과, SBS 보도(2023), 위키백과를 읽고 썼습니다.</p>
