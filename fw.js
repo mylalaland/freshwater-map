@@ -435,7 +435,7 @@
     showSites(false);
     var locked = !!s.lock;
     // 네이처링 기록(암호를 넣으면 보임, 2026-12-23 mia)
-    var natP = s.nat && st.unlocked && st.unlocked._nat ? st.unlocked._nat[s.id] || [] : [], natN = natP.reduce(function (a, p) { return a + p[5]; }, 0);
+    var NATA = { Pontederia_vaginalis: 'Pontederia_plantaginea' }, natU = s.nat && st.unlocked && st.unlocked._nat, natP = natU ? (natU[s.id] || []).concat(natU[NATA[s.id]] || []) : [], natN = natP.reduce(function (a, p) { return a + p[5]; }, 0);
     var sk = {}; Object.keys(s.kinds || {}).forEach(function (k) { sk[k] = s.kinds[k]; }); if (natN) sk.citizen = (sk.citizen || 0) + natN;
     var kinds = Object.keys(sk).sort(function (a, b) { return sk[b] - sk[a]; });
     ui.side.innerHTML =
