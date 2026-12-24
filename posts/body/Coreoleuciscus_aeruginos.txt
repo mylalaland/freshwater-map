@@ -1,0 +1,33 @@
+<p>낙동강과 섬진강의 여울에 사는 <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>는 2015년에 새 이름을 얻었습니다. 그때까지 한강과 금강의 쉬리와 같은 물고기로 알고 있었는데, 조사해 보니 다른 종이었습니다. 우리말 이름은 참쉬리입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="참쉬리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_aeruginos-kr6-side.jpg" width="1400" height="512"/></figure>
+<!--more-->
+
+<h2>참쉬리의 생김새</h2>
+<p>주둥이가 뾰족하고 몸은 가늘고 깁니다. 주둥이에서 눈을 지나 아가미까지 검은 줄이 뻗어 있습니다. 등은 어두운 갈색이고 비늘 테두리가 검어서 그물무늬처럼 보입니다. 배는 은백색입니다. 지금까지 알려진 가장 큰 것은 13cm 남짓입니다. 입은 주둥이 아래쪽에 작게 열려 있어 바닥의 먹이를 주워 먹기 좋습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 참쉬리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_aeruginos-kr6-oblique.jpg" width="1400" height="690"/></figure>
+<p>옆구리를 따라 푸른빛이 도는 녹색 줄이 있습니다. 구리에 슨 녹의 색과 비슷합니다. 학명 aeruginos는 바로 이 구리 녹의 색을 가리키는 라틴어에서 왔습니다.</p>
+
+<h2>쉬리와 참쉬리의 구별</h2>
+<table><tr><th>보는 곳</th><th>참쉬리</th><th>쉬리</th></tr><tr><td>옆구리 노란 줄의 위쪽</td><td>청록색 줄</td><td>금색 줄</td></tr><tr><td>등지느러미의 검은 띠</td><td>가늘고 이어짐</td><td>바깥쪽 띠가 굵고 끊어짐</td></tr><tr><td>뒷지느러미</td><td>바깥쪽에 짧고 가는 띠만 있음</td><td>바깥쪽 띠가 굵고 길며 뿌리 쪽에도 짧은 띠가 있음</td></tr><tr><td>꼬리지느러미</td><td>세 겹의 굵은 띠</td><td>가는 띠가 일곱 갈래</td></tr><tr><td>사는 강</td><td>낙동강, 섬진강 등 남쪽으로 흐르는 강</td><td>한강, 금강, 만경강 등 서쪽으로 흐르는 강</td></tr></table>
+<p>물에서 막 건진 참쉬리는 투명한 통에 담아 옆에서 보면 가장 잘 보입니다. 녹색 줄과 지느러미의 검은 띠가 함께 드러납니다. 손에 올려놓으면 빛에 따라 줄의 색이 달라져 헷갈리기 쉽습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통에 담은 참쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_aeruginos-kr6-tank.jpg" width="1400" height="693"/></figure>
+
+<h2>산줄기로 갈라진 두 종</h2>
+<p>쉬리속 물고기는 세계에서 우리나라에만 삽니다. 한강과 금강은 서해로, 낙동강과 섬진강은 남해로 흐릅니다. 그 사이에는 소백산맥과 노령산맥이 있습니다. 민물고기는 산을 넘지 못하니 물길이 끊기면 양쪽이 따로 살아갑니다. 오랜 세월이 지나는 동안 무늬도 유전자도 달라져 두 종이 되었습니다.</p>
+<p>다른 물고기에서도 비슷한 일이 있습니다. <a href="/2026/12/nipponocypris-koreanus.html">참갈겨니</a>도 강에 따라 무늬가 조금씩 다릅니다. 우리나라가 좁은데도 고유한 민물고기가 많은 것은 산줄기가 강을 잘게 나누어 놓았기 때문입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손 위의 참쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_aeruginos-kr6-hand.jpg" width="1400" height="940"/></figure>
+
+<h2>황지천에서 나온 잡종</h2>
+<p>태백시를 흐르는 황지천은 낙동강의 맨 위쪽입니다. 원래대로라면 참쉬리만 있어야 하는데 쉬리도 함께 나옵니다. 2017년에 연구자들이 이곳의 물고기를 조사했더니, 등지느러미와 뒷지느러미와 꼬리지느러미의 무늬가 두 종의 중간인 것이 있었습니다. 유전자를 보니 쉬리와 참쉬리 사이에서 태어난 잡종이었습니다.</p>
+<p>어미가 어느 쪽인지도 알 수 있었습니다. 미토콘드리아의 유전자는 어미에게서만 물려받기 때문입니다. 두 종이 섞이는 일이 계속되면 오래 따로 살아온 참쉬리의 특징이 사라질 수 있습니다. 황지천의 쉬리가 언제 어떻게 산을 넘어왔는지는 분명하지 않습니다. 다만 잡은 물고기를 다른 강에 놓아주는 일만으로도 이런 잡종이 생길 수 있습니다.</p>
+
+<h2>참쉬리가 사는 여울</h2>
+<p>참쉬리는 물이 맑고 바닥에 자갈이 깔린 여울에 삽니다. 몇 마리씩 모여 물살을 거슬러 떠 있다가 떠내려오는 물벌레를 먹습니다. 놀라면 재빨리 돌 틈으로 들어갑니다. 물살이 빠르고 산소가 많은 곳을 좋아해서 물을 가두어 여울이 없어진 구간에서는 보기 어렵습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 참쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_aeruginos-kr6-water.jpg" width="1400" height="762"/></figure>
+<p>봄에는 돌 밑에 알을 붙입니다. 이 무렵에는 옆구리의 색이 가장 짙습니다. 자갈 틈에 진흙이 쌓이면 알을 붙일 곳이 없어지므로, 공사로 흙탕물이 오래 흐른 여울에서는 참쉬리가 사라집니다. 광양동천과 순천의 이사천처럼 남해로 바로 흘러드는 작은 하천에도 삽니다.</p>
+
+<h2>1935년과 2015년 사이</h2>
+<p>쉬리라는 물고기가 학계에 알려진 것은 1935년입니다. 일본 학자 모리 다메조가 한국에서만 나는 새 속으로 발표했습니다. 그 뒤로 여든 해 동안 한 종으로 적혀 있었습니다. 그래서 2015년 이전에 나온 도감과 보고서에는 낙동강의 참쉬리도 모두 쉬리로 되어 있습니다. 옛 기록을 읽을 때는 이름보다 강을 먼저 보아야 합니다. 낙동강이나 섬진강의 쉬리라면 지금의 참쉬리입니다.</p>
+<p>송하윤과 방인철이 섬진강과 낙동강의 표본으로 새 종을 발표했고, 요즘 도감에는 두 종이 따로 실립니다. 어릴 때 낙동강 가에서 쉬리를 잡고 놀았다는 사람은 사실 참쉬리를 본 것입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Coreoleuciscus_aeruginos">참쉬리가 사는 강을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">참쉬리를 새 종으로 발표한 논문(2015), 황지천의 쉬리와 참쉬리를 다룬 논문(2017), FishBase, 한국어 위키백과를 읽고 썼습니다.</p>
