@@ -8,13 +8,12 @@
 
 <h2>긴몰개와 닮은 물고기</h2>
 <p>몸통 가운데로 짙은 띠가 지나가고, 그 위에 작은 점이 촘촘합니다. 물 밖에서 보면 등은 누런 갈색, 배는 은색이어서 두 색이 이 띠에서 나뉩니다. 몰개는 몸이 납작하고 은빛이 강하며 점이 거의 없습니다. 참몰개는 몸이 더 크고 띠가 흐릿합니다. 점몰개는 이름처럼 옆줄을 따라 점이 줄지어 있고 동해로 흐르는 하천을 중심으로 삽니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 긴몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr4-oblique.jpg" width="1600" height="731"/></figure>
 <p>헷갈리면 수염을 보세요. 피라미와 <a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>에는 수염이 없습니다. 작고 은빛 나는 물고기에 수염 한 쌍이 달렸다면 일단 몰개 무리로 좁힐 수 있습니다.</p>
 
 <h2>긴몰개의 먹이와 사는 곳</h2>
 <p>2020년 한 해 동안 낙동강 지류 신안천에서 긴몰개를 달마다 조사한 연구가 있습니다. 배 속을 열어 보니 먹은 것의 80%가 넘게 깔따구 애벌레였습니다. 물벼룩 같은 동물플랑크톤과 돌에 낀 조류도 나와 잡식성으로 적었지만, 큰 녀석일수록 벌레에 기울었습니다. 벌레를 먹은 개체는 풀을 아예 먹지 않았습니다. 입맛이 아니라 형편에 따라 채식을 하는 셈입니다.</p>
 <p>깔따구 애벌레는 바닥의 고운 흙 속에 삽니다. 긴몰개가 바닥 가까이에서 무리 지어 다니는 까닭이 여기 있습니다. 신안천에서 녀석들이 살던 곳은 모래와 자갈이 깔리고, 깊이 54cm 안팎에 물살은 1초에 41cm로 느린 편이었습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수조 속의 긴몰개 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr4-pair.jpg" width="1300" height="863"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수조 속의 긴몰개 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr5-pair.jpg" width="1400" height="560"/></figure>
 
 <h2>긴몰개의 나이와 산란</h2>
 <p>같은 연구에서 몸길이로 나이를 어림했습니다. 5cm가 안 되면 한 살, 5~7cm는 두 살, 7cm가 넘으면 세 살이었습니다. 가장 큰 것이 9cm 남짓이니 대개 세 해를 넘기지 못합니다. 암컷은 5cm, 수컷은 6cm부터 어미가 됩니다. 암컷이 수컷보다 많아서 암컷 100마리에 수컷이 73마리꼴이었습니다.</p>

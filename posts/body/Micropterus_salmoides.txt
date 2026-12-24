@@ -5,12 +5,10 @@
 <h2>배스는 무엇을 먹을까</h2>
 <p>2006년과 2007년에 이루어진 이 조사의 목록은 옥정호의 물고기 도감 같습니다. <a href="/2026/11/hemiculter-eigenmanni.html">치리</a> 141마리, <a href="/2026/12/zacco-platypus.html">피라미</a> 137마리, 밀어 30마리, <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리 15마리, <a href="/2026/12/plecoglossus-altivelis.html">은어</a> 15마리, <a href="/2026/12/lepomis-macrochirus.html">블루길</a> 14마리, <a href="/2026/12/carassius-auratus.html">붕어</a> 8마리, <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>, <a href="/2026/11/siniperca-scherzeri.html">쏘가리</a>, <a href="/2026/11/cobitis-tetralineata.html">줄종개</a>까지. 무게와 횟수를 함께 따지는 지수로는 피라미가 절반, 치리가 3분의 1을 차지했습니다. 맛있는 것을 골라 먹기보다 눈앞에 많은 것을 먹었다는 뜻입니다.</p>
 <p>먹는 것은 크면서 바뀝니다. 손톱만 한 1~2cm 때는 물벼룩류가 먹이의 80%를 넘습니다. 3~5cm가 되면 하루살이나 깔따구 같은 벌레와 새끼 물고기를 섞어 먹습니다. 5cm를 넘기면 이미 물고기 사냥꾼입니다. 30cm가 넘는 배스는 평균 9cm짜리 먹이를 삼켰고, 가장 큰 먹이는 18.5cm였습니다. 다 자란 피라미보다 긴 물고기입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 어린 배스" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropterus_salmoides-kr4-two.jpg" width="1300" height="964"/></figure>
 
 <h2>큰 입과 생김새</h2>
 <p>영어 이름은 큰입배스(largemouth bass)입니다. 입을 다물면 위턱 끝이 눈 뒤까지 옵니다. 이 입을 순식간에 벌리면 안쪽의 압력이 떨어지고 물이 빨려 들어갑니다. 먹이는 물과 함께 딸려 옵니다. 깨무는 것이 아니라 들이마시는 사냥이라서 이빨은 사포처럼 잘기만 합니다.</p>
 <p>몸에는 초록빛 갈색 바탕에 검은 얼룩이 이어진 띠가 하나 있습니다. 어릴수록 이 띠가 또렷하고, 늙으면 흐려져 온몸이 거무스름해집니다. 등지느러미는 앞쪽이 가시, 뒤쪽이 부드러운 살이고 둘 사이가 깊게 파였습니다. 같은 집안인 블루길은 두 부분이 한 장으로 이어져 있습니다. 농어목이라 생김새는 <a href="/2026/12/coreoperca-herzi.html">꺽지</a>나 쏘가리와 통하지만 무늬가 다릅니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 배스" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropterus_salmoides-kr4-oblique.jpg" width="1600" height="604"/></figure>
 
 <h2>배스가 우리나라에 들어온 과정</h2>
 <p>우리나라에는 1973년에 들어왔습니다. 먹을거리를 늘리려고 나라에서 미국의 새끼 배스를 들여와 길렀고, 몇 해 뒤 강원도 철원의 토교저수지와 한강의 팔당호 등에 풀었습니다. 식탁에는 거의 오르지 못했습니다. 낚시하는 사람들의 사랑을 받았고, 물길과 사람의 손을 따라 전국의 저수지로 퍼졌습니다.</p>
@@ -20,7 +18,6 @@
 <h2>알과 새끼를 지키는 수컷</h2>
 <p>봄에 물이 16℃를 넘기면 수컷은 얕은 바닥을 꼬리로 쓸어 접시 모양 둥지를 만듭니다. 암컷이 알을 붙이고 떠나면 수컷 혼자 남습니다. 지느러미로 새 물을 보내고, 다가오는 것은 저보다 커도 들이받습니다. 알이 깨어난 뒤에도 새까만 새끼 떼를 몇 주 동안 데리고 다닙니다.</p>
 <p>이 버릇은 배스가 낯선 땅에서 자리를 잡은 힘이면서 약점이기도 합니다. 저수지에서는 바닥에 가짜 산란상을 놓아 알을 받은 뒤 들어내거나, 산란기에 물 높이를 낮추어 둥지를 말리는 방법으로 수를 줄입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="저수지 가장자리를 도는 배스" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropterus_salmoides-kr4-water.jpg" width="1300" height="821"/></figure>
 
 <h2>배스의 학명 문제</h2>
 <p>도감에는 <i>Micropterus salmoides</i>라고 적혀 있습니다. '<a href="/2026/10/oncorhynchus-keta.html">연어</a>를 닮은'이라는 뜻입니다. 2022년 미국 예일대 연구진이 배스 무리의 유전체를 넓게 견주어 보니 뜻밖의 일이 드러났습니다. 200여 년 전에 이 학명을 붙인 표본의 고향이 큰입배스가 아니라 플로리다배스의 땅이었던 것입니다. 규칙대로라면 <i>salmoides</i>는 플로리다배스가 가져가고, 큰입배스는 1828년에 붙은 <i>Micropterus nigricans</i>가 되어야 합니다.</p>

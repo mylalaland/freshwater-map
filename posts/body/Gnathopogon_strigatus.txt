@@ -19,7 +19,6 @@
 <h2>줄몰개의 알</h2>
 <p>널리 퍼져 사는 물고기인데도 알과 새끼는 오랫동안 알려지지 않았습니다. 2019년에 경기도 왕숙천에서 잡은 어미에게서 알을 받아 기른 연구가 처음으로 자세한 과정을 보여 주었습니다.</p>
 <p>알은 지름 1.66~1.88mm이고 속이 비치지 않습니다. 겉이 끈적하고 물에 가라앉습니다. 물에 떠서 흘러가는 알이 아니라 물풀이나 돌에 붙는 알이라는 것을 알 수 있습니다. 하지만 강에서 줄몰개가 어디에 어떻게 알을 붙이는지는 아직 본 사람이 없습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 줄몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Gnathopogon_strigatus-kr4-oblique.jpg" width="1400" height="422"/></figure>
 
 <h2>새끼의 성장</h2>
 <p>23℃의 물에서 수정된 지 54시간 만에 새끼가 나왔습니다. 가까운 무리와 견주면 무척 빠릅니다. <a href="/2026/11/pseudopungtungia-tenuicorpus.html">가는돌고기</a>는 같은 온도에서 240시간이 걸렸습니다. 쉬리는 조금 낮은 20℃에서 98시간이 걸렸습니다.</p>

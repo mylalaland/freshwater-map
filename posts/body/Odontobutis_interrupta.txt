@@ -4,9 +4,8 @@
 
 <h2>얼록동사리와 동사리 구별하기</h2>
 <p>종소명 <i>interrupta</i>는 '끊긴'이라는 뜻입니다. 등에서 옆구리로 내려오는 첫 검은 띠가 등 한가운데에서 이어지지 않고 끊깁니다. 위에서 내려다보아야 보이는 표시입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 얼록동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_interrupta-kr4-top.jpg" width="1300" height="719"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 얼록동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_interrupta-kr5-top.jpg" width="1400" height="751"/></figure>
 <p><a href="/2026/12/odontobutis-platycephala.html">동사리</a>와 가를 때도 위에서 봅니다. 동사리는 머리가 삽처럼 납작하고 넓은데, 얼록동사리는 머리가 더 두툼하고 몸도 길쭉합니다. 옆구리의 얼룩이 자잘하게 부서져 있어 이름처럼 얼록덜록합니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 얼록동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_interrupta-kr4-oblique.jpg" width="1600" height="579"/></figure>
 <p>처음부터 한 종으로 대접받지는 않았습니다. 1985년에는 일본과 중국에 사는 남방동사리의 아종으로 발표되었습니다. 1993년에 단백질 효소 21가지를 견주어 본 결과 남방동사리와 뚜렷이 다르다는 것이 밝혀져 독립한 종이 되었습니다. 지금은 우리나라 고유종입니다. 겉모습으로 이름을 얻고 몸속 분자로 신분을 얻은 물고기입니다.</p>
 
 <h2>얼록동사리가 사는 곳</h2>
@@ -14,7 +13,6 @@
 <p>낙동강에서 보이는 것은 옮겨진 물고기로 봅니다. <a href="/2026/11/carassius-cuvieri.html">떡붕어</a>나 <a href="/2026/12/micropterus-salmoides.html">배스</a>처럼 외국에서 온 것이 아니어도, 제 강이 아닌 곳에 들어가면 그 강의 작은 물고기에게는 낯선 포식자가 됩니다.</p>
 
 <h2>밤에 하는 사냥</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="밤의 모래 바닥에 나온 얼록동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_interrupta-kr4-night.jpg" width="1400" height="1027"/></figure>
 <p>낮에는 돌과 물풀 밑에 있다가 어두워지면 나옵니다. 손전등을 비추면 모래 위에 가만히 엎드려 있는 모습을 볼 수 있습니다. 가슴지느러미로 바닥을 짚으며 조금씩 다가가는데, 이 버릇이 먹이 연구에서도 드러났습니다.</p>
 <p>2021년에 금당천의 얼록동사리 배 속을 살핀 연구는 이 물고기를 숨어서 기다리는 쪽이 아니라 살금살금 다가가는 사냥꾼(stalker)으로 분류했습니다. 먹은 것을 마릿수로 세면 70%가 물속 곤충이었습니다. 무게로는 32%에 그칩니다. 나머지 무게를 물고기와 새우 같은 큰 먹이가 채웁니다.</p>
 <p>나이에 따라 식탁도 달라집니다. 어릴 때는 깔따구 같은 파리 무리의 애벌레를 주로 먹고, 자라면서 물고기와 새우, 잠자리 애벌레로 옮겨 갑니다. 자기 입에 들어가는 가장 큰 것을 고르는 방식입니다. 어항에 작은 물고기와 함께 넣으면 며칠 뒤 혼자 남는 까닭이 여기에 있습니다.</p>

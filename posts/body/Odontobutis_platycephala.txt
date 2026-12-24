@@ -7,14 +7,12 @@
 
 <h2>동사리의 생김새</h2>
 <p>종소명 <i>platycephala</i>는 '납작한 머리'라는 뜻입니다. 위에서 보면 머리가 삽처럼 넓고, 옆에서 보면 눌러 놓은 듯 얇습니다. 돌 밑 좁은 틈으로 들어가기 좋은 모양입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_platycephala-kr4-top.jpg" width="720" height="950"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_platycephala-kr5-top.jpg" width="700" height="1100"/></figure>
 <p>입은 크고 아래턱이 앞으로 나옵니다. 배지느러미는 두 장이 떨어져 있습니다. 망둑어와 닮았지만 빨판이 없는 까닭에 동사리과라는 다른 집안으로 칩니다. 옆줄도 없습니다. 물의 떨림은 대신 머리에 줄지어 난 작은 감각 돌기로 느낍니다. 1985년에 이 물고기를 새 종으로 발표한 학자들이 본 것도 바로 이 돌기가 늘어선 모양과 등의 검은 띠였습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_platycephala-kr4-oblique.jpg" width="1600" height="610"/></figure>
 <p>등에는 검은 띠가 세 개 있습니다. 첫 띠는 첫째 등지느러미 뒤쪽에서 둘째 등지느러미 앞까지 걸칩니다. 아주 닮은 <a href="/2026/12/odontobutis-interrupta.html">얼록동사리</a>는 머리가 덜 납작하고 띠의 자리와 모양이 다릅니다. 두 물고기가 함께 사는 강이 있으니 위에서 찍은 사진 한 장이 있으면 가리기가 훨씬 쉽습니다.</p>
 
 <h2>동사리의 사냥 방법</h2>
 <p>낮에는 돌 밑이나 낙엽 아래에서 꼼짝하지 않습니다. 몸의 얼룩이 돌 그늘과 섞여서, 눈앞에 두고도 못 보고 지나칩니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 바닥에 숨은 동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_platycephala-kr4-water.jpg" width="1400" height="674"/></figure>
 <p>새우와 물벌레, 작은 물고기가 코앞을 지나면 큰 입을 벌려 물과 함께 빨아들입니다. 멀리 쫓아가지 않습니다. 헤엄을 오래 치는 몸이 아니라 한 번에 덮치는 몸입니다. 제 몸의 절반만 한 물고기를 물고 있는 모습도 드물지 않습니다.</p>
 
 <h2>동사리의 나이와 산란기</h2>

@@ -5,9 +5,8 @@
 <h2>빨판이 된 배지느러미</h2>
 <p>물고기의 배지느러미는 본디 좌우 한 장씩입니다. 밀어가 속한 망둑어 무리에서는 이 두 장이 가운데에서 맞붙어 둥근 접시가 되었습니다. 접시를 돌에 대고 가운데를 살짝 들어 올리면 안쪽 압력이 낮아져 몸이 붙습니다. 힘을 계속 주지 않아도 되니 센 물살에서 쉬기에 좋습니다.</p>
 <p>헤엄치는 모습도 다른 민물고기와 다릅니다. 물 가운데로 떠다니지 않고 돌에서 돌로 짧게 튀듯 옮겨 갑니다. 옮기고, 붙고, 두리번거리고, 다시 옮깁니다. 큰 가슴지느러미가 그때마다 부채처럼 펴집니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="바닥 돌에 붙은 밀어" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_brunneus-kr4-water.jpg" width="1300" height="511"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸빛이 짙은 밀어" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_brunneus-kr5-dark.jpg" width="1400" height="539"/></figure>
 <p>다 자라도 4~7cm입니다. 뺨이 불룩하고 입술이 두툼하며, 눈에서 주둥이 쪽으로 붉은 줄이 내려옵니다. 두 줄이 주둥이 앞에서 만나 위에서 보면 브이(V)자를 그립니다. 등지느러미는 둘로 나뉘어 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 밀어" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_brunneus-kr4-oblique.jpg" width="1600" height="563"/></figure>
 
 <h2>바다에 다녀오는 밀어와 민물에만 사는 밀어</h2>
 <p>밀어의 한살이는 두 갈래입니다. 바다로 이어진 하천에서는 갓 깬 새끼가 물에 떠내려가 바다에서 어린 시절을 보내고, 몸이 단단해지면 다시 강을 거슬러 올라옵니다. 이런 삶을 양측회유라고 합니다. <a href="/2026/10/oncorhynchus-keta.html">연어</a>처럼 알을 낳으러 오르는 것이 아니라 자라러 오르는 길입니다. 봄날 하구의 보 아래에 손톱만 한 물고기가 새까맣게 모여 벽을 타고 있으면 이 여행의 끝을 보는 것일 수 있습니다. 빨판은 이때에도 요긴합니다.</p>
@@ -26,6 +25,7 @@
 <p>망둑어 사촌들과 헷갈릴 때는 머리를 봅니다. <a href="/2026/12/tridentiger-brevispinis.html">민물검정망둑</a>은 머리가 위아래로 눌려 넓적하고 온몸이 검습니다. <a href="/2026/12/odontobutis-platycephala.html">동사리</a>는 배지느러미가 두 장으로 떨어져 있어 빨판이 없습니다.</p>
 
 <h2>밀어를 볼 수 있는 곳</h2>
-<p>여울 바로 아래, 물살이 한풀 꺾이는 자갈 바닥입니다. 북한강에서는 <a href="/2026/12/zacco-platypus.html">피라미</a>와 <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>, <a href="/2026/12/iksookimia-koreensis.html">참종개</a>가 이웃이었습니다. 한 해면 어미가 되고, 몸길이로 어림한 나이는 네 살이 가장 많은 축이었습니다. 물이 조금 탁해도 견디기 때문에 도시의 하천에서도 만날 수 있습니다. 돌을 들추었다면 아랫면을 먼저 살펴보세요. 5월이라면 쌀알보다 작은 알이 매달려 있을지 모릅니다. 그때는 든 자리에 그대로 내려놓으면 됩니다.</p>
+<p>여울 바로 아래, 물살이 한풀 꺾이는 자갈 바닥입니다. 북한강에서는 <a href="/2026/12/zacco-platypus.html">피라미</a>와 <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>, <a href="/2026/12/iksookimia-koreensis.html">참종개</a>가 이웃이었습니다. 한 해면 어미가 되고, 몸길이로 어림한 나이는 네 살이 가장 많은 축이었습니다. 물이 조금 탁해도 견디기 때문에 도시의 하천에서도 만날 수 있습니다.</p>
+<p>밀어라는 이름은 밀 이삭에서 왔다고 합니다. 이삭에 밀알이 빽빽하게 붙은 것처럼 작은 물고기가 떼를 지어 옮겨 다니기 때문입니다. 지금은 작아서 잘 먹지 않지만 예전에는 서울의 문인과 벼슬아치들이 별미로 즐겼다고 전합니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Rhinogobius_brunneus">밀어가 사는 물을 지도에서 찾기 →</a></p>
-<p style="font-size:.85em;opacity:.75">북한강 지류 밀어의 생태(2005), 밀어의 산란 습성과 초기 생활사(1998), 수컷의 이형과 암컷의 선택(2001~2005)을 다룬 논문을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">북한강 지류 밀어의 생태(2005), 밀어의 산란 습성과 초기 생활사(1998), 수컷의 이형과 암컷의 선택(2001~2005)을 다룬 논문, 경상북도 민물고기연구센터의 방언과 이름 유래 글을 읽고 썼습니다.</p>
