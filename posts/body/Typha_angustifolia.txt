@@ -11,7 +11,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가늘고 긴 애기부들 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_angustifolia-kr5-close.jpg" width="1300" height="870"/></figure>
 
 <h2>부들보다 깊은 물에서 자라는 이유</h2>
-<p>물가에 두 종류의 부들이 함께 있으면 대개 안쪽 깊은 물에 애기부들이 섭니다. 양분이 많은 호수에서 큰잎부들과 애기부들이 오랫동안 자리를 다투는 모습을 살핀 연구가 1993년에 나왔습니다. 결과를 보면, 아주 얕은 곳을 빼고는 애기부들이 큰잎부들을 밀어냈습니다. 물이 25cm보다 깊으면 큰잎부들이 옆에 있어도 거의 영향을 받지 않았습니다.</p>
+<p>물가에 두 종류의 부들이 함께 있으면 대개 안쪽 깊은 물에 애기부들이 섭니다. 양분이 많은 호수에서 <a href="/2026/11/typha-latifolia.html">큰잎부들</a>과 애기부들이 오랫동안 자리를 다투는 모습을 살핀 연구가 1993년에 나왔습니다. 결과를 보면, 아주 얕은 곳을 빼고는 애기부들이 큰잎부들을 밀어냈습니다. 물이 25cm보다 깊으면 큰잎부들이 옆에 있어도 거의 영향을 받지 않았습니다.</p>
 <p>반대로 얕은 물에서는 애기부들이 밀렸습니다. 미국의 조사에서는 혼자 있을 때 물가의 젖은 땅부터 자라던 애기부들이, 큰잎부들과 함께 있으면 37cm보다 깊은 곳에서만 나왔습니다. 애기부들이 깊은 물만 좋아하는 것이 아니라 얕은 자리를 빼앗긴 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="호숫가에 늘어선 애기부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_angustifolia-kr5-lake.jpg" width="1400" height="1050"/></figure>
 

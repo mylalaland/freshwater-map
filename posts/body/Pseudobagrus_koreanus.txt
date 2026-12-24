@@ -1,4 +1,4 @@
-<p>눈동자개는 강의 돌 밑에 사는 메기 무리의 물고기입니다. <a href="/2026/12/tachysurus-fulvidraco.html">동자개</a>와 가까운 사이지만 몸이 훨씬 가늘고 길며, 노란 무늬 없이 온몸이 짙은 갈색입니다. 우리나라에만 사는 고유종입니다.</p>
+<p>눈동자개는 강의 돌 밑에 사는 <a href="/2026/11/silurus-asotus.html">메기</a> 무리의 물고기입니다. <a href="/2026/12/tachysurus-fulvidraco.html">동자개</a>와 가까운 사이지만 몸이 훨씬 가늘고 길며, 노란 무늬 없이 온몸이 짙은 갈색입니다. 우리나라에만 사는 고유종입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="눈동자개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudobagrus_koreanus-kr4-side.jpg" width="1400" height="504"/></figure>
 <!--more-->
 
@@ -10,7 +10,7 @@
 
 <h2>눈동자개와 동자개 구별하기</h2>
 <p>우리나라의 동자개 무리는 서로 닮아서 어부도 한꺼번에 빠가사리라고 부릅니다. 가장 쉬운 구별점은 꼬리지느러미입니다.</p>
-<table><tr><th></th><th>꼬리지느러미</th><th>몸</th></tr><tr><td>눈동자개</td><td>가운데가 아주 얕게 파임</td><td>가늘고 길며 무늬 없는 갈색</td></tr><tr><td>동자개</td><td>깊게 두 갈래</td><td>굵고, 노란 바탕에 검은 무늬</td></tr><tr><td>꼬치동자개</td><td>얕게 파임</td><td>짧고 작으며 노란 얼룩. 낙동강의 멸종위기종</td></tr></table>
+<table><tr><th></th><th>꼬리지느러미</th><th>몸</th></tr><tr><td>눈동자개</td><td>가운데가 아주 얕게 파임</td><td>가늘고 길며 무늬 없는 갈색</td></tr><tr><td>동자개</td><td>깊게 두 갈래</td><td>굵고, 노란 바탕에 검은 무늬</td></tr><tr><td><a href="/2026/11/coreobagrus-brevicorpus.html">꼬치동자개</a></td><td>얕게 파임</td><td>짧고 작으며 노란 얼룩. 낙동강의 멸종위기종</td></tr></table>
 <p>꼬치동자개는 낙동강 위쪽에만 사는 멸종위기 야생생물 I급이고 천연기념물입니다. 낙동강에서 작고 통통한 동자개 무리를 만났다면 바로 놓아 주어야 합니다.</p>
 <p>학명도 자료마다 다릅니다. 오래된 책에는 슈도바그루스속으로, 요즘 자료에는 동자개와 같은 타키수루스속으로 적힌 것이 많습니다. 동자개 무리의 나누는 법이 아직 정리되는 중이기 때문입니다. 뒤에 붙은 koreanus는 한국의 물고기라는 뜻으로 어느 쪽에서나 같습니다.</p>
 

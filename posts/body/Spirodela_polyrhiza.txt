@@ -8,7 +8,7 @@
 
 <h2>개구리밥과 좀개구리밥 구별하기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰 개구리밥과 작은 좀개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Spirodela_polyrhiza-kr5-size.jpg" width="1200" height="800"/></figure>
-<p>논에 뜬 것이 다 개구리밥은 아닙니다. 위 사진에서 큰 것이 개구리밥, 그 사이의 작은 것이 좀개구리밥입니다. 확실한 방법은 뒤집어 보는 것입니다. 개구리밥은 뿌리가 다섯 가닥에서 열 가닥 남짓 다발로 나고 뒷면이 자줏빛입니다. 좀개구리밥은 뿌리가 한 가닥뿐이고 뒷면도 초록입니다. 학명 <i>polyrhiza</i>가 '뿌리가 많다'는 뜻이니, 이름대로 세면 됩니다.</p>
+<p>논에 뜬 것이 다 개구리밥은 아닙니다. 위 사진에서 큰 것이 개구리밥, 그 사이의 작은 것이 <a href="/2026/11/lemna-aequinoctialis.html">좀개구리밥</a>입니다. 확실한 방법은 뒤집어 보는 것입니다. 개구리밥은 뿌리가 다섯 가닥에서 열 가닥 남짓 다발로 나고 뒷면이 자줏빛입니다. 좀개구리밥은 뿌리가 한 가닥뿐이고 뒷면도 초록입니다. 학명 <i>polyrhiza</i>가 '뿌리가 많다'는 뜻이니, 이름대로 세면 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뿌리를 늘어뜨린 개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Spirodela_polyrhiza-kr5-root.jpg" width="1200" height="1019"/></figure>
 <p>이 뿌리는 물을 빨아들이려는 것이 아닙니다. 양분은 판의 뒷면으로도 들어옵니다. 바람에 뒤집히지 않게 잡아 주는 닻이고, 물새의 다리에 걸려 다른 못으로 옮겨 타는 갈고리입니다.</p>
 

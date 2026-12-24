@@ -3,7 +3,7 @@
 <!--more-->
 
 <h2>산골 계곡에 많은 버들치</h2>
-<p>버들치는 넓은 강에서도 살지만 좁은 산골짜기 물을 더 좋아합니다. 그곳에서는 버들치만 바글바글한 일이 흔합니다. 산천어나 열목어처럼 이름난 손님이 없는 동네 뒷산 계곡이라면 더 그렇습니다. 그래서 산사나 약수터 둘레에서 사람들이 가장 먼저 사귀는 물고기이기도 합니다.</p>
+<p>버들치는 넓은 강에서도 살지만 좁은 산골짜기 물을 더 좋아합니다. 그곳에서는 버들치만 바글바글한 일이 흔합니다. 산천어나 <a href="/2026/11/brachymystax-lenok.html">열목어</a>처럼 이름난 손님이 없는 동네 뒷산 계곡이라면 더 그렇습니다. 그래서 산사나 약수터 둘레에서 사람들이 가장 먼저 사귀는 물고기이기도 합니다.</p>
 <p>몸은 통통한 막대 같고 비늘은 살갗에 묻힌 듯 잘아서 만지면 미끈합니다. 누런 갈색 바탕에 후추를 뿌린 듯 검은 점이 흩어져 있습니다. 주둥이 끝이 아래턱보다 조금 앞으로 나와 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="버들치 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_oxycephalus-kr4-oblique.jpg" width="1600" height="653"/></figure>
 
@@ -14,7 +14,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="버들치" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_oxycephalus-kr3-back.jpg" width="1600" height="517"/></figure>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="점이 짙은 버들치" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_oxycephalus-kr3-dark.jpg" width="1600" height="441"/></figure>
 <p>두 마리 모두 버들치입니다. 하나는 등이 맑은 붉은 갈색이고, 하나는 온몸에 새까만 점이 가득합니다. 사는 곳과 그날의 빛에 따라 이만큼 달라지니 색만 보고 다른 물고기라고 여기기 쉽습니다. 꼬리자루가 굵고, 꼬리지느러미 뿌리 쪽이 거뭇하고, 옆구리에 흐릿하고 넓은 띠가 지나가는지를 함께 보는 편이 낫습니다.</p>
-<p>진짜로 헷갈리는 상대는 버들개입니다. 이쪽은 전문가도 한참 들여다봅니다. 도움이 되는 것은 장소입니다. 버들치는 서해와 남해로 흐르는 물, 그리고 동해안 남쪽의 하천에 삽니다. 강원도의 동해안 계곡이라면 버들개일 가능성을 먼저 떠올려야 합니다.</p>
+<p>진짜로 헷갈리는 상대는 <a href="/2026/11/rhynchocypris-steindachneri.html">버들개</a>입니다. 이쪽은 전문가도 한참 들여다봅니다. 도움이 되는 것은 장소입니다. 버들치는 서해와 남해로 흐르는 물, 그리고 동해안 남쪽의 하천에 삽니다. 강원도의 동해안 계곡이라면 버들개일 가능성을 먼저 떠올려야 합니다.</p>
 <p>손에 쥐고 확인하려면 비늘을 셉니다. 버들치의 옆줄 비늘은 62~75개, 버들개는 76~110개입니다. 버들개 비늘이 그만큼 더 잡니다.</p>
 
 <h2>버들치와 버들개가 함께 사는 곳</h2>

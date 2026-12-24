@@ -1,4 +1,4 @@
-<p>모내기를 앞둔 논이 하얗게 꽃밭이 됩니다. 물 위에 엄지손톱만 한 꽃이 수천 송이 떠 있습니다. 매화를 닮은 꽃, 붕어마름을 닮은 잎이라 매화마름입니다.</p>
+<p>모내기를 앞둔 논이 하얗게 꽃밭이 됩니다. 물 위에 엄지손톱만 한 꽃이 수천 송이 떠 있습니다. 매화를 닮은 꽃, <a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>을 닮은 잎이라 매화마름입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="논물에 핀 매화마름" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_kadzusensis-kr5-whole.jpg" width="1600" height="1067"/></figure>
 <!--more-->
 

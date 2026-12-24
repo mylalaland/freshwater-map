@@ -27,13 +27,13 @@
 <p>가을에 깊이 갈면 땅속의 눈이 위로 올라와 겨울 동안 얼고 마릅니다. 약이 없어도 되는 방법이었습니다.</p>
 
 <h2>요즘 논에서 줄어든 가래</h2>
-<p>2010년대에 나온 논 잡초 조사를 보면 많이 나는 풀의 목록에 가래가 없습니다. 2013년에 전국 3,434곳의 논을 조사했을 때 많이 난 풀은 피, <a href="/2026/12/pontederia-vaginalis.html">물달개비</a>, 올방개, 가막사리, 올챙이고랭이, <a href="/2026/12/sagittaria-trifolia.html">벗풀</a>이었습니다. 일본에서도 잘 듣는 제초제가 나온 뒤로 논 둘레의 가래가 거의 사라졌다고 합니다.</p>
+<p>2010년대에 나온 논 잡초 조사를 보면 많이 나는 풀의 목록에 가래가 없습니다. 2013년에 전국 3,434곳의 논을 조사했을 때 많이 난 풀은 피, <a href="/2026/12/pontederia-vaginalis.html">물달개비</a>, <a href="/2026/10/eleocharis-kuroguwai.html">올방개</a>, 가막사리, 올챙이고랭이, <a href="/2026/12/sagittaria-trifolia.html">벗풀</a>이었습니다. 일본에서도 잘 듣는 제초제가 나온 뒤로 논 둘레의 가래가 거의 사라졌다고 합니다.</p>
 <p>논에서는 드물어졌지만 산골의 묵은 논과 둠벙, 저수지의 얕은 가장자리에는 아직 많습니다. 잎이 물을 덮으면 물속에 그늘이 생겨 어린 물고기와 물벌레가 숨기 좋습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="개구리밥과 함께 자란 여름의 가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-summer.jpg" width="1300" height="867"/></figure>
 
 <h2>비슷한 가래 무리 구별하기</h2>
 <p>우리나라에 자라는 가래속 식물은 열세 가지로 정리되어 있습니다. 서로 잡종을 잘 만들어서 전문가도 유전자를 보고 가립니다. 그래도 자주 만나는 것은 잎으로 나눌 수 있습니다.</p>
-<ul><li>가래: 물에 뜬 넓은 잎이 있다. 뜬 잎이 5cm를 넘는다.</li><li>애기가래: 뜬 잎이 2~3cm로 작고, 물속잎은 실처럼 가늘다.</li><li><a href="/2026/12/potamogeton-crispus.html">말즘</a>: 뜬 잎이 없다. 모든 잎이 물속에 있고 가장자리가 주름진다.</li></ul>
+<ul><li>가래: 물에 뜬 넓은 잎이 있다. 뜬 잎이 5cm를 넘는다.</li><li><a href="/2026/10/potamogeton-octandrus.html">애기가래</a>: 뜬 잎이 2~3cm로 작고, 물속잎은 실처럼 가늘다.</li><li><a href="/2026/12/potamogeton-crispus.html">말즘</a>: 뜬 잎이 없다. 모든 잎이 물속에 있고 가장자리가 주름진다.</li></ul>
 <p><a href="/2026/12/marsilea-quadrifolia.html">네가래</a>와는 이름만 닮았습니다. 네가래는 잎이 네 장씩 모여 달리는 고사리 무리이고 꽃이 피지 않습니다.</p>
 
 <h2>가래를 볼 수 있는 때와 곳</h2>

@@ -8,7 +8,7 @@
 <p>손으로 잡을 때는 가시를 조심해야 합니다. 등지느러미에 하나, 가슴지느러미에 하나씩 모두 세 개가 있습니다. 가슴지느러미 가시에는 안팎으로 톱니가 나 있어서 찔리면 꽤 아픕니다. 놀라면 이 가시를 옆으로 활짝 펴서 버팁니다. 삼키려던 새나 물고기의 목에 걸리기 쉬운 모양입니다.</p>
 
 <h2>빠가사리라고 부르는 물고기들</h2>
-<p>빠가사리는 동자개 한 종만 가리키는 말이 아닙니다. <a href="/2026/12/pseudobagrus-koreanus.html">눈동자개</a>와 꼬치동자개, <a href="/2026/12/liobagrus-andersoni.html">퉁가리</a>까지 비슷하게 생긴 작은 메기 무리를 두루 그렇게 부릅니다. 매운탕집 차림표의 빠가사리도 대개 동자개이지만 꼭 그렇지는 않습니다.</p>
+<p>빠가사리는 동자개 한 종만 가리키는 말이 아닙니다. <a href="/2026/12/pseudobagrus-koreanus.html">눈동자개</a>와 <a href="/2026/11/coreobagrus-brevicorpus.html">꼬치동자개</a>, <a href="/2026/12/liobagrus-andersoni.html">퉁가리</a>까지 비슷하게 생긴 작은 <a href="/2026/11/silurus-asotus.html">메기</a> 무리를 두루 그렇게 부릅니다. 매운탕집 차림표의 빠가사리도 대개 동자개이지만 꼭 그렇지는 않습니다.</p>
 <p>이 가운데 꼬치동자개는 낙동강 물줄기에만 사는 우리나라 고유종이고 천연기념물입니다. 잡으면 안 됩니다. 몸이 짧고 통통하며, 꼬리지느러미가 동자개처럼 깊게 갈라지지 않습니다. 낙동강에서 작은 동자개를 잡았다면 꼬리부터 확인하고 놓아주는 것이 안전합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Tachysurus_fulvidraco-kr4-oblique.jpg" width="1600" height="796"/></figure>
 

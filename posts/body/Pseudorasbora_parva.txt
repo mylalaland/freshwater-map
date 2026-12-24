@@ -1,4 +1,4 @@
-<p>이름 때문에 손해를 보는 물고기입니다. 낚시꾼이 "참붕어를 낚았다"고 하면 대개는 토종 <a href="/2026/12/carassius-auratus.html">붕어</a> 이야기입니다. 1972년에 일본에서 떡붕어가 들어온 뒤, 본디 있던 붕어를 구별하려고 앞에 '참'을 붙이면서 생긴 혼란입니다. 진짜 참붕어는 다 자라도 새끼손가락 길이를 조금 넘을 뿐이고, 붕어보다는 <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>에 더 가까운 집안입니다.</p>
+<p>이름 때문에 손해를 보는 물고기입니다. 낚시꾼이 "참붕어를 낚았다"고 하면 대개는 토종 <a href="/2026/12/carassius-auratus.html">붕어</a> 이야기입니다. 1972년에 일본에서 <a href="/2026/11/carassius-cuvieri.html">떡붕어</a>가 들어온 뒤, 본디 있던 붕어를 구별하려고 앞에 '참'을 붙이면서 생긴 혼란입니다. 진짜 참붕어는 다 자라도 새끼손가락 길이를 조금 넘을 뿐이고, 붕어보다는 <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>에 더 가까운 집안입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="참붕어 수컷 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudorasbora_parva-kr4-side.jpg" width="1600" height="585"/></figure>
 <!--more-->
 

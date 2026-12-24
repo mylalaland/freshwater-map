@@ -10,7 +10,7 @@
 
 <h2>쉬리의 몸 색과 이름</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_splendidus-kr5-oblique.jpg" width="1600" height="677"/></figure>
-<p>주둥이에서 눈을 지나 아가미까지 검은 줄이 하나 있습니다. 옆구리 한가운데에는 노란 줄이 넓게 지나가고, 그 위로 주황과 보라와 검푸른 줄이 겹칩니다. 등은 검고 배는 은백색입니다. 종소명 <i>splendidus</i>는 '눈부신'이라는 뜻입니다. 속명 <i>Coreoleuciscus</i>를 '한국의 황어'로 읽기 쉽지만, 앞의 'kore'를 소녀나 눈동자를 뜻하는 그리스 말로 푸는 사람도 있습니다.</p>
+<p>주둥이에서 눈을 지나 아가미까지 검은 줄이 하나 있습니다. 옆구리 한가운데에는 노란 줄이 넓게 지나가고, 그 위로 주황과 보라와 검푸른 줄이 겹칩니다. 등은 검고 배는 은백색입니다. 종소명 <i>splendidus</i>는 '눈부신'이라는 뜻입니다. 속명 <i>Coreoleuciscus</i>를 '한국의 <a href="/2026/11/pseudaspius-hakonensis.html">황어</a>'로 읽기 쉽지만, 앞의 'kore'를 소녀나 눈동자를 뜻하는 그리스 말로 푸는 사람도 있습니다.</p>
 <p>수염은 없습니다. 옆줄 비늘은 39~42개, 등지느러미와 뒷지느러미의 갈라진 살은 7개와 6개입니다. 보통 10cm 안팎이고 15cm까지 자랍니다.</p>
 
 <h2>쉬리와 참쉬리</h2>
