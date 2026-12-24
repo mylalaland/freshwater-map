@@ -1,0 +1,38 @@
+<p>조선 시대에는 쏘가리를 그린 그림을 과거 시험을 앞둔 사람에게 선물했습니다. 쏘가리를 뜻하는 한자 궐(鱖)이 임금이 사는 대궐의 궐(闕)과 소리가 같기 때문입니다. 쏘가리를 낚는 그림에는 시험에 붙어 대궐에 들어가라는 뜻이 담겨 있었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="쏘가리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Siniperca_scherzeri-kr6-side.jpg" width="1400" height="528"/></figure>
+<!--more-->
+
+<h2>쏘가리의 무늬와 가시</h2>
+<p>노란 갈색 바탕에 짙은 갈색 무늬가 빽빽합니다. 무늬는 표범처럼 둥글고 크기가 고르지 않습니다. 머리에서 꼬리까지 이어지며 지느러미에도 작은 점이 줄지어 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 쏘가리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Siniperca_scherzeri-kr6-oblique.jpg" width="1400" height="740"/></figure>
+<p>머리는 길고 주둥이가 뾰족합니다. 아래턱이 위턱보다 앞으로 나와 있고 이빨이 날카롭습니다. 등지느러미의 앞쪽 절반은 굵고 단단한 가시입니다. 배지느러미와 뒷지느러미에도 가시가 있습니다. 찔리면 오래 욱신거리므로 맨손으로 움켜쥐지 않아야 합니다. '쏘가리'를 쏘는 물고기로 풀이하는 사람도 많습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="쏘가리의 등지느러미" src="https://mylalaland.github.io/freshwater-map/posts/img/Siniperca_scherzeri-kr6-fin.jpg" width="1400" height="824"/></figure>
+<p>같은 과의 <a href="/2026/12/coreoperca-herzi.html">꺽지</a>는 몸이 더 짧고 높습니다. 꺽지의 몸에는 가로 줄무늬가 있고 아가미뚜껑에 청록색 점이 있습니다. 꼬리지느러미 끝이 부채처럼 둥근 것은 둘이 비슷합니다.</p>
+
+<h2>살아 있는 물고기만 먹는 사냥꾼</h2>
+<p>쏘가리는 큰 바위가 있고 물이 맑은 강에 삽니다. 낮에는 바위틈에서 지내고 저녁부터 새벽까지 사냥합니다. 임진강과 섬진강에서 잡은 쏘가리의 배 속을 조사했더니 먹은 것의 90% 이상이 물고기였습니다. 나머지는 새우와 물벌레였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 사이의 쏘가리" src="https://mylalaland.github.io/freshwater-map/posts/img/Siniperca_scherzeri-kr6-stone.jpg" width="1400" height="705"/></figure>
+<p>소양호의 쏘가리는 <a href="/2026/12/zacco-platypus.html">피라미</a>와 <a href="/2026/12/cyprinus-carpio.html">잉어</a>, 새우를 먹었고 외래종인 파랑볼우럭도 먹었습니다. 파랑볼우럭은 <a href="/2026/12/lepomis-macrochirus.html">블루길</a>의 다른 이름입니다.</p>
+<p>어린 쏘가리도 다르지 않습니다. 깬 지 사흘이면 이빨이 나고, 첫 먹이부터 다른 물고기의 새끼입니다. 그래서 쏘가리를 기르려면 먹이로 쓸 작은 물고기를 함께 길러야 합니다. 쏘가리를 기르기 까다로운 가장 큰 이유입니다.</p>
+
+<h2>쏘가리가 자라는 과정</h2>
+<p>알은 5월과 6월에 자갈이 깔린 여울에 낳습니다. 소양호의 쏘가리에게서 얻은 알을 길러 본 기록은 다음과 같습니다.</p>
+<table><tr><th>때</th><th>크기와 모습</th></tr><tr><td>알</td><td>지름 1.7~2.1mm</td></tr><tr><td>수정 뒤 131시간 30분</td><td>21~24℃에서 깸</td></tr><tr><td>깬 지 3일</td><td>이빨이 남</td></tr><tr><td>55일</td><td>어미와 같은 모습</td></tr><tr><td>4개월</td><td>86~95mm</td></tr></table>
+<p>임진강과 섬진강에서는 수컷이 18cm, 암컷이 20cm쯤 되어야 알을 낳을 수 있었습니다. 손바닥만 한 쏘가리는 아직 한 번도 새끼를 치지 못한 물고기입니다.</p>
+<p>쏘가리는 해마다 봄에 잡지 못하는 기간이 있습니다. 강은 4월 20일부터 5월 30일까지, 댐과 호수는 5월 10일부터 6월 20일까지로 알려져 있습니다. 18cm가 안 되는 것은 때와 상관없이 놓아주어야 합니다. 규정은 바뀔 수 있으니 낚시를 가기 전에 그 지역의 안내를 확인하는 것이 안전합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손으로 든 쏘가리" src="https://mylalaland.github.io/freshwater-map/posts/img/Siniperca_scherzeri-kr6-hand.jpg" width="1400" height="777"/></figure>
+
+<h2>온몸이 노란 황쏘가리</h2>
+<p>한강에는 온몸이 노란 쏘가리가 있습니다. 황쏘가리라고 하며 1967년에 천연기념물이 되었습니다. 다른 종이 아니라 검은 색소가 없거나 적은 쏘가리입니다. 어릴 때는 보통 쏘가리처럼 무늬가 있는데 자라면서 옅어집니다. 무늬가 다 없어진 것도 있고 군데군데 남은 것도 있습니다. 황쏘가리는 낚여도 바로 놓아주어야 합니다.</p>
+
+<h2>옛 책에 나오는 쏘가리</h2>
+<p>『난호어목지』에는 한글로 '소갈이'라고 적혀 있습니다. 한자 이름은 궐어 말고도 많습니다. 비늘이 비단 같다고 금린어(錦鱗魚), 무늬가 비단 같다고 금문어(錦文魚)라고 했습니다.</p>
+<p>수돈(水豚)과 궐돈(鱖豚)이라는 이름도 있습니다. 돈은 돼지입니다. 『재물보』는 쏘가리의 맛이 돼지고기처럼 좋아서 붙은 이름이라고 했습니다.</p>
+<p>『신증동국여지승람』에는 고을마다 나는 물건이 적혀 있는데 쏘가리는 강원도의 고을에 가장 많이 나옵니다. 경기도에서는 일곱 고을에서 났습니다. 지금 쏘가리로 이름난 북한강과 남한강 물줄기가 오백 년 전에도 쏘가리의 고장이었습니다.</p>
+<p>쏘가리 무늬는 백자에도 들어갔습니다. 푸른 물감으로 쏘가리를 그린 조선 후기의 병과 접시가 여럿 남아 있습니다. 등지느러미의 가시를 세우고 입을 벌린 모습이어서 다른 물고기와 쉽게 구별됩니다.</p>
+
+<h2>쏘가리를 잡아먹는 새</h2>
+<p>큰 쏘가리를 잡아먹는 물고기는 드뭅니다. 그러나 새 앞에서는 사정이 다릅니다. 겨울 강에서 자맥질하는 비오리는 톱니가 난 가는 부리로 쏘가리를 물어 올립니다. 비오리는 물고기를 머리부터 삼킵니다. 그래야 뒤로 누운 가시에 목이 걸리지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="쏘가리를 문 비오리" src="https://mylalaland.github.io/freshwater-map/posts/img/Siniperca_scherzeri-kr6-merganser.jpg" width="1400" height="944"/></figure>
+<p><a href="/p/freshwater-map.html#sp=Siniperca_scherzeri">쏘가리가 사는 강을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">소양호 쏘가리의 산란과 먹이(1997, 1998), 임진강과 섬진강 쏘가리의 생태(2012)를 다룬 논문과 한국민족문화대백과사전을 읽고 썼습니다.</p>
