@@ -10,6 +10,7 @@
 <h2>가시고기와 잔가시고기 구별하기</h2>
 <p>가까운 <a href="/2026/11/pungitius-kaibarae.html">잔가시고기</a>도 동해안의 하천에 삽니다. 한때는 한 종 안의 두 아종으로 보았는데, 1989년에 등의 가시에 붙은 막의 색으로 나누어 서로 다른 종으로 기록했습니다.</p>
 <table><tr><th>견준 것</th><th>가시고기</th><th>잔가시고기</th></tr><tr><td>가시 뒤의 막</th><td>투명함</td><td>검음</td></tr><tr><td>다 자란 길이</td><td>6~7cm</td><td>5~6cm</td></tr></table>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가시의 막이 투명한 가시고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pungitius_sinensis-kr6-water.jpg" width="1400" height="747"/></figure>
 <p>수컷은 산란기에 막이 조금 검어지므로, 봄에 잡은 수컷은 암컷이나 다른 물고기와 함께 보아야 합니다. <a href="/2026/11/gasterosteus-aculeatus.html">큰가시고기</a>는 등의 가시가 셋뿐이어서 바로 구별할 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자 옆에 놓은 가시고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pungitius_sinensis-kr6-ruler.jpg" width="1400" height="676"/></figure>
 

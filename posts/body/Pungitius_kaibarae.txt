@@ -4,10 +4,11 @@
 
 <h2>잔가시고기의 생김새</h2>
 <p>몸은 가늘고 꼬리 앞이 실처럼 잘록합니다. 등에는 짧은 가시가 여덟 개 안팎 줄지어 있습니다. 가시마다 뒤에 작은 막이 붙어 있고, 위험을 느끼면 모두 세웁니다. 배에도 가시가 한 쌍 있습니다. 입에 넣은 물고기가 삼키지 못하고 뱉게 하는 무기입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가시를 세운 잔가시고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pungitius_kaibarae-kr6-water.jpg" width="1400" height="747"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가시를 세운 잔가시고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pungitius_kaibarae-kr6-spine.jpg" width="1400" height="663"/></figure>
 <p>비늘은 없습니다. 그 대신 옆줄을 따라 뼈로 된 작은 판이 붙어 있습니다. 보통 때는 풀빛이 도는 갈색에 어두운 얼룩이 있습니다.</p>
 <p>비슷한 물고기로 <a href="/2026/11/pungitius-sinensis.html">가시고기</a>와 <a href="/2026/11/gasterosteus-aculeatus.html">큰가시고기</a>가 있습니다.</p>
 <table><tr><th></th><th>잔가시고기</th><th>가시고기</th><th>큰가시고기</th></tr><tr><th>등의 가시</th><td>6~10개</td><td>6~10개</td><td>3개</td></tr><tr><th>가시 뒤의 막</th><td>검은빛</td><td>투명함</td><td>투명함</td></tr><tr><th>다 자란 크기</th><td>5~6cm</td><td>5~7cm</td><td>8cm 안팎</td></tr><tr><th>바다에 나가는가</th><td>나가지 않음</td><td>나가지 않음</td><td>바다에서 자라는 것이 많음</td></tr></table>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가시의 막이 검은 잔가시고기 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Pungitius_kaibarae-kr6-group.jpg" width="1400" height="998"/></figure>
 <p>잔가시고기와 가시고기는 함께 사는 곳에서 잡종이 생기기도 합니다. 1990년에 우리나라에서 자연 잡종을 확인한 논문이 나왔습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥 위의 잔가시고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pungitius_kaibarae-kr6-hand.jpg" width="1400" height="516"/></figure>
 
