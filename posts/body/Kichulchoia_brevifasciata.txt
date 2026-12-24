@@ -1,0 +1,32 @@
+<p>좀수수치는 전라남도 고흥과 가까운 섬에만 사는 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a> 무리의 물고기입니다. 다 자라도 7cm가 되지 않습니다. 세계에서 우리나라에만 있고, 그 가운데서도 작은 개울 몇 곳에만 남아 있습니다. 멸종위기 야생생물 I급입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="좀수수치의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Kichulchoia_brevifasciata-kr6-side.jpg" width="1400" height="337"/></figure>
+<!--more-->
+
+<h2>짧은 줄무늬가 늘어선 몸</h2>
+<p>몸은 가늘고 길며 옆으로 납작합니다. 노란 갈색 바탕의 등에는 구불구불한 갈색 무늬가 빽빽합니다. 옆구리에는 짧은 세로 막대 모양의 얼룩이 한 줄로 늘어섭니다. 학명 brevifasciata는 짧은 띠를 가졌다는 뜻입니다. 등지느러미와 꼬리지느러미는 투명하고 검은 점이 줄지어 있습니다. 꼬리지느러미가 시작되는 곳의 위쪽에는 눈에 띄는 검은 점이 하나 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리의 검은 점과 줄지은 무늬" src="https://mylalaland.github.io/freshwater-map/posts/img/Kichulchoia_brevifasciata-kr6-tail.jpg" width="1400" height="745"/></figure>
+<p>주둥이는 짧고 둥글며 입가에 짧은 수염이 있습니다. 눈은 작고 머리 위쪽에 있습니다. 머리에는 작은 점이 흩어져 있어 자갈 위에서는 알아보기 어렵습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="점이 흩어진 머리와 짧은 수염" src="https://mylalaland.github.io/freshwater-map/posts/img/Kichulchoia_brevifasciata-kr6-head.jpg" width="1400" height="621"/></figure>
+
+<h2>1995년에 알려진 물고기</h2>
+<p>좀수수치는 1995년에 새로운 종으로 발표되었습니다. 속 이름 Kichulchoia는 우리나라 민물고기를 평생 연구한 최기철의 이름에서 왔습니다. 이 속에는 좀수수치와 <a href="/2026/12/niwaella-multifasciata.html">수수미꾸리</a> 두 종만 있습니다. 수수미꾸리는 낙동강에 사는 고유종입니다. 2021년에 좀수수치의 미토콘드리아 유전자 전체를 읽었더니 16,646개의 염기로 이루어져 있었고, 가장 가까운 물고기는 역시 수수미꾸리였습니다.</p>
+<p>두 종은 사는 곳이 겹치지 않습니다. 낙동강과 고흥의 개울은 지금 이어져 있지 않습니다. 좀수수치가 사는 거금도와 금오도도 바다로 떨어진 섬입니다. 바닷물에서 살 수 없는 작은 물고기가 섬에 있는 것은 바다가 지금보다 낮아 땅이 이어져 있던 때에 들어왔기 때문으로 보입니다.</p>
+
+<h2>자갈 사이에서 사는 개울</h2>
+<p>좀수수치는 물살이 빠르고 바닥에 자갈이 깔린 개울에 삽니다. 고흥의 개울은 산에서 바다까지 거리가 짧고 폭도 좁습니다. 비가 오면 물이 빠르게 불고 가물면 바닥이 드러나기도 합니다. 좀수수치는 돌과 돌 사이의 좁은 틈을 드나듭니다. 몸이 가늘고 납작해서 손가락이 들어가지 않는 틈에도 들어갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 틈으로 들어가는 좀수수치" src="https://mylalaland.github.io/freshwater-map/posts/img/Kichulchoia_brevifasciata-kr6-stone.jpg" width="1400" height="1098"/></figure>
+
+<h2>한 번에 낳는 알의 수</h2>
+<p>2011년 6월부터 7월까지 산란기의 좀수수치를 조사한 연구가 있습니다. 다 자란 암컷은 4.6~7.6cm, 수컷은 4.2~5.2cm였습니다. 암컷 열 마리에 수컷이 한 마리꼴로 수컷이 매우 적었습니다. 미꾸리 무리의 수컷은 가슴지느러미에 뼈로 된 판이 있어 암컷과 구별되는 일이 많은데, 좀수수치에서는 암수를 가르는 특징이 보이지 않았습니다.</p>
+<p>암컷 한 마리가 가진 알은 평균 69개였습니다. <a href="/2026/12/misgurnus-mizolepis.html">미꾸라지</a>는 만 개가 넘는 알을 갖기도 하니 아주 적은 수입니다. 대신 알 하나는 지름 1.46mm로 몸집에 견주어 큽니다.</p>
+<table><tr><th>알을 깬 뒤</th><th>몸길이</th><th>모습</th></tr><tr><td>바로</td><td>5.5mm</td><td>배에 노른자를 달고 있음</td></tr><tr><td>6일</td><td>9.0mm</td><td>노른자를 다 씀</td></tr><tr><td>17일</td><td>12.6mm</td><td>지느러미 줄기가 모두 갖춰짐</td></tr><tr><td>80일</td><td>33mm</td><td>몸과 무늬가 어미와 비슷함</td></tr></table>
+<p>수온 25도에서 알은 66시간 만에 깨어났습니다. 석 달이 되기 전에 어미의 절반 크기로 자라는 셈입니다.</p>
+
+<h2>줄어든 개울</h2>
+<p>2012년 논문에서는 21곳을 조사해 다섯 곳에서만 좀수수치를 찾았습니다. 연구자는 다섯 곳을 상태가 좋은 곳, 보존이 필요한 곳, 이미 위협을 받는 곳으로 나누었습니다. 2018년부터 한 해 동안 거금도의 개울 열 곳을 조사했을 때는 한 하천의 일부에서만 나왔습니다. 전체 물고기의 1.27%였습니다.</p>
+<p>개울이 짧고 좁으면 공사 한 번에도 사는 곳 전체가 바뀝니다. 바닥을 긁어내고 돌을 시멘트로 붙이면 숨을 틈이 없어집니다. 좀수수치는 멸종위기 II급이었다가 2017년에 I급으로 올랐습니다. 국립생태원은 2019년에 복원 연구를 시작해 이듬해 인공 증식에 성공했습니다.</p>
+
+<h2>고흥에 모인 기록</h2>
+<p>민물고기 분포 지도의 기록은 고흥의 포두천과 도화천, 거금도의 개울에 모여 있습니다. 1994년 거금도에서 잡은 표본도 있습니다. 정확한 자리는 보호를 위해 지도에 표시하지 않습니다. 도화천에서는 2011년부터 2014년까지 해마다 나왔고, 거금도에서는 2024년에도 확인되었습니다. 거금도의 개울에서는 <a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>와 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>, <a href="/2026/11/iksookimia-hugowolfeldi.html">남방종개</a>, <a href="/2026/11/liobagrus-somjinensis.html">섬진자가사리</a>가 함께 삽니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Kichulchoia_brevifasciata">좀수수치가 사는 고흥을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">좀수수치의 분포와 서식지(2012), 산란기와 초기 생활사(2014), 거금도의 담수어류(2019), 미토콘드리아 유전체(2021)를 다룬 논문을 읽고 썼습니다.</p>
