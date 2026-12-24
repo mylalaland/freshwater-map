@@ -10,7 +10,7 @@
 <h2>귀처럼 솟은 잎집</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎집의 뾰족한 끝과 암술머리가 갈라진 암꽃, 오른쪽은 씨" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_graminea-kr6-detail.jpg" width="900" height="561"/></figure>
 <p>잎의 밑동은 넓어져 줄기를 감쌉니다. 이 잎집의 양쪽 끝이 뾰족하게 솟아 있으면 나자스말입니다. 우리나라에 사는 나자스말 무리 여섯 종 가운데 이 모양은 나자스말에만 있습니다.</p>
-<table><tr><th></th><th>나자스말</th><th>실나자스말</th><th><a href="/2026/10/najas-minor.html">가는가지나자스말</a></th></tr><tr><td>잎집 끝</td><td>귀처럼 뾰족하게 솟음</td><td>솟지 않음</td><td>반듯하게 잘림</td></tr><tr><td>잎</td><td>부드럽고 곧음</td><td>실처럼 아주 가늚</td><td>바깥으로 휨</td></tr><tr><td>씨 한 줄의 그물눈</td><td>25~35개</td><td>20개 미만</td><td>60개 이상</td></tr></table>
+<table><tr><th></th><th>나자스말</th><th><a href="/2026/10/najas-gracillima.html">실나자스말</a></th><th><a href="/2026/10/najas-minor.html">가는가지나자스말</a></th></tr><tr><td>잎집 끝</td><td>귀처럼 뾰족하게 솟음</td><td>솟지 않음</td><td>반듯하게 잘림</td></tr><tr><td>잎</td><td>부드럽고 곧음</td><td>실처럼 아주 가늚</td><td>바깥으로 휨</td></tr><tr><td>씨 한 줄의 그물눈</td><td>25~35개</td><td>20개 미만</td><td>60개 이상</td></tr></table>
 <p>표의 숫자는 2012년에 우리나라 나자스말 무리의 씨를 전자현미경으로 견준 연구에서 나왔습니다. 씨 겉의 그물눈은 종마다 크기와 모양이 달라 잎이 없어도 이름을 가릴 수 있습니다.</p>
 
 <h2>물속에서 피는 작은 꽃</h2>
