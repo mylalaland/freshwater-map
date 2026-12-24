@@ -5,7 +5,7 @@
 <h2>대가래의 잎과 줄기</h2>
 <p>가래속 식물에는 물 위에 뜨는 잎을 내는 종류가 많습니다. 대가래는 잎이 모두 물속에 잠깁니다. 잎은 길고 납작하며 너비는 0.7~3cm입니다. 가장자리가 물결처럼 주름지고 가운데 잎맥이 노랗게 도드라집니다. 끝은 갑자기 좁아져 뾰족한 침이 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가장자리가 물결치는 대가래의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-leaf.jpg" width="1400" height="945"/></figure>
-<p>잎에는 뚜렷한 자루가 있습니다. <a href="/2026/12/potamogeton-crispus.html">말즘</a>도 잎 가장자리가 물결 모양이지만 자루가 없고 톱니가 있습니다. 넓은잎말은 잎 밑이 줄기를 감쌉니다. 물속의 긴 잎이 <a href="/2026/11/potamogeton-distinctus.html">가래</a> 종류인지 알아볼 때 자루가 있는지부터 살피면 됩니다.</p>
+<p>잎에는 뚜렷한 자루가 있습니다. <a href="/2026/12/potamogeton-crispus.html">말즘</a>도 잎 가장자리가 물결 모양이지만 자루가 없고 톱니가 있습니다. <a href="/2026/10/potamogeton-perfoliatus.html">넓은잎말</a>은 잎 밑이 줄기를 감쌉니다. 물속의 긴 잎이 <a href="/2026/11/potamogeton-distinctus.html">가래</a> 종류인지 알아볼 때 자루가 있는지부터 살피면 됩니다.</p>
 <table><tr><th>종류</th><th>잎자루</th><th>잎 모양</th></tr><tr><td>대가래</td><td>있음</td><td>길고 끝에 침이 있음</td></tr><tr><td>넓은잎말</td><td>없음, 줄기를 감쌈</td><td>달걀 모양</td></tr><tr><td>말즘</td><td>없음</td><td>좁고 톱니와 주름이 있음</td></tr><tr><td>가래</td><td>있음</td><td>물에 뜨는 타원형 잎이 있음</td></tr></table>
 
 <h2>물살이 센 곳에서 자라는 방법</h2>
