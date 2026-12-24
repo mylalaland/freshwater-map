@@ -1,4 +1,4 @@
-<p>물속에서 소리를 내어 우는 물고기가 있습니다. 옛사람들은 그 소리를 '꾸구꾸구'라고 듣고 이 물고기를 구구리, 꾸구리라고 불렀습니다.</p>
+<p>물속에서 소리를 내어 우는 물고기가 있습니다. 옛사람들은 그 소리를 '꾸구꾸구'라고 듣고 이 물고기를 구구리, <a href="/2026/11/gobiobotia-macrocephala.html">꾸구리</a>라고 불렀습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="동사리 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_platycephala-kr4-side.jpg" width="1600" height="576"/></figure>
 <!--more-->
 

@@ -7,7 +7,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가장자리가 구불거리는 말즘 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-leaf.jpg" width="1100" height="1467"/></figure>
 <p><a href="/2026/12/hydrilla-verticillata.html">검정말</a>과 자주 헷갈립니다. 잎이 붙은 모양을 보면 됩니다. 말즘은 한 마디에 잎이 하나씩 어긋나게 달리고, 검정말은 한 마디에 여러 장이 빙 둘러납니다. 잎이 어긋나고 물결 모양이면 말즘입니다.</p>
 <p>느린 냇물에서는 줄기가 물살을 따라 길게 눕고, 고인 연못에서는 위로 곧게 자라 물 위까지 닿습니다. 물이 조금 탁하거나 더러워도 잘 자라서 도시의 하천에서도 볼 수 있습니다.</p>
-<p>같은 가래속의 물풀 가운데는 잎이 실처럼 가는 것도 있고, 가래처럼 물 위에 잎을 띄우는 것도 있습니다. 그 가운데 말즘은 잎 가장자리만 보아도 알 수 있어서 이름을 익히기 쉬운 편입니다.</p>
+<p>같은 가래속의 물풀 가운데는 잎이 실처럼 가는 것도 있고, <a href="/2026/11/potamogeton-distinctus.html">가래</a>처럼 물 위에 잎을 띄우는 것도 있습니다. 그 가운데 말즘은 잎 가장자리만 보아도 알 수 있어서 이름을 익히기 쉬운 편입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살을 따라 누운 말즘" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-stream.jpg" width="1400" height="1050"/></figure>
 
 <h2>겨울에 자라는 물풀</h2>

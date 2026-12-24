@@ -1,0 +1,43 @@
+<p>가래는 논과 연못의 물 위에 길쭉한 잎을 띄우는 여러해살이 물풀입니다. 예전에는 논에서 가장 뽑기 힘든 잡초로 꼽혔습니다. 잎을 뜯어내도 땅속줄기가 남아 이듬해 다시 올라왔기 때문입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 잎을 띄운 가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-whole.jpg" width="1400" height="934"/></figure>
+<!--more-->
+
+<h2>물에 뜬 잎과 물속의 잎</h2>
+<p>물 위에 뜬 잎은 길이 5~10cm, 너비 2~4cm의 긴 타원꼴입니다. 겉은 매끈하고 윤이 나며 물방울이 구릅니다. 잎맥은 잎자루에서 잎끝까지 나란히 이어집니다. 뒷면은 붉은빛을 띠는 것이 많습니다. 긴 잎자루가 있어서 물 깊이가 달라져도 잎은 물 위에 남습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란한 잎맥이 보이는 가래의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-leaf.jpg" width="1200" height="899"/></figure>
+<p>물속에 잠긴 잎은 더 좁고 얇습니다. 색도 옅어 물 밖에서는 잘 보이지 않습니다. 봄에 싹이 물 위에 닿기 전에는 이 잎으로 자라고, 물 위에 닿으면 넓은 잎을 띄웁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="봄에 물속에서 올라온 가래의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-spring.jpg" width="1300" height="867"/></figure>
+<p>일본에서는 거머리의 깔개라는 뜻의 이름으로 부릅니다. 물에 뜬 납작한 잎을 거머리가 앉는 자리로 본 이름입니다.</p>
+
+<h2>가래의 꽃과 열매</h2>
+<p>여름이 깊어지면 물 위로 굵은 이삭이 곧게 올라옵니다. 길이는 손가락 한두 마디쯤이고 누런 초록색의 작은 꽃이 빽빽하게 붙어 있습니다. 꽃 하나에 수술이 네 개, 암술이 한 개에서 세 개 있습니다. 꽃잎은 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 올라온 가래의 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-spike.jpg" width="1200" height="945"/></figure>
+<p>꽃이 피는 동안에는 이삭이 물 밖에 있어 바람에 꽃가루를 날립니다. 꽃이 지면 이삭은 물속으로 기울고 열매는 그곳에서 익습니다. 물 위에 이삭이 없다고 꽃이 피지 않은 것은 아닙니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이삭이 여러 개 올라온 가래 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-flower.jpg" width="1300" height="975"/></figure>
+
+<h2>땅속의 겨울눈</h2>
+<p>가을이 되면 땅속줄기 끝에 바나나 송이처럼 휜 겨울눈이 생깁니다. 겨울에는 잎과 줄기가 모두 썩고 이 눈만 진흙 속에 남습니다. 봄에 새로 나는 가래는 대부분 씨가 아니라 겨울눈에서 나옵니다.</p>
+<p>겨울눈이 묻힌 진흙에는 산소가 거의 없습니다. 식물은 대개 산소가 없으면 자라지 못하는데 가래의 겨울눈은 산소가 없을 때 줄기가 더 길게 자랍니다. 일본 연구자들이 그 방법을 자세히 밝혔습니다. 눈에 모아 둔 녹말을 산소 없이 분해해 힘을 얻고, 그 과정에서 알코올과 젖산이 생깁니다. </p>
+<p>그래서 가래의 싹은 깊은 진흙 속에서도 물이 있는 곳까지 올라올 수 있습니다. 싹이 가장 잘 나는 온도는 18~22℃로, 모내기 철의 논과 맞습니다.</p>
+
+<h2>가래가 벼농사에 준 피해</h2>
+<p>1970년대에는 가래가 논농사의 큰 걱정거리였습니다. 1975년의 조사에서 땅속 겨울눈의 87%가 10~20cm 깊이에 있었습니다. 손이나 호미로 뽑으면 잎과 줄기만 끊어지고 눈은 남습니다. 호미질에 땅속줄기가 잘리면 토막마다 싹이 나 오히려 늘었습니다.</p>
+<p>피해도 컸습니다. 가래를 그대로 둔 논에서는 쌀이 16% 줄었습니다. 1㎡에 625포기까지 빽빽하게 난 실험에서는 57%나 줄었습니다. 논에 준 질소의 20%쯤을 가래가 빨아들였습니다. 벼 이삭의 수가 줄어든 것이 가장 큰 원인이었습니다.</p>
+<table><tr><th>해 본 방법</th><th>결과</th></tr><tr><td>손과 호미로 뽑기</td><td>땅속줄기가 끊어져 다시 난다</td></tr><tr><td>가을에 20cm 깊이로 갈기</td><td>이듬해 가래가 63% 줄어든다</td></tr></table>
+<p>가을에 깊이 갈면 땅속의 눈이 위로 올라와 겨울 동안 얼고 마릅니다. 약이 없어도 되는 방법이었습니다.</p>
+
+<h2>요즘 논에서 줄어든 가래</h2>
+<p>2010년대에 나온 논 잡초 조사를 보면 많이 나는 풀의 목록에 가래가 없습니다. 2013년에 전국 3,434곳의 논을 조사했을 때 많이 난 풀은 피, <a href="/2026/12/pontederia-vaginalis.html">물달개비</a>, 올방개, 가막사리, 올챙이고랭이, <a href="/2026/12/sagittaria-trifolia.html">벗풀</a>이었습니다. 일본에서도 잘 듣는 제초제가 나온 뒤로 논 둘레의 가래가 거의 사라졌다고 합니다.</p>
+<p>논에서는 드물어졌지만 산골의 묵은 논과 둠벙, 저수지의 얕은 가장자리에는 아직 많습니다. 잎이 물을 덮으면 물속에 그늘이 생겨 어린 물고기와 물벌레가 숨기 좋습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="개구리밥과 함께 자란 여름의 가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-summer.jpg" width="1300" height="867"/></figure>
+
+<h2>비슷한 가래 무리 구별하기</h2>
+<p>우리나라에 자라는 가래속 식물은 열세 가지로 정리되어 있습니다. 서로 잡종을 잘 만들어서 전문가도 유전자를 보고 가립니다. 그래도 자주 만나는 것은 잎으로 나눌 수 있습니다.</p>
+<ul><li>가래: 물에 뜬 넓은 잎이 있다. 뜬 잎이 5cm를 넘는다.</li><li>애기가래: 뜬 잎이 2~3cm로 작고, 물속잎은 실처럼 가늘다.</li><li><a href="/2026/12/potamogeton-crispus.html">말즘</a>: 뜬 잎이 없다. 모든 잎이 물속에 있고 가장자리가 주름진다.</li></ul>
+<p><a href="/2026/12/marsilea-quadrifolia.html">네가래</a>와는 이름만 닮았습니다. 네가래는 잎이 네 장씩 모여 달리는 고사리 무리이고 꽃이 피지 않습니다.</p>
+
+<h2>가래를 볼 수 있는 때와 곳</h2>
+<p>봄에는 물속잎이 보이고 여름이면 물 위가 잎으로 덮입니다. 꽃이삭은 여름에서 초가을까지 올라옵니다. 물이 느리고 깊이가 무릎쯤인 둠벙과 수로를 찾으면 됩니다. 우리나라뿐 아니라 일본과 중국, 미얀마까지 퍼져 있습니다. 천천히 흐르는 도랑에서도 자라는데, 잎이 길쭉해서 물살을 덜 받습니다. 가을에는 잎이 붉은 갈색으로 변해서 멀리서도 알아볼 수 있습니다.</p>
+<p>연못에 심을 때는 화분에 담아 넣는 것이 좋습니다. 바닥 흙에 바로 심으면 땅속줄기가 온 연못으로 뻗어 나중에 걷어 내기가 어렵습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Potamogeton_distinctus">가래가 자라는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">논에 나는 가래의 생태와 방제(1975, 1976, 1977), 겨울눈의 싹트기(1990), 산소 없이 자라는 겨울눈(1999~2005), 우리나라 가래속의 분류(2020)를 다룬 논문과 일본어 위키백과를 읽고 썼습니다.</p>
