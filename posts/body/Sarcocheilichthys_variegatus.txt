@@ -14,6 +14,7 @@
 
 <h2>참중고기의 산란 방법</h2>
 <p>납자루 무리와 참중고기는 같은 조개를 쓰면서도 방법이 다릅니다. 조개에는 물이 들어가는 구멍과 나오는 구멍이 있습니다. 납자루 무리는 긴 산란관을 물이 나오는 구멍에 넣어 아가미 깊은 곳에 알을 붙입니다. 참중고기는 주로 물이 들어가는 구멍에 넣어 껍데기와 살 사이의 빈 곳에 알을 떨어뜨립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥 위의 참중고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_variegatus-kr6-palm.jpg" width="1400" height="690"/></figure>
 <p>충북 괴산 달천에서 2011년과 2013년 봄에 조개를 열어 본 연구가 있습니다. 자연에서 찾은 참중고기 알의 77%가 이 빈 곳에 있었고, 아가미 쪽에 있던 것은 23%였습니다. 산란관의 길이도 크게 다릅니다.</p>
 <table><tr><th>종</th><th>산란관 평균 길이</th></tr><tr><td>참중고기</td><td>10.5mm</td></tr><tr><td>납자루</td><td>18.4mm</td></tr><tr><td><a href="/2026/11/tanakia-signifer.html">묵납자루</a></td><td>22.0mm</td></tr><tr><td><a href="/2026/12/acheilognathus-yamatsutae.html">줄납자루</a></td><td>36.9mm</td></tr></table>
 <p>짧은 관으로 입구 가까이에 낳으면 알이 물에 밀려 나올 것 같습니다. 그런데 참중고기 알은 물을 먹으면 지름 3~4mm까지 부풉니다. 좁은 틈에서 커진 알은 쉽게 빠지지 않습니다.</p>
@@ -25,11 +26,13 @@
 
 <h2>알과 새끼의 성장</h2>
 <p>충남 청양의 지천에서 2016년 봄부터 한 해 동안 조사한 결과를 보면, 알 낳는 철은 4월 말에서 7월 중순까지이고 5월과 6월이 가장 활발했습니다. 암컷 한 마리가 품은 알은 176~836개로 평균 428개였습니다. 태어나 두 해가 지난 7cm 넘는 물고기부터 알을 낳을 수 있었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 참중고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_variegatus-kr6-hand.jpg" width="1254" height="1100"/></figure>
 <p>영산강의 참중고기에서 알을 받아 기른 연구도 있습니다. 물 온도 22℃에서 알이 깨는 데 230~240시간, 꼬박 열흘이 걸렸습니다. 갓 깬 새끼는 이미 10.7mm였습니다. <a href="/2026/12/cyprinus-carpio.html">잉어</a>나 <a href="/2026/12/carassius-auratus.html">붕어</a>의 새끼가 5mm 안팎으로 깨는 것과 견주면 두 배입니다. 알에서 깬 지 열하루 만에 14.6mm가 되고 지느러미 줄기의 수도 어미와 같아졌습니다.</p>
 <p>알의 수가 적은 대신 알이 크고, 새끼는 조개 안에서 안전하게 자라 큰 몸으로 나옵니다. 조개에 알을 맡기는 물고기에게서 자주 보이는 방식입니다.</p>
 
 <h2>참중고기가 사는 곳</h2>
 <p>참중고기는 맑은 여울 옆의 느린 물에 삽니다. 큰 돌이 있고 모래와 진흙이 조금 섞여 조개가 묻힐 수 있는 곳이면 좋습니다. 2011년에 나온 국가 적색자료집은 이 물고기를 준위협종으로 적었습니다. 당장 멸종할 정도는 아니지만 지켜보아야 한다는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 참중고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_variegatus-kr6-oblique.jpg" width="1400" height="619"/></figure>
 <p>학명은 두툼한 입술과 빛깔을 가리킵니다. Sarcocheilichthys는 살진 입술을 가진 물고기라는 뜻이고, variegatus는 여러 빛깔이라는 뜻입니다.</p>
 <p>경북 안동에서는 문동피리, 경남 하동에서는 보리피리나 망어, 성주에서는 돌피리라고 불렀습니다. 서울 둘레에서는 중고기와 함께 기름치라고 했습니다. 강원도 영월에서는 뜻밖에도 개고기였습니다. 시장에서 참중고기를 개고기라고 소개했다면 외지 사람은 꽤 놀랐을 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Sarcocheilichthys_variegatus">참중고기가 사는 곳을 지도에서 보기 →</a></p>

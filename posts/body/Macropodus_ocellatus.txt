@@ -4,6 +4,7 @@
 
 <h2>버들붕어의 생김새와 암수</h2>
 <p>다 자라면 5~7cm입니다. 등지느러미와 뒷지느러미가 몸 뒤쪽까지 길게 이어지고 꼬리지느러미는 둥급니다. 아가미뚜껑 끝에는 푸른 점이 하나 있습니다. 학명의 <i>ocellatus</i>는 눈 모양 점이 있다는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 버들붕어" src="https://mylalaland.github.io/freshwater-map/posts/img/Macropodus_ocellatus-kr6-hand.jpg" width="1312" height="1100"/></figure>
 <p>몸 색은 자주 바뀝니다. 평소에는 누런 갈색에 어두운 줄무늬가 있어서 물풀 사이에서 잘 보이지 않습니다. 수컷은 짝을 찾거나 다른 수컷과 맞설 때 몸이 어두워지고 지느러미가 붉어집니다. 등지느러미와 뒷지느러미의 끝도 수컷이 더 길고 뾰족합니다. 2000년에 새끼를 기른 연구에서는 45mm가 넘어야 암수를 겉모습으로 구별할 수 있었습니다.</p>
 
 <h2>공기를 마시는 물고기</h2>
@@ -18,6 +19,7 @@
 
 <h2>알과 새끼의 성장</h2>
 <p>2000년에 나온 연구가 이 과정을 온도별로 살폈습니다. 알을 가장 많이 낳은 온도는 28℃였고, 새끼가 가장 많이 깨어난 온도는 26℃였습니다. 여름 논물의 온도입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 버들붕어" src="https://mylalaland.github.io/freshwater-map/posts/img/Macropodus_ocellatus-kr6-net.jpg" width="1400" height="902"/></figure>
 <ul><li>알: 지름 1mm 안팎, 물에 뜹니다.</li><li>42~44시간: 3mm쯤 되는 새끼가 깨어나 거품에 매달립니다.</li><li>4~5일: 둥지를 떠나 흩어집니다. 수컷이 지키는 일도 이때 끝납니다.</li><li>40~45일: 지느러미가 다 갖추어집니다.</li><li>약 120일: 알을 낳을 수 있습니다.</li></ul>
 <p>봄에 태어난 새끼가 그해 늦여름에 어미가 될 수 있다는 뜻입니다. 여름 한철만 물이 고이는 곳에서 살기에 알맞은 속도입니다.</p>
 
@@ -32,6 +34,7 @@
 
 <h2>버들붕어의 사투리와 전설</h2>
 <p>평택과 천안에서는 팥붕어, 대전과 청양에서는 꽃붕어, 파주에서는 고들붕어라고 불렀습니다. 나주에는 까빠데기, 까파대기라는 이름이 있습니다. 까불까불 돌아다닌다고 까불테기라고 한 곳도 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="버들붕어의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Macropodus_ocellatus-kr6-body.jpg" width="1400" height="749"/></figure>
 <p>경기도 고양의 창릉천에는 백제 공주의 전설이 전합니다. 고구려 장수왕이 개로왕의 딸 버들공주를 후궁으로 달라고 했으나 개로왕이 거절했습니다. 전쟁이 나서 도읍이 무너지고 왕의 시신은 한강에 버려졌습니다. 공주는 물고기가 되어서라도 아버지를 찾겠다며 냇물에 몸을 던졌고, 이튿날 그 물에 처음 보는 물고기가 떼 지어 나타났다고 합니다.</p>
 <p>장수왕이 475년에 백제의 도읍 한성을 빼앗고 개로왕을 죽인 것은 역사에 있는 일입니다. 버들공주는 역사책에 나오지 않습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Macropodus_ocellatus">버들붕어가 사는 곳을 지도에서 보기 →</a></p>

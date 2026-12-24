@@ -4,11 +4,13 @@
 
 <h2>갈겨니와 참갈겨니의 차이</h2>
 <p><a href="/2026/12/zacco-platypus.html">피라미</a>와 견주면 갈겨니는 머리도 눈도 큽니다. 그리고 동자 위에 붉은 반달이 얹혀 있습니다. 이 반달이 오랫동안 갈겨니의 표시였는데, 2005년에 반달이 없는 무리가 <a href="/2026/12/nipponocypris-koreanus.html">참갈겨니</a>라는 다른 종으로 갈라져 나갔습니다. 옛 책과 기록에 '갈겨니'라고 적힌 물고기의 많은 수가 지금의 참갈겨니입니다. 오래된 기록을 읽을 때는 어느 강에서 잡았는지를 함께 보아야 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 갈겨니" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_temminckii-kr6-oblique.jpg" width="1400" height="614"/></figure>
 <table><tbody><tr><th></th><th>갈겨니</th><th>참갈겨니</th></tr><tr><th>동자 위 붉은 반달</th><td>있음</td><td>없음</td></tr><tr><th>등에서 옆줄까지 비늘</th><td>10.5~12.5줄</td><td>9~10줄</td></tr><tr><th>가슴지느러미 앞의 붉은 띠</th><td>없음</td><td>있는 무리가 많음</td></tr><tr><th>사는 강</th><td>동진강, 영산강, 섬진강, 탐진강, 낙동강</td><td>영산강을 뺀 대부분의 강</td></tr></tbody></table>
 <p>비늘이 잘아서 옆줄을 따라 46~56개나 됩니다.</p>
 
 <h2>갈겨니가 좋아하는 물</h2>
 <p>섬진강과 낙동강처럼 두 종이 함께 사는 곳에서는 자리가 갈립니다. 참갈겨니가 여울을 차지하고 갈겨니는 물이 느린 웅덩이 쪽에 모입니다. 나무가 물 위로 가지를 드리운 곳을 특히 좋아합니다. 그늘이 있고, 벌레가 떨어지기 때문입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 갈겨니" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_temminckii-kr6-water.jpg" width="1400" height="991"/></figure>
 <p>갈겨니는 바닥보다 물 중간과 겉을 봅니다. 파리나 개미가 톡 떨어지면 두세 마리가 한꺼번에 튀어 오릅니다. 가짜 파리를 쓰는 플라이낚시에 잘 걸리는 것도 이 버릇 때문입니다. 물속 벌레와 돌에 낀 말도 먹습니다.</p>
 
 <h2>산란기의 몸 색과 어린 갈겨니</h2>
@@ -23,6 +25,7 @@
 
 <h2>갈겨니의 분류와 유전자</h2>
 <p>일본에서도 비슷한 일이 있었습니다. '가와무쓰'라 부르던 물고기 안에 비늘이 더 잔 무리가 섞여 있었고, 2003년에 '누마무쓰'라는 다른 종으로 나뉘었습니다. 이름을 풀면 '강의 무쓰'와 '늪의 무쓰'입니다. 두 해 뒤에 우리나라에서 갈겨니와 참갈겨니가 갈렸습니다. 두 나라 모두에서 가장 흔한 물고기가 사실은 둘이었던 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 갈겨니 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_temminckii-kr6-school.jpg" width="1400" height="670"/></figure>
 <p>유전자로 보면 이야기가 더 재미있습니다. 2009년에 미토콘드리아 유전자를 견준 연구에서 우리나라 남쪽 강의 갈겨니는 일본의 갈겨니와 비슷했습니다. 빙하기에 바다가 물러나 두 땅의 강이 이어졌던 때의 자취로 풀이합니다. 학명의 속도 바뀌었습니다. 오래 피라미와 같은 <i>Zacco</i>에 두었다가, 피라미와는 갈래가 다르다고 보아 지금은 <i>Nipponocypris</i>로 적는 일이 많습니다. 옛 논문을 찾으려면 두 이름으로 다 찾아야 합니다.</p>
 <p>흔하다고 마음 놓을 물고기는 아닙니다. 바닥을 파내고 둑을 곧게 편 냇물에서는 갈겨니가 먼저 줄고 피라미가 그 자리를 메웁니다. 낙동강 가의 마을 도랑에 아직 눈 큰 물고기가 산다면 그 도랑은 꽤 잘 지켜진 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Nipponocypris_temminckii">갈겨니와 참갈겨니가 갈리는 곳을 지도에서 보기 →</a></p>

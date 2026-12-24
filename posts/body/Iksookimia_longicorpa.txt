@@ -10,6 +10,7 @@
 <h2>왕종개와 참종개, 기름종개 구별하기</h2>
 <table><tr><th>종</th><th>옆구리 무늬</th><th>사는 강</th></tr><tr><td>왕종개</td><td>세로로 긴 무늬 10개 안팎. 몸이 굵고 큼</td><td>섬진강, 낙동강과 남해로 흐르는 하천</td></tr><tr><td><a href="/2026/12/iksookimia-koreensis.html">참종개</a></td><td>가는 세로무늬가 10개 넘게 이어짐</td><td>한강, 금강, 만경강, 동진강 등</td></tr><tr><td><a href="/2026/12/cobitis-hankugensis.html">기름종개</a></td><td>점이 줄지어 있고 그 사이에 가는 점무늬</td><td>낙동강</td></tr></table>
 <p>가장 쉬운 단서는 강입니다. 왕종개와 참종개는 사는 강이 거의 나뉘어 있습니다. 미꾸리 무리는 물을 떠나 산을 넘지 못하므로, 산줄기로 갈라진 강마다 다른 종이 되었습니다. 왕종개가 든 참종개속에는 이렇게 강에 따라 갈라진 우리나라 물고기가 여럿 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 왕종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_longicorpa-kr6-oblique.jpg" width="1400" height="546"/></figure>
 <p>낙동강 위쪽에서는 왕종개와 기름종개가 함께 살고, 둘 사이에서 생긴 잡종 무리도 많이 나옵니다. 이곳에서는 무늬가 왕종개와 기름종개의 중간쯤인 물고기를 만날 수 있습니다.</p>
 
 <h2>왕종개의 하루와 겨울나기</h2>
@@ -23,10 +24,12 @@
 
 <h2>왕종개의 암컷과 수컷</h2>
 <p>태어난 지 13~14개월이 지나면 수컷의 가슴지느러미에 단단한 뼈판이 생깁니다. 지느러미의 두 번째 줄기가 두껍고 넓어진 것입니다. 이 뼈판으로 암컷과 수컷을 가릴 수 있습니다. 참종개와 기름종개의 수컷에도 뼈판이 있고, 모양이 종마다 달라 분류할 때 씁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 왕종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_longicorpa-kr6-hand.jpg" width="1400" height="717"/></figure>
 <p>같은 나이라도 암컷이 더 큽니다. 조사에서 잡힌 왕종개는 암컷 425마리, 수컷 274마리로 암컷이 훨씬 많았습니다. 가장 큰 수컷은 14.5cm, 가장 큰 암컷은 18.1cm였습니다. 네 살이 넘게 산 것도 암컷뿐이었습니다.</p>
 
 <h2>산란과 새끼의 성장</h2>
 <p>알 낳는 때는 6월 초에서 중순입니다. 물 온도가 20~24℃인 두 주 남짓한 동안에 몰아서 낳습니다. 알을 낳고 난 암컷은 몸 가운데에 핏자국이 있고 빛깔이 흐려져 있었습니다. 짝짓기 때 수컷이 몸을 감아 조이는 미꾸리 무리의 버릇 때문에 생긴 자국으로 볼 수 있습니다. 암컷이 품은 알은 1,455~5,405개로, 두 살은 평균 1,766개, 네 살은 3,878개였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 왕종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_longicorpa-kr6-net.jpg" width="1400" height="742"/></figure>
 <p>남원의 임천강에서 잡은 왕종개로 알을 받아 기른 연구도 있습니다. 알은 밝은 노란색이고 지름이 1.5mm입니다. 23~25℃에서 이틀에서 사흘 만에 깼고 새끼는 5.1mm였습니다. 깬 직후의 새끼는 실 같은 겉아가미를 밖으로 내놓고 있다가 닷새쯤 지나 아가미뚜껑으로 덮습니다. 스무닷새째에 지느러미가 모두 갖추어지고, 마흔 날째부터 옆구리에 무늬가 나타납니다. 100일이 지나 4cm 가까이 자라면 어미와 무늬가 같아집니다.</p>
 <p>자라는 속도는 빠른 편입니다. 섬진강에서는 6월에 태어난 새끼가 11월 말에 7cm가 넘었습니다.</p>
 

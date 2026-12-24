@@ -22,6 +22,7 @@
 
 <h2>끄리의 학명</h2>
 <p>우리나라의 끄리는 오래도록 <i>Opsariichthys uncirostris amurensis</i>, 아무르강의 이름을 단 아종으로 적었습니다. 요즘은 이 아종을 독립한 종 <i>Opsariichthys amurensis</i>로 보는 목록도 있습니다. 일본의 것과 갈라진 지 오래되어 다른 물고기로 볼 만하다는 것입니다. 사진을 모으는 사이트에서 끄리를 찾을 때 옛 학명으로 아무것도 나오지 않는다면 이 이름을 넣어 보세요.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강에서 잡은 끄리" src="https://mylalaland.github.io/freshwater-map/posts/img/Opsariichthys_uncirostris-kr6-river.jpg" width="825" height="1100"/></figure>
 <p>물이 넓고 흐름이 느린 강이나 댐 상류에서, 저녁 무렵 작은 물고기들이 갑자기 비처럼 튀어 오를 때가 있습니다. 그 아래에 끄리가 있습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Opsariichthys_uncirostris">끄리가 사는 강을 지도에서 찾기 →</a></p>
 <p style="font-size:.85em;opacity:.75">낙동강 하구 어린 끄리의 먹이(2014), 비와호 끄리와 은어의 좌우성(2021)을 다룬 논문과 국내 어류 도감을 읽고 썼습니다.</p>

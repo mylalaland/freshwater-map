@@ -18,6 +18,7 @@
 
 <h2>무리 지어 만드는 둥지</h2>
 <p>늦봄부터 여름까지 수컷이 얕은 바닥을 꼬리로 쓸어 둥근 둥지를 만듭니다. 한강 물줄기의 댐 호수에서 잰 둥지는 지름이 평균 42cm, 깊이가 10cm쯤이었습니다. 물 깊이는 평균 56cm이고 물가에서 2m가 안 되는 곳이라 둑에서도 내려다보입니다. 한 마리가 따로 만들지 않고 여럿이 모여 만들기 때문에, 바닥에 접시를 늘어놓은 것 같습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 블루길" src="https://mylalaland.github.io/freshwater-map/posts/img/Lepomis_macrochirus-kr6-net.jpg" width="1239" height="1100"/></figure>
 <p>암컷이 알을 낳고 가면 수컷이 남아 지킵니다. 지느러미로 물을 부쳐 주고, 알을 먹으러 오는 물고기를 쫓습니다. 새끼가 헤엄쳐 나갈 때까지 자리를 뜨지 않습니다.</p>
 
 <h2>암컷인 척하는 수컷</h2>
@@ -27,10 +28,12 @@
 
 <h2>블루길을 먹는 새</h2>
 <p>우리나라 호수에서 블루길을 먹는 동물도 있습니다. 백로와 가마우지가 새끼 블루길을 잡아먹고, 큰 배스도 먹습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="블루길을 문 백로" src="https://mylalaland.github.io/freshwater-map/posts/img/Lepomis_macrochirus-kr6-heron.jpg" width="1400" height="933"/></figure>
 <p>그래도 이들만으로 수가 줄지는 않습니다. 그래서 산란기에 둥지를 찾아 없애거나 물 높이를 낮추어 둥지를 말리는 방법을 함께 씁니다. 둥지가 얕은 물가에 몰려 있어서 가능한 방법입니다.</p>
 
 <h2>낚시에 블루길이 걸렸을 때</h2>
 <p>블루길은 입이 작고 먹성이 좋아서 붕어 낚시를 하다 보면 자주 걸립니다. 잡은 블루길을 산 채로 가지고 다니거나 다른 저수지에 넣으면 안 됩니다. 지금 전국에 퍼진 블루길 가운데 일부도 그렇게 사람 손으로 옮겨진 것으로 봅니다. 지역에 따라서는 낚시로 잡은 블루길과 배스를 사 주는 곳도 있으니, 자주 다니는 저수지가 있다면 시군청에 물어볼 만합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 블루길" src="https://mylalaland.github.io/freshwater-map/posts/img/Lepomis_macrochirus-kr6-oblique.jpg" width="1400" height="720"/></figure>
 <p>먹을 수 없는 물고기는 아닙니다. 살이 희고 담백해서 미국에서는 튀겨 먹는 흔한 민물고기입니다. 우리나라에서 찾는 사람이 적은 것은 맛보다 크기 때문입니다. 저수지에서 잡히는 것은 대개 손바닥보다 작고 납작해서 살이 얼마 나오지 않습니다.</p>
 <p>1969년에 들여온 510마리가 반세기 만에 전국의 강과 저수지에 퍼졌습니다. 이제 와서 모두 없애기는 어렵습니다. 아직 없는 곳에 들어가지 않게 막고, 이미 있는 곳에서는 산란기마다 꾸준히 수를 줄이는 것이 지금 할 수 있는 일입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Lepomis_macrochirus">블루길이 나온 곳을 지도에서 보기 →</a></p>

@@ -5,6 +5,7 @@
 <h2>미꾸리와 미꾸라지 구별하기</h2>
 <table><tbody><tr><th></th><th>미꾸리</th><th>미꾸라지</th></tr><tr><th>몸통</th><td>둥긂</td><td>옆으로 납작함</td></tr><tr><th>가장 긴 수염</th><td>짧은 편</td><td>길게 늘어짐</td></tr><tr><th>꼬리자루</th><td>위아래가 밋밋함</td><td>위아래로 칼날 같은 살이 섬</td></tr><tr><th>꼬리 시작점 위쪽</th><td>작고 또렷한 검은 점</td><td>점이 없거나 흐림</td></tr></tbody></table>
 <p>네 가지 가운데 냇가에서 가장 쓸모 있는 것은 꼬리의 점입니다. 미끄러워서 오래 들고 볼 수 없으니 한곳만 보는 편이 낫습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr6-oblique.jpg" width="1400" height="487"/></figure>
 <p>그런데도 답이 안 나오는 개체가 있습니다. 두 종은 섞이기도 해서, 겉모습만으로 가를 수 없는 잡종을 유전자로 가려내는 연구가 따로 있을 정도입니다.</p>
 
 <h2>미꾸리의 수염과 먹이</h2>
@@ -19,6 +20,7 @@
 
 <h2>미꾸리의 짝짓기와 산란</h2>
 <p>6월과 7월, 물이 찬 논과 도랑에서 수컷은 암컷의 허리를 제 몸으로 한 바퀴 감아 조입니다. 그 힘으로 암컷이 알을 쏟고 수컷이 정액을 뿌립니다. 암컷 한 마리가 낳는 알은 2천 개에서 1만 5천 개입니다. 알은 이삼일에서 엿새면 깨어나고, 한두 해가 지나면 새끼가 어미가 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="진흙 위의 미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr6-mud.jpg" width="1400" height="1031"/></figure>
 <p>암수는 가슴지느러미로 압니다. 수컷 것은 길고 끝이 뾰족하며 밑동에 단단한 뼈판이 있습니다. 암컷 것은 짧고 둥급니다. 몸은 대개 암컷이 더 큽니다. 보통 15cm쯤이고 30cm까지 자란 기록이 있습니다.</p>
 
 <h2>어미와 유전자가 똑같은 새끼</h2>

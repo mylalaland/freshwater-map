@@ -10,6 +10,7 @@
 
 <h2>눈동자개와 동자개 구별하기</h2>
 <p>우리나라의 동자개 무리는 서로 닮아서 어부도 한꺼번에 빠가사리라고 부릅니다. 가장 쉬운 구별점은 꼬리지느러미입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 눈동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudobagrus_koreanus-kr6-oblique.jpg" width="1400" height="655"/></figure>
 <table><tr><th></th><th>꼬리지느러미</th><th>몸</th></tr><tr><td>눈동자개</td><td>가운데가 아주 얕게 파임</td><td>가늘고 길며 무늬 없는 갈색</td></tr><tr><td>동자개</td><td>깊게 두 갈래</td><td>굵고, 노란 바탕에 검은 무늬</td></tr><tr><td><a href="/2026/11/coreobagrus-brevicorpus.html">꼬치동자개</a></td><td>얕게 파임</td><td>짧고 작으며 노란 얼룩. 낙동강의 멸종위기종</td></tr></table>
 <p>꼬치동자개는 낙동강 위쪽에만 사는 멸종위기 야생생물 I급이고 천연기념물입니다. 낙동강에서 작고 통통한 동자개 무리를 만났다면 바로 놓아 주어야 합니다.</p>
 <p>학명도 자료마다 다릅니다. 오래된 책에는 슈도바그루스속으로, 요즘 자료에는 동자개와 같은 타키수루스속으로 적힌 것이 많습니다. 동자개 무리의 나누는 법이 아직 정리되는 중이기 때문입니다. 뒤에 붙은 koreanus는 한국의 물고기라는 뜻으로 어느 쪽에서나 같습니다.</p>
@@ -21,12 +22,14 @@
 
 <h2>암컷과 수컷이 나뉘는 시기</h2>
 <p>눈동자개는 양식을 하려고 알에서부터 기르며 조사한 적이 있습니다. 2008년에 부화한 날부터 250일까지 몸속의 알집과 정소가 어떻게 만들어지는지 살핀 연구입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 눈동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudobagrus_koreanus-kr6-hand.jpg" width="1323" height="1100"/></figure>
 <p>깬 지 하루 된 새끼는 7mm가 채 되지 않습니다. 이때 벌써 나중에 알이나 정자가 될 세포가 보였습니다. 스물닷새째, 몸길이 12mm쯤 되었을 때 암컷이 될 새끼에게서 알집의 빈 공간이 생기기 시작했습니다. 정소가 될 새끼에게서는 서른 날째에 변화가 나타났습니다. 암컷이 며칠 먼저 갈라지는 셈입니다. 250일이 지나 3.5~5cm가 되었을 때는 암컷의 알집이 알이 될 세포로 가득했습니다.</p>
 <p>물고기 가운데에는 어릴 때 모두 암컷처럼 자라다가 일부가 수컷으로 바뀌는 종도 있습니다. 눈동자개는 처음부터 암컷과 수컷의 길이 따로 나뉘었습니다. 암컷이나 수컷만 골라 기르는 기술을 만들 때 꼭 알아야 하는 성질입니다.</p>
 <p>250일을 길러도 5cm 안팎이라는 점도 눈여겨볼 만합니다. 20cm가 넘는 어른이 되기까지는 여러 해가 걸립니다.</p>
 
 <h2>눈동자개가 사는 곳과 산란</h2>
 <p>눈동자개는 서해와 남해로 흐르는 강의 위쪽과 가운데에 삽니다. 모래와 자갈이 깔리고 큰 돌이 있는 곳을 좋아합니다. 낮에는 돌 밑에서 가만히 있다가 해가 지면 나와서 물속 벌레와 작은 물고기를 먹습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="눈동자개의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudobagrus_koreanus-kr6-body.jpg" width="1400" height="683"/></figure>
 <p>알을 낳는 때는 5월과 6월입니다. 여러 마리가 한곳에 모여 바닥에 웅덩이를 파고 알을 낳습니다. 이때 바닥이 흙탕물에 덮이면 알이 숨을 쉬지 못합니다. 장마 전의 강 공사가 이런 물고기에게 해로운 까닭입니다.</p>
 <p>맑은 강가에서 밤에 손전등으로 얕은 곳을 비추면 돌 사이를 천천히 지나가는 눈동자개를 볼 수 있습니다. 불빛을 오래 받으면 금방 돌 밑으로 숨습니다. 꼬리 끝이 거의 반듯하고 몸이 길쭉하면 눈동자개, 꼬리가 깊게 갈라졌으면 동자개입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Pseudobagrus_koreanus">눈동자개가 사는 곳을 지도에서 보기 →</a></p>

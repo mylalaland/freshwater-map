@@ -14,6 +14,7 @@
 
 <h2>새끼의 겨울나기</h2>
 <p>납지리의 새끼는 물이 차가워지면 자라던 것을 멈춥니다. 이것을 휴면이라고 합니다. 곰의 겨울잠과 달리 몸이 만들어지는 과정 자체가 멈춥니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥 위의 납지리" src="https://mylalaland.github.io/freshwater-map/posts/img/Acheilognathus_rhombeus-kr6-palm.jpg" width="1400" height="1029"/></figure>
 <p>봉서천에서 달마다 조개를 열어 본 결과가 이를 잘 보여 줍니다. 10월부터 3월까지 나온 597마리는 거의 모두 눈이 생기지 않은 상태였습니다. 눈이 생긴 것은 단 한 마리였습니다. 4월이 되자 네 마리 가운데 세 마리에게 눈이 생겼고, 5월에는 모두 눈이 있었습니다. 겨울 내내 거의 그대로 있다가 봄 두 달 사이에 빠르게 자란 것입니다.</p>
 <p>같은 하천에서 2019년부터 2020년까지 다시 조사한 연구도 결과가 비슷합니다. 첫 알은 물 온도가 19.6℃이던 9월 29일에 나왔습니다. 그 뒤 성장이 느려지다가 멈추었고, 이듬해 3월 30일 무렵 물이 따뜻해지면서 다시 자라기 시작했습니다.</p>
 
@@ -24,6 +25,7 @@
 
 <h2>암컷이 품는 알의 수</h2>
 <p>봉서천의 암컷이 품은 성숙한 알은 17개에서 75개, 평균 36개였습니다. <a href="/2026/12/carassius-auratus.html">붕어</a>가 수만 개를 낳는 것과 견주면 아주 적습니다. 조개 안은 물속보다 안전해서 알을 많이 낳지 않아도 됩니다. 그만큼 알 하나하나는 크고 노른자가 많습니다. 겨울을 나는 동안 새끼는 이 노른자로 버팁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 납지리" src="https://mylalaland.github.io/freshwater-map/posts/img/Acheilognathus_rhombeus-kr6-hand.jpg" width="1400" height="1034"/></figure>
 
 <h2>납지리가 사는 곳</h2>
 <p>서해와 남해로 흐르는 강과 저수지에 두루 삽니다. 물살이 느리고 물풀이 있는 곳을 좋아하고, 먹이는 물풀과 조류, 작은 물벌레입니다. 일본에도 같은 종이 삽니다. 가까운 종인 <a href="/2026/12/acheilognathus-macropterus.html">큰납지리</a>는 몸이 더 크고 봄에 알을 낳습니다.</p>

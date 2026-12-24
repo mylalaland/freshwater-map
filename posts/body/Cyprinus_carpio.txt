@@ -15,18 +15,21 @@
 <h2>수온에 따라 달라지는 잉어의 생활</h2>
 <ul><li><b>한겨울</b> 깊은 곳에 모여 거의 먹지 않습니다.</li><li><b>15℃</b> 바닥을 뒤지며 먹이를 찾기 시작합니다.</li><li><b>18℃</b> 알을 낳습니다.</li><li><b>25~28℃</b> 가장 잘 먹고 가장 빨리 자랍니다.</li></ul>
 <p>큰비가 와서 강물이 불면 하구까지, 때로는 바다 쪽으로 멀리 떠밀려 가기도 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어를 문 왜가리" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr6-heron.jpg" width="1400" height="986"/></figure>
 
 <h2>잉어를 기른 역사</h2>
 <p>사람이 기른 물고기 가운데 잉어보다 오래된 것은 없다고 합니다. 기원전 500년 무렵 중국에서 쓴 『양어경』에 벌써 잉어 기르는 법이 자세히 나옵니다. 우리말 '잉어'는 한자 이어(鯉魚)에서 왔는데, 1489년에 나온 의학책 『구급간이방언해』에 옛 한글 표기가 보입니다.</p>
 <p>옛 그림 속 잉어는 비늘이 듬성듬성 크게 그려지곤 합니다. 진짜 잉어의 옆줄 비늘은 30개에서 33개 사이인데, 큰 비늘을 돋보이게 하려고 수를 줄여 그린 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr3-photo.jpg" width="1600" height="768"/></figure>
 <p>연못의 비단잉어도 잉어입니다. 19세기 초 일본 니가타의 농가에서 색이 다른 잉어를 골라 기른 데서 시작했습니다. 하얀 바탕에 붉은 무늬가 든 것도 풀어놓고 몇 세대가 지나면 차츰 강가의 누런 잉어로 돌아갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주황색 비단잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr6-koi.jpg" width="1400" height="806"/></figure>
 
 <h2>잉어와 붕어의 염색체</h2>
 <p><a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a> 같은 잉어과 물고기는 염색체가 대개 50개입니다. 잉어는 100개입니다. 아득한 옛날 조상의 염색체가 통째로 두 벌이 되었기 때문입니다. 붕어도 같은 조상에게서 100개를 물려받았고, 그래서 잉어와 붕어는 드물게 잡종을 만듭니다. 수염이 있는 듯 없는 듯 짧거나 한 쌍뿐이면 그런 물고기일 수 있습니다.</p>
 
 <h2>외국으로 퍼진 잉어</h2>
 <p>미국에서 잉어는 골칫거리로 꼽힙니다. 바닥을 파헤치는 버릇 때문에 물이 흐려지고, 뜬 흙이 물풀을 덮어 버리기 때문입니다. 우리나라 강에서도 양어장에서 기른 어린 잉어를 오랫동안 풀어 왔습니다. 그래서 지금 만나는 잉어가 본디 그 강에 살던 핏줄인지는 겉모습만으로 알기 어렵습니다. 요즘 학자들은 동아시아 잉어를 유럽 잉어와 떼어 <i>Cyprinus rubrofuscus</i>라고 부르기도 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 잉어" src="https://mylalaland.github.io/freshwater-map/posts/img/Cyprinus_carpio-kr6-water.jpg" width="1400" height="934"/></figure>
 <p>그래도 우리에게 잉어는 가까운 물고기입니다. 도시의 하천에서도 다리 위에서 내려다보면 팔뚝만 한 잉어가 떼 지어 다닙니다. 물이 어지간히 흐려도 견디고, 사람이 다가가도 멀리 달아나지 않습니다. 과자나 빵을 던져 주는 사람이 많은데, 먹고 남은 것이 가라앉아 썩으면 물이 나빠지니 주지 않는 편이 낫습니다.</p>
 <p>잉어를 제대로 보기 좋은 때는 오월입니다. 비가 그친 아침에 풀이 우거진 물가에서 철썩거리는 소리가 나면 조용히 다가가 보세요. 등지느러미를 물 밖에 내놓고 몰려다니는 잉어 떼를 볼 수 있습니다. 소란이 지나간 뒤 물에 잠긴 풀잎을 보면 좁쌀만 한 알이 다닥다닥 붙어 있습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Cyprinus_carpio">잉어를 만날 수 있는 하천, 지도에서 찾기 →</a></p>

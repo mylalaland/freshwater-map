@@ -15,11 +15,13 @@
 
 <h2>금강 참몰개의 크기와 나이</h2>
 <p>2016년에 발표된 금강 연구에서 몸길이로 나이를 나눈 결과입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 참몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_chankaensis-kr6-hand.jpg" width="1400" height="636"/></figure>
 <ul><li>만 한 살: 55~70mm</li><li>만 두 살: 71~90mm</li><li>만 세 살 이상: 91mm가 넘음</li></ul>
 <p>남한강의 몰개는 만 두 살이 51~74mm였으니 같은 나이라면 참몰개가 훨씬 큽니다. 두 살이 넘으면 알을 낳을 수 있습니다. 암컷과 수컷의 수는 암컷 100마리에 수컷 86마리꼴로 암컷이 조금 많았습니다.</p>
 
 <h2>참몰개의 산란</h2>
 <p>금강에서는 6월과 7월에 알을 낳았습니다. 물 온도가 25~26℃까지 오른 한여름입니다. <a href="/2026/12/coreoperca-herzi.html">꺽지</a>나 <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>가 봄에 알을 낳는 것보다 두 달쯤 늦습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 참몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_chankaensis-kr6-net.jpg" width="1400" height="743"/></figure>
 <p>암컷 한 마리가 품은 알은 평균 2,219개, 알의 지름은 0.85mm였습니다. 알이 작은 대신 수가 많습니다. 알을 지키는 버릇은 알려지지 않았습니다. 장마철의 큰물에 많은 알과 새끼가 떠내려가더라도 일부가 살아남아 무리를 잇습니다.</p>
 
 <h2>참몰개의 먹이</h2>

@@ -14,6 +14,7 @@
 
 <h2>꾹저구의 암컷과 수컷</h2>
 <p>가장 쉬운 구별점은 입입니다. 수컷의 위턱은 눈 뒤쪽을 훨씬 지나서까지 길게 뻗습니다. 암컷의 위턱은 그보다 짧습니다. 수컷은 머리도 길고 가슴지느러미도 큽니다. 암컷이 수컷보다 큰 것은 몸의 높이뿐이었습니다. 알을 품어야 하기 때문입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_urotaenia-kr6-hand.jpg" width="1400" height="981"/></figure>
 <p>알 낳는 철에는 암컷이 더 화려합니다. 머리 아래쪽과 배지느러미, 앞쪽 등지느러미 가장자리가 새까맣게 되고 배는 짙은 노란색이 됩니다. 물고기는 대개 수컷이 화려해지는데 꾹저구는 반대입니다.</p>
 
 <h2>꾹저구의 산란과 알 지키기</h2>
@@ -32,6 +33,7 @@
 
 <h2>꾹저구를 볼 수 있는 곳</h2>
 <p>제주도를 포함한 바닷가의 하천에 널리 살고 일본과 러시아 동쪽에도 있습니다. 동해안에서는 하천이 바다와 만나는 곳에서 조금 위쪽, 물풀이 있고 물살이 느린 곳에 많습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 속의 꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_urotaenia-kr6-stream.jpg" width="1400" height="877"/></figure>
 
 <h2>꾹저구라는 이름의 유래</h2>
 <p>꾹저구라는 이름에는 송강 정철이 나오는 이야기가 붙어 있습니다. 정철은 1580년에 강원도 관찰사가 되었습니다. 강릉 연곡을 돌아볼 때 바람이 몹시 불어 고깃배가 나가지 못했습니다. 대접할 거리가 없던 고을 사람들은 연곡천에서 민물고기를 잡아 탕을 끓여 올렸습니다.</p>

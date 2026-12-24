@@ -11,10 +11,12 @@
 <h2>갈문망둑과 밀어 구별하기</h2>
 <table><tr><th></th><th>갈문망둑</th><th>밀어</th></tr><tr><td>얼굴</td><td>뺨에 벌레가 지나간 듯한 구불구불한 무늬</td><td>눈에서 주둥이로 내려오는 붉은 줄</td></tr><tr><td>머리 뒤쪽</td><td>눈 바로 뒤까지 비늘이 있음</td><td>비늘이 눈까지 오지 않음</td></tr><tr><td>빨판</td><td>앞뒤로 긴 타원형</td><td>둥근 접시 모양</td></tr><tr><td>사는 곳</td><td>강 하류와 저수지의 느린 물</td><td>자갈이 깔린 여울</td></tr></table>
 <p>물가에서는 얼굴을 먼저 보면 됩니다. 눈앞에 붉은 줄이 뚜렷하면 밀어입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 갈문망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_giurinus-kr6-oblique.jpg" width="1400" height="1014"/></figure>
 <p>갈문망둑 안에서도 지역에 따라 차이가 있습니다. 1997년에 우리나라 여러 곳의 갈문망둑을 견준 연구는 이들을 다섯 가지로 나누었습니다. 꼬리지느러미에 줄무늬가 있는 무리와 없는 무리가 있고, 유전자로 보아도 세 무리가 나머지 둘과 달랐습니다. 지금은 모두 한 종으로 적지만 더 조사할 거리가 남아 있습니다.</p>
 
 <h2>갈문망둑의 산란 방법</h2>
 <p>경기도 시흥의 보통천에서 잡은 갈문망둑을 수조에서 기르며 알 낳는 모습을 관찰한 연구가 있습니다. 2024년에 발표되었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="장갑 위의 갈문망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_giurinus-kr6-glove.jpg" width="1400" height="955"/></figure>
 <p>수컷은 먼저 산란할 통을 차지하고 안쪽 벽에 붙어 움직입니다. 암컷이 가까이 오면 다가가서 입을 크게 벌리고 등지느러미와 뒷지느러미를 활짝 폅니다. 암컷이 통 안으로 들어가 위쪽 벽에 알을 붙이면 수컷이 뒤따라 정액을 뿌립니다.</p>
 <p>알을 다 낳은 암컷은 바로 떠나고 수컷만 남습니다. 수컷은 알이 깰 때까지 다른 물고기를 막고, 가슴지느러미와 꼬리지느러미를 흔들어 알에 새 물을 보냅니다. 자연에서는 강바닥의 돌 아랫면에 알을 붙입니다. 산란기는 여름부터 이른 가을까지로 밀어보다 늦습니다.</p>
 
@@ -26,6 +28,7 @@
 
 <h2>갈문망둑의 먹이와 소화관</h2>
 <p>갈문망둑은 물속 벌레와 작은 새우 무리, 물벼룩을 많이 먹고 돌에 붙은 말도 먹습니다. 2005년에 제주 바닷가의 갈문망둑을 해부한 연구를 보면 창자가 짧습니다. 몸길이의 절반이 안 되는 0.42배입니다. 풀을 먹는 물고기는 창자가 몸길이의 몇 배나 되므로, 갈문망둑은 동물 먹이를 소화하는 데 알맞은 몸입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위의 갈문망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_giurinus-kr6-gravel.jpg" width="1400" height="946"/></figure>
 <p>위에는 소화액을 내는 샘이 잘 발달했고, 식도에는 끈끈한 물을 내는 세포가 가장 많았습니다. 딱딱한 먹이가 지나갈 때 식도가 다치지 않게 하고 삼키기 쉽게 하는 것으로 풀이됩니다.</p>
 
 <h2>갈문망둑이 사는 곳</h2>

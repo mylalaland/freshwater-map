@@ -15,11 +15,13 @@
 
 <h2>퉁가리가 먹이를 먹는 시간</h2>
 <p>퉁가리가 언제 무엇을 먹는지 조사한 연구가 2007년에 나왔습니다. 충주 한포천에서 가을과 겨울, 봄, 여름에 한 번씩 모두 202마리를 살폈습니다. 하루 네 번 시간을 정해 잡아서 위가 얼마나 찼는지도 재었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 퉁가리" src="https://mylalaland.github.io/freshwater-map/posts/img/Liobagrus_andersoni-kr6-hand.jpg" width="1400" height="599"/></figure>
 <table><tr><th>시간</th><th>몸무게에 견준 먹이의 양(‰)</th></tr><tr><td>새벽 2~3시</td><td>5.75</td></tr><tr><td>아침 7~8시</td><td>1.52</td></tr><tr><td>낮 12~1시</td><td>0.51</td></tr><tr><td>저녁 7~8시</td><td>2.51</td></tr></table>
 <p>한낮의 위는 거의 비어 있고 한밤에는 그 열 배가 넘게 차 있었습니다. 해가 지면 먹기 시작해 새벽에 가장 많이 먹고, 해가 뜨면 그칩니다. 낮에 돌을 들추어 만나는 퉁가리는 쉬고 있는 퉁가리입니다.</p>
 
 <h2>퉁가리의 먹이</h2>
 <p>위에서는 28속의 물속 벌레가 나왔습니다. 하루살이와 날도래, 깔따구의 애벌레가 대부분이었습니다. 5cm가 안 되는 어린 퉁가리는 꼬마하루살이와 깔따구처럼 작은 벌레를 먹었습니다. 더 자라면 돌에 납작하게 붙어 사는 납작하루살이를 많이 먹었습니다. 한 마리의 무게가 많이 나가는 벌레입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위의 퉁가리" src="https://mylalaland.github.io/freshwater-map/posts/img/Liobagrus_andersoni-kr6-gravel.jpg" width="1400" height="568"/></figure>
 <p>계절에 따라서도 달랐습니다. 봄에는 하루살이를 집중해서 먹고 여름과 가을에는 여러 가지를 고루 먹었습니다. 겨울에는 느리게 움직이는 날도래와 깔따구를 먹었습니다. 위가 완전히 빈 것이 28마리 있었는데, 그중 24마리가 겨울에 잡힌 것이었습니다. 추울 때는 먹는 일 자체를 줄입니다. 그래도 겨울 내내 굶는 것은 아닙니다.</p>
 
 <h2>자가사리, 퉁사리와 구별하기</h2>
@@ -30,6 +32,7 @@
 
 <h2>퉁가리가 사는 곳</h2>
 <p>퉁가리는 자갈과 큰 돌이 겹쳐 틈이 많은 여울에 삽니다. 알을 낳는 때는 5월과 6월입니다. 같은 무리의 자가사리와 퉁사리는 돌 밑에 알을 뭉쳐서 낳는 것이 강에서 확인되었습니다. 퉁가리도 여울의 돌이 있어야 새끼를 칩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 속의 퉁가리" src="https://mylalaland.github.io/freshwater-map/posts/img/Liobagrus_andersoni-kr6-stream.jpg" width="1400" height="715"/></figure>
 <p>퉁가리만큼 사투리가 많은 물고기도 드뭅니다. 포천에서는 텡가리와 퉁바위, 이천에서는 쌔기, 양주에서는 탱수, 남양주에서는 쏘개비라고 했습니다. 쌔기와 쏘개비는 쏘인다는 데서 나온 말로 보입니다. 서울과 양평에는 퉁바구, 통배기 같은 이름도 있었습니다.</p>
 <p>퉁가리라는 이름은 다른 물고기의 이름에도 들어갔습니다. 금강에 사는 퉁사리는 퉁가리의 퉁과 자가사리의 사리를 합친 말이라고 합니다. 두 물고기를 다 닮았기 때문입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Liobagrus_andersoni">퉁가리가 사는 곳을 지도에서 보기 →</a></p>

@@ -18,6 +18,7 @@
 
 <h2>대륙종개의 산란 행동</h2>
 <p>대륙종개는 이른 봄에 알을 낳습니다. 2023년에 발표된 연구는 가평 상천천에서 890마리를 조사하고, 몇 마리를 수조에 옮겨 알 낳는 모습을 지켜보았습니다. 산란기는 3월 15일에서 4월 24일, 물 온도 12~16℃일 때였습니다. 어론천에서는 4월에서 6월까지로 더 늦었습니다. 물이 찬 곳일수록 늦게 시작합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 속의 대륙종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Barbatula_nuda-kr6-stream.jpg" width="1400" height="787"/></figure>
 <p>알 낳을 때가 되면 수컷이 주둥이로 암컷의 몸통을 쪼아 댑니다. 암컷이 수면으로 솟구쳐 오르면 수컷 한두 마리가 뒤따라 올라가 함께 빠르게 맴돕니다. 바닥에서만 지내던 물고기가 이때에는 물 위쪽에서 헤엄칩니다. 그러다 수컷이 암컷의 몸을 둥글게 감고 알과 정액을 냅니다. 걸리는 시간은 2초입니다. 한 번에 80~130개를 낳고, 18분 뒤에 다시 낳았습니다. 알은 물살에 흩어져 바닥으로 떨어집니다.</p>
 <p>수컷은 자리를 지키거나 다른 수컷을 쫓지 않았습니다. 알을 돌보지도 않습니다. 떨어지는 알을 옆에 있던 다른 대륙종개가 먹는 모습도 보였습니다. 자갈 틈으로 들어간 알이 살아남기에 유리합니다.</p>
 
@@ -32,6 +33,7 @@
 
 <h2>대륙종개가 사는 곳</h2>
 <p>한강과 임진강, 금강 위쪽, 낙동강 위쪽과 동해안의 하천에 삽니다. 물이 맑고 여름에도 차가운 산골 냇물에 많습니다. <a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>와 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>, <a href="/2026/12/liobagrus-andersoni.html">퉁가리</a>를 만나는 곳이면 대륙종개도 있을 가능성이 큽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위의 대륙종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Barbatula_nuda-kr6-gravel.jpg" width="1400" height="788"/></figure>
 <p>이름의 대륙은 중국과 러시아에도 이 물고기가 살기 때문에 붙었습니다. 학명의 앞부분 Barbatula는 작은 수염이라는 뜻이고, 뒤의 nuda는 벌거벗었다는 뜻입니다. 1865년에 블레이커가 비늘이 거의 없는 것을 보고 이름을 지었습니다.</p>
 <p>경기도 포천과 남양주에서는 종개 무리를 수수미꾸라지라고 불렀습니다. 동두천에서는 수수종개라고 했습니다. 강원도에서는 산천어나 버들치를 잡으려고 돌을 들추다가 함께 만나는 일이 많습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Barbatula_nuda">대륙종개가 사는 냇물을 지도에서 보기 →</a></p>

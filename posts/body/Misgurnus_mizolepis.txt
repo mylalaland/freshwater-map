@@ -4,10 +4,12 @@
 
 <h2>미꾸라지가 흙탕물을 일으키는 이유</h2>
 <p>'미꾸라지 한 마리가 온 웅덩이를 흐린다'는 속담은 본 그대로를 옮긴 말입니다. 미꾸라지는 바닥을 주둥이로 헤집어 먹이를 찾습니다. 흙탕물이 일 수밖에 없습니다. 그런데 바로 그 일 덕분에 굳은 진흙에 물과 공기가 드나들고, 썩어 가던 부스러기가 치워집니다. 속담 속의 미꾸라지는 조금 억울합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 미꾸라지" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_mizolepis-kr6-oblique.jpg" width="1400" height="522"/></figure>
 <p>낮에는 진흙에 몸을 묻고 머리만 내놓고 있다가 밤에 나와 돌아다닙니다. 늪과 논, 농수로, 연못처럼 물이 고인 곳을 좋아하고 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>보다 더 아래쪽 들판에 많습니다.</p>
 
 <h2>미꾸라지의 꼬리와 수염</h2>
 <p>미꾸리와 헷갈릴 때는 꼬리자루를 봅니다. 미꾸라지는 꼬리지느러미 앞에서 위아래로 얇은 살이 지느러미처럼 섭니다. 길고 높아서 몸 뒤쪽이 납작한 칼날처럼 보입니다. 그 위쪽에 미꾸리에게 있는 검은 점이 없거나 흐릿합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 미꾸라지" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_mizolepis-kr6-hand.jpg" width="1400" height="999"/></figure>
 <p>수염은 세 쌍인데 셋째 수염이 가장 길어 눈 지름의 네 배쯤 됩니다. 아랫입술에 짧은 돌기가 두 쌍 더 있어서 수염이 다섯 쌍이라고 적은 책도 있지만, 돌기는 수염이 아닙니다. 등뼈는 48~51개로 미꾸리(45~49개)보다 조금 많습니다.</p>
 <p>눈 밑을 만져 보아도 가시가 없습니다. 미꾸리 집안의 물고기는 대부분 여기에 접이식 가시를 숨기고 있는데 미꾸리와 미꾸라지는 드물게 그것이 없습니다.</p>
 <p>빛깔은 믿을 것이 못 됩니다. 누런 것, 놋쇠처럼 번쩍이는 것, 점이 거의 없는 것, 드물게는 하얀 것까지 나옵니다.</p>

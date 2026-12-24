@@ -17,7 +17,7 @@
 <p><a href="/2026/12/iksookimia-koreensis.html">참종개</a>는 점줄종개와 같은 강에 살고 크기도 비슷합니다. 만경강 상류의 삼천에서는 두 물고기가 모두 나왔지만 머무는 자리가 달랐습니다.</p>
 <table><tr><th></th><th>점줄종개</th><th>참종개</th></tr><tr><td>바닥</td><td>모래</td><td>자갈과 돌</td></tr><tr><td>물살</td><td>느림</td><td>비교적 빠름</td></tr><tr><td>물 깊이</td><td>30~100cm</td><td>30~60cm</td></tr><tr><td>겨울을 나는 곳</td><td>모래 속</td><td>자갈과 돌 틈</td></tr></table>
 <p>모래가 깔린 곳에서는 1제곱미터에 점줄종개가 여덟 마리꼴로 나왔습니다. 돌이 깔린 곳에는 참종개만 있었습니다. 다만 참종개의 새끼는 모래가 있는 곳에서도 나왔으니, 어린 물고기를 볼 때는 자리만 보고 정하지 않습니다. 무늬를 보면 참종개는 옆구리에 세로로 긴 얼룩이 줄지어 있고, 점줄종개는 둥근 점이 줄을 이룹니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 점줄종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_nalbanti-kr5-oblique.jpg" width="1400" height="583"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 점줄종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_nalbanti-kr6-oblique.jpg" width="1400" height="483"/></figure>
 
 <h2>점줄종개의 먹이와 활동 시기</h2>
 <p>낮에 움직이는 물고기입니다. 모래를 입에 넣고 아가미로 내보내면서 그 속의 먹이를 걸러 먹습니다. 가장 많이 먹은 것은 깔따구 애벌레였고 물벼룩과 요각류가 뒤를 이었습니다.</p>
@@ -36,6 +36,7 @@
 
 <h2>점줄종개가 사는 곳</h2>
 <p>한강과 금강, 만경강, 동진강, 영산강, 탐진강에 삽니다. 물이 맑고 천천히 흐르며 바닥에 고운 모래가 깔린 곳을 찾으면 됩니다. 강바닥의 모래를 퍼내거나 진흙이 덮이면 먹이를 찾을 곳과 겨울을 날 곳이 함께 없어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="점줄종개의 머리와 앞몸" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_nalbanti-kr6-front.jpg" width="1400" height="1050"/></figure>
 <p>2016년에 새로 지은 이름의 nalbanti는 루마니아의 어류학자 날반트를 기린 것입니다. 날반트는 미꾸리 무리의 분류를 오래 연구했고, 우리나라 학자들과 함께 새코미꾸리속을 세운 사람이기도 합니다.</p>
 <p>경기도에서는 점줄종개와 참종개를 챙기름챙이나 참기름쟁이라고 불렀습니다. 챙기름은 참기름의 사투리입니다. 연천에는 기생미꾸라지, 평택에는 무늬미꾸라지라는 이름이 있었고, 대전에서는 소금쟁이라고도 했습니다. 물 위를 걷는 벌레 소금쟁이와 이름이 같습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Cobitis_nalbanti">점줄종개가 사는 곳을 지도에서 보기 →</a></p>

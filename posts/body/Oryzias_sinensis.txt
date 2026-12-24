@@ -7,15 +7,18 @@
 <p>몸이 반쯤 비쳐 보여서 밝은 곳에서는 등뼈와 부레의 윤곽이 드러납니다. 배 쪽은 은빛입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="배가 은빛인 대륙송사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr4-silver.jpg" width="1400" height="348"/></figure>
 <p>수컷과 암컷은 지느러미로 구별합니다. 수컷은 등지느러미의 뒤쪽이 파여 있고 뒷지느러미가 크고 네모집니다. 암컷은 뒷지느러미의 뒤쪽이 좁습니다. 알 낳는 철이면 수컷의 배지느러미와 뒷지느러미가 검게 변합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="무리 지은 대륙송사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr6-school.jpg" width="1400" height="1052"/></figure>
 
 <h2>대륙송사리와 송사리 구별하기</h2>
 <p>1986년부터 1991년까지 우리나라 연구자들이 서해와 남해로 흐르는 물의 송사리를 모아 살폈습니다. 염색체가 46개였습니다. 동해 쪽 송사리는 48개입니다. 줄어든 두 개는 사라진 것이 아니라, 작은 염색체들이 둘씩 붙어 큰 염색체가 된 것이었습니다. 중국의 송사리와 같은 모양이어서 대륙송사리라는 이름을 붙였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 대륙송사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr6-oblique.jpg" width="1400" height="481"/></figure>
 <p>등뼈의 수도 다릅니다. 두 종의 차이를 모으면 이렇습니다.</p>
 <table><tr><th></th><th>대륙송사리</th><th>송사리</th></tr><tr><td>염색체</td><td>46개</td><td>48개</td></tr><tr><td>등뼈</td><td>평균 30개</td><td>평균 31개</td></tr><tr><td>아가미의 갈퀴</td><td>평균 12개</td><td>평균 15개</td></tr><tr><td>옆구리의 점</td><td>없음</td><td>있음</td></tr><tr><td>산란기 수컷의 지느러미</td><td>검은색</td><td>노란색</td></tr><tr><td>사는 곳</td><td>서해 쪽과 그 안쪽</td><td>나머지 대부분</td></tr></table>
 <p>집에서 살펴볼 수 있는 것은 옆구리의 점과 지느러미의 색입니다. 옆구리에 검은 점이 흩어져 있으면 송사리일 가능성이 큽니다.</p>
 
 <h2>두 송사리의 교배 실험</h2>
 <p>1993년에는 두 송사리를 실험실에서 교배했습니다. 새끼가 잘 태어났습니다. 염색체는 46과 48의 가운데인 47개였습니다. 알이 깨는 비율도 같은 종끼리 교배한 것과 비슷했습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 대륙송사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr6-net.jpg" width="1400" height="571"/></figure>
 <p>문제는 그다음 세대였습니다. 잡종끼리 교배하자 알이 수정되고 깨는 비율이 떨어지고 몸이 비뚤어진 새끼가 늘었습니다. 염색체가 47개인 물고기는 알이나 정자를 만들 때 염색체를 고르게 나누기 어렵습니다. 손자 대의 염색체는 46, 47, 48개로 갈라졌고 비율은 13:3:1이었습니다. 한쪽으로 크게 치우친 것입니다.</p>
 <p>연구자들은 두 송사리를 서로 다른 종으로 보는 것이 맞다고 했습니다. 만나면 새끼는 낳을 수 있어도 오래 섞이지는 못합니다. 실제로 충남 대천에서는 두 종이 같은 곳에 살고 있었습니다.</p>
 <p>2006년에는 미토콘드리아 유전자로 동아시아의 송사리를 견주었습니다. 남한 전역의 무리, 중국과 우리나라 서쪽의 무리, 일본의 무리가 나왔습니다. 우리나라 안에서 이웃해 사는 두 무리가 유전자로는 아주 멀었습니다. 가까이 살게 된 것은 갈라진 지 한참 뒤의 일이라고 볼 수 있습니다.</p>
@@ -28,6 +31,7 @@
 
 <h2>대륙송사리가 사는 곳</h2>
 <p>대륙송사리는 물살이 약하고 물풀이 있는 얕은 곳을 좋아합니다. 여름에는 논에 들어가 물벼룩과 모기 애벌레, 말무리를 먹습니다. 가을에 논물을 빼면 도랑으로 나오고, 겨울에는 깊은 웅덩이의 바닥에 모입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜰채에 든 대륙송사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr6-mesh.jpg" width="1400" height="593"/></figure>
 <p>그래서 논과 도랑이 이어져 있는지가 중요합니다. 농수로를 시멘트로 깊게 만들면 논으로 올라갈 길이 끊기고 물풀도 자라지 못합니다. 수로에 비스듬한 턱을 놓아 물고기가 오르내리게 하는 곳도 있습니다.</p>
 <p>속 이름 Oryzias는 벼를 뜻하는 말에서 왔습니다. 벼의 학명이 Oryza입니다. 논에 사는 물고기라는 것이 이름에 들어 있습니다. 뒤의 sinensis는 중국의라는 뜻이고, 대륙송사리라는 우리말 이름도 여기서 나왔습니다.</p>
 <p>동네 물에 사는 송사리가 어느 쪽인지 궁금하다면 작은 투명한 통에 담아 옆구리의 점을 살펴보면 됩니다. 서해로 흐르는 물이라면 대륙송사리일 가능성이 큽니다.</p>

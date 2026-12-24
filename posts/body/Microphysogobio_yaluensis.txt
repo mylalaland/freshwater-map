@@ -4,6 +4,7 @@
 
 <h2>돌마자의 학명과 이름</h2>
 <p>학명의 <i>yaluensis</i>는 압록강(Yalu)을 가리킵니다. 1927년에 일본 학자 모리 다메조가 압록강에서 잡은 표본으로 발표했습니다. 처음에는 <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>와 같은 속에 넣었습니다. 생김새가 작은 모래무지 같으니 그럴 만합니다. 1939년에 우치다 게이타로가 지금의 속으로 옮겼습니다. 속명 <i>Microphysogobio</i>를 풀면 부레가 작은 모래무지쯤 됩니다. 부레가 작으면 몸이 잘 뜨지 않습니다. 물살이 센 바닥에 붙어 사는 물고기에게는 떠오르지 않는 것이 재주입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 돌마자" src="https://mylalaland.github.io/freshwater-map/posts/img/Microphysogobio_yaluensis-kr6-oblique.jpg" width="1400" height="492"/></figure>
 <p>압록돌붙이, 돌매자라고도 불렀습니다. 서해와 남해로 흐르는 여러 강에 사는 우리나라 고유종입니다.</p>
 
 <h2>닮은 물고기와 구별하기</h2>
@@ -15,6 +16,7 @@
 
 <h2>돌마자의 먹이</h2>
 <p>2021년 한 해 동안 금강의 지류 두계천에서 돌마자를 살핀 연구가 있습니다. 배 속에서 나온 것은 돌에 붙은 말뿐이었습니다. 규조류와 녹조류가 많고 남조류도 있었습니다. 벌레는 한 마리도 없었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 돌마자" src="https://mylalaland.github.io/freshwater-map/posts/img/Microphysogobio_yaluensis-kr6-hand.jpg" width="1400" height="584"/></figure>
 <p>민물고기 가운데 순전히 식물만 먹는 종은 드뭅니다. <a href="/2026/12/zacco-platypus.html">피라미</a>처럼 말을 즐기는 물고기도 벌레가 있으면 먹습니다. 돌마자의 두툼하고 오톨도톨한 입술은 돌의 겉을 훑는 데 알맞습니다. 돌 겉의 미끈한 막은 규조류가 볕을 받아 만든 것이니, 돌마자는 햇빛을 물고기로 바꾸는 가장 짧은 길에 서 있습니다. <a href="/2026/11/siniperca-scherzeri.html">쏘가리</a>와 물새가 그 돌마자를 먹습니다.</p>
 <p>그래서 바닥에 흙탕이 가라앉으면 굶습니다. 겉보기에 물이 맑아도 돌이 흙가루에 덮이면 말이 자라지 못합니다.</p>
 
@@ -24,6 +26,7 @@
 
 <h2>돌마자의 산란기</h2>
 <p>알 낳는 때는 두계천에서 7월과 8월, 물이 26~28℃까지 데워진 한여름이었습니다. 다른 강에서는 5월부터 시작한 기록도 있습니다. 이때가 되면 암수 모두 주둥이와 가슴지느러미, 배지느러미 뿌리가 주황색으로 물듭니다. 모래색 물고기가 한 해에 한 번 화장을 하는 때입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 돌마자" src="https://mylalaland.github.io/freshwater-map/posts/img/Microphysogobio_yaluensis-kr6-net.jpg" width="1400" height="690"/></figure>
 <p>스무 마리쯤 떼를 지어 돌아다니다가 물풀 사이로 들어가 알을 붙입니다. 알은 지름 0.5mm로 아주 작습니다. 대신 한 마리가 평균 2,593개를 품고, 많은 것은 4,672개나 됩니다. 돌 밑에 큰 알을 붙이고 지키는 <a href="/2026/12/odontobutis-platycephala.html">동사리</a>와는 정반대의 셈법입니다. 지키지 않을 알이라면 작게 많이 낳는 편이 유리합니다.</p>
 <p>장마가 이 계절과 겹칩니다. 큰물이 자갈을 뒤집으면 알은 쓸려 가지만, 뒤집힌 돌에는 새 말이 자랍니다. 돌마자는 그렇게 비와 함께 살아온 물고기입니다.</p>
 <p>돌마자를 보고 싶다면 물속을 헤집지 말고 여울 가장자리에 그림자를 드리우지 않게 앉으세요. 5분쯤 지나면 바닥이 다시 움직이기 시작합니다.</p>

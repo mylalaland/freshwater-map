@@ -10,6 +10,7 @@
 
 <h2>묵납자루와 칼납자루 구별하기</h2>
 <p>칼납자루는 묵납자루와 아주 가까운 종입니다. 가장 확실한 구별법은 어느 강인지 보는 것입니다. 묵납자루는 한강과 임진강, 그리고 북한의 대동강과 압록강 쪽에 삽니다. 칼납자루는 금강과 그 남쪽의 강에 삽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 묵납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_signifer-kr6-oblique.jpg" width="1400" height="808"/></figure>
 <p>생김새로는 뒷지느러미의 노란 띠를 봅니다. 묵납자루는 띠가 넓고 진하며 몸도 더 검습니다. 두 종이 산줄기를 사이에 두고 갈라져 살기 때문에, 다른 강에 옮겨 놓아주면 서로 섞여 어느 쪽도 본래 모습을 지키지 못합니다.</p>
 
 <h2>알을 낳는 조개</h2>
@@ -21,6 +22,7 @@
 
 <h2>조개 속에서 자라는 새끼</h2>
 <p>작은말조개를 쓰는 곳을 조사한 2005년 연구에서는 알과 새끼가 대부분 길이 30~45mm인 조개에서 나왔습니다. 조개 하나에 1~7개가 있었고 하나만 든 조개가 절반이었습니다. 알은 조개의 아가미 속에서 깹니다. 새끼는 이곳에서 한 달 안팎을 지냅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 속의 묵납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_signifer-kr6-stream.jpg" width="1400" height="945"/></figure>
 <p>갓 깬 새끼의 살갗에는 작은 돌기가 많이 돋아 있습니다. 조개는 숨을 쉬느라 쉬지 않고 물을 뿜으므로, 매끈한 새끼라면 금세 밖으로 밀려 나옵니다. 돌기는 아가미 벽에 걸려 버티는 데에 쓰입니다. 깬 지 이레가 지나면 줄어들기 시작해 스무 날쯤에 사라집니다. 그때쯤이면 몸이 자라고 지느러미가 생겨 스스로 버틸 수 있습니다.</p>
 <p>노른자를 다 쓴 새끼는 조개가 물을 내보내는 구멍으로 나옵니다. 조개 안에서는 큰 물고기에게 먹힐 염려가 없으니 알을 스무 개 남짓만 낳아도 대를 이을 수 있습니다.</p>
 
@@ -34,6 +36,7 @@
 
 <h2>묵납자루가 사는 곳</h2>
 <p>물이 맑고 천천히 흐르는 강의 가운데와 위쪽에 삽니다. 돌과 모래가 섞인 바닥에 조개가 박혀 있고 가장자리에 물풀이 자라는 곳입니다. 큰 여울 바로 아래보다는 여울이 끝나고 물이 잔잔해지는 곳에서 만날 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 묵납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_signifer-kr6-hand.jpg" width="1400" height="1050"/></figure>
 <p>이 물고기에 처음 학명을 붙인 사람은 러시아의 물고기 학자 베르그입니다. 1907년의 일입니다. signifer는 표지를 지녔다는 뜻으로, 등지느러미 가장자리의 밝은 띠를 가리키는 것으로 봅니다. 우리말 이름은 먹빛 몸을, 학명은 지느러미의 띠를 보았습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Tanakia_signifer">묵납자루가 사는 강을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">묵납자루의 산란 조개(2013, 2019), 괴산과 단양의 번식 비교(2014, 2016), 알과 새끼(2005), 백색증(2007), 유전 구조(2025)를 다룬 논문을 읽고 썼습니다.</p>

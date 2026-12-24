@@ -20,10 +20,12 @@
 
 <h2>돌 밑의 알을 지키는 수컷</h2>
 <p>경북 영덕의 대서천에서 자가사리의 알을 찾아 조사한 연구가 2022년에 나왔습니다. 가로 50cm, 세로 30cm쯤 되는 넓적한 바위 밑이었습니다. 2~3cm로 뭉친 알 덩어리가 두 개 있었고 12cm 되는 수컷 한 마리가 그 곁에 있었습니다. 물살이 꽤 빠른 냇물의 가장자리였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 자가사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Liobagrus_mediadiposalis-kr6-net.jpg" width="1400" height="795"/></figure>
 <p>알 하나의 지름은 3.57mm입니다. 몸집에 견주면 큰 알입니다. <a href="/2026/11/squalidus-japonicus.html">몰개</a>나 <a href="/2026/11/squalidus-chankaensis.html">참몰개</a>의 알은 1mm 안팎입니다. 큰 알을 조금만 낳고 새끼가 깰 때까지 곁을 지키는 쪽을 택한 물고기입니다. 같은 무리라도 지키는 쪽은 다릅니다. 섬진자가사리는 암컷과 수컷이 함께, 퉁사리는 암컷이 알을 지키는 것으로 보고되었습니다.</p>
 
 <h2>알에서 나온 새끼의 성장</h2>
 <p>연구자들은 이 알을 실험실로 옮겨 17~20℃의 물에서 길렀습니다. 관찰을 시작한 단계에서 152~155시간이 지나 새끼가 나왔습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 자가사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Liobagrus_mediadiposalis-kr6-hand.jpg" width="1400" height="723"/></figure>
 <table><tr><th>깬 뒤</th><th>몸길이</th><th>모습</th></tr><tr><td>바로</td><td>6.55mm</td><td>노른자를 달고 있고 입이 다 열리지 않는다</td></tr><tr><td>9일</td><td>12.3mm</td><td>꼬리 끝의 뼈가 위로 다 휘어진다</td></tr><tr><td>16일</td><td>16.8mm</td><td>지느러미가 모두 갖추어진다</td></tr></table>
 <p>열엿새 만에 몸길이가 두 배 반이 되었습니다. <a href="/2026/11/gnathopogon-strigatus.html">줄몰개</a>의 새끼는 지느러미를 다 갖추는 데에 서른여드레가 걸립니다. 자가사리는 알에 담긴 노른자가 많아서 먹이를 찾기 전에 이만큼 자랄 수 있습니다.</p>
 

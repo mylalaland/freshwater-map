@@ -9,11 +9,13 @@
 
 <h2>묵납자루, 낙동납자루와 구별하기</h2>
 <p>칼납자루와 아주 비슷한 물고기가 둘 있습니다. <a href="/2026/11/tanakia-signifer.html">묵납자루</a>와 <a href="/2026/10/tanakia-latimarginata.html">낙동납자루</a>입니다. 셋을 구별할 때는 생김새보다 잡은 강을 먼저 보는 편이 빠릅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 칼납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_koreensis-kr6-oblique.jpg" width="1400" height="932"/></figure>
 <table><tr><th>이름</th><th>사는 곳</th><th>알아 둘 점</th></tr><tr><td>칼납자루</td><td>금강과 그 남쪽의 서해·남해로 흐르는 강</td><td>산란관이 옅은 회색</td></tr><tr><td>묵납자루</td><td>한강과 임진강 등 중부 지방</td><td>멸종위기 야생생물 II급. 잡으면 안 됨</td></tr><tr><td>낙동납자루</td><td>낙동강 물줄기</td><td>산란관이 옅은 주황색, 수컷 뒷지느러미 가장자리의 검은 띠가 짙음</td></tr></table>
 <p>세 종은 모두 우리나라에만 사는 고유종입니다. 낙동납자루는 예전에 칼납자루로 불리다가 나중에 따로 이름을 얻었습니다. 그래서 오래된 책이나 보고서에는 낙동강에도 칼납자루가 산다고 적혀 있습니다. 옛 기록을 볼 때는 이 점을 생각해야 합니다.</p>
 
 <h2>조개에 알을 낳는 방법</h2>
 <p>납자루 무리는 모두 살아 있는 민물조개의 몸속에 알을 낳습니다. 조개는 한쪽 구멍으로 물을 빨아들이고 다른 구멍으로 내보냅니다. 암컷은 물이 나오는 구멍에 산란관을 재빨리 꽂아 아가미 사이에 알을 넣습니다. 수컷은 물이 들어가는 구멍 앞에서 정액을 뿌립니다. 정액이 물과 함께 빨려 들어가 조개 안에서 수정이 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 칼납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_koreensis-kr6-net.jpg" width="1400" height="690"/></figure>
 <p>2006년에 칼납자루의 산란관을 현미경으로 살핀 연구가 있습니다. 산란관은 하나의 관처럼 보이지만 안쪽과 바깥쪽의 구조가 달랐습니다. 몸에 가까운 안쪽 관에는 근육이 있어서 알을 밀어냅니다. 밖으로 길게 나온 관에는 근육이 없습니다. 바깥쪽 관은 밀려 나온 알이 지나가는 통로일 뿐입니다.</p>
 
 <h2>알과 새끼가 자라는 기간</h2>
@@ -24,6 +26,7 @@
 
 <h2>칼납자루를 볼 수 있는 곳</h2>
 <p>맑고 바닥에 자갈과 모래가 섞인 냇물에 삽니다. 물살이 아주 센 곳보다는 돌 틈이나 물풀이 있어 천천히 흐르는 자리를 좋아합니다. 먹이는 돌에 붙은 조류와 작은 물벌레입니다. 물가에서 내려다보면 등이 어두워서 잘 보이지 않습니다. 몸을 옆으로 틀 때 주황색 지느러미가 잠깐 드러납니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 칼납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_koreensis-kr6-hand.jpg" width="1400" height="799"/></figure>
 <p>칼납자루가 살려면 물만 맑아서는 안 됩니다. 조개도 함께 살아야 합니다. 하천 공사로 바닥을 긁어내면 조개가 먼저 사라지고, 몇 해 뒤에는 칼납자루도 보이지 않게 됩니다. 어른 물고기는 그대로 있어도 알을 낳을 곳이 없기 때문입니다.</p>
 <p>속 이름 Tanakia는 일본의 어류학자 다나카 시게호의 이름에서 왔습니다. 칼납자루는 1990년에 우리나라 학자들이 새 종으로 발표했습니다. koreensis는 한국에 산다는 뜻입니다.</p>
 <p>학자들이 이름을 짓기 훨씬 전부터 불러 온 이름도 있습니다. 구례와 순천에서는 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>나 비단붕어, 청송에서는 납조래기와 납쭈리, 청주에서는 밴댕이라고 했습니다. 바다에서 나는 밴댕이도 몸이 납작하고 은빛입니다.</p>

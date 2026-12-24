@@ -4,10 +4,12 @@
 
 <h2>누치의 생김새</h2>
 <p>누치를 눈치라고 부르는 고장이 많습니다. 사람 그림자만 비쳐도 달아나니 그럴듯한 이름입니다. 몸은 길고 통통하며 은빛이고, 주둥이가 길게 나와 그 아래에 두툼한 입술이 달렸습니다. 학명 <i>labeo</i>가 '입술이 큰 이'라는 뜻입니다. 수염은 한 쌍이라 두 쌍인 <a href="/2026/12/cyprinus-carpio.html">잉어</a>와 쉽게 구별됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="누치의 얼굴" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_labeo-kr6-face.jpg" width="1400" height="1050"/></figure>
 <p>모래무지아과의 물고기는 대개 손가락만 합니다. <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>, <a href="/2026/12/pungtungia-herzi.html">돌고기</a>, <a href="/2026/12/squalidus-gracilis.html">긴몰개</a>가 모두 이 집안입니다. 그 가운데 누치만 팔뚝만큼 자랍니다. 족보로는 <a href="/2026/12/zacco-platypus.html">피라미</a>보다 <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>에 가까운 거인입니다.</p>
 
 <h2>어린 누치의 검은 점</h2>
 <p>어린 누치에게는 옆구리를 따라 까만 점이 8개에서 12개 있습니다. 알에서 깬 지 다섯 달, 12cm가 되도록 남아 있습니다. 이때는 <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>와 자주 헷갈립니다. 참마자는 비늘마다 잔 점이 따로 있고 지느러미에도 점이 있습니다. 어린 누치는 큰 점 한 줄뿐이고 지느러미가 맑습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 누치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_labeo-kr6-hand.jpg" width="1400" height="636"/></figure>
 <p>자라면서 점은 하나씩 옅어지고, 30cm쯤 되면 언제 있었냐는 듯 은빛만 남습니다. 얕은 모래밭에 숨어 살 때에는 얼룩이 필요하고, 깊은 물을 돌아다닐 때에는 거울 같은 비늘이 낫기 때문이라고 짐작합니다.</p>
 
 <h2>누치의 산란</h2>
@@ -18,6 +20,7 @@
 
 <h2>누치의 먹이와 이동</h2>
 <p>먹이는 바닥에 있습니다. 긴 주둥이로 자갈 사이를 뒤져 물벌레와 다슬기, 새우를 먹고 돌에 낀 조류도 훑습니다. 모래를 함께 삼켰다가 뱉어 내는 것은 참마자와 같습니다. 누치가 지나간 바닥에는 주둥이로 찍은 자국이 점점이 남습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 누치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_labeo-kr6-water.jpg" width="912" height="1100"/></figure>
 <p>한 물고기가 쓰는 공간은 참마자보다 훨씬 넓습니다. 겨울에는 깊은 소와 댐 호수에 모여 거의 움직이지 않다가 봄이면 여울로, 여름이면 물살 센 곳으로 옮겨 다닙니다. 어린것은 낙동강 하구의 파도치는 모래톱에서도 잡힙니다. 강 전체를 집으로 쓰는 만큼 보와 댐은 큰 벽입니다. 물고기길을 낼 때 피라미만이 아니라 누치 같은 큰 물고기도 지나갈 깊이와 너비를 따져야 하는 까닭입니다.</p>
 <p>가시가 많아 귀한 대접은 받지 못했습니다. 그래도 옛 책에는 '눌어(訥魚)'라는 이름으로 빠지지 않고 나옵니다. 말더듬을 뜻하는 글자를 쓴 것은 소리를 옮긴 것뿐일 텐데, 어쩐지 여울 앞에서 망설이는 큰 누치를 닮았습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Hemibarbus_labeo">누치가 사는 강을 지도에서 찾기 →</a></p>

@@ -10,6 +10,7 @@
 
 <h2>꽃잎에 난 흰 털</h2>
 <p>꽃은 7월에서 9월에 핍니다. 꽃부리는 다섯 갈래로 갈라지고 가운데는 노랗습니다. 흰 털은 가장자리만이 아니라 안쪽 면까지 덮습니다. <a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a>은 털이 가장자리에만 술처럼 달리니, 색을 빼고도 여기서 갈립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="어리연꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_indica-kr6-flower.jpg" width="1400" height="1090"/></figure>
 <p>털이 무슨 일을 하는지 딱 잘라 말하기는 어렵습니다. 꽃은 수면에서 겨우 몇 cm 위에 핍니다. 물방울이 튀면 꽃가루가 못 쓰게 되니, 털이 물을 밀어내는 것이 도움이 된다고 보는 이가 많습니다. 작은 꽃을 크고 밝게 보이게 하는 구실도 있을 것입니다. 벌레는 하루 안에 와야 합니다. 꽃은 아침에 열려 오후에 물러집니다. 대신 마디 하나에 꽃봉오리가 열 개 넘게 차례를 기다립니다.</p>
 
 <h2>암술과 수술 길이가 다른 두 가지 꽃</h2>
@@ -19,6 +20,7 @@
 
 <h2>어리연꽃의 겨울나기</h2>
 <p>가을이 되면 물속 마디에 작은 바나나 송이 같은 것이 달립니다. 짧고 통통한 뿌리가 뭉친 겨울눈입니다. 녹말을 채운 도시락이기도 합니다. 잎이 썩으면 이 눈이 떨어져 바닥에 박히고, 이듬해 봄에 그 녹말로 첫 잎을 올립니다. 북아메리카의 친척은 이것 때문에 아예 바나나풀이라는 이름으로 어항 가게에서 팔립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못을 덮은 어리연꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_indica-kr6-pond.jpg" width="1400" height="685"/></figure>
 <p>씨 없이도 해를 넘기는 길이 이렇게 둘이나 있으니 한 가지 꽃만 남은 못에서도 어리연꽃은 오래 버팁니다. 버티는 것과 이어지는 것은 조금 다릅니다.</p>
 
 <h2>어리연꽃, 노랑어리연꽃, 좀어리연꽃</h2>
@@ -27,5 +29,6 @@
 
 <h2>어리연꽃을 볼 수 있는 곳과 시간</h2>
 <p>제주와 남부의 못에 많고 중부의 저수지에도 있습니다. 더운 나라에서는 아시아와 아프리카, 오스트레일리아까지 퍼져 있습니다. 해가 높아지기 전, 바람 없는 아침이 좋습니다. 오후에 가면 녹은 눈송이만 보게 됩니다. 사진을 찍는다면 물 높이까지 카메라를 낮추어 보세요. 위에서는 점으로만 보이던 꽃에서 털 하나하나가 빛납니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 어리연꽃의 어린잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_indica-kr6-young.jpg" width="1400" height="1050"/></figure>
 <p><a href="/p/freshwater-map.html#sp=Nymphoides_indica">어리연꽃이 피는 못을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">어리연꽃의 이형화주성을 다룬 일본의 논문(2003), 일본어와 영어 위키백과를 읽고 썼습니다.</p>

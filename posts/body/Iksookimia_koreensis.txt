@@ -4,6 +4,7 @@
 
 <h2>우리나라에만 사는 참종개속</h2>
 <p>참종개속은 속 전체가 우리나라에만 있습니다. 여섯 종이 강을 나누어 삽니다. 종 하나가 고유한 일은 흔해도 속 하나가 통째로 고유한 일은 드뭅니다. 참종개는 그 속의 모식종입니다. 다른 다섯 종이 이 집안에 드는지를 따질 때 기준이 되는 물고기라는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위의 참종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_koreensis-kr6-gravel.jpg" width="1400" height="778"/></figure>
 <p>참종개가 사는 강은 동진강과 만경강, 금강, 한강, 임진강처럼 노령산맥 북쪽에서 서해로 흐르는 강입니다. 그런데 태백산맥 너머 삼척의 오십천과 마읍천에도 삽니다. 민물고기는 산을 넘지 못합니다. 강 윗머리가 깎여 나가다가 반대쪽 강의 물줄기를 빼앗아 오는 일이 가끔 있는데, 이렇게 물길이 바뀔 때 물고기도 함께 건너간다고 풀이합니다. 참종개의 지도에는 땅의 옛일이 남아 있습니다.</p>
 
 <h2>참종개의 무늬와 생김새</h2>
@@ -14,15 +15,18 @@
 
 <h2>참종개의 나이와 암수</h2>
 <p>참종개의 비늘은 너무 작아 맨눈에 보이지 않습니다. 그 비늘에도 나무처럼 나이테가 있습니다. 2004년부터 이듬해까지 철원의 남대천에서 215마리를 잡아 비늘을 읽은 연구가 있습니다. 가장 나이 많은 것이 세 살이었습니다. 자라는 속도로 셈한 한계 크기는 암컷이 126mm, 수컷이 100mm였습니다. 암컷이 더 크게 자랍니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 참종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_koreensis-kr6-hand.jpg" width="1400" height="619"/></figure>
 <p>암컷이 100마리일 때 수컷은 56마리뿐이었습니다. 이 치우침 때문에 한때는 참종개가 자라면서 성을 바꾼다는 주장이 나왔습니다. 1984년의 일입니다. 작은 것은 수컷, 큰 것은 암컷이 많으니 그럴듯했습니다. 1995년에 생식소를 얇게 잘라 들여다본 연구가 이 생각을 뒤집었습니다. 암컷과 수컷은 처음부터 정해져 있고, 아주 드물게 두 가지 조직을 함께 가진 물고기가 있지만 제구실은 하지 못했습니다. 과학책의 한 줄이 십 년 만에 고쳐졌습니다.</p>
 
 <h2>알과 새끼의 성장</h2>
 <p>산란기는 5월과 6월입니다. 어미가 품는 알은 2,000개쯤이고, 지름 1.4mm의 옅은 노란 알은 살짝 끈적여서 자갈에 붙습니다. 2010년 횡성에서 잡은 어미로 알을 받아 지켜본 기록이 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모랫바닥의 참종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_koreensis-kr6-sand.jpg" width="1400" height="670"/></figure>
 <ul><li><b>50시간</b> 23℃의 물에서 깨어남. 몸길이 4.7mm.</li><li><b>5일</b> 배의 노른자를 다 씀. 7.1mm. 이때부터 스스로 먹어야 삽니다.</li><li><b>17일</b> 지느러미가 갖추어짐. 12.2mm.</li><li><b>80일</b> 고드름 무늬가 어미와 비슷해짐. 31mm.</li></ul>
 <p>알을 돌보는 어미도 아비도 없습니다. 이틀이라는 짧은 시간이 보호를 대신합니다. 알로 머무는 동안이 가장 위험하니 그 동안을 줄인 것입니다.</p>
 
 <h2>참종개가 사는 곳과 먹이</h2>
 <p>참종개는 맑은 물이 흐르는 자갈과 모래 바닥에 삽니다. 위험하면 모래에 머리부터 박고 들어가 눈만 내놓습니다. 먹을 때는 모래를 한입 물었다가 아가미로 뿜어냅니다. 어려서는 바닥의 말을 많이 먹고, 자라면서 깔따구 애벌레 같은 작은 동물로 옮겨 갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 참종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_koreensis-kr6-oblique.jpg" width="1400" height="409"/></figure>
 <p>이 살림에는 고운 모래와 굵은 자갈이 다 있어야 합니다. 미꾸리나 <a href="/2026/12/misgurnus-mizolepis.html">미꾸라지</a>는 진흙과 탁한 물에서도 버티지만 참종개는 그러지 못합니다.</p>
 <p>경기도 포천에서는 참종개를 기름장어, 기름둥지, 기름챙이라고 불렀습니다. 참종개라는 이름은 1975년에 새 종으로 발표되고 나서야 자리를 잡았습니다. 그 전의 책에서는 <a href="/2026/12/cobitis-hankugensis.html">기름종개</a> 속에 섞여 있던 물고기입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Iksookimia_koreensis">참종개가 사는 강, 삼척까지 지도에서 보기 →</a></p>

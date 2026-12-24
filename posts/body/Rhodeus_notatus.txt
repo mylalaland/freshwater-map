@@ -10,11 +10,13 @@
 
 <h2>떡납줄갱이와 각시붕어 구별하기</h2>
 <p>크기가 비슷하고 사는 곳도 겹쳐서 자주 헷갈립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 떡납줄갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_notatus-kr6-oblique.jpg" width="1400" height="974"/></figure>
 <table><tr><th>살펴볼 곳</th><th>떡납줄갱이</th><th>각시붕어</th></tr><tr><td>몸</td><td>낮고 길쭉하다</td><td>높고 둥글다</td></tr><tr><td>옆구리의 푸른 줄</td><td>몸 앞쪽까지 길게 뻗는다</td><td>몸 뒤쪽에 짧게 있다</td></tr><tr><td>노른자가 달린 새끼의 모양</td><td>닻처럼 양옆이 튀어나온다</td><td>콩깍지처럼 길다</td></tr></table>
 <p>셋째 줄은 실험실에서만 볼 수 있는 차이입니다. 2006년에 두 종의 알을 받아 서로 섞어 길러 본 연구에서 밝혀졌습니다. 겉모습이 닮은 두 종이 알에서 막 나온 때에는 오히려 뚜렷하게 다릅니다.</p>
 
 <h2>떡납줄갱이의 크기와 나이</h2>
 <p>2021년 한 해 동안 충남 아산의 온양천에서 떡납줄갱이를 조사한 연구가 있습니다. 몸길이를 재어 나이를 어림한 결과는 이렇습니다. 꼬리지느러미를 뺀 길이입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 떡납줄갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_notatus-kr6-hand.jpg" width="1400" height="799"/></figure>
 <table><tr><th>나이</th><th>암컷</th><th>수컷</th></tr><tr><td>1년생</td><td>23~29mm</td><td>24~30mm</td></tr><tr><td>2년생</td><td>30~36mm</td><td>31~37mm</td></tr><tr><td>3년생</td><td>37~41mm(더 나이 든 것 포함)</td><td>38~42mm</td></tr><tr><td>4년생 이상</td><td>-</td><td>43~48mm</td></tr></table>
 <p>가장 큰 것들은 모두 수컷이었습니다. 수도 암컷 열 마리에 수컷 열네 마리꼴로 수컷이 많았습니다. <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>나 <a href="/2026/11/squalidus-japonicus.html">몰개</a>는 암컷이 더 크게 자라는데 떡납줄갱이는 반대입니다. 조개를 차지하고 지키는 쪽이 수컷이라 몸이 큰 편이 유리합니다.</p>
 
@@ -36,6 +38,7 @@
 
 <h2>떡납줄갱이가 사는 곳</h2>
 <p>서해와 남해로 흐르는 하천에 살고 낙동강에는 원래 없습니다. 온양천에서는 바닥이 모래이고 물이 느리며 물풀이 자란 곳에 많았습니다. 농수로와 작은 저수지에서도 볼 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한데 모인 떡납줄갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_notatus-kr6-school.jpg" width="1400" height="1029"/></figure>
 <p>물풀 옆에 떼 지어 있는 손가락 한 마디 반쯤의 물고기를 만나면 옆에서 푸른 줄의 길이를 봅니다. 줄이 몸의 앞쪽 가까이까지 길게 뻗어 있으면 떡납줄갱이입니다. 물 밑에 민물조개가 있는지도 함께 살펴보면 이곳에서 새끼를 치는지 짐작할 수 있습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Rhodeus_notatus">떡납줄갱이가 사는 강을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">온양천 떡납줄갱이의 생태(2025), 떡납줄갱이의 유전 구조(2020), 각시붕어와의 교잡(2006), 자연 잡종(2020, 2021)을 다룬 논문과 경상북도의 민물고기 사육 자료를 읽고 썼습니다.</p>
