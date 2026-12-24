@@ -1,0 +1,36 @@
+<p>꽃여뀌바늘은 노란 꽃이 피는 아메리카 원산의 물풀입니다. 연못에 심으려고 들여온 것이 하천으로 나가 저수지와 냇가를 덮고 있습니다. 우리나라에서는 2019년에 이 이름으로 처음 보고되었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 꽃여뀌바늘" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-whole.jpg" width="1342" height="1394"/></figure>
+<!--more-->
+
+<h2>꽃과 잎의 생김새</h2>
+<p>꽃은 잎겨드랑이에서 하나씩 올라옵니다. 노란 꽃잎이 다섯 장이거나 여섯 장이고, 한 장의 길이가 2cm를 넘기도 합니다. 꽃 아래에 꽃자루처럼 보이는 긴 부분의 위쪽은 씨방입니다. 꽃이 지면 이 부분이 자라 원기둥 모양의 단단한 열매가 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 꽃봉오리" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-flower.jpg" width="900" height="737"/></figure>
+<p>잎은 어긋나게 달리고 윤이 납니다. 물에 뜬 줄기의 잎은 둥글고, 물 위로 선 줄기의 잎은 길쭉합니다. 줄기는 2m 넘게 뻗으며 마디마다 뿌리를 내립니다. 물속에는 하얗고 폭신한 뿌리도 생겨 줄기가 물에 잘 뜨게 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 올라온 줄기와 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-plant.jpg" width="1031" height="1100"/></figure>
+
+<h2>여뀌바늘, 물양귀비와 구별하기</h2>
+<p>논에 나는 <a href="/2026/12/ludwigia-epilobioides.html">여뀌바늘</a>과 같은 속이지만 크기와 사는 방법이 다릅니다.</p>
+<table><tr><th></th><th>꽃여뀌바늘</th><th>여뀌바늘</th><th><a href="/2026/10/hydrocleys-nymphoides.html">물양귀비</a></th></tr><tr><td>꽃잎</td><td>다섯 장이나 여섯 장, 진한 노란색</td><td>네 장이나 다섯 장, 아주 작음</td><td>세 장, 연노란색</td></tr><tr><td>사는 햇수</td><td>여러해살이</td><td>한해살이</td><td>여러해살이</td></tr><tr><td>줄기</td><td>물 위로 길게 뻗음</td><td>곧게 섬</td><td>물 위로 길게 뻗음</td></tr><tr><td>주로 보이는 곳</td><td>저수지와 하천의 가장자리</td><td>논</td><td>공원 연못</td></tr></table>
+<p>꽃이 없을 때는 잎을 봅니다. 물양귀비의 잎은 긴 잎자루 끝에 한 장씩 떠 있고, 꽃여뀌바늘은 한 줄기에 여러 장이 모여 납니다.</p>
+
+<h2>우리나라에 들어온 과정</h2>
+<p>2003년에 원예용으로 연구한 기록이 있습니다. 그 뒤 '워터 프림로즈' 같은 이름으로 팔려 연못에 심겼습니다. 하천에서 자라는 것은 수원에서 먼저 확인되었습니다. 국립수목원 연구자들이 수원의 서호와 만석거에서 찾아 2019년에 논문으로 알리고, 꽃여뀌바늘이라는 이름을 썼습니다.</p>
+<p>국립생태원 연구진은 2023년에 기록이 있는 25곳을 찾아가 19곳에서 확인했습니다. 수원 서호천, 오산천, 보령 봉당천, 부산 수영강, 안성 칠곡저수지와 대구, 제주입니다. 가장 넓게 퍼진 곳은 칠곡저수지로 13,922㎡, 축구장 두 개에 가까운 넓이였습니다. 부산 수영강에서는 8월에 2,585㎡까지 늘었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가를 가득 덮은 꽃여뀌바늘" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-mat.jpg" width="887" height="1100"/></figure>
+
+<h2>줄기와 씨로 번지는 방법</h2>
+<p>끊어진 줄기 한 도막에서도 뿌리가 나와 새 포기가 됩니다. 물이 불면 줄기가 떨어져 하류로 가고, 닿은 자리에서 다시 자랍니다. 보령 봉당천에서는 물길을 따라 작은 무더기가 38곳이나 이어져 있었습니다.</p>
+<p>씨도 많이 맺습니다. 7월의 칠곡저수지에서는 1㎡에 꽃이 36송이, 열매가 316개, 씨가 15,561개 있었습니다. 9월에는 씨가 753개로 줄었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매와 씨" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-fruit.jpg" width="678" height="829"/></figure>
+<p>우리나라의 꽃여뀌바늘은 주로 깊이 80cm까지의 물에서 자랐습니다. 자라는 곳의 깊이는 평균 39cm였습니다. 물이 빠져 드러난 땅에서도 살고, 그때는 줄기가 곧게 섭니다. 장마로 물이 깊어지면 잠겨서 넓이가 줄었다가 비가 그치면 다시 퍼졌습니다.</p>
+
+<h2>하천에 주는 영향</h2>
+<p>수면을 빽빽이 덮으면 물속에 볕이 들지 않고 물이 잘 흐르지 못합니다. 위의 조사에서는 꽃여뀌바늘이 있는 곳에서 줄, <a href="/2026/12/phragmites-australis.html">갈대</a>, <a href="/2026/12/typha-orientalis.html">부들</a>, 물억새처럼 물가에 서는 풀의 비중이 낮았습니다. 잎에는 다른 식물의 싹을 억누르는 것으로 알려진 페놀 물질이 많았습니다.</p>
+<p>프랑스에서는 가장 골치 아픈 외래 물풀로 꼽히고, 영국과 벨기에, 네덜란드도 사고파는 것을 막았습니다. 국립생태원 연구진은 우리나라에서도 빨리 관리하지 않으면 피해가 커질 가능성이 높다고 평가했습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 퍼져 나가는 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-spread.jpg" width="868" height="1100"/></figure>
+
+<h2>꽃여뀌바늘이 나온 곳</h2>
+<p>민물고기 분포 지도에는 10건이 있습니다. 평택의 진위천과 안성천, 수원 서호천, 부산 수영강, 고창 고수천, 서귀포의 악근천과 연외천입니다. 대부분 2020년 뒤에 적힌 기록입니다. 서로 멀리 떨어진 것을 보면 한곳에서 퍼졌다기보다 여러 곳의 연못에서 따로 나간 것으로 보입니다.</p>
+<p>꽃은 여름부터 가을까지 핍니다. 하천에서 큰 노란 꽃이 무더기로 핀 것을 보면 꽃과 잎, 줄기가 함께 나오게 사진을 찍어 외래생물 신고 창구에 알릴 수 있습니다. 뽑을 때는 도막이 떠내려가지 않게 아래쪽에 그물을 치고, 거둔 줄기는 물에서 먼 곳에서 말려야 합니다. 집 연못에서 기르던 것도 하천에 버리면 안 됩니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Ludwigia_peploides">꽃여뀌바늘이 나온 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">꽃여뀌바늘 첫 보고(2019), 국내 분포와 생태 위해성(2024)을 다룬 논문을 읽고 썼습니다.</p>
