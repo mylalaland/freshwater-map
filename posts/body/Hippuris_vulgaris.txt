@@ -19,7 +19,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃 한 송이의 붉은 수술과 흰 암술" src="https://mylalaland.github.io/freshwater-map/posts/img/Hippuris_vulgaris-kr6-organ.jpg" width="308" height="722"/></figure>
 <p>암술이 수술의 두 꽃밥 사이에 끼어 길게 나와 있습니다. 꽃가루는 바람이 옮깁니다. 열매는 2~3mm이고 씨가 하나 들어 있습니다. 물에 떠서 퍼지고 물새가 옮기기도 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매와 세로로 자른 모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Hippuris_vulgaris-kr6-fruit.jpg" width="227" height="900"/></figure>
-<p>예전에는 꽃이 너무 단순해서 따로 쇠뜨기말풀과를 두었습니다. 유전자를 견준 뒤에는 질경이과로 옮겼습니다. 물에 뜨는 별이끼와 물별이끼도 같은 과이고 쇠뜨기말풀과 가까운 친척입니다.</p>
+<p>예전에는 꽃이 너무 단순해서 따로 쇠뜨기말풀과를 두었습니다. 유전자를 견준 뒤에는 질경이과로 옮겼습니다. 물에 뜨는 별이끼와 <a href="/2026/10/callitriche-palustris.html">물별이끼</a>도 같은 과이고 쇠뜨기말풀과 가까운 친척입니다.</p>
 
 <h2>알래스카 유픽 사람들의 겨울 국거리</h2>
 <p>학명의 히푸리스(Hippuris)는 그리스말로 말의 꼬리입니다. 영어 이름도 '메어스 테일', 암말의 꼬리입니다.</p>
