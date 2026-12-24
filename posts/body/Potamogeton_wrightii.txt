@@ -1,0 +1,33 @@
+<p>대가래는 흐르는 물속에서 긴 잎을 늘어뜨리고 자라는 여러해살이풀입니다. 잎이 대나무 잎을 닮아 대가래라고 합니다. 일본 이름은 조릿대 잎을 닮은 말이라는 뜻이고, 중국에서도 대나무 잎에 빗대어 부릅니다. 여름에 남한강이나 갑천의 다리 위에서 내려다보면 물살을 따라 일렁이는 초록색 띠를 볼 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 잎을 펼친 대가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-whole.jpg" width="1100" height="1100"/></figure>
+<!--more-->
+
+<h2>대가래의 잎과 줄기</h2>
+<p>가래속 식물에는 물 위에 뜨는 잎을 내는 종류가 많습니다. 대가래는 잎이 모두 물속에 잠깁니다. 잎은 길고 납작하며 너비는 0.7~3cm입니다. 가장자리가 물결처럼 주름지고 가운데 잎맥이 노랗게 도드라집니다. 끝은 갑자기 좁아져 뾰족한 침이 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가장자리가 물결치는 대가래의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-leaf.jpg" width="1400" height="945"/></figure>
+<p>잎에는 뚜렷한 자루가 있습니다. <a href="/2026/12/potamogeton-crispus.html">말즘</a>도 잎 가장자리가 물결 모양이지만 자루가 없고 톱니가 있습니다. 넓은잎말은 잎 밑이 줄기를 감쌉니다. 물속의 긴 잎이 <a href="/2026/11/potamogeton-distinctus.html">가래</a> 종류인지 알아볼 때 자루가 있는지부터 살피면 됩니다.</p>
+<table><tr><th>종류</th><th>잎자루</th><th>잎 모양</th></tr><tr><td>대가래</td><td>있음</td><td>길고 끝에 침이 있음</td></tr><tr><td>넓은잎말</td><td>없음, 줄기를 감쌈</td><td>달걀 모양</td></tr><tr><td>말즘</td><td>없음</td><td>좁고 톱니와 주름이 있음</td></tr><tr><td>가래</td><td>있음</td><td>물에 뜨는 타원형 잎이 있음</td></tr></table>
+
+<h2>물살이 센 곳에서 자라는 방법</h2>
+<p>줄기는 물 깊이와 물살에 맞추어 길어집니다. 깊은 강에서는 2~3m까지 뻗습니다. 줄기와 잎이 부드러워 물살에 맞서지 않고 하류 쪽으로 눕습니다. 여러 포기가 나란히 누우면 물이 그 위로 미끄러져 뿌리에 닿는 힘이 약해집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살을 따라 누운 대가래 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-flow.jpg" width="1400" height="1049"/></figure>
+<p>땅속에서는 뿌리줄기가 자갈과 모래 사이를 옆으로 뻗습니다. 큰물에 윗부분이 뜯겨 나가도 뿌리줄기가 남아 다시 싹을 냅니다. 떠내려간 줄기도 마디에서 뿌리를 내립니다.</p>
+<p>무리 안쪽은 물이 느려서 <a href="/2026/12/zacco-platypus.html">피라미</a>와 <a href="/2026/12/pungtungia-herzi.html">돌고기</a>의 어린 물고기가 숨기에 좋습니다. 잎에는 하루살이 애벌레와 다슬기가 붙어 삽니다. 물살이 느려진 자리에는 고운 흙이 가라앉아 다른 물풀도 뿌리를 내립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강바닥에서 무리 지어 자라는 대가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-bed.jpg" width="1400" height="945"/></figure>
+
+<h2>물이 빠졌을 때의 모습</h2>
+<p>가뭄이나 보의 수문을 여는 일로 강바닥이 드러나면 대부분의 물속 풀은 말라 죽습니다. 대가래는 잎을 새로 바꾸어 냅니다. 물속에서 나던 얇고 긴 잎 대신 짧고 두꺼운 잎을 땅 위에 폅니다. 일본 이시카와현의 조사 기록에도 물이 빠지면 뭍에서 자라는 모습으로 바뀌어 무성해진다고 적혀 있습니다. 물이 다시 차면 물속 잎으로 돌아갑니다. 겨울에는 땅속의 겨울눈으로 지냅니다.</p>
+
+<h2>대가래의 꽃과 열매</h2>
+<p>꽃은 7월부터 9월 사이에 핍니다. 줄기 끝에서 통통한 꽃대가 올라오고 그 끝에 작은 연두색 꽃이 다닥다닥 붙습니다. 꽃잎이 없어 멀리서는 꽃인 줄 알기 어렵습니다. 이삭은 물 위로 조금 나와 바람에 꽃가루를 날립니다. 꽃가루받이가 끝나면 물속으로 숙이고, 길이 2~3mm의 열매가 익습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥에 올린 대가래의 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-spike.jpg" width="1128" height="1100"/></figure>
+<p>2020년에는 강원도 영월의 연당천에서 대가래와 넓은잎말 사이에 저절로 생긴 잡종이 발견되었습니다. 우리나라에서는 처음 확인된 것이라 얼치기대가래라는 이름을 새로 붙였습니다. 대가래보다 잎자루가 짧고, 넓은잎말보다 잎이 좁고 길며, 잎 밑이 줄기를 완전히 감싸지는 않습니다. 두 종이 함께 자라는 곳에서는 이런 중간 모습의 풀이 있는지 볼 만합니다.</p>
+
+<h2>물을 맑게 하는 풀과 수로의 잡초</h2>
+<p>중국의 큰 호수 타이후에서도 대가래는 흔한 물풀이라 연구가 많습니다. 맑은 곳과 흐린 곳의 대가래를 서로 옮겨 심어 보며 잎과 줄기가 어떻게 달라지는지 비교한 연구도 있습니다. 실험실에서 대가래를 많이 넣은 물에서는 세네데스무스라는 작은 녹조류의 자람이 느려졌습니다. 대가래를 건져 내고 물만 남기면 효과가 없었습니다. 살아 있는 포기가 자리를 지켜야 한다는 뜻입니다.</p>
+<p>우리나라 농수로에서는 <a href="/2026/12/hydrilla-verticillata.html">검정말</a>, 말즘과 함께 물 흐름을 늦추는 잡초로 꼽힙니다. 같은 풀이라도 자라는 곳에 따라 평가가 다릅니다.</p>
+
+<h2>대가래가 많은 강</h2>
+<p>민물고기 분포 지도에는 118건이 있어 가래 종류 가운데 많은 편입니다. 남한강이 12건으로 가장 많고 대전 갑천이 7건, 평창강과 낙동강이 6건씩입니다. 섬진강, 태화강, 울진 왕피천에도 있습니다. 바닥에 자갈과 모래가 깔리고 물이 허리보다 얕은 여울 아래쪽을 찾으면 됩니다. 물이 맑은 날에는 둑이나 다리 위에서도 무리가 보입니다. 큰비가 온 뒤에는 뜯긴 줄기가 물가로 밀려와 잎을 가까이서 볼 수 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Potamogeton_wrightii">대가래가 자란 강과 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">얼치기대가래 보고 논문(2020), 수로와 강변의 수생잡초 연구(2015), 타이후 호수의 대가래 연구(2018), 일본 이시카와현 자료를 읽고 썼습니다.</p>
