@@ -1,0 +1,32 @@
+<p>강준치는 강과 큰 호수에 사는 은빛 물고기입니다. 보통 50cm쯤이고 1m 넘게 자란 것도 있습니다. 바다에 사는 준치와 닮아 강준치라고 하지만 집안은 아주 다릅니다. 준치는 청어 쪽이고 강준치는 <a href="/2026/12/zacco-platypus.html">피라미</a>나 <a href="/2026/11/hemiculter-leucisculus.html">살치</a>에 가깝습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강준치 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-side.jpg" width="1400" height="476"/></figure>
+<!--more-->
+
+<h2>강준치의 생김새</h2>
+<p>몸은 길고 옆으로 몹시 납작합니다. 눈이 크고 입이 위를 향해 열립니다. 아래턱이 앞으로 튀어나와 거의 곧게 선 것처럼 보입니다. 물낯 가까이에서 위쪽의 먹이를 덮치기에 알맞은 입입니다. 영어로는 하늘을 쳐다보는 물고기라는 뜻의 이름으로 부릅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 강준치 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-oblique.jpg" width="937" height="932"/></figure>
+<p>비늘은 작고 은빛이 강합니다. 등은 푸른 갈색이고 배는 흽니다. 배지느러미 뒤쪽의 배에는 칼날처럼 날카로운 모서리가 있습니다.</p>
+<table><tr><th></th><th>강준치</th><th><a href="/2026/12/opsariichthys-uncirostris.html">끄리</a></th><th>살치</th></tr><tr><th>큰 것의 길이</th><td>1m 안팎</td><td>30cm 안팎</td><td>20cm 안팎</td></tr><tr><th>입</th><td>위로 거의 곧게 섬</td><td>옆에서 보면 갈고리처럼 굽음</td><td>작고 비스듬함</td></tr><tr><th>옆줄 비늘</th><td>82~93개</td><td>50개 안팎</td><td>50개 안팎</td></tr></table>
+<p>어린 강준치는 살치와 닮아서 자주 섞입니다. 옆줄의 비늘이 훨씬 촘촘하면 강준치입니다.</p>
+
+<h2>강준치의 먹이</h2>
+<p>어릴 때는 물벼룩과 물벌레를 먹습니다. 자라면서 새우와 작은 물고기를 더 많이 먹습니다. 낙동강의 강준치 몸에 든 질소를 분석해 보니 먹이사슬에서의 자리가 약 3에서 3.6까지였습니다. 숫자가 클수록 위쪽의 포식자입니다. 몸이 클수록 높은 숫자가 나왔습니다.</p>
+<p>물가에서 보면 물낯이 갑자기 갈라지며 어린 물고기 떼가 튀어 오를 때가 있습니다. 강준치나 끄리가 아래에서 쫓는 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어와 함께 있는 강준치 떼" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-water.jpg" width="1400" height="914"/></figure>
+
+<h2>낙동강에 들어온 강준치</h2>
+<p>본래 우리나라에서는 임진강, 한강, 금강처럼 서해로 흐르는 큰 강의 하류에 살았습니다. 낙동강에는 없던 물고기입니다. 사람이 옮긴 뒤로 빠르게 불어나 지금은 낙동강 전체에서 가장 많은 물고기 가운데 하나가 되었습니다. 강준치가 늘면서 어민이 팔 수 있는 물고기가 줄었다는 걱정도 나왔습니다. 외국에서 온 <a href="/2026/12/micropterus-salmoides.html">배스</a>와 달리 우리나라 물고기이지만, 없던 강에 들어가면 배스와 비슷한 일이 벌어집니다.</p>
+<p>강준치가 떼로 죽은 일도 있습니다. 2014년 7월에는 낙동강 칠곡보 아래에서였습니다. 국립환경과학원은 높은 수온, 알 낳을 곳의 부족, 산란 전후의 지친 몸 등이 겹친 것으로 보았습니다.</p>
+<p>연구자들이 낙동강 하류에서 강준치 열네 마리에게 소리를 내는 작은 장치를 달아 따라가 본 일도 있습니다. 한 마리는 32일 동안 36.7km를 오갔습니다. 몸이 크다고 더 멀리 가지는 않았습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갓 잡은 강준치" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-hand.jpg" width="825" height="1100"/></figure>
+
+<h2>호수에 가득한 강준치</h2>
+<p>2021년 여름에 아산호와 충주호에서 그물에 든 물고기를 모두 세어 보았습니다. 아산호에서는 열 마리 가운데 아홉 마리가 강준치였습니다. 충주호에서는 절반이 조금 넘었지만 무게로는 4분의 3을 넘었습니다.</p>
+<p>두 호수의 강준치는 나이가 달랐습니다. 아산호에는 한두 살짜리가 많아 앞으로도 늘어날 것으로 보였습니다. 충주호는 두 살이 넘은 것이 대부분이었습니다. 살이 가장 오른 때는 6월이고 7월에는 알을 낳느라 여위었습니다. 9월이 되어도 예전 몸무게를 다 되찾지 못했습니다.</p>
+<p>알은 5월에서 7월 사이에 낳습니다. 이때 큰 강준치가 떼를 지어 상류 쪽으로 올라옵니다. 보나 다리 밑의 얕은 곳에서 등을 드러내고 움직이는 모습을 볼 수 있습니다.</p>
+
+<h2>준치와 강준치의 맛</h2>
+<p>'썩어도 준치'라는 말이 있습니다. 바다의 준치는 가시가 많아도 맛이 아주 좋아서 나온 말입니다. 강준치는 가시가 많은 것만 준치를 닮았고 살이 무릅니다. 낚시하는 사람들 사이에서는 맛없는 물고기로 소문이 났습니다. 그래서 잡아도 놓아주는 일이 많고, 먹는 사람이 적으니 수도 잘 줄지 않습니다.</p>
+<p>중국에서는 사정이 다릅니다. 가까운 종을 태호의 흰 물고기라는 뜻으로 타이후 바이위라 부르며 귀한 요리로 냅니다. 소금을 살짝 뿌려 두었다가 파와 생강을 얹어 찝니다. 어느 쪽이든 민물고기이므로 날로 먹지 않습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Chanodichthys_erythropterus">강준치가 사는 강을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">낙동강 강준치의 먹이사슬 위치(2023)와 이동(2012), 아산호와 충주호의 강준치(2021)를 다룬 논문, 매일신문과 부산일보의 기사(2014), 한국민족문화대백과사전을 읽고 썼습니다.</p>
