@@ -4,6 +4,7 @@
 
 <h2>가시연의 잎</h2>
 <p>가시연은 여러해살이 <a href="/2026/12/nelumbo-nucifera.html">연꽃</a>과 달리 한해살이로 삽니다. 봄에 진흙 속 씨에서 싹이 터서 처음에는 화살촉 같은 작은 잎을 물속에 냅니다. 다음 잎은 물 위에 뜨고, 그다음 잎은 더 큽니다. 장마가 지나면 지름 1m를 넘기고 2m가 되는 것도 있습니다. 가을에 서리가 내리면 흔적 없이 삭습니다. 씨 한 톨에서 시작해 못을 덮고 사라지기까지 여섯 달입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가시연 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Euryale_ferox-kr6-draw.jpg" width="734" height="590"/></figure>
 <p>갓 올라온 잎은 구겨진 종이처럼 접혀 있습니다. 다 펴진 뒤에도 주름이 남아 볕을 받으면 초록 바다가 출렁이는 듯합니다. 뒷면은 자줏빛이고, 굵은 잎맥이 격자로 솟아 공기를 품고 잎을 띄웁니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="활짝 핀 가시연꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Euryale_ferox-kr5-flower.jpg" width="1600" height="1124"/></figure>
 

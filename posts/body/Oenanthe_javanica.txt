@@ -11,6 +11,7 @@
 <p>미나리는 씨보다 줄기로 퍼집니다. 진흙 위로 기는줄기를 뻗고 마디마다 뿌리를 내립니다. 토막을 흩어 놓기만 해도 살아나기 때문에 농가에서도 씨를 뿌리지 않고 줄기를 뿌립니다. 물이 얼지만 않으면 겨울에도 푸릅니다. 봄에 연한 줄기를 먹고 나면 초여름부터 줄기가 곧게 서면서 속이 비고 질겨집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미나리 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Oenanthe_javanica-kr5-leaf.jpg" width="1200" height="1200"/></figure>
 <p>잎은 두 번쯤 깃털처럼 갈라지고 작은잎 가장자리에 톱니가 있습니다. 줄기에는 모가 져 있습니다. 물이 마른 곳에서 자란 것은 줄기가 짧고 붉으며 향이 셉니다. 흔히 돌미나리라고 부르는 것인데, 종이 다른 것이 아니라 자란 자리가 다른 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미나리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Oenanthe_javanica-kr6-draw.jpg" width="742" height="903"/></figure>
 
 <h2>미나리꽃</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="미나리 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Oenanthe_javanica-kr5-flower.jpg" width="1200" height="899"/></figure>

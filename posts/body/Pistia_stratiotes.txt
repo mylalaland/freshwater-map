@@ -4,6 +4,7 @@
 
 <h2>물상추의 잎</h2>
 <p>잎은 줄기 없이 한가운데에서 둥글게 돌려납니다. 길이는 2~15cm이고 끝이 넓습니다. 잎맥이 나란히 깊게 파여 주름치마처럼 보입니다. 잎 속에는 공기가 든 구멍이 많아 두껍고 가볍습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물상추 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pistia_stratiotes-kr6-draw.jpg" width="941" height="1500"/></figure>
 <p>겉에는 짧고 흰 털이 빽빽합니다. 물을 뿌리면 잎이 젖지 않고 물방울이 굴러떨어집니다. 털 사이에 공기가 갇혀 있어 물이 잎에 닿지 못하기 때문입니다. 손으로 눌러 물에 넣었다가 놓으면 마른 채로 떠오릅니다. 이 털은 잎의 숨구멍이 물에 막히지 않게 지켜 주기도 합니다. 물과 기름을 가르는 재료를 만들려는 연구자들이 물상추 잎의 털을 흉내 내고 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="털이 빽빽한 물상추의 잎과 가운데" src="https://mylalaland.github.io/freshwater-map/posts/img/Pistia_stratiotes-kr5-center.jpg" width="1100" height="1290"/></figure>
 <p>이름은 상추지만 먹는 풀이 아닙니다. 상추는 국화 무리이고 물상추는 토란과 천남성 무리입니다. 잎에 바늘 모양의 옥살산칼슘 결정이 들어 있어 씹으면 입안이 아립니다.</p>
