@@ -34,6 +34,6 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 곧게 선 참통발의 꽃줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-stalk.jpg" width="1294" height="1100"/></figure>
 
 <h2>참통발을 볼 수 있는 곳</h2>
-<p>민물고기 분포 지도에는 50건이 있습니다. 태안의 두웅습지와 상주 공검지, 제주 동백동산습지처럼 보호하는 습지에 기록이 있습니다. 세종의 못과 고양 일산 호수, 양산 원동습지, 합천 정양늪에서도 나왔습니다. 연이나 <a href="/2026/12/trapa-natans.html">마름</a> 사이에 노란 꽃이 서 있으면 물속을 들여다보십시오. 깃털 같은 잎에 검은 점이 줄지어 붙어 있을 것입니다.</p>
+<p>민물고기 수초 분포 지도에는 50건이 있습니다. 태안의 두웅습지와 상주 공검지, 제주 동백동산습지처럼 보호하는 습지에 기록이 있습니다. 세종의 못과 고양 일산 호수, 양산 원동습지, 합천 정양늪에서도 나왔습니다. 연이나 <a href="/2026/12/trapa-natans.html">마름</a> 사이에 노란 꽃이 서 있으면 물속을 들여다보십시오. 깃털 같은 잎에 검은 점이 줄지어 붙어 있을 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Utricularia_tenuicaulis">참통발이 기록된 못을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">천진호 통발의 한살이(2016)와 일본 통발의 잡종 기원(2005)을 다룬 논문, 다윈의 『식충식물』(1875), 영어 위키백과의 통발속 항목을 읽고 썼습니다.</p>

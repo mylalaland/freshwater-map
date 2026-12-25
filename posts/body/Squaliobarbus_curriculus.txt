@@ -32,9 +32,9 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강에서 떼를 지은 눈불개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squaliobarbus_curriculus-kr6-school.jpg" width="1212" height="1100"/></figure>
 
 <h2>금강과 만경강에 많은 눈불개</h2>
-<p>민물고기 분포 지도에 모인 눈불개 기록은 290건이 넘습니다. 이 가운데 230건쯤이 금강 물줄기에서 나왔습니다. 논산천과 강경천, 석성천, 노성천처럼 금강 중류와 하류로 흘러드는 하천에 많습니다. 다음은 만경강과 동진강으로 50건쯤입니다. 한강에서는 열 건 남짓인데 행주와 도림천, 임진강 쪽 문산천, 상류의 충주호에서 나왔습니다. 낙동강과 동해로 흐르는 하천에는 기록이 없습니다.</p>
+<p>민물고기 수초 분포 지도에 모인 눈불개 기록은 290건이 넘습니다. 이 가운데 230건쯤이 금강 물줄기에서 나왔습니다. 논산천과 강경천, 석성천, 노성천처럼 금강 중류와 하류로 흘러드는 하천에 많습니다. 다음은 만경강과 동진강으로 50건쯤입니다. 한강에서는 열 건 남짓인데 행주와 도림천, 임진강 쪽 문산천, 상류의 충주호에서 나왔습니다. 낙동강과 동해로 흐르는 하천에는 기록이 없습니다.</p>
 <p>이런 분포는 서해로 흐르는 강에 사는 <a href="/2026/12/opsariichthys-uncirostris.html">끄리</a>나 <a href="/2026/11/chanodichthys-erythropterus.html">강준치</a>의 본래 분포와 비슷합니다. 중국 동부의 강에도 같은 물고기가 삽니다. 바닷물이 낮았던 빙하기에 한반도 서쪽의 강과 중국의 강이 지금의 서해 바닥에서 이어졌기 때문으로 봅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="겨울 강에 모인 눈불개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squaliobarbus_curriculus-kr6-group.jpg" width="1400" height="944"/></figure>
 <p>떼를 지은 사진은 1월에 금강에서 찍은 것입니다. 겨울에도 물살이 느린 곳에 여러 마리가 모여 있습니다. 위에서 내려다보면 등만 보여서 숭어나 <a href="/2026/12/hemibarbus-labeo.html">누치</a>와 구별하기 어렵습니다. 옆구리가 보일 때 비늘의 점이 줄지어 있는지 확인하면 눈불개인지 알 수 있습니다. 강경이나 논산의 금강 지류가 눈불개를 만나기 쉬운 곳입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Squaliobarbus_curriculus">눈불개가 사는 하천을 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 주장강 어귀의 나이와 성장, 산란(2021) 논문과 민물고기 분포 지도의 기록을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 주장강 어귀의 나이와 성장, 산란(2021) 논문과 민물고기 수초 분포 지도의 기록을 읽고 썼습니다.</p>

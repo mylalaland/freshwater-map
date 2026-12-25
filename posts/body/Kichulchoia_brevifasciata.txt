@@ -31,6 +31,6 @@
 <p>개울이 짧고 좁으면 공사 한 번에도 사는 곳 전체가 바뀝니다. 바닥을 긁어내고 돌을 시멘트로 붙이면 숨을 틈이 없어집니다. 좀수수치는 멸종위기 II급이었다가 2017년에 I급으로 올랐습니다. 국립생태원은 2019년에 복원 연구를 시작해 이듬해 인공 증식에 성공했습니다.</p>
 
 <h2>좀수수치의 분포</h2>
-<p>민물고기 분포 지도의 기록은 고흥의 포두천과 도화천, 거금도의 개울에 모여 있습니다. 1994년 거금도에서 잡은 표본도 있습니다. 정확한 자리는 보호를 위해 지도에 표시하지 않습니다. 도화천에서는 2011년부터 2014년까지 해마다 나왔고, 거금도에서는 2024년에도 확인되었습니다. 거금도의 개울에서는 <a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>와 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>, <a href="/2026/11/iksookimia-hugowolfeldi.html">남방종개</a>, <a href="/2026/11/liobagrus-somjinensis.html">섬진자가사리</a>가 함께 삽니다.</p>
+<p>민물고기 수초 분포 지도의 기록은 고흥의 포두천과 도화천, 거금도의 개울에 모여 있습니다. 1994년 거금도에서 잡은 표본도 있습니다. 정확한 자리는 보호를 위해 지도에 표시하지 않습니다. 도화천에서는 2011년부터 2014년까지 해마다 나왔고, 거금도에서는 2024년에도 확인되었습니다. 거금도의 개울에서는 <a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>와 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>, <a href="/2026/11/iksookimia-hugowolfeldi.html">남방종개</a>, <a href="/2026/11/liobagrus-somjinensis.html">섬진자가사리</a>가 함께 삽니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Kichulchoia_brevifasciata">좀수수치가 사는 고흥을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">한국민족문화대백과사전과 디지털여수문화대전의 금오도 항목, 좀수수치의 분포와 서식지(2012), 산란기와 초기 생활사(2014), 거금도의 담수어류(2019), 미토콘드리아 유전체(2021)를 다룬 논문을 읽고 썼습니다.</p>

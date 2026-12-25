@@ -1,4 +1,4 @@
-/* 민물고기 분포 지도. theme-v3 와 같은 색을 씁니다. 모든 선택자는 #fw 안에만 */
+/* 민물고기 수초 분포 지도. theme-v3 와 같은 색을 씁니다. 모든 선택자는 #fw 안에만 */
 #fw{--bg:#fdfbf7;--paper:#fff;--panel:#f4f0e4;--soft:#f2e9d8;--line:#e9e3d1;--line2:#d9c7a1;--ochre:#b39a6b;--ochre2:#997643;
   --ink:#2f2a20;--ink2:#4a4335;--sub:#82785f;--water:#3f7f95;--red:#a4472f;--green:#4f6b2f;
   --serif:"Hahmlet","Noto Serif KR",serif;--sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
