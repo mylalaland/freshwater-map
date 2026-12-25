@@ -35,7 +35,7 @@
     '네이처링 관찰 기록 (비공개)': ['NATURING observations (private)', 'NATURING 観察記録(非公開)', 'NATURING 观察记录(不公开)'],
     '네이처링 관찰 기록은 암호를 넣어야 보입니다.': ['NATURING observations are shown only with the password.', 'NATURING の観察記録はパスワードを入れると表示されます。', 'NATURING 观察记录需输入密码才能查看。'],
     '네이처링 관찰 기록': ['NATURING observations', 'NATURING 観察記録', 'NATURING 观察记录'], '암호로 연 비공개 자료': ['private, opened with the password', 'パスワードで開いた非公開資料', '用密码打开的不公开资料'],
-    '강 이름까지만 알려진 기록(선으로 표시)': ['Known only to the river (drawn as a line)', '川の名前までしか分からない記録(線で表示)', '仅知河流名称的记录(以线表示)'], '전체': ['whole course', '全体', '全程'], '상류': ['upper course', '上流', '上游'], '중류': ['middle course', '中流', '中游'], '하류': ['lower course', '下流', '下游'],
+    '강 이름까지만 알려진 기록': ['Known only to the river', '川の名前までしか分からない記録', '仅知河流名称的记录'], '전체': ['whole course', '全体', '全程'], '상류': ['upper course', '上流', '上游'], '중류': ['middle course', '中流', '中游'], '하류': ['lower course', '下流', '下游'],
     '넓은 범위 기록(정확한 지점 아님)': ['Approximate record (not an exact site)', '広い範囲の記録(正確な地点ではない)', '大致范围记录(非精确地点)'],
     '카카오맵': ['Kakao Map', 'Kakao Map', 'Kakao 地图'], '네이버 지도': ['Naver Map', 'Naver 地図', 'Naver 地图'], '구글 지도': ['Google Maps', 'Google マップ', 'Google 地图'],
     '찾는 것이 없습니다.': ['Nothing found.', '見つかりません。', '未找到。'],
@@ -167,17 +167,15 @@
   }
   function ptOk(p) { return eraOk(p[4], p[3], p[10], p[11]); }
   function eraLabel() { var r = rng(); return r ? r[0] + '–' + r[1] : st.era === 'new' ? T('2000년 이후') : st.era === 'all' ? T('전체 시기') : T(D.eras[+st.era][2]); }
-  // 강 이름까지만 아는 기록: 강줄기 선 (data/reaches.json, 2026-12-25)
-  var REACH = [], reachSites = [], SEG_KO = { all: '전체', up: '상류', mid: '중류', low: '하류' };
-  function lines(f) { return { type: 'FeatureCollection', features: f || [] }; }
+  // 강 이름까지만 아는 기록은 강(구간) 가운데 연한 동그라미 하나로 보임. 선으로 그리던 것은 뺌 (2026-12-26 mia)
+  var SEG_KO = { all: '전체', up: '상류', mid: '중류', low: '하류' };
   function reachName(i) { var r = D.reaches[i]; return r[0] + ' ' + T(SEG_KO[r[1]]); }
   function siteFeats() {
-    var f = []; reachSites = []; setTimeout(function () { if (map && map.getSource('rsites')) map.getSource('rsites').setData(lines(reachSites)); }, 0);
+    var f = [];
     D.sites.forEach(function (s, i) {
       var r = rng(), m = 0;
       if (r) for (var e = 1; e < D.eras.length; e++) if (D.eras[e][0] <= r[1] && D.eras[e][1] >= r[0]) m |= 1 << e;
       var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? ((s[4] & m) || (s[4] & 1) ? s[2] : 0) : ((s[4] & (1 << +st.era)) || (s[4] & 1) ? s[2] : 0);
-      if (n > 0 && s[6] >= 0) { if (REACH[s[6]]) reachSites.push({ type: 'Feature', properties: { r: s[6], lo: s[1] / 1000, la: s[0] / 1000 }, geometry: { type: 'LineString', coordinates: REACH[s[6]] } }); return; }
       if (n > 0) f.push({ type: 'Feature', id: i, properties: { n: n, v: s[5] ? 1 : 0 }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } });
     });
     return { type: 'FeatureCollection', features: f };
@@ -208,11 +206,6 @@
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left');
     popup = new maplibregl.Popup({ className: 'fw-pop', maxWidth: '340px', focusAfterOpen: false });
     map.on('load', function () {
-      // 강 선 (첫 화면·고른 하천은 rsites, 고른 종은 rpts)
-      map.addSource('rsites', { type: 'geojson', data: lines() });
-      map.addLayer({ id: 'rsite', type: 'line', source: 'rsites', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#b39a6b', 'line-opacity': .55, 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 3, 10, 9] } });
-      map.addSource('rpts', { type: 'geojson', data: lines() });
-      map.addLayer({ id: 'rpt', type: 'line', source: 'rpts', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'c'], 'line-opacity': .5, 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 5, 10, 13] } });
       // 모든 공개 지점 (종 수)
       map.addSource('sites', { type: 'geojson', data: siteFeats(), cluster: true, clusterRadius: 38, clusterMaxZoom: 10 });
       map.addLayer({ id: 'cl', type: 'circle', source: 'sites', filter: ['has', 'point_count'],
@@ -265,10 +258,9 @@
           map.queryRenderedFeatures([[p.x - r, p.y - r], [p.x + r, p.y + r]], { layers: L }).forEach(function (x) { var q = map.project(x.geometry.coordinates), dd = (q.x - p.x) * (q.x - p.x) + (q.y - p.y) * (q.y - p.y); if (dd < best) { best = dd; f = x; } });
         }
         if (!f) f = map.queryRenderedFeatures(p, { layers: ['pts-vague'] })[0];
-        var under = f ? [] : map.queryRenderedFeatures([[p.x - 5, p.y - 5], [p.x + 5, p.y + 5]], { layers: ['rpt', 'rsite'] }); if (!f) f = under[0];
-        if (f) setTimeout(function () { openFeat(f, e.lngLat, under); }, 0); // 먼저 열린 말풍선이 닫힌 뒤에
+        if (f) setTimeout(function () { openFeat(f); }, 0); // 먼저 열린 말풍선이 닫힌 뒤에
       });
-      ['cl', 'site', 'wsite', 'pts', 'pts-vague', 'rpt', 'rsite'].forEach(function (l) {
+      ['cl', 'site', 'wsite', 'pts', 'pts-vague'].forEach(function (l) {
         map.on('mouseenter', l, function () { map.getCanvas().style.cursor = 'pointer'; });
         map.on('mouseleave', l, function () { map.getCanvas().style.cursor = ''; });
       });
@@ -277,10 +269,8 @@
       busy(false); route();
     });
   }
-  function openFeat(f, at, under) {
+  function openFeat(f) {
     var l = f.layer.id, c = f.geometry.coordinates;
-    if (l === 'rpt') return ptPopup(f, at);
-    if (l === 'rsite') return sitePopup([f.properties.lo, f.properties.la], under.filter(function (x) { return x.layer.id === 'rsite'; }).map(function (x) { return x.properties; }), at); // 겹친 선(전체·상류)은 함께
     if (l === 'cl' || l === 'nes-cl') map.getSource(l === 'cl' ? 'sites' : 'nes').getClusterExpansionZoom(f.properties.cluster_id).then(function (z) { map.easeTo({ center: c, zoom: z + .3 }); });
     else if (l === 'nes-pt') go('nes-site=' + f.properties.i);
     else if (l === 'pts' || l === 'pts-vague') ptPopup(f);
@@ -292,22 +282,21 @@
   function showMap() { if (narrow() && ui.box.getBoundingClientRect().top < -40) ui.box.scrollIntoView({ block: 'start' }); }
   // 전체 화면이면 끔 (자세한 내용은 지도 밖에 나오므로)
   function exitFull() { var b = $('.maplibregl-ctrl-shrink', ui.box); if (b) b.click(); return !!b; }
-  function clearW() { if (map && map.getSource('rsites')) map.getSource('rsites').setData(lines(reachSites)); if (map && map.getSource('rpts')) map.getSource('rpts').setData(lines()); if (map && map.getSource('wsites')) map.getSource('wsites').setData({ type: 'FeatureCollection', features: [] }); }
-  function showSites(on) { ['cl', 'cl-n', 'site', 'rsite'].forEach(function (l) { if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none'); }); }
+  function clearW() { if (map && map.getSource('wsites')) map.getSource('wsites').setData({ type: 'FeatureCollection', features: [] }); }
+  function showSites(on) { ['cl', 'cl-n', 'site'].forEach(function (l) { if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none'); }); }
 
   function kindOf(bits) { for (var i = 0; i < KIND_PRI.length; i++) if (bits & (1 << KIND_PRI[i])) return KINDS[KIND_PRI[i]]; return 'survey'; }
   function drawPts() {
     var s = D.species[st.sel], P = st.pts || [];
-    var feats = [], rl = [];
+    var feats = [];
     P.forEach(function (p, i) {
       if (!ptOk(p)) return;
       var on = false; for (var b = 0; b < KINDS.length; b++) if ((p[6] & (1 << b)) && !st.koff[KINDS[b]]) on = true;
       if (!on) return;
       var k = kindOf(p[6]);
-      if (p[12] >= 0 && REACH[p[12]]) { rl.push({ type: 'Feature', properties: { i: i, c: KIND_COLOR[k], v: p[8] || 1 }, geometry: { type: 'LineString', coordinates: REACH[p[12]] } }); return; }
       feats.push({ type: 'Feature', properties: { i: i, c: KIND_COLOR[k], v: p[8] || 0 }, geometry: { type: 'Point', coordinates: [p[1] / 1000, p[0] / 1000] } });
     });
-    map.getSource('pts').setData({ type: 'FeatureCollection', features: feats }); map.getSource('rpts').setData(lines(rl)); feats = feats.concat(rl);
+    map.getSource('pts').setData({ type: 'FeatureCollection', features: feats });
     ui.hint.textContent = s ? spName(s) + ' · ' + fmt(feats.length) + ' ' + T('지점') + (!feats.length && P.length && st.era !== 'all' ? ' — ' + T('이 시기에는 기록이 없습니다. 지도 왼쪽 위에서 시기를 바꿔 보세요.') : '') : '';
     ui.hint.style.display = s ? 'block' : 'none'; ui.hint.classList.remove('intro');
     return feats;
@@ -316,7 +305,7 @@
     if (!feats.length) return;
     var b = new maplibregl.LngLatBounds();
     var ex = feats.filter(function (f) { return !f.properties.v; }).length; // 정확한 지점이 절반이 안 되면(북한 종) 넓은 범위 기록까지 넣어 맞춤
-    var ext = function (f) { if (f.geometry.type === 'Point') b.extend(f.geometry.coordinates); else f.geometry.coordinates.forEach(function (c) { b.extend(c); }); };
+    var ext = function (f) { b.extend(f.geometry.coordinates); };
     feats.forEach(function (f) { if (!f.properties.v || ex * 2 < feats.length) ext(f); });
     if (b.isEmpty()) feats.forEach(ext);
     map.fitBounds(b, { padding: 40, maxZoom: 12, duration: 600 });
@@ -339,17 +328,17 @@
       '<a target="_blank" rel="noopener" href="https://map.naver.com/p?c=' + lon + ',' + lat + ',15,0,0,0,dh">' + T('네이버 지도') + '</a>' +
       '<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + lat + ',' + lon + '">' + T('구글 지도') + '</a></div>';
   }
-  function ptPopup(f, at) {
+  function ptPopup(f) {
     var s = D.species[st.sel], p = st.pts[f.properties.i]; if (!p) return;
     var lat = (p[0] / 1000).toFixed(3), lon = (p[1] / 1000).toFixed(3);
     var kinds = []; for (var b = 0; b < KINDS.length; b++) if (p[6] & (1 << b)) kinds.push(T(KIND_KO[KINDS[b]]));
     var yr = p[3] && p[3] !== p[4] ? p[3] + '–' + p[4] : (p[4] || T('해 모름'));
     var h = '<h4>' + esc(spName(s)) + '</h4><div class="s">' + [p[2] >= 0 ? D.waters[p[2]] : '', p[9] || ''].filter(Boolean).map(esc).join(' · ') + '</div>' +
       '<div>' + yr + ' · ' + fmt(p[5]) + ' ' + T('기록') + ' · ' + kinds.join(', ') + '</div>' +
-      (p[12] >= 0 ? '<div class="s">' + T('강 이름까지만 알려진 기록(선으로 표시)') + ' — ' + esc(reachName(p[12])) + '</div>' : p[8] ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(p[8] / 1000)) + 'km</div>' : '') +
+      (p[12] >= 0 ? '<div class="s">' + T('강 이름까지만 알려진 기록') + ' — ' + esc(reachName(p[12])) + '</div>' : p[8] ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(p[8] / 1000)) + 'km</div>' : '') +
       '<div class="s" style="margin-top:6px">' + T('출처') + '</div><ul>' + p[7].map(function (si) { return '<li>' + srcLine(si) + '</li>'; }).join('') + '</ul>' +
       (p[8] ? '' : goLinks(lat, lon, (p[2] >= 0 ? D.waters[p[2]] : '') + ' ' + spName(s)));
-    popup.setLngLat(at || [p[1] / 1000, p[0] / 1000]).setHTML(h).addTo(map); popTop();
+    popup.setLngLat([p[1] / 1000, p[0] / 1000]).setHTML(h).addTo(map); popTop();
   }
   // 말풍선을 지도 안에 맞추고 맨 위부터 보이게
   function popTop() {
@@ -359,20 +348,19 @@
     if (narrow()) { var y = map.project(at).y, free = H - c.offsetHeight - 30; if (y > free) map.panBy([0, y - Math.max(60, free / 2)], { duration: 300 }); }
   }
   // 지점 하나를 누르면: 1km 안 지점들의 종
-  function sitePopup(c, rs, at) {
+  function sitePopup(c) {
     var lat = c[1], lon = c[0];
-    var ri = {}; (rs || []).forEach(function (x) { ri[x.r] = 1; });
-    var keys = {}; if (rs) rs.forEach(function (x) { keys[Math.floor(x.la) + '_' + Math.floor(x.lo)] = 1; }); else [-0.01, 0, 0.01].forEach(function (a) { [-0.012, 0, 0.012].forEach(function (o) { keys[Math.floor(lat + a) + '_' + Math.floor(lon + o)] = 1; }); });
+    var keys = {}; [-0.01, 0, 0.01].forEach(function (a) { [-0.012, 0, 0.012].forEach(function (o) { keys[Math.floor(lat + a) + '_' + Math.floor(lon + o)] = 1; }); });
     busy(true);
     Promise.all(Object.keys(keys).map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
       busy(false);
-      var here = {}, near = {}, wn = {}, wide = 0, srcs = {};
+      var here = {}, near = {}, wn = {}, wide = 0, srcs = {}, river = {};
       tiles.forEach(function (list) {
         list.forEach(function (s) {
           var dy = (s[0] / 1000 - lat) * 111, dx = (s[1] / 1000 - lon) * 88, d = Math.sqrt(dx * dx + dy * dy);
-          if (rs ? !ri[s[5]] : (d > 1 || s[5] >= 0)) return; // 강 선은 누른 선들만
-          var exact = rs || d < 0.06;
-          if (s[4] && !exact) return; if (exact && s[4]) wide = Math.max(wide, s[4]);
+          if (d > 1) return;
+          var exact = d < 0.06;
+          if (s[4] && !exact) return; if (exact && s[4]) { if (s[5] >= 0) river[reachName(s[5])] = 1; else wide = Math.max(wide, s[4]); }
           if (exact && s[2] >= 0) wn[D.waters[s[2]]] = 1;
           s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5], x[6])) return; var o = exact ? here : near;
             if (exact) (x[7] || []).forEach(function (n) { (srcs[x[0]] = srcs[x[0]] || {})[n] = 1; }); if (!o[x[0]] || o[x[0]] < x[1]) o[x[0]] = x[1]; });
@@ -390,12 +378,12 @@
       function grp(o) { // 물고기와 수초를 나눔
         return ['fish', 'plants'].map(function (g) { var x = {}; Object.keys(o).forEach(function (k) { if (D.species[k].g === g) x[k] = o[k]; }); var n = Object.keys(x).length;
           return n ? '<div class="s" style="margin-top:4px"><b>' + T(g === 'fish' ? '물고기' : '수초') + '</b> ' + n + '</div><ul>' + li(x, o) + '</ul>' : ''; }).join(''); }
-      var line = !!rs; if (line) wide = 0;
-      var h = '<h4>' + esc(line ? Object.keys(ri).map(function (r) { return reachName(+r); }).join(' · ') : Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div>' + (line ? '<div class="s">' + T('강 이름까지만 알려진 기록(선으로 표시)') + '</div>' : '') + (wide ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(wide / 1000)) + 'km</div>' : '') + grp(here) +
+      var rn = Object.keys(river).join(' · '), line = !!rn;
+      var h = '<h4>' + esc(line ? rn : Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div>' + (line ? '<div class="s">' + T('강 이름까지만 알려진 기록') + '</div>' : '') + (wide ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(wide / 1000)) + 'km</div>' : '') + grp(here) +
         (cites.length ? '<div class="s" style="margin-top:6px">' + T('출처') + '</div><ol style="margin:2px 0 0;padding-left:1.6em">' + cites.map(function (n) { return '<li>' + srcLine(n) + '</li>'; }).join('') + '</ol>' : '') +
         (Object.keys(near).length ? '<div class="s" style="margin-top:6px">' + T('1km 안') + ' (' + Object.keys(near).length + ')</div>' + grp(near) : '') +
         (wide || line ? '' : goLinks(lat.toFixed(4), lon.toFixed(4), Object.keys(wn)[0] || ''));
-      popup.setLngLat(at || c).setHTML(h).addTo(map); popTop();
+      popup.setLngLat(c).setHTML(h).addTo(map); popTop();
       Array.prototype.forEach.call(popup.getElement().querySelectorAll('[data-sp]'), function (a) { a.onclick = function () { popup.remove(); go('sp=' + a.getAttribute('data-sp')); }; });
     });
   }
@@ -777,13 +765,11 @@
     busy(true);
     Promise.all(keys.map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
       busy(false); if (st.water !== w) return;
-      var f = [], rl = [];
+      var f = [];
       tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return eraOk(x[1], x[4], x[5], x[6]); })) return;
-        if (s[5] >= 0 && REACH[s[5]]) { rl.push({ type: 'Feature', properties: { r: s[5], lo: s[1] / 1000, la: s[0] / 1000 }, geometry: { type: 'LineString', coordinates: REACH[s[5]] } }); return; }
         f.push({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }); });
-      map.getSource('rsites').setData(lines(rl)); map.setLayoutProperty('rsite', 'visibility', 'visible');
       map.getSource('wsites').setData({ type: 'FeatureCollection', features: f });
-      ui.hint.textContent = D.waters[w] + ' · ' + fmt(f.length + rl.length) + ' ' + T('지점') + (f.length + rl.length ? '' : ' — ' + T('이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.'));
+      ui.hint.textContent = D.waters[w] + ' · ' + fmt(f.length) + ' ' + T('지점') + (f.length ? '' : ' — ' + T('이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.'));
       ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
     });
   }
@@ -833,8 +819,7 @@
     var root = document.getElementById('fw'); if (!root) return;
     frame(root);
     busy(true);
-    getJSON('index.json').then(function (d) { D = d; return Promise.all([d, getJSON('posts.json').catch(function () { return {}; }), getJSON('reaches.json').catch(function () { return []; })]); }).then(function (r) {
-      REACH = r[2] || [];
+    getJSON('index.json').then(function (d) { D = d; return Promise.all([d, getJSON('posts.json').catch(function () { return {}; })]); }).then(function (r) {
       var d = r[0]; POSTS = r[1];
       D = d; if (!D.eras) D.eras = [[0, 0, '해 모름']]; prepare(); foot(); eraMenu(); busy(false);
       var saved = ''; try { saved = sessionStorage.getItem('fw-pass') || ''; } catch (e) { }
