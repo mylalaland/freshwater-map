@@ -1,0 +1,38 @@
+<p>초어는 풀을 먹고 1m 넘게 자라는 큰 물고기입니다. 고향은 중국과 아무르강이고, 우리나라에는 1963년에 사람이 들여왔습니다. 이름도 풀 초(草)에 물고기 어(魚)를 씁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-side.jpg" width="1510" height="534"/></figure>
+<!--more-->
+
+<h2>초어의 생김새</h2>
+<p>몸은 굵고 긴 원통 모양입니다. 머리는 넓적하고 입은 주둥이 끝에 있습니다. 수염은 없습니다. 등은 푸른빛이 도는 갈색, 배는 누런빛이 도는 흰색입니다. 비늘이 크고 테두리가 짙어서 온몸에 그물을 씌운 것처럼 보입니다.</p>
+<p>우리나라에서 보이는 것은 60cm~1m가 많습니다. 가장 큰 것은 1.5m에 몸무게 45kg까지 자랍니다. 자라는 속도가 빨라서 먹이가 많으면 한 해에 1kg 넘게 늘어납니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모래 위에 놓인 초어" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-beach.jpg" width="1400" height="967"/></figure>
+
+<h2>잉어와 구별하기</h2>
+<table><tr><th></th><th>초어</th><th><a href="/2026/12/cyprinus-carpio.html">잉어</a></th></tr><tr><td>수염</td><td>없음</td><td>두 쌍</td></tr><tr><td>등지느러미</td><td>짧고 몸 가운데에 있음</td><td>등을 따라 김</td></tr><tr><td>몸</td><td>원통 모양</td><td>높고 옆으로 납작함</td></tr><tr><td>주로 먹는 것</td><td>물풀과 물가의 풀</td><td>벌레, 조개, 풀을 두루 먹음</td></tr></table>
+<p>멀리서는 잉어로 보고 지나치기 쉽습니다. 물 위에서 내려다볼 때 등지느러미가 짧고 머리가 넓적하면 초어입니다. <a href="/2026/11/squaliobarbus-curriculus.html">눈불개</a>도 몸이 길쭉해 비슷하지만 눈에 붉은 점이 있고 훨씬 작습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초어의 넓적한 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-head.jpg" width="1400" height="841"/></figure>
+
+<h2>풀을 자르는 목니</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="빗처럼 골이 진 초어의 목니" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-tooth.jpg" width="1215" height="1100"/></figure>
+<p>초어의 턱에는 이가 없습니다. 대신 목 안에 이가 있습니다. 빗처럼 깊은 골이 진 이가 양쪽에서 맞물려 풀을 자르고 찢습니다. 학명의 크테노파링고돈은 빗 모양의 목니라는 뜻입니다.</p>
+<p>창자는 몸길이의 두 배쯤입니다. 풀만 먹는 동물치고는 짧은 편이어서 먹은 것의 절반쯤만 소화합니다. 모자란 만큼 많이 먹습니다. 따뜻한 철의 어린 초어는 하루에 제 몸무게만큼 먹기도 합니다. 물가에 드리운 <a href="/2026/12/phragmites-australis.html">갈대</a>와 줄, 고구마 줄기도 뜯어 먹습니다.</p>
+<p>깬 지 얼마 되지 않은 새끼는 물벼룩 같은 작은 동물을 먹습니다. 몸길이가 몇 센티미터를 넘으면 차츰 풀로 먹이를 바꿉니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 어린 초어" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-young.jpg" width="1400" height="638"/></figure>
+
+<h2>네 가지 집 물고기</h2>
+<p>중국에서는 초어와 <a href="/2026/09/hypophthalmichthys-molitrix.html">백연어</a>, 대두어, 청어를 사대가어라고 부릅니다. 집에서 기르는 네 가지 큰 물고기라는 뜻입니다. 여기에서 청어는 바다의 청어가 아니라 고둥을 먹는 큰 민물고기입니다.</p>
+<p>네 물고기를 한 못에서 함께 기릅니다. 초어는 풀을 먹고, 그 똥이 거름이 되어 물속에 작은 말이 늘어납니다. 백연어는 말을, 대두어는 작은 동물을 걸러 먹습니다. 청어는 바닥의 고둥을 먹습니다. 먹이가 겹치지 않아 한 못에서 많은 고기를 얻습니다. 지금도 초어는 세계에서 가장 많이 기르는 물고기 가운데 하나입니다.</p>
+
+<h2>우리나라에 들어온 초어</h2>
+<p>1963년 11월 13일에 일본의 도네강에서 온 초어와 백연어 새끼 2만 마리가 비행기로 들어왔습니다. 이틀 뒤 낙동강과 남강이 만나는 곳에 놓아주었습니다. 먹을거리를 늘리려는 일이었습니다. 그 뒤 여러 저수지에 물풀을 없애려고 풀기도 했습니다.</p>
+<p>고향인 창장강에서는 봄과 여름에 물이 불어날 때 강 가운데에서 알을 낳습니다. 큰 암컷은 한 해에 수십만 개에서 백만 개가 넘는 알을 낳습니다. 알은 물을 빨아들여 부풀고, 반쯤 뜬 채로 하루 이틀 떠내려가다가 깹니다.</p>
+<p>초어의 알은 물살에 떠내려가며 깹니다. 바닥에 가라앉으면 죽기 때문에 길고 막히지 않은 강이 있어야 합니다. 우리나라의 강은 짧고 댐과 보가 많아서 저절로 늘어나지는 못하는 것으로 봅니다. 지금 보이는 것은 풀어 놓은 뒤 오래 산 것들입니다. 초어는 20년 넘게 살 수 있습니다.</p>
+
+<h2>물풀을 없애는 초어</h2>
+<p>일본의 노지리호는 초어를 풀어 놓은 뒤 몇 해 만에 물풀이 거의 사라졌습니다. 물풀이 없어지면 새우와 작은 물고기가 숨을 곳을 잃고, 초어의 똥이 쌓여 물이 탁해집니다.</p>
+<p>미국에서는 물풀을 줄이려고 초어를 쓰되, 새끼를 낳지 못하게 만든 것만 풀도록 한 곳이 많습니다. 알에 찬물이나 압력을 주어 염색체를 세 벌로 만든 초어입니다. 2025년에 중국에서도 갓 수정한 알을 4℃의 물에 12분 동안 두는 방법으로 열에 일곱을 세 벌로 만든 연구가 나왔습니다.</p>
+
+<h2>우리나라의 초어</h2>
+<p>지도에 있는 기록은 다섯 건입니다. 1997년에 군산의 월명호수에서, 2008년에 가평의 조종천에서 확인되었습니다. 2024년부터 2026년 사이에는 서울의 한강과 양재천에서 잇달아 사진에 찍혔습니다. 도시의 강에서도 볼 수 있는 물고기입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Ctenopharyngodon_idella">초어가 나온 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">염색체를 세 벌로 만든 초어(2025)를 다룬 논문과 한국어 위키백과의 초어 항목을 읽고 썼습니다.</p>

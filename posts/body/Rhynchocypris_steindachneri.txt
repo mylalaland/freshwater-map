@@ -17,7 +17,7 @@
 
 <h2>버들개라는 이름과 학명</h2>
 <p>조선 후기의 『임원경제지』에는 유어(柳魚)라는 물고기가 버들치라는 한글 이름과 함께 나옵니다. 강가의 버들 밑에서 놀기를 좋아해 그렇게 불렀다고 합니다. 몸이 둥글고 입이 뾰족하며 비늘이 잘다고 적었고, 지렁이를 미끼로 낚는다고 했습니다. 옛사람이 버들치와 버들개를 나누어 보지는 않았을 테니, 강원도 동해안에서 버들치라고 부른 물고기에는 버들개가 들어 있었을 것입니다.</p>
-<p>학명도 여러 번 바뀌었습니다. 1988년 논문은 Moroco lagowskii로 적었고, 그 뒤 <a href="/2026/10/phoxinus-phoxinus.html">연준모치</a> 무리로 넣기도 했습니다. 지금은 Rhynchocypris steindachneri로 많이 씁니다. steindachneri는 오스트리아의 물고기 학자 슈타인다흐너의 이름입니다. 속 이름 Rhynchocypris는 주둥이가 있는 <a href="/2026/12/cyprinus-carpio.html">잉어</a>라는 뜻입니다.</p>
+<p>학명도 여러 번 바뀌었습니다. 1988년 논문은 Moroco lagowskii로 적었고, 그 뒤 <a href="/2026/09/phoxinus-phoxinus.html">연준모치</a> 무리로 넣기도 했습니다. 지금은 Rhynchocypris steindachneri로 많이 씁니다. steindachneri는 오스트리아의 물고기 학자 슈타인다흐너의 이름입니다. 속 이름 Rhynchocypris는 주둥이가 있는 <a href="/2026/12/cyprinus-carpio.html">잉어</a>라는 뜻입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉은 갈색이 도는 버들개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-side2.jpg" width="1400" height="650"/></figure>
 
 <h2>동해안 북부의 버들개</h2>

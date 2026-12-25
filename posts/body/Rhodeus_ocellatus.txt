@@ -28,7 +28,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="배가 은빛인 흰줄납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_ocellatus-kr6-body.jpg" width="1400" height="760"/></figure>
 
 <h2>일본으로 건너간 흰줄납줄개</h2>
-<p>1942년에 중국에서 일본으로 초어와 백련어 새끼를 들여올 때 흰줄납줄개가 섞여 들어갔습니다. 일본에는 아주 가까운 토종 납줄개가 살고 있었습니다. 둘은 생김새도 비슷하고 알을 낳는 방법도 같아서 곧 섞였습니다. 지금 일본에는 잡종이 되지 않은 토종이 사는 못이 몇 군데 남지 않았습니다.</p>
+<p>1942년에 중국에서 일본으로 <a href="/2026/09/ctenopharyngodon-idella.html">초어</a>와 백련어 새끼를 들여올 때 흰줄납줄개가 섞여 들어갔습니다. 일본에는 아주 가까운 토종 납줄개가 살고 있었습니다. 둘은 생김새도 비슷하고 알을 낳는 방법도 같아서 곧 섞였습니다. 지금 일본에는 잡종이 되지 않은 토종이 사는 못이 몇 군데 남지 않았습니다.</p>
 <p>일본에서는 이 물고기를 다이리쿠바라타나고라고 부릅니다. 다이리쿠는 대륙, 바라는 장미, 타나고는 <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리를 가리킵니다. 대륙에서 온 장밋빛 납자루라는 뜻입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Rhodeus_ocellatus">흰줄납줄개가 사는 물줄기를 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">박재민·한경호(2018)의 논문, 떡납줄갱이와 흰줄납줄개의 잡종을 다룬 논문(2021), 어류도감(fishillust.com), 위키백과를 읽고 썼습니다.</p>
