@@ -366,7 +366,7 @@
     busy(true);
     Promise.all(Object.keys(keys).map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
       busy(false);
-      var here = {}, near = {}, wn = {}, wide = 0;
+      var here = {}, near = {}, wn = {}, wide = 0, srcs = {};
       tiles.forEach(function (list) {
         list.forEach(function (s) {
           var dy = (s[0] / 1000 - lat) * 111, dx = (s[1] / 1000 - lon) * 88, d = Math.sqrt(dx * dx + dy * dy);
@@ -374,20 +374,25 @@
           var exact = rs || d < 0.06;
           if (s[4] && !exact) return; if (exact && s[4]) wide = Math.max(wide, s[4]);
           if (exact && s[2] >= 0) wn[D.waters[s[2]]] = 1;
-          s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5], x[6])) return; var o = exact ? here : near; if (!o[x[0]] || o[x[0]] < x[1]) o[x[0]] = x[1]; });
+          s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5], x[6])) return; var o = exact ? here : near;
+            if (exact) (x[7] || []).forEach(function (n) { (srcs[x[0]] = srcs[x[0]] || {})[n] = 1; }); if (!o[x[0]] || o[x[0]] < x[1]) o[x[0]] = x[1]; });
         });
       });
       Object.keys(here).forEach(function (k) { delete near[k]; });
-      function li(o) {
+      // 출처: 종 이름 뒤에 번호를 달고 아래에 한 번씩 적음 (2026-12-26 mia)
+      var no = {}, cites = [];
+      function refs(i, o) { if (o !== here) return ''; return Object.keys(srcs[i] || {}).map(function (n) { if (!no[n]) no[n] = cites.push(+n); return no[n]; }).sort(function (a, b) { return a - b; }).map(function (k) { return '[' + k + ']'; }).join(''); }
+      function li(o, all) {
         return Object.keys(o).map(Number).sort(function (a, b) { return D.species[b].n - D.species[a].n; }).map(function (i) {
-          var s = D.species[i]; return '<li><span class="sp" data-sp="' + s.id + '">' + esc(spName(s)) + '</span> <span class="s">' + (o[i] || '') + '</span></li>';
+          var s = D.species[i]; return '<li><span class="sp" data-sp="' + s.id + '">' + esc(spName(s)) + '</span> <span class="s">' + (o[i] || '') + ' ' + refs(i, all) + '</span></li>';
         }).join('');
       }
       function grp(o) { // 물고기와 수초를 나눔
         return ['fish', 'plants'].map(function (g) { var x = {}; Object.keys(o).forEach(function (k) { if (D.species[k].g === g) x[k] = o[k]; }); var n = Object.keys(x).length;
-          return n ? '<div class="s" style="margin-top:4px"><b>' + T(g === 'fish' ? '물고기' : '수초') + '</b> ' + n + '</div><ul>' + li(x) + '</ul>' : ''; }).join(''); }
+          return n ? '<div class="s" style="margin-top:4px"><b>' + T(g === 'fish' ? '물고기' : '수초') + '</b> ' + n + '</div><ul>' + li(x, o) + '</ul>' : ''; }).join(''); }
       var line = !!rs; if (line) wide = 0;
       var h = '<h4>' + esc(line ? Object.keys(ri).map(function (r) { return reachName(+r); }).join(' · ') : Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div>' + (line ? '<div class="s">' + T('강 이름까지만 알려진 기록(선으로 표시)') + '</div>' : '') + (wide ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(wide / 1000)) + 'km</div>' : '') + grp(here) +
+        (cites.length ? '<div class="s" style="margin-top:6px">' + T('출처') + '</div><ol style="margin:2px 0 0;padding-left:1.6em">' + cites.map(function (n) { return '<li>' + srcLine(n) + '</li>'; }).join('') + '</ol>' : '') +
         (Object.keys(near).length ? '<div class="s" style="margin-top:6px">' + T('1km 안') + ' (' + Object.keys(near).length + ')</div>' + grp(near) : '') +
         (wide || line ? '' : goLinks(lat.toFixed(4), lon.toFixed(4), Object.keys(wn)[0] || ''));
       popup.setLngLat(at || c).setHTML(h).addTo(map); popTop();
