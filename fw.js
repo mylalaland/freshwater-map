@@ -445,7 +445,7 @@
       (s.years[0] ? '<span><b>' + s.years[0] + '–' + s.years[1] + '</b></span>' : '') + (s.rel ? '<span><b>' + fmt(s.rel) + '</b>' + T('방류') + '</span>' : '') + '</div>' +
       (s.g === 'fish' ? '<p class="fw-note"><a href="#nes=' + encodeURIComponent(s.ko || s.sci) + '">' + T('전국자연환경조사에서 보기') + ' →</a></p>' : '') +
       (locked && !st.unlocked ? '<div class="fw-pass">' + T('정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.') +
-        '<label>' + T('암호') + ' <input type="password" inputmode="numeric" autocomplete="off"></label><button>' + T('보기') + '</button><span class="msg"></span></div>' : '') +
+        '<label>' + T('암호') + ' <input type="password" autocapitalize="none" spellcheck="false" autocomplete="off"></label><button>' + T('보기') + '</button><span class="msg"></span></div>' : '') +
       (s.nat && !st.unlocked ? '<details class="fw-nat"><summary>' + T('네이처링 관찰 기록 (비공개)') + '</summary>' + passBox('네이처링 관찰 기록은 암호를 넣어야 보입니다.') + '</details>' : '') +
       (natN ? '<p class="fw-note">' + T('네이처링 관찰 기록') + ' ' + fmt(natN) + ' ' + T('기록') + ' · ' + fmt(natP.length) + ' ' + T('지점') + ' (' + T('암호로 연 비공개 자료') + ')</p>' : '') +
       '<div class="fw-legend">' + kinds.map(function (k) { return '<span data-k="' + k + '"><i class="dot" style="background:' + KIND_COLOR[k] + '"></i>' + T(KIND_KO[k] || k) + ' ' + fmt(sk[k]) + '</span>'; }).join('') + '</div>' +
@@ -514,7 +514,7 @@
   }
   // 암호 칸 (맞으면 then 을 부름)
   function passBox(msgKey) {
-    return '<div class="fw-pass">' + T(msgKey) + '<label>' + T('암호') + ' <input type="password" inputmode="numeric" autocomplete="off"></label><button>' + T('보기') + '</button><span class="msg"></span></div>';
+    return '<div class="fw-pass">' + T(msgKey) + '<label>' + T('암호') + ' <input type="password" autocapitalize="none" spellcheck="false" autocomplete="off"></label><button>' + T('보기') + '</button><span class="msg"></span></div>';
   }
   function wirePass(then) {
     var box = $('.fw-pass', ui.side); if (!box) return;
