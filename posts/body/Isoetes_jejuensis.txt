@@ -1,0 +1,37 @@
+<p>비 온 뒤 제주의 들판을 걷다 보면 너럭바위 위에 물이 고여 있습니다. 제주 사람들은 넓게 깔린 바위를 빌레라고 부릅니다. 땅이 물을 붙들지 못하는 섬에서 이런 웅덩이는 귀한 자리였습니다. 사람은 물을 긷고 말과 소는 목을 축였습니다. 섬의 낮은 땅에서 물이 찼다가 마르기를 되풀이하는 자리에 사는 풀 가운데 제주물부추가 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="제주물부추 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-art.jpg" width="1300" height="1400"/></figure>
+<!--more-->
+
+<h2>표선의 낮은 땅에서 찾은 물부추</h2>
+<p>기준이 된 표본은 2000년 8월 5일에 표선면에서 만들었습니다. 해발 125m의 낮은 땅입니다. 같은 날 남원읍에서도 나왔고, 구좌읍에서는 2006년에 확인했습니다. 연구자들은 2008년에 <a href="/2026/09/isoetes-hallasanensis.html">한라물부추</a>와 함께 새 종으로 발표했습니다. 한라물부추는 해발 1,000m 안팎의 산에, 제주물부추는 섬 동쪽의 낮은 땅에 나뉘어 있었습니다.</p>
+<p>이름에 부추가 들어가지만 부추와는 아무 관계가 없습니다. 고사리처럼 포자로 늘어나는 풀이고, 그것도 고사리보다 훨씬 먼저 갈라져 나온 석송 무리에 듭니다. 영어로는 깃펜을 닮았다고 퀼워트라고 합니다.</p>
+
+<h2>물이 마르는 웅덩이에서 사는 방법</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 물에 잠긴 친척 대만물부추" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-water.jpg" width="1400" height="1050"/></figure>
+<p>제주물부추는 물속에서도 물 밖에서도 삽니다. 물이 차면 잎이 부드럽게 서고, 물이 빠지면 짧고 단단한 잎으로 버팁니다. 잎에는 숨구멍이 있습니다. 물속에만 사는 일본 북쪽의 물부추 무리에는 숨구멍이 없습니다. 잎이 다 말라도 덩이줄기가 진흙 속에서 살아남아 비가 오면 다시 잎을 냅니다.</p>
+<p>물부추 무리는 숨 쉬는 때도 남다릅니다. 고인 물에서는 낮에 물풀들이 이산화탄소를 다투어 써 버립니다. 물부추는 밤에 이산화탄소를 빨아들여 산으로 바꾸어 두었다가 낮에 꺼내 씁니다. 사막의 선인장이 물을 아끼려고 쓰는 방법과 같습니다. 1981년에 미국의 킬리가 물부추에서 이것을 알아냈을 때, 물에 사는 풀이 왜 선인장처럼 숨 쉬는지 다들 의아해했습니다. 모자란 것이 물이 아니라 이산화탄소였던 것입니다. 이산화탄소를 뿌리로도 빨아들입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에서 무리 지어 자라는 대만물부추" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-under.jpg" width="1400" height="933"/></figure>
+<p>제주물부추의 실제 사진은 구하지 못했습니다. 첫 그림과 포자 그림은 논문의 설명을 따라 새로 그렸고, 사진은 같은 물부추 무리인 대만물부추입니다.</p>
+
+<h2>제주물부추의 생김새</h2>
+<p>덩이줄기는 세 갈래입니다. 잎은 여기에서 뭉쳐나고, 곧게 서거나 조금 비스듬히 기웁니다. 늘 곧게 서는 한라물부추와 다른 점입니다. 잎 밑동은 넓고 희며 끝으로 갈수록 가늘어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한 뭉치로 난 대만물부추" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-clump.jpg" width="825" height="1100"/></figure>
+<p>잎을 가로로 자르면 구멍이 네 개 보입니다. 공기가 지나는 길입니다. 잎에서 만든 산소가 이 길로 뿌리까지 내려가 숨 막히는 진흙 속에서도 뿌리가 썩지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잘라서 속이 보이는 대만물부추의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-cut.jpg" width="1400" height="933"/></figure>
+
+<h2>주름만 있는 포자</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="크게 확대해 그린 제주물부추의 큰 포자" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-spore.jpg" width="1100" height="1100"/></figure>
+<p>큰 포자는 지름 0.33~0.43mm로 우리나라 물부추 가운데 작은 편입니다. 겉에는 아주 얕은 주름이 구불구불 이어집니다. 위쪽 반과 아래쪽 반의 무늬가 같습니다. 세 갈래로 솟은 줄은 높고 날카로운데 허리의 띠는 흔적만 있습니다. 두 줄이 만나는 곳은 뾰족하게 튀어나옵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="제주물부추의 포자와 한라물부추의 포자" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_jejuensis-kr6-two.jpg" width="1700" height="860"/></figure>
+<p>그림의 왼쪽이 제주물부추이고 오른쪽이 한라물부추입니다. 같은 섬에 살고 염색체도 44개로 같지만 포자만 보면 남입니다. 이 무늬는 포자가 생기기 시작할 때부터 나타나고 사는 곳이 달라져도 잘 변하지 않습니다. 그래서 물부추 무리의 이름표 구실을 합니다.</p>
+
+<h2>물부추 무리의 먼 조상</h2>
+<p>3억 년 전의 숲에는 키가 30m나 되는 인목이 서 있었습니다. 줄기에 물고기 비늘 같은 무늬가 있어 인목이라고 합니다. 이 나무들이 묻혀 석탄이 되었습니다. 물부추는 인목과 가장 가까운 살아 있는 친척입니다. 덩이줄기에서 뿌리가 나오는 방식이 인목의 밑동 화석과 닮았습니다. 나무였던 무리가 한 뼘짜리 풀로 남은 것입니다.</p>
+<p>잎 밑동 안쪽에 붙은 작은 혀 모양의 조각도 인목 무리에 있던 것입니다. 제주물부추의 이 조각은 창끝 모양이거나 세모꼴에 가깝습니다. 어린잎과 포자주머니를 촉촉하게 지켜 주는 구실을 합니다.</p>
+
+<h2>제주물부추를 지키는 일</h2>
+<table><tr><th>때</th><th>있었던 일</th></tr><tr><td>2000년</td><td>표선면과 남원읍에서 표본을 만듦</td></tr><tr><td>2003년</td><td>제주 동쪽에서 조사 기록</td></tr><tr><td>2006년</td><td>구좌읍에서 확인</td></tr><tr><td>2008년</td><td>새 종으로 발표</td></tr></table>
+<p>지도에는 2003년, 2006년, 2007년의 기록 세 건이 있습니다. 모두 섬 동북쪽이고 위치는 대략만 표시되어 있습니다. 그 뒤의 기록은 아직 모으지 못했습니다.</p>
+<p>웅덩이는 없어지기 쉽습니다. 수도가 들어온 뒤로 물을 긷지 않게 되자 메워지거나 풀숲에 묻혔습니다. 길을 내고 집을 지으며 바위째 깎이기도 합니다. 2009년에 연구자들은 제주물부추가 한 무리 안에 여러 유전자를 고루 가지고 있으므로, 자라는 곳마다 몇 포기씩을 골라 함께 보전하는 것이 좋다고 했습니다. 마을의 옛 물통과 들판의 웅덩이를 그대로 두는 일이 이 풀에게는 집을 지켜 주는 일입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Isoetes_jejuensis">제주물부추의 기록을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">우리나라 물부추 무리를 정리한 논문(한국식물분류학회지, 2009)과 두 종을 새로 발표한 논문(J. Plant Biol., 2008)을 읽고 썼습니다.</p>

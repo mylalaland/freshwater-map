@@ -1,0 +1,36 @@
+<p>제주시에서 서귀포로 넘어가는 1100도로의 꼭대기에 휴게소가 있습니다. 길 건너 나무 데크를 따라가면 바위와 풀과 물이 뒤섞인 습지가 나옵니다. 겨울에는 눈꽃을 보러 온 차가 줄을 섭니다. 한라산 중턱의 이런 물가에서 부추처럼 생긴 풀 하나가 2008년에 새 이름을 얻었습니다. 한라물부추입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한라물부추 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_hallasanensis-kr6-art.jpg" width="1150" height="1400"/></figure>
+<!--more-->
+
+<h2>한라산에서 찾은 새 종</h2>
+<p>기준이 된 표본은 2006년 7월 13일에 만들었습니다. 한라산 꼭대기에서 서쪽으로 6.7km 떨어진 해발 1,070m의 자리입니다. 아주대학교의 최홍근 교수와 정종덕, 김창균이 2008년에 <a href="/2026/09/isoetes-jejuensis.html">제주물부추</a>와 함께 발표했습니다. 그전까지 제주도의 물부추는 일본의 물부추와 같은 것으로 여겼습니다.</p>
+<p>새 종이라는 것을 알려 준 것은 잎이 아니라 포자였습니다. 물부추 무리의 잎은 어느 나라 것이나 비슷합니다. 꽃도 씨도 없으니 견줄 것이 없습니다. 연구자들은 잎 밑동에서 포자를 꺼내 전자현미경 아래에 놓았습니다.</p>
+
+<h2>가시가 돋은 포자</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="크게 확대해 그린 한라물부추의 큰 포자" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_hallasanensis-kr6-spore.jpg" width="1100" height="1100"/></figure>
+<p>한라물부추의 큰 포자는 지름이 0.36~0.46mm입니다. 맨눈에는 하얀 점입니다. 확대하면 원뿔 모양의 가시가 온몸에 돋아 있습니다. 위쪽에는 세 갈래의 줄이 칼날처럼 솟고, 허리에는 잘게 주름진 띠가 둘러 있습니다. 세 갈래의 줄은 어미 세포 하나가 넷으로 나뉠 때 서로 맞닿아 있던 자국입니다.</p>
+<p>같은 섬의 제주물부추에는 가시가 없고 얕은 주름만 있습니다. 작은 포자는 더 작아서 길이가 0.03mm쯤입니다. 큰 포자에서는 난세포가, 작은 포자에서는 정자가 나옵니다.</p>
+<table><tr><th></th><th>한라물부추</th><th><a href="/2026/09/isoetes-jejuensis.html">제주물부추</a></th><th><a href="/2026/10/isoetes-coreana.html">참물부추</a></th></tr><tr><td>큰 포자의 무늬</td><td>가시</td><td>얕은 주름</td><td>닭 볏처럼 솟은 줄</td></tr><tr><td>큰 포자의 지름</td><td>0.36~0.46mm</td><td>0.33~0.43mm</td><td>0.36~0.48mm</td></tr><tr><td>염색체 수</td><td>44개</td><td>44개</td><td>66개</td></tr><tr><td>처음 찾은 곳</td><td>한라산 중턱</td><td>제주 동쪽의 낮은 땅</td><td>강원도 화천</td></tr></table>
+
+<h2>부추를 닮은 잎</h2>
+<p>잎은 땅속의 덩이줄기에서 뭉쳐나고 곧게 섭니다. 잎 속에는 공기가 든 방이 네 줄로 있고, 그 둘레를 질긴 섬유 네 가닥이 받칩니다. 섬유가 있는 종은 잎이 곧게 서고, 섬유가 없는 대만물부추는 잎이 옆으로 퍼집니다. 물속에만 사는 종과 달리 숨구멍도 있어서 물이 빠져도 공기에서 숨을 쉽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 물에 난 친척 대만물부추" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_hallasanensis-kr6-mud.jpg" width="1400" height="934"/></figure>
+<p>한라물부추는 사진으로 남은 것이 드뭅니다. 위의 그림은 논문의 설명대로 새로 그렸고, 사진은 유전자로 가까운 친척인 대만물부추를 찍은 것입니다. 잎이 모여 나는 모습과 희고 넓은 밑동은 두 종이 비슷합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="대만물부추의 흰 잎 밑동과 뿌리" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_hallasanensis-kr6-base.jpg" width="1400" height="933"/></figure>
+<p>잎 밑동의 안쪽에는 포자를 담은 주머니가 있습니다. 이 주머니를 덮는 얇은 막이 있는 종도 있고 없는 종도 있습니다. 한라물부추에는 막이 없어서 주머니가 그대로 드러납니다.</p>
+
+<h2>타이완의 산속 못에 사는 친척</h2>
+<p>대만물부추는 타이베이 북쪽 양밍산의 멍환후라는 못에 삽니다. 멍환후는 꿈속 같은 호수라는 이름이고, 해발 860m의 산속에 있습니다. 1970년대 초에 발견되었을 때 타이완 사람들도 크게 놀랐습니다. 그 뒤로 타이완에서 손꼽히는 귀한 풀이 되었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="대만물부추가 자라는 양밍산의 멍환후" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_hallasanensis-kr6-lake.jpg" width="1400" height="1050"/></figure>
+<p>제주와 타이베이는 1,000km 넘게 떨어져 있습니다. 그런데 유전자를 견주어 보니 한라물부추와 대만물부추가 한 무리로 묶였습니다. 염색체는 대만물부추가 22개, 한라물부추가 44개입니다. 두 벌이 네 벌로 불어난 것입니다. 물부추의 먼 조상은 오스트레일리아 쪽에서 왔고 물새가 포자를 옮겼으리라는 연구가 있습니다. 산꼭대기의 못에서 못으로 건너온 새의 발에 진흙이 묻어 있었을 것입니다.</p>
+
+<h2>한라산에 물이 고이는 곳</h2>
+<p>제주도의 땅은 구멍 많은 화산암이라 비가 와도 물이 곧 스며듭니다. 냇물도 비가 올 때만 흐르는 것이 많습니다. 그런데 1100고지는 예외입니다. 평평한 땅 아래에 물이 잘 빠지지 않는 진흙 바위층이 있고, 큰 바위들이 물길을 막아 줍니다. 한 해에 비가 1,900mm 가까이 내리고 겨울에 쌓인 눈도 봄에 녹아 들어옵니다.</p>
+<p>이 습지는 2009년에 습지보호지역과 람사르 습지가 되었습니다. <a href="/2026/09/utricularia-uliginosa.html">자주땅귀개</a> 같은 귀한 풀도 함께 삽니다. 고민도 있습니다. 조릿대가 물가로 내려오면서 키 작은 풀의 자리를 덮고, 바로 옆을 지나는 도로에서 더러워진 빗물이 흘러들 걱정도 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올려 본 대만물부추 한 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_hallasanensis-kr6-hand.jpg" width="1400" height="1050"/></figure>
+
+<h2>지도에 남은 한라물부추</h2>
+<p>지도에는 여섯 건이 있고 모두 제주도입니다. 1100고지 습지에서 2013년과 2018년, 2024년의 조사에 이어서 적혔습니다. 2022년 5월에는 표선면과 색달동에서도 확인되었습니다. 동쪽과 서쪽의 산자락에 떨어져 사는 셈입니다.</p>
+<p>2009년에 연구자들은 아직 모르는 자리를 더 찾아야 한다고 했습니다. 작은 무리 하나만 남으면 유전자가 단순해져 병이나 가뭄에 약해지기 때문입니다. 데크 길에서는 물부추가 다른 풀에 섞여 잘 보이지 않습니다. 초여름에 바위 사이의 얕은 물을 보다가 부추 한 줌을 꽂아 놓은 듯한 풀이 있으면 그 풀일 수 있습니다. 습지 안으로는 들어가지 않고 데크 위에서 보아야 합니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Isoetes_hallasanensis">한라물부추의 기록을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">우리나라 물부추 무리를 정리한 논문(한국식물분류학회지, 2009), 한국민족문화대백과사전의 제주 1100고지 습지 항목을 읽고 썼습니다.</p>
