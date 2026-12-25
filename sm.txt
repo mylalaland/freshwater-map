@@ -1,0 +1,386 @@
+<style>
+.smap{max-width:760px}
+.smap section{margin:0 0 40px}
+.smap h2{font-size:21px;font-weight:600;margin:0;padding-bottom:9px;border-bottom:1px solid #2f2a20}
+.smap h2 small{font-size:14px;font-weight:400;color:#82785f}
+.smap ul{list-style:none;margin:0;padding:0}
+.smap li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid #e9e3d1}
+.smap li a{flex:1;padding:11px 0;color:inherit;text-decoration:none}
+.smap li a:hover{color:#997643}
+.smap li time,.smap li em{flex:none;font-size:14px;font-style:normal;color:#82785f}
+.smap-names ul{columns:3;column-gap:28px}
+.smap-names li{break-inside:avoid}
+@media (max-width:700px){.smap-names ul{columns:2;column-gap:18px}.smap li{display:block;padding:9px 0}.smap li a{display:block;padding:2px 0}.smap li time,.smap li em{font-size:13.5px}}
+</style>
+<div class="smap" id="smap">
+<section>
+<h2><span class="l-ko">도구</span></h2>
+<ul>
+<li><a href="/p/miat.html">miaT</a><em><span class="l-ko">자리 배치, 1인 1역, 뽑기를 명단 하나로</span></em></li>
+<li><a href="/p/seat-allocation.html">자리 뽑기</a><em><span class="l-ko">자리만 빠르게 정할 때</span></em></li>
+<li><a href="/p/mia-classroom-jobs.html">1인 1역할</a><em><span class="l-ko">역할만 나눌 때</span></em></li>
+<li><a href="/p/mia-drawing-lots.html">추첨 뽑기</a><em><span class="l-ko">번호나 이름을 뽑을 때</span></em></li>
+<li><a href="https://quiz.slowi.com">Booquiz</a><em><span class="l-ko">퀴즈 만들기</span></em></li>
+<li><a href="https://music.slowi.com">Slowi Music</a><em><span class="l-ko">구글 드라이브 음악 플레이어</span></em></li>
+<li><a href="/p/school-bell-bot.html">Schoolbeller</a><em><span class="l-ko">학교종이 알림장 자동 작성</span></em></li>
+<li><a href="/p/program.html">프로그램 모음</a><em><span class="l-ko">그 밖의 프로그램</span></em></li>
+</ul>
+</section>
+<section data-labels="education,materials">
+<h2><span class="l-ko">학습</span> <small>9</small></h2>
+<ul>
+<li><a href="/2026/11/charlottes-web.html">샬롯의 거미줄 Charlotte's Web 학습 - 단어, 숙어, 워크시트, 해석, 문법</a><time>2025. 11. 18</time></li>
+<li><a href="/2025/05/are-digital-textbooks-really-best-choice.html">디지털 교과서, 정말 괜찮을까?</a><time>2025. 04. 16</time></li>
+<li><a href="/2022/06/Cho-Hee-yeon-inauguration-speech-3.html">조희연 서울시 교육감 세번째 취임사</a><time>2022. 07. 01</time></li>
+<li><a href="/2021/05/1.html">초등학교 1학년 교과서 수록 및 연계 도서 목록, 가격</a><time>2021. 05. 26</time></li>
+<li><a href="/2021/05/2.html">초등학교 2학년 교과서 수록 및 연계 도서 목록, 가격</a><time>2021. 05. 25</time></li>
+<li><a href="/2025/05/the-modern-parenting-dilemma-children.html">양육의 딜레마 - 아이와 스마트폰</a><time>2020. 04. 22</time></li>
+<li><a href="/2019/03/Cho-Hee-yeon-inauguration-speech-2.html">조희연 서울시교육감 두번째 취임사</a><time>2019. 03. 15</time></li>
+<li><a href="/2018/05/Dont-help-your-kid-with-homework.html">아이들의 숙제는 도와주어야 할까요?</a><time>2018. 05. 24</time></li>
+<li><a href="/2014/07/Cho-Hee-yeon-inauguration-speech.html">조희연 서울시교육감 취임사 전문</a><time>2014. 07. 01</time></li>
+</ul>
+</section>
+<section data-labels="history">
+<h2><span class="l-ko">역사</span> <small>8</small></h2>
+<ul>
+<li><a href="/2019/12/Korean-play-leap-frog.html">한국의 놀이 - 뛰어넘기(도비코시)</a><time>2019. 12. 11</time></li>
+<li><a href="/2019/07/Art-makes-history.html">(책소개) 예술 역사를 만들다 - 전원경</a><time>2019. 07. 24</time></li>
+<li><a href="/2019/03/Buddas-bone-in-Tongdo-temple.html">통도사의 진신사리는 진짜 있을까?</a><time>2019. 03. 02</time></li>
+<li><a href="/2019/03/old-document-samwoojeong-Park-family.html">경북 청도 임당리 임호서원 유물</a><time>2019. 03. 02</time></li>
+<li><a href="/2018/05/Where-did-the-word-typhoon-come-from.html">태풍의 어원 유래는 그리스어?</a><time>2018. 05. 11</time></li>
+<li><a href="/2018/04/Everything-about-the-Dokgo-family-name-which-started-from-Xianbei.html">선비족에서 시작한 독고 성씨에 대한 모든 것</a><time>2018. 04. 25</time></li>
+<li><a href="/2018/02/Korean-customs-like-those-of-other-countries.html">다른나라와 같은 한국의 풍습</a><time>2018. 02. 22</time></li>
+<li><a href="/2017/01/the-travels-of-marco-polo-route-map.html">마르코 폴로 여행 경로 지도</a><time>2017. 01. 01</time></li>
+</ul>
+</section>
+<section data-labels="Koreas,politics">
+<h2><span class="l-ko">사회</span> <small>4</small></h2>
+<ul>
+<li><a href="/2018/06/Yemen-muslim-escapes-non-places.html">예멘 이슬람 난민과 빈공간(non-places)</a><time>2018. 06. 29</time></li>
+<li><a href="/2018/06/public-politics.html">2차 근대사회와 유동성의 역설: 한국 사회의 분절화와 진보</a><time>2018. 06. 26</time></li>
+<li><a href="/2017/09/Comparison-of-North-Koreas-sixth-nuclear-test-with-others.html">북한 6차 핵실험 규모와 역대 핵실험 비교</a><time>2017. 09. 05</time></li>
+<li><a href="/2017/07/North-Koreas-Official-Day.html">북한의 공식 기념일 Public holidays &amp; Festivals in North Korea</a><time>2017. 07. 26</time></li>
+</ul>
+</section>
+<section data-labels="money">
+<h2><span class="l-ko">재테크</span> <small>5</small></h2>
+<ul>
+<li><a href="/2026/01/dsr.html">대한민국 교사를 위한 생애주기별 레버리지 최적화 및 DSR 방어 전략</a><time>2025. 01. 15</time></li>
+<li><a href="/2026/03/blog-post.html">교직원공제회 장기저축급여 증좌/감좌 장단점과 퇴직금 수령액 시뮬레이션</a><time>2025. 01. 03</time></li>
+<li><a href="/2026/03/blog-post_20.html">신규 임용 교사를 위한 버팀목 전세자금대출 조건 및 신청 방법 완벽 가이드</a><time>2024. 07. 03</time></li>
+<li><a href="/2026/03/2026-1.html">2026년 교직원·공무원 마이너스통장(마통) 1금융권 금리 및 한도 비교</a><time>2023. 11. 25</time></li>
+<li data-keep="1"><a href="/p/mia-helper.html">대한민국 교사를 위한 생애주기별 자산 최적화 전략</a></li>
+</ul>
+</section>
+<section data-labels="life">
+<h2><span class="l-ko">삶과 책</span> <small>5</small></h2>
+<ul>
+<li><a href="/2026/11/china%20trip.html">중국 항주 소흥 강남유람기 메모</a><time>2026. 11. 03</time></li>
+<li><a href="/2025/06/agony-of-eros-tristan-und-isolde.html">에로스의 종말 - 트리스탄과 이졸데</a><time>2025. 05. 30</time></li>
+<li><a href="/2025/04/cynicism.html">cynicism 견유주의 犬儒主義</a><time>2024. 06. 03</time></li>
+<li><a href="/2024/05/beatrice-cenci-rothko-red-and-black.html">스탕달의 베아트리체, 나의 로스코</a><time>2024. 05. 12</time></li>
+<li><a href="/2025/04/blog-post.html">아주 사적인 미술 산책-줄리언 반스에 나오는 모든 그림</a><time>2020. 10. 27</time></li>
+</ul>
+</section>
+<section data-labels="물고기" data-names="1" class="smap-names">
+<h2><span class="l-ko">물고기</span> <small>135</small></h2>
+<ul>
+<li><a href="/2026/11/pseudopungtungia-tenuicorpus.html">가는돌고기</a></li>
+<li><a href="/2026/11/channa-argus.html">가물치</a></li>
+<li><a href="/2026/11/pungitius-sinensis.html">가시고기</a></li>
+<li><a href="/2026/11/acanthorhodeus-chankaensis.html">가시납지리</a></li>
+<li><a href="/2026/11/rhodeus-uyekii.html">각시붕어</a></li>
+<li><a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a></li>
+<li><a href="/2026/11/rhinogobius-giurinus.html">갈문망둑</a></li>
+<li><a href="/2026/12/pseudopungtungia-nigra.html">감돌고기</a></li>
+<li><a href="/2026/11/chanodichthys-erythropterus.html">강준치</a></li>
+<li><a href="/2026/11/gymnogobius-petschiliensis.html">검정꾹저구</a></li>
+<li><a href="/2026/11/tridentiger-obscurus.html">검정망둑</a></li>
+<li><a href="/2026/10/oncorhynchus-gorbuscha.html">곱사연어</a></li>
+<li><a href="/2026/10/poecilia-reticulata.html">구피</a></li>
+<li><a href="/2026/11/phoxinus-kumgangensis.html">금강모치</a></li>
+<li><a href="/2026/12/cobitis-hankugensis.html">기름종개</a></li>
+<li><a href="/2026/12/squalidus-gracilis.html">긴몰개</a></li>
+<li><a href="/2026/12/coreoperca-kawamebari.html">꺽저기</a></li>
+<li><a href="/2026/12/coreoperca-herzi.html">꺽지</a></li>
+<li><a href="/2026/11/coreobagrus-brevicorpus.html">꼬치동자개</a></li>
+<li><a href="/2026/11/gobiobotia-macrocephala.html">꾸구리</a></li>
+<li><a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a></li>
+<li><a href="/2026/12/opsariichthys-uncirostris.html">끄리</a></li>
+<li><a href="/2026/10/oreochromis-niloticus.html">나일틸라피아</a></li>
+<li><a href="/2026/10/tanakia-latimarginata.html">낙동납자루</a></li>
+<li><a href="/2026/11/gymnogobius-breunigii.html">날망둑</a></li>
+<li><a href="/2026/10/odontobutis-obscura.html">남방동사리</a></li>
+<li><a href="/2026/11/iksookimia-hugowolfeldi.html">남방종개</a></li>
+<li><a href="/2026/12/tanakia-lanceolata.html">납자루</a></li>
+<li><a href="/2026/12/acheilognathus-rhombeus.html">납지리</a></li>
+<li><a href="/2026/12/hemibarbus-labeo.html">누치</a></li>
+<li><a href="/2026/12/pseudobagrus-koreanus.html">눈동자개</a></li>
+<li><a href="/2026/11/squaliobarbus-curriculus.html">눈불개</a></li>
+<li><a href="/2026/10/lethenteron-reissneri.html">다묵장어</a></li>
+<li><a href="/2026/11/pelteobagrus-ussuriensis.html">대농갱이</a></li>
+<li><a href="/2026/11/oryzias-sinensis.html">대륙송사리</a></li>
+<li><a href="/2026/11/barbatula-nuda.html">대륙종개</a></li>
+<li><a href="/2026/10/tribolodon-brandtii.html">대황어</a></li>
+<li><a href="/2026/12/pungtungia-herzi.html">돌고기</a></li>
+<li><a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a></li>
+<li><a href="/2026/11/gobiobotia-brevibarba.html">돌상어</a></li>
+<li><a href="/2026/11/iksookimia-yongdokensis.html">동방종개</a></li>
+<li><a href="/2026/12/odontobutis-platycephala.html">동사리</a></li>
+<li><a href="/2026/12/tachysurus-fulvidraco.html">동자개</a></li>
+<li><a href="/2026/11/microphysogobio-jeoni.html">됭경모치</a></li>
+<li><a href="/2026/10/saurogobio-dabryi.html">두우쟁이</a></li>
+<li><a href="/2026/11/tridentiger-trigonocephalus.html">두줄망둑</a></li>
+<li><a href="/2026/11/cottus-koreanus.html">둑중개</a></li>
+<li><a href="/2026/11/monopterus-albus.html">드렁허리</a></li>
+<li><a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a></li>
+<li><a href="/2026/11/carassius-cuvieri.html">떡붕어</a></li>
+<li><a href="/2026/11/silurus-asotus.html">메기</a></li>
+<li><a href="/2026/12/pseudogobio-esocinus.html">모래무지</a></li>
+<li><a href="/2026/10/microphysogobio-koreensis.html">모래주사</a></li>
+<li><a href="/2026/11/mugilogobius-abei.html">모치망둑</a></li>
+<li><a href="/2026/11/squalidus-japonicus.html">몰개</a></li>
+<li><a href="/2026/10/oncorhynchus-mykiss.html">무지개송어</a></li>
+<li><a href="/2026/11/tanakia-signifer.html">묵납자루</a></li>
+<li><a href="/2026/11/acanthogobius-flavimanus.html">문절망둑</a></li>
+<li><a href="/2026/12/misgurnus-mizolepis.html">미꾸라지</a></li>
+<li><a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a></li>
+<li><a href="/2026/10/cobitis-choii.html">미호종개</a></li>
+<li><a href="/2026/12/tridentiger-brevispinis.html">민물검정망둑</a></li>
+<li><a href="/2026/11/tridentiger-bifasciatus.html">민물두줄망둑</a></li>
+<li><a href="/2026/12/rhinogobius-brunneus.html">밀어</a></li>
+<li><a href="/2026/11/tachysurus-nitidus.html">밀자개</a></li>
+<li><a href="/2026/11/microphysogobio-longidorsalis.html">배가사리</a></li>
+<li><a href="/2026/12/micropterus-salmoides.html">배스</a></li>
+<li><a href="/2026/10/culter-alburnus.html">백조어</a></li>
+<li><a href="/2026/11/anguilla-japonica.html">뱀장어</a></li>
+<li><a href="/2026/11/rhynchocypris-steindachneri.html">버들개</a></li>
+<li><a href="/2026/11/abbottina-rivularis.html">버들매치</a></li>
+<li><a href="/2026/12/macropodus-ocellatus.html">버들붕어</a></li>
+<li><a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a></li>
+<li><a href="/2026/10/iksookimia-pumila.html">부안종개</a></li>
+<li><a href="/2026/11/cobitis-pacifica.html">북방종개</a></li>
+<li><a href="/2026/12/carassius-auratus.html">붕어</a></li>
+<li><a href="/2026/10/salmo-trutta.html">브라운송어</a></li>
+<li><a href="/2026/12/lepomis-macrochirus.html">블루길</a></li>
+<li><a href="/2026/11/hypomesus-nipponensis.html">빙어</a></li>
+<li><a href="/2026/10/leucopsarion-petersii.html">사백어</a></li>
+<li><a href="/2026/10/oncorhynchus-masou.html">산천어</a></li>
+<li><a href="/2026/11/ladislavia-taczanowskii.html">새미</a></li>
+<li><a href="/2026/12/koreocobitis-rotundicaudata.html">새코미꾸리</a></li>
+<li><a href="/2026/11/liobagrus-somjinensis.html">섬진자가사리</a></li>
+<li><a href="/2026/11/oryzias-latipes.html">송사리</a></li>
+<li><a href="/2026/12/niwaella-multifasciata.html">수수미꾸리</a></li>
+<li><a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a></li>
+<li><a href="/2026/10/eutaeniichthys-gilli.html">실망둑</a></li>
+<li><a href="/2026/11/lefua-costata.html">쌀미꾸리</a></li>
+<li><a href="/2026/11/siniperca-scherzeri.html">쏘가리</a></li>
+<li><a href="/2026/10/pseudogobius-masago.html">애기망둑</a></li>
+<li><a href="/2026/11/hemibarbus-mylodon.html">어름치</a></li>
+<li><a href="/2026/12/odontobutis-interrupta.html">얼록동사리</a></li>
+<li><a href="/2026/11/koreocobitis-naktongensis.html">얼룩새코미꾸리</a></li>
+<li><a href="/2026/10/microphysogobio-rapidus.html">여울마자</a></li>
+<li><a href="/2026/10/oncorhynchus-keta.html">연어</a></li>
+<li><a href="/2026/11/brachymystax-lenok.html">열목어</a></li>
+<li><a href="/2026/11/iksookimia-longicorpa.html">왕종개</a></li>
+<li><a href="/2026/11/biwia-springeri.html">왜매치</a></li>
+<li><a href="/2026/11/aphyocypris-chinensis.html">왜몰개</a></li>
+<li><a href="/2026/12/plecoglossus-altivelis.html">은어</a></li>
+<li><a href="/2026/10/tanakia-somjinensis.html">임실납자루</a></li>
+<li><a href="/2026/12/cyprinus-carpio.html">잉어</a></li>
+<li><a href="/2026/11/liobagrus-mediadiposalis.html">자가사리</a></li>
+<li><a href="/2026/11/pungitius-kaibarae.html">잔가시고기</a></li>
+<li><a href="/2026/11/squalidus-multimaculatus.html">점몰개</a></li>
+<li><a href="/2026/11/cobitis-nalbanti.html">점줄종개</a></li>
+<li><a href="/2026/11/micropercops-swinhonis.html">좀구굴치</a></li>
+<li><a href="/2026/11/barbatula-toni.html">종개</a></li>
+<li><a href="/2026/10/hyporhamphus-intermedius.html">줄공치</a></li>
+<li><a href="/2026/12/acheilognathus-yamatsutae.html">줄납자루</a></li>
+<li><a href="/2026/11/gnathopogon-strigatus.html">줄몰개</a></li>
+<li><a href="/2026/10/rhinogobius-nagoyae.html">줄밀어</a></li>
+<li><a href="/2026/11/cobitis-tetralineata.html">줄종개</a></li>
+<li><a href="/2026/11/sarcocheilichthys-nigripinnis.html">중고기</a></li>
+<li><a href="/2026/12/nipponocypris-koreanus.html">참갈겨니</a></li>
+<li><a href="/2026/12/hemibarbus-longirostris.html">참마자</a></li>
+<li><a href="/2026/11/squalidus-chankaensis.html">참몰개</a></li>
+<li><a href="/2026/12/pseudorasbora-parva.html">참붕어</a></li>
+<li><a href="/2026/11/coreoleuciscus-aeruginos.html">참쉬리</a></li>
+<li><a href="/2026/12/iksookimia-koreensis.html">참종개</a></li>
+<li><a href="/2026/12/sarcocheilichthys-variegatus.html">참중고기</a></li>
+<li><a href="/2026/12/tanakia-koreensis.html">칼납자루</a></li>
+<li><a href="/2026/12/acheilognathus-macropterus.html">큰납지리</a></li>
+<li><a href="/2026/11/acheilognathus-majusculus.html">큰줄납자루</a></li>
+<li><a href="/2026/12/liobagrus-andersoni.html">퉁가리</a></li>
+<li><a href="/2026/10/rhinogobius-mizunoi.html">파랑밀어</a></li>
+<li><a href="/2026/11/acanthogobius-hasta.html">풀망둑</a></li>
+<li><a href="/2026/12/zacco-platypus.html">피라미</a></li>
+<li><a href="/2026/11/rhodeus-pseudosericeus.html">한강납줄개</a></li>
+<li><a href="/2026/10/cottus-hangiongensis.html">한둑중개</a></li>
+<li><a href="/2026/11/pseudaspius-hakonensis.html">황어</a></li>
+<li><a href="/2026/11/acanthogobius-lactipes.html">흰발망둑</a></li>
+<li><a href="/2026/10/gobiobotia-naktongensis.html">흰수마자</a></li>
+<li><a href="/2026/12/rhodeus-ocellatus.html">흰줄납줄개</a></li>
+</ul>
+</section>
+<section data-labels="수초" data-names="1" class="smap-names">
+<h2><span class="l-ko">수초</span> <small>86</small></h2>
+<ul>
+<li><a href="/2026/10/potamogeton-cristatus.html">가는가래</a></li>
+<li><a href="/2026/10/najas-minor.html">가는가지나자스말</a></li>
+<li><a href="/2026/11/potamogeton-distinctus.html">가래</a></li>
+<li><a href="/2026/12/euryale-ferox.html">가시연</a></li>
+<li><a href="/2026/12/phragmites-australis.html">갈대</a></li>
+<li><a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a></li>
+<li><a href="/2026/11/haloragis-micrantha.html">개미탑</a></li>
+<li><a href="/2026/11/nuphar-japonica.html">개연꽃</a></li>
+<li><a href="/2026/10/utricularia-intermedia.html">개통발</a></li>
+<li><a href="/2026/12/hydrilla-verticillata.html">검정말</a></li>
+<li><a href="/2026/10/potamogeton-nodosus.html">긴잎가래</a></li>
+<li><a href="/2026/10/typha-laxmannii.html">꼬마부들</a></li>
+<li><a href="/2026/10/ludwigia-peploides.html">꽃여뀌바늘</a></li>
+<li><a href="/2026/11/najas-graminea.html">나자스말</a></li>
+<li><a href="/2026/10/potamogeton-perfoliatus.html">넓은잎말</a></li>
+<li><a href="/2026/12/marsilea-quadrifolia.html">네가래</a></li>
+<li><a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a></li>
+<li><a href="/2026/12/phragmites-japonicus.html">달뿌리풀</a></li>
+<li><a href="/2026/10/potamogeton-wrightii.html">대가래</a></li>
+<li><a href="/2026/10/utricularia-bifida.html">땅귀개</a></li>
+<li><a href="/2026/12/trapa-natans.html">마름</a></li>
+<li><a href="/2026/12/potamogeton-crispus.html">말즘</a></li>
+<li><a href="/2026/12/ranunculus-kadzusensis.html">매화마름</a></li>
+<li><a href="/2026/12/pontederia-vaginalis.html">물달개비</a></li>
+<li><a href="/2026/10/elatine-triandra.html">물벼룩이자리</a></li>
+<li><a href="/2026/10/callitriche-palustris.html">물별이끼</a></li>
+<li><a href="/2026/11/pistia-stratiotes.html">물상추</a></li>
+<li><a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a></li>
+<li><a href="/2026/10/hydrocleys-nymphoides.html">물양귀비</a></li>
+<li><a href="/2026/10/persicaria-amphibia.html">물여뀌</a></li>
+<li><a href="/2026/12/pontederia-korsakowii.html">물옥잠</a></li>
+<li><a href="/2026/10/ottelia-alismoides.html">물질경이</a></li>
+<li><a href="/2026/11/paspalum-distichum.html">물참새피</a></li>
+<li><a href="/2026/10/nymphaea-odorata.html">미국수련</a></li>
+<li><a href="/2026/12/oenanthe-javanica.html">미나리</a></li>
+<li><a href="/2026/12/sagittaria-trifolia.html">벗풀</a></li>
+<li><a href="/2026/12/typha-orientalis.html">부들</a></li>
+<li><a href="/2026/12/pontederia-crassipes.html">부레옥잠</a></li>
+<li><a href="/2026/10/nymphaea-rubra.html">붉은수련</a></li>
+<li><a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a></li>
+<li><a href="/2026/10/zannichellia-palustris.html">뿔말</a></li>
+<li><a href="/2026/12/salvinia-natans.html">생이가래</a></li>
+<li><a href="/2026/10/acorus-gramineus.html">석창포</a></li>
+<li><a href="/2026/11/schoenoplectus-triqueter.html">세모고랭이</a></li>
+<li><a href="/2026/10/stuckenia-pectinata.html">솔잎가래</a></li>
+<li><a href="/2026/10/hippuris-vulgaris.html">쇠뜨기말풀</a></li>
+<li><a href="/2026/11/nymphaea-tetragona.html">수련</a></li>
+<li><a href="/2026/10/brasenia-schreberi.html">순채</a></li>
+<li><a href="/2026/10/potamogeton-gramineus.html">실가래</a></li>
+<li><a href="/2026/10/potamogeton-pusillus.html">실말</a></li>
+<li><a href="/2026/10/ranunculus-trichophyllus.html">실잎매화마름</a></li>
+<li><a href="/2026/10/potamogeton-octandrus.html">애기가래</a></li>
+<li><a href="/2026/12/typha-angustifolia.html">애기부들</a></li>
+<li><a href="/2026/10/nymphoides-coreana.html">애기어리연</a></li>
+<li><a href="/2026/10/myriophyllum-aquaticum.html">앵무새깃</a></li>
+<li><a href="/2026/12/nymphoides-indica.html">어리연꽃</a></li>
+<li><a href="/2026/10/cabomba-caroliniana.html">어항마름</a></li>
+<li><a href="/2026/12/ludwigia-epilobioides.html">여뀌바늘</a></li>
+<li><a href="/2026/12/nelumbo-nucifera.html">연꽃</a></li>
+<li><a href="/2026/10/sagittaria-pygmaea.html">올미</a></li>
+<li><a href="/2026/10/eleocharis-kuroguwai.html">올방개</a></li>
+<li><a href="/2026/10/nuphar-pumila.html">왜개연꽃</a></li>
+<li><a href="/2026/10/sagittaria-sagittifolia.html">유럽쇠귀나물</a></li>
+<li><a href="/2026/10/nymphaea-alba.html">유럽수련</a></li>
+<li><a href="/2026/10/lemna-minor.html">유럽좀개구리밥</a></li>
+<li><a href="/2026/10/utricularia-vulgaris.html">유럽통발</a></li>
+<li><a href="/2026/10/utricularia-caerulea.html">이삭귀개</a></li>
+<li><a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a></li>
+<li><a href="/2026/12/hydrocharis-dubia.html">자라풀</a></li>
+<li><a href="/2026/10/menyanthes-trifoliata.html">조름나물</a></li>
+<li><a href="/2026/11/lemna-aequinoctialis.html">좀개구리밥</a></li>
+<li><a href="/2026/10/utricularia-minor.html">좀통발</a></li>
+<li><a href="/2026/12/zizania-latifolia.html">줄</a></li>
+<li><a href="/2026/10/ruppia-maritima.html">줄말</a></li>
+<li><a href="/2026/11/alisma-plantago-aquatica.html">질경이택사</a></li>
+<li><a href="/2026/10/isoetes-coreana.html">참물부추</a></li>
+<li><a href="/2026/10/utricularia-tenuicaulis.html">참통발</a></li>
+<li><a href="/2026/12/acorus-calamus.html">창포</a></li>
+<li><a href="/2026/10/potamogeton-natans.html">큰가래</a></li>
+<li><a href="/2026/11/schoenoplectus-tabernaemontani.html">큰고랭이</a></li>
+<li><a href="/2026/10/najas-marina.html">큰나자스말</a></li>
+<li><a href="/2026/10/azolla-filiculoides.html">큰물개구리밥</a></li>
+<li><a href="/2026/11/typha-latifolia.html">큰잎부들</a></li>
+<li><a href="/2026/11/alisma-canaliculatum.html">택사</a></li>
+<li><a href="/2026/10/utricularia-japonica.html">통발</a></li>
+<li><a href="/2026/11/sparganium-erectum.html">흑삼릉</a></li>
+</ul>
+</section>
+<section data-labels="English">
+<h2><span class="l-ko">영어 글</span> <small>17</small></h2>
+<ul>
+<li><a href="/2025/06/agony-of-eros-tristan-und-isolde-en.html">The Agony of Eros: Tristan und Isolde</a><time>2025. 05. 30</time></li>
+<li><a href="/2025/05/are-digital-textbooks-really-best-choice-en.html">Are Digital Textbooks Really the Best Choice?</a><time>2025. 04. 16</time></li>
+<li><a href="/2025/04/cynicism-en.html">Cynicism: Word Origin and Meaning</a><time>2024. 06. 03</time></li>
+<li><a href="/2024/05/beatrice-cenci-rothko-red-and-black-en.html">Stendhal’s Beatrice, My Rothko</a><time>2024. 05. 12</time></li>
+<li><a href="/2022/06/Cho-Hee-yeon-inauguration-speech-3-en.html">Jo Hee-yeon’s Third Inauguration Speech as Seoul Superintendent of Education</a><time>2022. 07. 01</time></li>
+<li><a href="/2025/05/the-modern-parenting-dilemma-children-en.html">Parenting Dilemma: Children and Smartphones</a><time>2020. 04. 22</time></li>
+<li><a href="/2019/12/Korean-play-leap-frog-en.html">A Korean Childhood Game: Jumping Over (Tobikoshi)</a><time>2019. 12. 11</time></li>
+<li><a href="/2019/03/Cho-Hee-yeon-inauguration-speech-2-en.html">Jo Hee-yeon’s Second Inauguration Speech as Seoul Superintendent of Education</a><time>2019. 03. 15</time></li>
+<li><a href="/2019/03/Buddas-bone-in-Tongdo-temple-en.html">Are the Buddha’s True Relics Really at Tongdosa in Korea?</a><time>2019. 03. 02</time></li>
+<li><a href="/2018/06/Yemen-muslim-escapes-non-places-en.html">Yemeni Refugees and the Non-Place</a><time>2018. 06. 29</time></li>
+<li><a href="/2018/06/public-politics-en.html">The Paradox of Second Modernity and Liquidity: Fragmentation and Progress in Korean Society</a><time>2018. 06. 26</time></li>
+<li><a href="/2018/05/Dont-help-your-kid-with-homework-en.html">Should Parents Help Their Children with Homework?</a><time>2018. 05. 24</time></li>
+<li><a href="/2018/05/Where-did-the-word-typhoon-come-from-en.html">Does the Word “Typhoon” Come from Greek?</a><time>2018. 05. 11</time></li>
+<li><a href="/2018/04/Everything-about-the-Dokgo-family-name-which-started-from-Xianbei-en.html">The Surname Dokgo: From Xianbei Origins to Modern Korea</a><time>2018. 04. 25</time></li>
+<li><a href="/2017/09/Comparison-of-North-Koreas-sixth-nuclear-test-with-others-en.html">North Korea’s Sixth Nuclear Test: Scale and Comparison with Previous Tests</a><time>2017. 09. 05</time></li>
+<li><a href="/2017/01/the-travels-of-marco-polo-route-map-en.html">Map of Marco Polo’s Travel Route</a><time>2017. 01. 01</time></li>
+<li><a href="/2014/07/Cho-Hee-yeon-inauguration-speech-en.html">Jo Hee-yeon’s Inauguration Speech as Seoul Superintendent of Education</a><time>2014. 07. 01</time></li>
+</ul>
+</section>
+<section id="smap-pages" hidden>
+<h2><span class="l-ko">그 밖의 페이지</span> <small></small></h2>
+<ul></ul>
+</section>
+</div>
+<script>
+/* 새 글이 올라오면 이 목록에 저절로 더해집니다. 라벨이 위 분류에 없는 글은 나오지 않습니다. */
+(function(){
+  if(!window.fetch)return;
+  /* 피드를 한꺼번에 읽으면 일부만 나오므로 50편씩 나눠 끝까지 읽습니다. */
+  function part(i){return fetch('/feeds/posts/summary?alt=json&max-results=50&start-index='+i).then(function(r){return r.json();}).then(function(j){return j.feed;});}
+  part(1).then(function(f){
+    var q=[],i;for(i=51;i<=+f.openSearch$totalResults.$t;i+=50)q.push(part(i));
+    return Promise.all(q).then(function(fs){return [f].concat(fs).reduce(function(a,x){return a.concat(x.entry||[]);},[]);});
+  }).then(function(es){
+    var used={},posts=es.map(function(e){
+      var l=e.link.filter(function(x){return x.rel==='alternate';})[0];
+      return l&&{t:e.title.$t.replace(/<[^>]*>/g,' '),u:l.href,d:e.published.$t.slice(0,10).replace(/-/g,'. '),c:(e.category||[]).map(function(c){return c.term;})};
+    }).filter(Boolean);
+    if(!posts.length)return;
+    Array.prototype.forEach.call(document.querySelectorAll('#smap [data-labels]'),function(s){
+      var want=s.getAttribute('data-labels').split(','),ul=document.createElement('ul'),n=0,nm=s.getAttribute('data-names'),ps=nm?posts.map(function(p){return{t:p.t.replace(/에 대하여$/,''),u:p.u,c:p.c};}).sort(function(a,b){return a.t.localeCompare(b.t,'ko');}):posts;
+      ps.forEach(function(p){
+        if(used[p.u]||!p.c.some(function(c){return want.indexOf(c)>-1;}))return;
+        used[p.u]=1;n++;
+        var li=document.createElement('li'),a=document.createElement('a'),d=document.createElement('time');
+        a.href=p.u;a.textContent=p.t;li.appendChild(a);if(!nm){d.textContent=p.d;li.appendChild(d);}ul.appendChild(li);
+      });
+      if(!n)return;
+      Array.prototype.forEach.call(s.querySelectorAll('li[data-keep]'),function(li){ul.appendChild(li);n++;});
+      s.replaceChild(ul,s.querySelector('ul'));s.querySelector('h2 small').textContent=n;
+    });
+  })['catch'](function(){});
+  /* 새 페이지(/p/)도 저절로 더해집니다. 위 목록에 이미 있는 페이지와 시험용 페이지는 빼고 '그 밖의 페이지'에 넣습니다. */
+  var SKIP=["/p/teacher.html","/p/1.html","/p/11_12.html","/p/dustcheck.html","/p/sitemap.html"];
+  fetch('/feeds/pages/summary?alt=json&max-results=500').then(function(r){return r.json();}).then(function(j){
+    var have={},box=document.getElementById('smap-pages'),ul=box.querySelector('ul'),n=0;
+    Array.prototype.forEach.call(document.querySelectorAll('#smap a[href]'),function(a){have[a.pathname]=1;});
+    ((j.feed&&j.feed.entry)||[]).forEach(function(e){
+      var l=e.link.filter(function(x){return x.rel==='alternate';})[0];if(!l)return;
+      var p=new URL(l.href).pathname;if(have[p]||SKIP.indexOf(p)>-1)return;have[p]=1;n++;
+      var li=document.createElement('li'),a=document.createElement('a'),d=document.createElement('time');
+      a.href=p;a.textContent=e.title.$t.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()||p;d.textContent=e.published.$t.slice(0,10).replace(/-/g,'. ');
+      li.appendChild(a);li.appendChild(d);ul.appendChild(li);
+    });
+    if(n){box.querySelector('h2 small').textContent=n;box.hidden=false;}
+  })['catch'](function(){});
+})();
+</script>
