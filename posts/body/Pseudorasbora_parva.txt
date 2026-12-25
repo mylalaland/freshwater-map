@@ -17,6 +17,10 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 참붕어" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudorasbora_parva-kr6-oblique.jpg" width="1400" height="692"/></figure>
 <p>비늘 뒤쪽 가장자리가 초승달처럼 검어서 멀리서 보면 그물을 씌운 듯합니다. 어릴 때는 주둥이에서 꼬리까지 검은 줄 하나가 또렷하다가 크면서 흐려집니다. 수염은 없습니다. 옆줄은 끊기지 않고 거의 곧게 꼬리까지 가며 그 위의 비늘은 35~39개입니다. 비슷하게 생긴 <a href="/2026/11/squalidus-japonicus.html">몰개</a> 무리는 입가에 수염이 있으니 확대해 보면 가려낼 수 있습니다.</p>
 
+<h2>깨고기와 모로꼬</h2>
+<p>참붕어는 붕어가 아니고, 붕어와 그다지 닮지도 않았습니다. 옛 이름을 보면 오히려 깨에 가깝습니다. 이천과 청양에서는 깨고기, 화성에서는 깨붕어, 청주에서는 깨피리라고 했습니다. 비늘 가장자리의 검은 테가 깨를 뿌린 것처럼 보여서 붙은 이름으로 짐작합니다.</p>
+<p>아산과 서천, 대전에는 모로꼬라는 말이 남아 있습니다. 일본에서 <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리의 작은 물고기를 부르는 말입니다. 일제강점기를 지나며 들어온 말로 보입니다. 함안과 의령에서는 돌고리, 양평에서는 뾰주기라고 했습니다. 뾰주기는 위를 향해 뾰족하게 나온 작은 입과 잘 맞습니다.</p>
+
 <h2>한반도 참붕어의 유전자</h2>
 <p>참붕어는 아무르강에서 중국 남부, 일본까지 넓게 삽니다. 2021년에 여러 나라 참붕어의 유전자(COI)를 견주어 보니 크게 네 갈래였습니다. 하나는 중국 북부와 러시아 극동, 하나는 중국 남부, 그리고 하나가 한반도와 그 둘레입니다. 도랑에서 흔히 보는 물고기지만 이 땅에서 따로 이어져 온 집안인 셈입니다. 유럽으로 건너간 무리는 양쯔강과 아무르강 쪽 핏줄로 밝혀졌습니다.</p>
 <p>한 가지는 꼭 기억할 만합니다. 참붕어는 간흡충의 애벌레를 살과 비늘 밑에 지니는 일이 유난히 많습니다. 만진 손과 도마를 씻고, 날로 먹지 않습니다.</p>
@@ -26,4 +30,4 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 참붕어" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudorasbora_parva-kr6-water.jpg" width="1400" height="926"/></figure>
 <p>우리 도랑에서는 물총새와 <a href="/2026/11/channa-argus.html">가물치</a>가 잡아먹는 흔한 물고기이고, 알 지키는 아버지입니다. 같은 물고기가 어디에 있느냐에 따라 전혀 다른 이름을 얻었습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Pseudorasbora_parva">참붕어가 사는 웅덩이와 도랑, 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">참붕어의 발생을 다룬 논문(SciELO), 원산지 집단의 COI 계통을 다룬 논문(2021), 어류도감(fishillust.com), 경상북도 민물고기 자료, 위키백과를 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 참붕어의 발생을 다룬 논문(SciELO), 원산지 집단의 COI 계통을 다룬 논문(2021), 어류도감(fishillust.com), 경상북도 민물고기 자료, 위키백과를 읽고 썼습니다.</p>

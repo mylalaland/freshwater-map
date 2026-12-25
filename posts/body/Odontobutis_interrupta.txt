@@ -13,6 +13,10 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위의 얼록동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_interrupta-kr6-gravel.jpg" width="1400" height="788"/></figure>
 <p>낙동강에서 보이는 것은 옮겨진 물고기로 봅니다. <a href="/2026/11/carassius-cuvieri.html">떡붕어</a>나 <a href="/2026/12/micropterus-salmoides.html">배스</a>처럼 외국에서 온 것이 아니어도, 제 강이 아닌 곳에 들어가면 그 강의 작은 물고기에게는 낯선 포식자가 됩니다.</p>
 
+<h2>충청도의 얼록동사리 이름</h2>
+<p>얼록동사리는 충청도에 특히 흔합니다. 홍성과 천안에서는 구구리나 구구락지, 예산에서는 구굴무치라고 했습니다. 서산의 묵꾸리, 부여의 구그리도 같은 소리에서 갈라진 말입니다.</p>
+<p>놀리는 이름도 빠지지 않습니다. 홍성에서는 멍텅구리, 청주에서는 멍청이와 바보고기, 공주에서는 쑥맥이라고 했습니다. 쑥맥은 콩과 보리도 가리지 못하는 사람을 이르는 말입니다. 충주와 청주에서는 곰이라고도 했습니다. 굼뜨고 덩치가 크고 머리가 둥근 것이 곰을 닮았습니다. 밤이 되면 큰 입으로 물고기를 한입에 삼키는 사냥꾼인데, 사람은 낮에만 보고 이름을 지었습니다.</p>
+
 <h2>밤에 하는 사냥</h2>
 <p>낮에는 돌과 물풀 밑에 있다가 어두워지면 나옵니다. 손전등을 비추면 모래 위에 가만히 엎드려 있는 모습을 볼 수 있습니다. 가슴지느러미로 바닥을 짚으며 조금씩 다가가는데, 이 버릇이 먹이 연구에서도 드러났습니다.</p>
 <p>2021년에 금당천의 얼록동사리 배 속을 살핀 연구는 이 물고기를 숨어서 기다리는 쪽이 아니라 살금살금 다가가는 사냥꾼(stalker)으로 분류했습니다. 먹은 것을 마릿수로 세면 70%가 물속 곤충이었습니다. 무게로는 32%에 그칩니다. 나머지 무게를 물고기와 새우 같은 큰 먹이가 채웁니다.</p>
@@ -30,4 +34,4 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 얼록동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_interrupta-kr6-oblique.jpg" width="1315" height="1100"/></figure>
 <p>얼록동사리를 만나려고 물에 들어갈 필요는 없습니다. 유월 밤, 물이 느린 냇가에서 얕은 모래 바닥에 불빛을 비추어 보세요. 돌인 줄 알았던 것이 천천히 걸음을 옮길 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Odontobutis_interrupta">얼록동사리와 동사리의 강을 지도에서 견주어 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">금당천 얼록동사리의 생태(2023)와 식성(2023), 산란 행동과 초기 생활사(2000)를 다룬 논문을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 금당천 얼록동사리의 생태(2023)와 식성(2023), 산란 행동과 초기 생활사(2000)를 다룬 논문을 읽고 썼습니다.</p>

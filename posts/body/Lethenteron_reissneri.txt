@@ -22,6 +22,10 @@
 <table><tr><th></th><th>다묵장어</th><th><a href="/2026/09/lethenteron-camtschaticum.html">칠성장어</a></th></tr><tr><td>다 자란 길이</td><td>14~20cm</td><td>40~50cm</td></tr><tr><td>사는 곳</td><td>평생 민물</td><td>강에서 태어나 바다에서 자람</td></tr><tr><td>어른의 먹이</td><td>먹지 않음</td><td>다른 물고기의 체액</td></tr><tr><td>알 낳는 때</td><td>봄, 냇물의 자갈밭</td><td>5~6월, 강의 자갈밭</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="다묵장어의 등지느러미와 꼬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Lethenteron_reissneri-kr6-tail.jpg" width="1400" height="750"/></figure>
 
+<h2>칠공쟁이와 땅파구</h2>
+<p>사람들은 다묵장어를 대개 칠성장어라고 불렀습니다. 서울과 옹진에서 남쪽 끝까지 예순 고장 가까이에서 같은 대답이 나왔습니다. 두 물고기 모두 눈 뒤에 아가미구멍이 일곱 개 있으니 이상한 일이 아닙니다.</p>
+<p>일곱 구멍은 경상도에서 더 재미있는 이름이 되었습니다. 청송과 영양에서는 칠공쟁이, 영덕에서는 칠공주라고 했습니다. 안동의 땅파구, 봉화의 땅파기는 새끼 때 진흙과 모래 속에 묻혀 사는 습성을 말합니다. 함양과 거창에서는 구리라고 했습니다. 뱀장어와는 먼 물고기인데도 이름에는 거의 장어나 뱀이 붙었습니다.</p>
+
 <h2>다묵장어가 사는 곳</h2>
 <p>순천향대 연구팀은 2011년과 2012년에 전국 755곳을 조사했습니다. 다묵장어는 60곳에서만 나왔고, 새끼 208마리와 어른 435마리를 확인했습니다. 나온 곳은 대부분 물 폭 10~60m, 깊이 10~50cm, 해발 250m 아래의 맑은 냇물이었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="여울과 웅덩이가 이어지는 냇물" src="https://mylalaland.github.io/freshwater-map/posts/img/Lethenteron_reissneri-kr6-stream.jpg" width="1300" height="944"/></figure>
@@ -34,4 +38,4 @@
 <h2>다묵장어의 분류</h2>
 <p>우리나라 다묵장어가 아무르강의 다묵장어와 같은 종인지는 아직 정리 중입니다. 2024년 일본 연구자들은 일본 서남부와 한반도 남부의 다묵장어 무리를 레텐테론 하타이(Lethenteron hattai)라는 새 종으로 발표했습니다. 우리 도감과 보호종 목록은 지금도 전부터 쓰던 학명을 그대로 씁니다. 앞으로 이름이 바뀌더라도 모래 웅덩이와 자갈 여울이 함께 있는 냇물에서 산다는 점은 같습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Lethenteron_reissneri">지도에서 다묵장어의 기록 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">다묵장어의 분포와 서식지를 조사한 논문(2013), 남부 지방 다묵장어의 형태를 다룬 논문(1990), 후각 기관 논문(2020), 한국민족문화대백과사전과 위키백과의 다묵장어 자료를 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 다묵장어의 분포와 서식지를 조사한 논문(2013), 남부 지방 다묵장어의 형태를 다룬 논문(1990), 후각 기관 논문(2020), 한국민족문화대백과사전과 위키백과의 다묵장어 자료를 읽고 썼습니다.</p>

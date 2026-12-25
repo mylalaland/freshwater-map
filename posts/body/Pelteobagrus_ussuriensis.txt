@@ -13,6 +13,10 @@
 <p>학명의 ussuriensis는 러시아와 중국 사이를 흐르는 우수리강에서 왔습니다. 1872년에 러시아 쪽에서 활동하던 디보프스키가 발표한 물고기입니다. 아무르강 물줄기와 중국, 우리나라 서쪽의 큰 강에 삽니다. 속 이름은 여러 번 바뀌었습니다. 우리나라 논문에는 Leiocassis로 적은 것이 많고, 외국 자료에는 Pseudobagrus나 Pelteobagrus로도 나옵니다. 논문을 찾을 때는 뒤에 붙는 ussuriensis로 찾는 편이 빠릅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 비스듬히 본 대농갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Pelteobagrus_ussuriensis-kr6-oblique.jpg" width="1400" height="693"/></figure>
 
+<h2>그렁치와 명태칠거리</h2>
+<p>대농갱이는 서울과 파주에서 그렁치, 여주에서 그렁채라고 했습니다. 한강에서 고기를 잡던 사람들에게는 이 이름이 더 익숙했습니다. 충주와 괴산에서는 빠가사리, 청주에서는 바가사리와 칠거리라고 했습니다.</p>
+<p>옥천과 영동에는 명태칠거리, 장수와 무주에는 명태자개라는 이름이 있습니다. 동자개보다 몸이 길고 색이 밋밋한 것을 명태에 빗댄 말로 보입니다. 동자개와 대농갱이를 나란히 놓고 한눈에 가르는 방법이 이름 속에 들어 있습니다.</p>
+
 <h2>대농갱이의 나이와 크기</h2>
 <p>나무에 나이테가 있듯이 물고기 뼈에도 해마다 고리가 하나씩 생깁니다. 겨울에 더디 자라고 여름에 빨리 자라기 때문입니다. 2024년에 충주호 상류에서 잡은 대농갱이 274마리의 척추뼈를 살핀 연구가 있습니다. 고리는 해마다 4월에 하나 생겼습니다.</p>
 <p>이 연구가 내놓은 성장식에 나이를 넣으면 한 살에 17cm, 두 살에 25cm, 세 살에 31cm쯤이 됩니다. 이론상 자랄 수 있는 길이는 53cm입니다. 암컷과 수컷이 자라는 속도는 거의 같았습니다.</p>
@@ -32,4 +36,4 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등 쪽에서 본 대농갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Pelteobagrus_ussuriensis-kr6-back.jpg" width="1400" height="1050"/></figure>
 <p>한강과 임진강, 금강에 많습니다. 낚시에 걸려 올라오면 가슴지느러미 가시를 세우고 관절을 비벼 소리를 냅니다. 동자개를 빠가사리라고 부르게 한 바로 그 소리입니다. 바늘을 뺄 때는 가시 뒤쪽을 잡아야 찔리지 않습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Pelteobagrus_ussuriensis">대농갱이가 사는 곳을 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">난발생과 치어(2016), 유전과 암수(2001, 2007), 충주호의 나이와 성장(2025) 논문을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 난발생과 치어(2016), 유전과 암수(2001, 2007), 충주호의 나이와 성장(2025) 논문을 읽고 썼습니다.</p>

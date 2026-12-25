@@ -16,6 +16,10 @@
 <p>깔따구 애벌레는 바닥의 고운 흙 속에 삽니다. 긴몰개가 바닥 가까이에서 무리 지어 다니는 까닭이 여기 있습니다. 신안천에서 녀석들이 살던 곳은 모래와 자갈이 깔리고, 깊이 54cm 안팎에 물살은 1초에 41cm로 느린 편이었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수조 속의 긴몰개 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr5-pair.jpg" width="1400" height="560"/></figure>
 
+<h2>보리피리와 밀피리</h2>
+<p>몰개 무리는 남쪽에서 보리피리라고 불렀습니다. 창원과 구례를 비롯해 스무 고장이 넘습니다. 의성과 영양에서는 밀피리, 창원에서는 보리고기라고도 했습니다. 보리가 익는 늦봄은 긴몰개가 알을 낳으려고 물가로 모이는 때와 겹칩니다. 그 무렵에 많이 잡혀 보리가 붙었을 것으로 짐작합니다.</p>
+<p>다른 이름도 있습니다. 안동과 의성에서는 큰 눈을 보고 왕눈이, 창원과 함안에서는 정거리, 진안에서는 배통쟁이라고 했습니다. 참몰개와 긴몰개는 나란히 놓고 보아도 헷갈리는 물고기라서 마을에서는 한 이름으로 불렀습니다.</p>
+
 <h2>긴몰개의 나이와 산란</h2>
 <p>같은 연구에서 몸길이로 나이를 어림했습니다. 5cm가 안 되면 한 살, 5~7cm는 두 살, 7cm가 넘으면 세 살이었습니다. 가장 큰 것이 9cm 남짓이니 대개 세 해를 넘기지 못합니다. 암컷은 5cm, 수컷은 6cm부터 어미가 됩니다. 암컷이 수컷보다 많아서 암컷 100마리에 수컷이 73마리꼴이었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 긴몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr6-hand.jpg" width="1400" height="740"/></figure>
@@ -30,4 +34,4 @@
 <p>수초가 드문드문하고 물살이 느린 여울 옆 소, 바닥은 모래와 잔자갈. 이런 곳에 가만히 서 있으면 놀라 흩어졌던 무리가 몇 분 만에 돌아옵니다. 봄볕이 드는 얕은 곳에서는 옆구리의 검은 띠들이 한 방향으로 나란히 섭니다. 이름을 알고 나면 그 줄이 먼저 보입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="긴몰개의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_gracilis-kr6-body.jpg" width="1400" height="657"/></figure>
 <p><a href="/p/freshwater-map.html#sp=Squalidus_gracilis">긴몰개가 사는 물을 지도에서 찾기 →</a></p>
-<p style="font-size:.85em;opacity:.75">신안천 긴몰개의 생태(2021), 산란 행동(2005), 위천 긴몰개의 난발생과 초기 생활사(2022)를 다룬 논문을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언 자료, 신안천 긴몰개의 생태(2021), 산란 행동(2005), 위천 긴몰개의 난발생과 초기 생활사(2022)를 다룬 논문을 읽고 썼습니다.</p>
