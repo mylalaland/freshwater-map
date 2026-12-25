@@ -1,0 +1,32 @@
+<p>카디널테트라는 남아메리카에서 온 작은 열대어입니다. 푸른 띠와 붉은 배가 뚜렷해 어항에서 많이 기릅니다. 2025년에 경기도 이천의 온천물이 섞이는 하천에서 기록되어 지도에 올랐습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="카디널테트라의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Paracheirodon_axelrodi-kr6-side.jpg" width="1510" height="753"/></figure>
+<!--more-->
+
+<h2>카디널테트라의 생김새</h2>
+<p>다 자라도 3cm 안팎입니다. 눈에서 꼬리자루 가까이까지 밝은 푸른 띠가 지나갑니다. 그 아래로 머리 뒤부터 꼬리까지 온통 붉습니다. 등은 어두운 갈색이고 지느러미는 투명합니다. 암컷은 배가 둥글고 수컷은 몸이 가늡니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물풀 잎 사이의 카디널테트라" src="https://mylalaland.github.io/freshwater-map/posts/img/Paracheirodon_axelrodi-kr6-leaf.jpg" width="1400" height="918"/></figure>
+<p>푸른 빛은 물감 같은 색소가 아닙니다. 살갗의 세포 안에 아주 얇은 결정이 겹겹이 쌓여 있어 빛을 되비추면서 생기는 색입니다. 그래서 보는 각도에 따라 초록이나 보라로 달라집니다. 결정 사이의 간격이 밤과 낮에 달라져 어두운 밤에는 빛깔이 흐려집니다. 아침에 불을 켜면 몇 분에 걸쳐 다시 푸르게 돌아옵니다.</p>
+
+<h2>네온테트라와 구별하기</h2>
+<p>가까운 친척인 네온테트라와 자주 섞입니다. 붉은색이 어디에서 시작하는지를 보면 됩니다.</p>
+<table><tr><th>보는 곳</th><th>카디널테트라</th><th>네온테트라</th></tr><tr><td>붉은 부분</td><td>머리 뒤부터 꼬리까지 이어짐</td><td>배 가운데부터 꼬리까지만 있음</td></tr><tr><td>배의 앞쪽</td><td>붉음</td><td>은백색</td></tr><tr><td>푸른 띠</td><td>꼬리자루 가까이까지 거의 곧음</td><td>기름지느러미 앞에서 끝남</td></tr><tr><td>고향</td><td>네그루강과 오리노코강</td><td>아마존강 상류</td></tr></table>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="떼 지어 헤엄치는 카디널테트라" src="https://mylalaland.github.io/freshwater-map/posts/img/Paracheirodon_axelrodi-kr6-school.jpg" width="1400" height="971"/></figure>
+
+<h2>카디널테트라가 사는 곳</h2>
+<p>고향은 브라질의 네그루강과 베네수엘라, 콜롬비아의 오리노코강 물줄기입니다. 숲에서 떨어진 잎이 쌓여 물이 홍차처럼 붉습니다. 이런 물은 산성이 강하고 녹아 있는 광물이 거의 없습니다. 먹이가 되는 플랑크톤도 적습니다. 카디널테트라는 낙엽 사이를 떼 지어 다니며 작은 갑각류와 곤충의 애벌레를 집어먹습니다. 어두운 물에서 푸른 띠는 무리가 서로를 알아보는 표시가 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="낙엽이 쌓인 네그루강의 카디널테트라" src="https://mylalaland.github.io/freshwater-map/posts/img/Paracheirodon_axelrodi-kr6-river.jpg" width="1400" height="973"/></figure>
+<p>비가 많은 철에 강이 넘치면 물에 잠긴 숲으로 들어가 먹고 알을 낳습니다. 물이 빠지면 웅덩이에 갇혀 많이 죽습니다. 자연에서는 한 해 남짓 사는 것이 보통이고, 어항에서는 네댓 해를 살기도 합니다.</p>
+
+<h2>이름의 유래와 관상어 잡이</h2>
+<p>학명은 1956년에 미국의 물고기 학자 슐츠가 붙였습니다. axelrodi는 열대어 책과 잡지를 펴낸 액설로드의 이름입니다. 같은 무렵에 다른 학자들이 붙인 이름이 하루 차이로 늦게 나와 쓰이지 않게 되었습니다. 카디널은 추기경의 붉은 옷에서 온 말입니다.</p>
+<p>브라질의 바르셀루스에서는 오래전부터 이 물고기를 그물로 떠서 세계에 팔았습니다. 마을 사람들의 큰 벌이였고, 해마다 카디널테트라를 앞세운 축제도 엽니다. 숲이 있어야 물고기가 있으므로 나무를 베는 대신 물고기를 잡는 편이 숲을 지키는 데 낫다는 연구도 있습니다. 동남아시아와 유럽의 양식장이 새끼를 길러 내면서 자연에서 잡는 양은 줄었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수조에 모인 카디널테트라" src="https://mylalaland.github.io/freshwater-map/posts/img/Paracheirodon_axelrodi-kr6-plant.jpg" width="1269" height="1100"/></figure>
+
+<h2>어항에서 기르기</h2>
+<p>성질이 순해 작은 물고기와 함께 기를 수 있습니다. 혼자 있으면 겁을 먹고 빛깔이 옅어지므로 열 마리 넘게 무리로 두는 것이 좋습니다. 물은 24℃에서 28℃로 따뜻하게 하고, 광물이 적은 부드러운 물을 씁니다. 말린 잎을 넣어 물을 갈색으로 만들면 고향의 강과 비슷해집니다. 물이 갑자기 바뀌는 데에는 약해서 새로 들인 날에는 어항의 물을 조금씩 섞어 줍니다. 알은 해가 진 뒤에 물풀 사이에 뿌리듯 낳습니다. 알과 새끼는 밝은 빛에 약해 어두운 곳에서 돌보아야 합니다.</p>
+
+<h2>이천 죽당천의 기록</h2>
+<p>우리나라의 기록은 2025년에 국립생태원의 조사에서 나온 이천 죽당천의 한 건입니다. 죽당천에는 온천과 공장에서 쓰고 내보낸 따뜻한 물이 들어옵니다. 겨울에도 물이 차가워지지 않는 구간이 있어, 사람이 놓아준 열대어가 살아남은 일로 알려진 곳입니다. <a href="/2026/10/poecilia-reticulata.html">구피</a>와 <a href="/2026/10/oreochromis-niloticus.html">나일틸라피아</a> 같은 여러 열대 물고기가 이곳에서 나왔습니다.</p>
+<p>카디널테트라는 물 온도가 20℃ 아래로 오래 내려가면 견디지 못합니다. 산성이 강한 물에서만 알이 잘 깨어나므로 하천에서 새끼를 치기도 어렵습니다. 죽당천의 것은 누가 놓아준 물고기가 얼마 동안 살아 있던 것으로 보는 편이 맞습니다. 그래도 따뜻한 물에 섞여 들어온 물고기의 병과 기생충은 다른 물고기에게 옮을 수 있습니다. 기르기 어려워진 열대어는 하천에 풀지 말고 물고기 가게나 다른 사람에게 맡겨야 합니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Paracheirodon_axelrodi">카디널테트라가 기록된 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">피시베이스의 카디널테트라 항목과 죽당천의 열대 물고기를 조사한 2023년 논문을 읽고 썼습니다.</p>

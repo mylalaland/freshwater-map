@@ -1,0 +1,34 @@
+<p>물고랭이는 늪과 못, 논에서 자라는 사초과의 여러해살이풀입니다. 줄기가 날카로운 세모꼴이고 꽃이삭이 줄기 옆에 달린 듯 보입니다. 제주도의 높은 습지에서 서해의 섬까지 흩어져 자랍니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물고랭이의 줄기와 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-art.jpg" width="1150" height="1410"/></figure>
+<!--more-->
+
+<h2>물고랭이의 생김새</h2>
+<p>높이는 40cm에서 70cm쯤입니다. 줄기는 곧게 서고, 잘라 보면 모서리가 뾰족한 세모꼴입니다. 줄기의 아래쪽에서 잎이 두세 장 나옵니다. 잎은 줄기와 비슷한 길이로 가늘게 자라며 역시 단면이 세모입니다. 줄기에 잎이 거의 없는 송이고랭이나 올챙이고랭이와 다른 점입니다.</p>
+<p>땅속에는 가는 줄기가 옆으로 뻗습니다. 가을이 되면 그 끝에 작은 덩이줄기가 생깁니다. 지름이 몇 mm에서 1cm쯤인 납작한 공 모양입니다. 겨울에 땅 위가 말라 죽어도 덩이줄기가 살아남아 봄에 싹을 냅니다.</p>
+
+<h2>물고랭이의 꽃과 열매</h2>
+<p>칠월에서 시월 사이에 꽃이 핍니다. 줄기 위쪽의 옆에서 짧은 가지가 나오고 작은이삭이 셋에서 여덟 개쯤 달립니다. 작은이삭은 길쭉하고 누런 갈색입니다. 꽃잎은 없고 하얀 암술머리가 실처럼 나옵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 물고랭이의 작은이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-flower.jpg" width="1400" height="1036"/></figure>
+<p>꽃이삭 위로 솟은 부분은 줄기처럼 보이지만 사실은 꽃을 받치는 잎인 포입니다. 포가 줄기와 같은 굵기로 곧게 이어져서 이삭이 줄기 옆구리에 붙은 듯합니다. 고랭이 무리에 흔한 모양입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 옆에 달린 듯한 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-spike.jpg" width="1390" height="1100"/></figure>
+<p>열매는 거꾸로 세운 달걀 모양이고 한쪽이 납작합니다. 둘레에 가시 같은 털이 몇 개 붙어 있습니다. 털에는 아래로 향한 잔가시가 있어 새의 깃이나 물풀에 걸리기 좋습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="여물어 가는 작은이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-fruit.jpg" width="1400" height="1098"/></figure>
+<p>씨로도 퍼지지만 한곳에서 무리를 넓히는 힘은 대부분 땅속줄기와 덩이줄기에서 나옵니다. 그래서 못 가장자리를 따라 같은 높이의 줄기가 빽빽이 이어지는 일이 많습니다.</p>
+
+<h2>닮은 고랭이와 구별하기</h2>
+<table><tr><th>이름</th><th>줄기</th><th>잎</th><th>작은이삭</th></tr><tr><td>물고랭이</td><td>날카로운 세모</td><td>길게 자라는 잎이 있음</td><td>가지에 드문드문 달림</td></tr><tr><td><a href="/2026/11/schoenoplectus-triqueter.html">세모고랭이</a></td><td>세모이고 1m 가까이 자람</td><td>짧은 잎집만 있음</td><td>가지가 여러 번 갈라짐</td></tr><tr><td>송이고랭이</td><td>세모이고 포기로 뭉쳐남</td><td>잎집만 있음</td><td>자루 없이 한데 뭉침</td></tr><tr><td>올챙이고랭이</td><td>둥글고 가늘다</td><td>잎집만 있음</td><td>자루 없이 두셋이 모임</td></tr></table>
+<p>꽃이 없을 때는 줄기를 손가락으로 굴려 봅니다. 모서리가 만져지고 밑동에서 긴 잎이 함께 나오면 물고랭이일 수 있습니다. 매자기도 줄기가 세모이지만 잎이 넓고 덩이줄기가 훨씬 큽니다.</p>
+
+<h2>논에서 자라는 물고랭이</h2>
+<p>일본에서는 시즈이라고 부르며 논의 잡초로 다룹니다. 도호쿠 지방에서 특히 문제가 되었습니다. 벼보다 먼저 자라 한여름에는 한 논에서 물고랭이의 무게가 벼의 세 배를 넘은 조사도 있습니다. 덩이줄기가 땅속에 남아 해마다 다시 나오기 때문에 한 번의 제초로는 없어지지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="벼 사이에서 자란 물고랭이" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-rice.jpg" width="1072" height="1100"/></figure>
+<p>이와테현의 농업 자료는 덩이줄기가 <a href="/2026/12/trapa-natans.html">마름</a>과 추위에 약하다고 설명합니다. 가을걷이 뒤에 논을 갈아 덩이줄기를 땅 위로 올려 두면 겨울바람에 얼고 말라 죽습니다. 논을 밭으로 바꾸어 다른 작물을 심는 것도 효과가 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="논을 덮은 물고랭이" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-paddy.jpg" width="1400" height="882"/></figure>
+<p>우리나라에서는 형편이 다릅니다. 논의 잡초로는 <a href="/2026/10/eleocharis-kuroguwai.html">올방개</a>와 올챙이고랭이, 매자기가 훨씬 흔하고 물고랭이는 드뭅니다. 주로 묵은 논과 산속 습지, 바닷가의 못에서 봅니다.</p>
+
+<h2>우리나라의 물고랭이</h2>
+<p>제주도 한라산의 1100고지 습지에서 여러 차례 확인되었습니다. 해발 1,100m에 있는 습지로 람사르 습지에 올라 있습니다. 물이 얕게 고인 자리에서 다른 사초과 풀과 섞여 자랍니다. 금강과 안성천, 미호강, 강원도 고성, 인천 옹진의 섬에서도 기록되었습니다.</p>
+<p>가장 오래된 것은 1912년 8월 제주도에서 얻은 표본입니다. 프랑스에서 온 타케 신부가 서귀포 가까이의 축축한 땅에서 모았습니다. 그는 제주에서 선교하면서 많은 식물을 모아 유럽과 일본의 학자에게 보냈습니다. 제주의 왕벚나무를 처음 알린 사람으로도 이름이 남아 있습니다. 서울 상암동에서 얻은 날짜 없는 표본도 있습니다. 지금은 크게 바뀐 한강 가의 습지에 이 풀이 자라던 때가 있었습니다.</p>
+<p>고랭이라는 이름은 줄기만 길게 뻗는 사초과 풀에 두루 붙습니다. <a href="/2026/11/schoenoplectus-tabernaemontani.html">큰고랭이</a>의 줄기로는 돗자리를 엮었습니다. 물고랭이는 줄기가 짧고 가늘어 그런 쓰임이 알려져 있지 않습니다. 습지에서는 빽빽한 줄기가 물살을 늦추고, 물새와 작은 물고기가 숨을 자리를 만듭니다. 줄기가 썩으면 물속 곤충의 먹이가 됩니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Schoenoplectus_nipponicus">물고랭이가 자라는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">일본 야마나시현과 이와테현의 논 잡초 자료, 제주 1100고지 습지 식생 논문을 읽고 썼습니다.</p>

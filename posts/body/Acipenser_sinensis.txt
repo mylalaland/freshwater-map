@@ -1,0 +1,32 @@
+<p>철갑상어는 바다에서 자라고 강을 거슬러 올라가 알을 낳는 큰 물고기입니다. 몸에 뼈로 된 판이 줄지어 있어 갑옷을 입은 물고기라는 이름이 붙었습니다. 우리나라 서해와 남해, 한강과 금강에서도 잡혔지만 지금은 거의 볼 수 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="철갑상어의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Acipenser_sinensis-kr6-side.jpg" width="1510" height="510"/></figure>
+<!--more-->
+
+<h2>철갑상어의 생김새</h2>
+<p>몸이 길고 굵으며 4m 넘게 자랍니다. 등은 푸른 잿빛이거나 잿빛 갈색이고 배는 희습니다. 등에 한 줄, 양쪽 옆구리에 한 줄씩, 배에 두 줄로 모두 다섯 줄의 뼈판이 있습니다. 등지느러미는 꼬리 쪽으로 물러나 있고 꼬리지느러미는 위쪽이 더 깁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆구리에 줄지은 뼈판" src="https://mylalaland.github.io/freshwater-map/posts/img/Acipenser_sinensis-kr6-scute.jpg" width="1400" height="679"/></figure>
+<p>주둥이는 뾰족하고 아래쪽에 작은 입이 있습니다. 이빨은 없습니다. 입 앞의 수염 네 가닥으로 바닥을 더듬다가 먹이를 찾으면 입을 관처럼 내밀어 빨아들입니다. 새우와 게, 조개, 갯지렁이, 바닥에 사는 작은 물고기를 먹습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아래에서 본 입과 수염, 배" src="https://mylalaland.github.io/freshwater-map/posts/img/Acipenser_sinensis-kr6-belly.jpg" width="1400" height="741"/></figure>
+
+<h2>철갑상어와 상어의 구별</h2>
+<p>이름에 상어가 들어 있지만 상어와는 먼 물고기입니다.</p>
+<table><tr><th>보는 곳</th><th>철갑상어</th><th>상어</th></tr><tr><td>아가미</td><td>뚜껑 하나로 덮임</td><td>세로로 갈라진 구멍이 다섯 이상</td></tr><tr><td>몸 겉</td><td>뼈판 다섯 줄</td><td>작고 거친 돌기 비늘</td></tr><tr><td>입</td><td>이빨이 없고 관처럼 나옴</td><td>날카로운 이빨</td></tr><tr><td>산란</td><td>강에서 알을 뿌림</td><td>새끼나 단단한 알껍질에 싸인 알을 낳음</td></tr></table>
+<p>철갑상어는 <a href="/2026/12/carassius-auratus.html">붕어</a>나 <a href="/2026/10/oncorhynchus-keta.html">연어</a>와 같이 뼈가 있는 물고기 무리에 듭니다. 그 안에서 아주 일찍 갈라져 나와 머리와 겉은 뼈로 되어 있고 속의 등뼈는 물렁뼈로 남아 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수조에서 머리를 돌리는 철갑상어" src="https://mylalaland.github.io/freshwater-map/posts/img/Acipenser_sinensis-kr6-face.jpg" width="1400" height="829"/></figure>
+
+<h2>철갑상어의 산란</h2>
+<p>바다에서 열 해 넘게 자란 뒤에 강으로 들어옵니다. 여름에 양쯔강 어귀에 닿은 물고기는 먹지 않고 천천히 거슬러 오릅니다. 강에서 한 해를 보내고 이듬해 가을에 알을 낳습니다. 물 온도가 20℃ 아래로 내려가는 시월과 십일월이 산란기입니다. 자갈이 깔리고 물살이 센 곳에 끈끈한 알을 뿌립니다. 새끼는 떠내려가며 자라 이듬해 봄과 여름에 바다로 나갑니다.</p>
+<p>예전에는 양쯔강 상류까지 삼천 km 가까이 올라갔습니다. 1981년에 거저우바 댐이 물길을 막으면서 산란장은 댐 바로 아래만 남았습니다. 그 위에 싼샤 댐이 생긴 뒤로는 가을에도 물이 잘 식지 않아 산란이 늦어졌습니다. 2013년에는 산란이 확인되지 않았습니다. 2022년에 나온 논문은 최근 십 년 동안 산란에 참여한 어미를 스무 마리쯤으로 셈했습니다.</p>
+<p>중국은 이 물고기를 국가 1급 보호 동물로 정하고, 기른 새끼를 해마다 강에 풀어 주고 있습니다. 국제자연보전연맹의 등급은 야생에서 사라지기 직전인 위급입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모랫바닥 가까이를 헤엄치는 철갑상어" src="https://mylalaland.github.io/freshwater-map/posts/img/Acipenser_sinensis-kr6-tank.jpg" width="1400" height="578"/></figure>
+
+<h2>철갑상어의 쓰임과 양식</h2>
+<p>철갑상어 무리의 알을 소금에 절인 것이 캐비아입니다. 부레로는 맑은 풀을 만들어 그림과 활, 가구를 붙이는 데 썼습니다. 이 풀은 포도주를 맑게 거르는 데에도 쓰였습니다. 껍질과 뼈판은 칼자루와 상자를 꾸미는 재료가 되었습니다. 살은 희고 단단하여 회와 구이로 먹습니다.</p>
+<p>양식에서는 이 종을 거의 쓰지 않습니다. 알을 낳기까지 열 해가 넘게 걸리고 몸이 커서 넓은 못이 있어야 하기 때문입니다. 보호 동물이라 사고파는 일도 국제 협약의 규제를 받습니다. 철갑상어 무리는 모두 멸종위기종의 국제 거래를 다루는 협약에 올라 있어, 살아 있는 물고기뿐 아니라 알과 고기도 허가를 받아야 나라 사이를 오갈 수 있습니다.</p>
+
+<h2>우리나라의 철갑상어</h2>
+<p>옛 도감에는 한강, 금강, 영산강과 서해, 남해의 철갑상어가 나옵니다. 조선 시대의 책은 큰 뼈판을 두른 물고기를 전어(鱣魚)나 <a href="/2026/11/pseudaspius-hakonensis.html">황어</a>(黃魚)로 적었습니다. 황어는 지금의 황어와 한자가 같아서 옛글을 읽을 때 헷갈리기 쉽습니다. 지금의 황어는 동해로 흐르는 강에 오르는 <a href="/2026/12/cyprinus-carpio.html">잉어</a>과 물고기입니다.</p>
+<p>지도에 남은 기록은 2003년 5월 전남에서 나온 한 건입니다. 멸종 위기의 물고기라 위치가 넓게 가려져 있습니다. 함께 올라온 정보로는 야생에서 살던 것이 아닌 듯합니다. 서해의 그물에 어린 철갑상어가 들 때도 있지만, 중국에서 풀어 준 물고기가 바다를 건너온 것일 수도 있고 양식장에서 나온 다른 종일 수도 있습니다.</p>
+<p>요즘 식당과 양식장에서 말하는 철갑상어는 대부분 <a href="/2026/09/acipenser-baerii.html">시베리아철갑상어</a>나 여러 종을 섞은 잡종입니다. 물고기 시장에서 작은 철갑상어를 보았다면 이 종이 아닐 가능성이 큽니다. 강이나 바다에서 살아 있는 철갑상어를 만났다면 전체 모습과 뼈판, 주둥이의 사진을 남기고 해양경찰이나 국립수산과학원에 알리면 어느 종인지 확인하는 데 도움이 됩니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Acipenser_sinensis">철갑상어가 기록된 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">미국 해양대기청의 철갑상어 항목과 양쯔강 산란 무리를 살핀 2022년 논문을 읽고 썼습니다.</p>
