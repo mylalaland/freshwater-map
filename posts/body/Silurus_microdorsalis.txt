@@ -1,0 +1,36 @@
+<p>여름밤에 손전등을 들고 산골 개울에 들어가면 낮에는 보이지 않던 것이 돌 사이를 스르르 지나갑니다. <a href="/2026/11/silurus-asotus.html">메기</a>처럼 수염이 났는데 <a href="/2026/11/anguilla-japonica.html">뱀장어</a>처럼 가늘고 깁니다. 계곡 마을에서는 산메기나 눗메기라고 불렀고, 책에는 미유기라고 적혀 있습니다. 온 세계에서 우리나라에만 있는 물고기입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 미유기 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Silurus_microdorsalis-kr6-side.jpg" width="1589" height="375"/></figure>
+<!--more-->
+
+<h2>메기와 미유기의 구별</h2>
+<table><tr><th>보는 곳</th><th>미유기</th><th><a href="/2026/11/silurus-asotus.html">메기</a></th></tr><tr><td>다 자란 길이</td><td>25~35cm</td><td>50cm를 넘기도 함</td></tr><tr><td>몸</td><td>가늘고 길다</td><td>앞쪽이 굵다</td></tr><tr><td>등지느러미</td><td>흔적만 남은 듯 작다</td><td>작지만 뚜렷하다</td></tr><tr><td>사는 곳</td><td>상류의 찬 계곡</td><td>중류와 하류, 저수지</td></tr></table>
+<p>두 물고기 모두 비늘이 없고 수염이 두 쌍입니다. 미유기의 긴 수염은 뒤로 젖히면 가슴지느러미의 3분의 2쯤까지 닿습니다. 등은 어두운 갈색이거나 누런 갈색이고, 배는 옅습니다. 메기는 어릴 때 수염이 세 쌍이었다가 자라면서 한 쌍이 없어집니다. 새끼 메기의 수염만 세어 보고 다른 물고기로 여기는 일도 있습니다. 뒷지느러미는 배에서 꼬리까지 길게 이어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 미유기" src="https://mylalaland.github.io/freshwater-map/posts/img/Silurus_microdorsalis-kr6-top.jpg" width="1400" height="1058"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 미유기의 머리와 수염" src="https://mylalaland.github.io/freshwater-map/posts/img/Silurus_microdorsalis-kr6-head.jpg" width="1400" height="896"/></figure>
+<p>헷갈릴 때는 등지느러미를 봅니다. 학명 microdorsalis가 바로 작은 등지느러미라는 뜻입니다. 1936년에 모리 다메조가 이 이름을 붙였습니다. 모리는 일제강점기에 경성에서 학생을 가르치며 우리나라 물고기를 조사한 사람입니다. 그가 1928년 8월에 경상북도에서 잡은 미유기 표본 두 마리가 스웨덴 자연사박물관에 지금도 남아 있습니다.</p>
+
+<h2>산메기라는 이름의 유래</h2>
+<p>옛 책에는 메기가 자주 나오지만 미유기를 따로 적은 글은 찾기 어렵습니다. 산에 사는 메기라는 뜻의 산메기가 널리 쓰인 것을 보면, 계곡 마을 사람들은 둘이 다르다는 것을 알고 있었던 것 같습니다. 물이 찬 산속에 살고 다 자라도 몸이 가는 메기를 따로 부른 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="계곡 자갈 위를 지나가는 미유기" src="https://mylalaland.github.io/freshwater-map/posts/img/Silurus_microdorsalis-kr6-stream.jpg" width="1400" height="686"/></figure>
+
+<h2>미유기의 먹이와 사는 곳</h2>
+<p>미유기는 물이 맑고 바닥에 큰 돌이 많은 상류에 삽니다. 낮에는 돌 밑이나 바위틈에 들어가 있고 밤이 되면 나와서 물속 곤충과 작은 물고기를 먹습니다. 눈은 아주 작습니다. 어두운 곳에서는 수염으로 먹이를 더듬어 찾습니다.</p>
+<p>몸이 가늘고 길어서 좁은 틈에도 잘 들어갑니다. 뱀장어처럼 몸을 구부리며 헤엄치기 때문에 처음 본 사람은 다른 물고기로 착각하기도 합니다. 겨울에는 물속에 쌓인 낙엽이나 큰 돌 아래에서 지내기도 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="낙엽이 가라앉은 물속의 미유기" src="https://mylalaland.github.io/freshwater-map/posts/img/Silurus_microdorsalis-kr6-leaves.jpg" width="1400" height="990"/></figure>
+<p>같은 계곡에는 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>, <a href="/2026/11/phoxinus-kumgangensis.html">금강모치</a>, <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>, <a href="/2026/12/liobagrus-andersoni.html">퉁가리</a>가 삽니다. 퉁가리도 비늘이 없고 수염이 있어 헷갈릴 수 있습니다. 퉁가리는 수염이 네 쌍이고 몸이 짧고 통통하며, 가슴지느러미에 찌르는 가시가 있습니다.</p>
+
+<h2>미유기의 산란</h2>
+<p>2018년에 발표된 연구는 한 해 동안 미유기의 몸속 변화를 살폈습니다. 알과 정소가 가장 커진 때는 물이 21.5℃가 된 5월이었고, 산란은 5월과 6월에 이루어졌습니다. 찬물에 산다고 해도 알을 낳을 때는 물이 어느 정도 데워져야 합니다.</p>
+<p>2023년에는 경북 영천 자호천의 미유기로 알의 발생을 살핀 연구가 나왔습니다. 알은 지름 2.16mm로 큰 편입니다. 물 온도에 따라 깨어나는 때가 크게 달랐습니다.</p>
+<table><tr><th>물 온도</th><th>깨어나는 데 걸린 시간</th></tr><tr><td>18℃</td><td>181시간</td></tr><tr><td>21℃</td><td>109시간</td></tr><tr><td>24℃</td><td>76시간</td></tr></table>
+<p>온도가 6℃ 오르면 여드레 가까이 걸리던 일이 사흘 남짓으로 줄어듭니다. 이 값으로 계산하니 12.2℃보다 찬 물에서는 알이 자라지 못합니다. 이렇게 발생이 멈추는 온도를 생물학적 영도라고 합니다. 산골 물이 그 온도를 넘어 충분히 데워지는 늦봄에 산란이 몰리는 것과 맞아떨어집니다.</p>
+
+<h2>미유기 새끼의 성장</h2>
+<p>갓 깬 새끼는 4.64mm입니다. 배에 노른자를 달고 있어서 처음에는 먹지 않아도 됩니다. 하루가 지나자 새끼들은 빛을 피해 어두운 곳으로 몰렸습니다. 어미처럼 돌 밑에 숨는 습성이 태어난 다음 날부터 나타난 것입니다. 일주일 뒤에는 12.5mm로 자랐습니다. 태어날 때의 두 배 반이 넘는 길이입니다. 계곡에서 알을 깨고 나온 새끼도 비슷한 속도로 자란다면, 장마로 물이 불어나기 전에 돌 틈에서 버틸 만한 몸을 갖추게 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸을 둥글게 만 미유기" src="https://mylalaland.github.io/freshwater-map/posts/img/Silurus_microdorsalis-kr6-curl.jpg" width="1239" height="1100"/></figure>
+
+<h2>미유기가 줄어드는 계곡</h2>
+<p>미유기는 멸종위기종이 아니지만 어디에나 많은 물고기도 아닙니다. 숨을 돌이 있어야 하고, 물이 마르거나 흙탕물로 돌 틈이 메워지면 살 자리가 없어집니다. 계곡 바닥을 고르게 펴고 콘크리트를 치면 물은 그대로 흘러도 미유기는 사라집니다.</p>
+<p>맛이 좋다고 알려져 매운탕감으로 잡아 온 물고기이기도 합니다. 메기는 양식을 많이 하지만 미유기는 대부분 계곡에서 잡은 것입니다. 알의 온도와 새끼 기르는 법을 살피는 연구가 이어지는 데에는 양식 방법을 찾고 수를 되살리려는 뜻도 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Silurus_microdorsalis">미유기가 사는 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">미유기의 생식 주기(2018), 물 온도와 난발생(2023) 논문을 읽고 썼습니다.</p>
