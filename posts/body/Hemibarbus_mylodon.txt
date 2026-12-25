@@ -7,7 +7,7 @@
 <p>어린 어름치는 점이 고르게 이어지지 않고 군데군데 뭉쳐 얼룩처럼 보입니다. 꼬리의 줄무늬는 이때부터 또렷합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리 줄무늬가 또렷한 어린 어름치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-young.jpg" width="1400" height="549"/></figure>
 
-<h2>어름치의 옛 이름 반어</h2>
+<h2>어름치의 옛 이름</h2>
 <p>『아언각비』와 『평창군신지지』, 『춘천읍지속지』에 반어(斑魚)라는 물고기가 나옵니다. 어름치를 가리키는 이름입니다. 반(斑)은 얼룩이라는 뜻이니 몸의 점무늬를 보고 붙인 이름일 것입니다. 『아언각비』는 정약용이 잘못 쓰이는 말을 바로잡으려고 1819년에 쓴 책입니다. 정약용의 고향은 한강 가인 남양주 마재입니다.</p>
 <p>학명은 1907년에 러시아의 베르크가 발표했습니다. 종 이름 mylodon은 맷돌 같은 이빨이라는 뜻의 그리스말에서 왔습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통에 담은 어린 어름치 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Hemibarbus_mylodon-kr6-pair.jpg" width="1400" height="867"/></figure>

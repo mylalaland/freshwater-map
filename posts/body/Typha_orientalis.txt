@@ -1,5 +1,5 @@
 <p>핫도그를 닮은 갈색 방망이 하나에 씨가 많게는 34만 개까지 들어 있습니다. 겨울 물가에서 부들 이삭을 손가락으로 꾹 누르면 솜이 끝도 없이 부풀어 나오는 까닭입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못가에 선 부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr5-plate.jpg" width="1200" height="1569"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 
 <h2>부들의 싹과 꽃</h2>
@@ -7,6 +7,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한 무더기로 자란 부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr5-clump.jpg" width="1200" height="1409"/></figure>
 <p>칠월이면 키를 넘긴 줄기 끝에 꽃이 핍니다. 꽃잎은 없습니다. 위쪽의 가는 이삭이 수꽃, 바로 밑의 굵은 이삭이 암꽃입니다. 처음에는 둘 다 풀빛인데, 수꽃이 노란 꽃가루를 한꺼번에 쏟아 내고 나면 말라 떨어져 꼬챙이만 남습니다. 그 아래 암꽃 이삭이 굵어지면서 우리가 아는 갈색 방망이가 됩니다.</p>
 <p>꽃가루가 날릴 때 부들부들 떨어서 부들이라는 이야기가 전합니다. 바람이 꽃가루를 나르니 떨수록 좋은 일이기는 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못가에 선 부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr5-plate.jpg" width="1200" height="1569"/></figure>
 
 <h2>바람에 날리는 부들 씨</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="솜이 터진 부들 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_orientalis-kr-fluff.jpg" width="1600" height="1200"/></figure>

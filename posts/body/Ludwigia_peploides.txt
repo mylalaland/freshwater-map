@@ -18,7 +18,7 @@
 <p>국립생태원 연구진은 2023년에 기록이 있는 25곳을 찾아가 19곳에서 확인했습니다. 수원 서호천, 오산천, 보령 봉당천, 부산 수영강, 안성 칠곡저수지와 대구, 제주입니다. 가장 넓게 퍼진 곳은 칠곡저수지로 13,922㎡, 축구장 두 개에 가까운 넓이였습니다. 부산 수영강에서는 8월에 2,585㎡까지 늘었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가를 가득 덮은 꽃여뀌바늘" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-mat.jpg" width="887" height="1100"/></figure>
 
-<h2>줄기와 씨로 번지는 방법</h2>
+<h2>꽃여뀌바늘의 번식</h2>
 <p>끊어진 줄기 한 도막에서도 뿌리가 나와 새 포기가 됩니다. 물이 불면 줄기가 떨어져 하류로 가고, 닿은 자리에서 다시 자랍니다. 보령 봉당천에서는 물길을 따라 작은 무더기가 38곳이나 이어져 있었습니다.</p>
 <p>씨도 많이 맺습니다. 7월의 칠곡저수지에서는 1㎡에 꽃이 36송이, 열매가 316개, 씨가 15,561개 있었습니다. 9월에는 씨가 753개로 줄었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매와 씨" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_peploides-kr6-fruit.jpg" width="678" height="829"/></figure>

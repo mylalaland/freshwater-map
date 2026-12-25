@@ -1,13 +1,13 @@
 <p>큰고랭이는 연못과 저수지 가장자리에서 곧게 자라는 키 큰 물풀입니다. 잎이 거의 없고 둥근 초록 줄기만 길게 올라옵니다. 어른 키만큼 자라는 줄기 끝에 갈색 꽃이삭이 달립니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 자란 큰고랭이" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_tabernaemontani-kr5-whole.jpg" width="1400" height="934"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰고랭이 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_tabernaemontani-kr6-draw.jpg" width="1123" height="1500"/></figure>
 <!--more-->
 
 <h2>큰고랭이의 줄기와 잎</h2>
 <p>줄기는 높이 80~200cm, 굵기 1~2cm입니다. 마디가 없이 매끈하고 손으로 쥐면 폭신합니다. 잎은 줄기 맨 아래를 감싼 잎집으로 줄어들어 눈에 잘 띄지 않습니다. 잎이 할 일은 초록색 줄기가 대신합니다. 햇빛을 받아 양분을 만드는 일을 줄기가 하는 것입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잘라 본 큰고랭이 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_tabernaemontani-kr5-stem.jpg" width="1200" height="901"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 자란 큰고랭이" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_tabernaemontani-kr5-whole.jpg" width="1400" height="934"/></figure>
 <p>줄기를 잘라 보면 속이 하얀 스펀지 같습니다. 얇은 막으로 나뉜 구멍이 많고 안에는 공기가 들어 있습니다. 물에 잠긴 진흙에는 산소가 거의 없습니다. 뿌리는 이 구멍을 따라 내려오는 공기로 숨을 쉽니다. 물가에 사는 <a href="/2026/12/typha-orientalis.html">부들</a>과 <a href="/2026/12/phragmites-australis.html">갈대</a>, <a href="/2026/12/acorus-calamus.html">창포</a>의 몸속에도 비슷한 공기 길이 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잘라 본 큰고랭이 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_tabernaemontani-kr5-stem.jpg" width="1200" height="901"/></figure>
 <p>땅속에서는 굵은 줄기가 옆으로 뻗습니다. 마디마다 새 줄기가 하나씩 올라오므로, 물가에 나란히 선 큰고랭이는 땅속에서 이어진 한 포기인 경우가 많습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰고랭이 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_tabernaemontani-kr6-draw.jpg" width="1123" height="1500"/></figure>
 
 <h2>큰고랭이의 꽃과 열매</h2>
 <p>꽃은 7월에서 10월에 핀다고 적힌 자료가 많지만, 5월 말에 이미 꽃이삭이 나온 곳도 있습니다. 줄기 끝 가까이에서 가지가 네댓 개 나와 다시 갈라지고, 그 끝에 5~10mm의 갈색 이삭이 달립니다.</p>

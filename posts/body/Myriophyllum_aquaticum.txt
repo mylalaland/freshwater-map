@@ -1,5 +1,5 @@
 <p>앵무새깃은 남아메리카 아마존강이 고향인 물풀입니다. 연한 초록색 잎이 새의 깃털처럼 가늘게 갈라져 있어 이런 이름이 붙었습니다. 국가 식물 목록의 이름은 앵무새깃물수세미이고, 꽃집에서는 물채송화라고도 부릅니다. 연못을 꾸미려고 들여온 것이 지금은 전국의 하천과 저수지에서 저절로 자랍니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가를 빽빽하게 덮은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-whole.jpg" width="1400" height="930"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr5-art.jpg" width="1172" height="1410"/></figure>
 <!--more-->
 
 <h2>앵무새깃의 잎과 줄기</h2>
@@ -10,14 +10,15 @@
 
 <h2>우리나라 물수세미와 다른 점</h2>
 <p>앵무새깃은 <a href="/2026/11/haloragis-micrantha.html">개미탑</a>과 물수세미속입니다. <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>와 <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a>도 같은 속이라 잎이 닮았습니다. 이삭물수세미는 거의 온몸이 물에 잠기고 꽃이삭만 물 위로 나옵니다. 앵무새깃은 잎이 달린 줄기가 물 위로 높이 올라옵니다. 수목원의 이름표가 물수세미로 잘못 적혀 있던 일도 있을 만큼 헷갈리기 쉽습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가를 빽빽하게 덮은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-whole.jpg" width="1400" height="930"/></figure>
 <table><tr><th>구분</th><th>앵무새깃</th><th>이삭물수세미</th></tr><tr><td>고향</td><td>남아메리카</td><td>우리나라를 비롯한 북반구</td></tr><tr><td>물 위의 모습</td><td>잎줄기가 30cm쯤 올라옴</td><td>꽃이삭만 올라옴</td></tr><tr><td>잎 빛깔</td><td>회색이 도는 연두색</td><td>짙은 녹색이나 갈색</td></tr><tr><td>번식</td><td>줄기 조각</td><td>씨와 줄기 조각</td></tr></table>
 
-<h2>암그루만으로 퍼지는 풀</h2>
+<h2>앵무새깃의 번식</h2>
 <p>앵무새깃은 암그루와 수그루가 따로 있습니다. 그런데 남아메리카 밖에서는 수그루가 발견된 적이 없습니다. 북아메리카와 일본에 퍼진 것은 모두 암그루라서 꽃이 피어도 씨가 생기지 않습니다. 꽃은 잎겨드랑이에 달리는데 크기가 2mm도 안 됩니다. 꽃잎은 거의 없고 하얀 암술머리만 보입니다.</p>
 <p>씨 대신 줄기로 늘어납니다. 줄기가 끊어지면 조각마다 뿌리를 내려 새 포기가 됩니다. 큰물이 지면 조각이 하류로 떠내려가고, 배나 물새에 묻어 다른 물로 가기도 합니다. 수족관이나 연못에서 솎아 낸 줄기를 하천에 버린 것도 퍼진 원인입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="징검다리 옆 하천에 자리 잡은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-stream.jpg" width="1400" height="867"/></figure>
 
-<h2>여러 나라로 퍼진 시기</h2>
+<h2>세계로 퍼진 앵무새깃</h2>
 <p>미국에서는 1890년대에 워싱턴에서 처음 발견되었습니다. 일본에는 1920년 무렵 들어왔고, 고베의 스마데라라는 절 연못에서 처음 야생으로 자란 것이 확인되었습니다. 지금은 일본의 41개 도도부현에서 자랍니다. 일본은 이 풀을 특정외래생물로 정해 기르거나 옮기는 일을 막고 있습니다. 뉴질랜드와 미국 여러 주에서도 팔 수 없습니다.</p>
 <p>물 위를 두껍게 덮으면 물속으로 햇빛이 들지 못합니다. <a href="/2026/12/hydrilla-verticillata.html">검정말</a>이나 <a href="/2026/12/potamogeton-crispus.html">말즘</a> 같은 풀이 자랄 자리를 잃고, 그 풀에 붙어 살던 작은 동물의 종류도 줄어듭니다. 농수로에서는 물길을 막습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="하천 둑을 따라 물 위로 뻗은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-bank.jpg" width="1400" height="930"/></figure>
@@ -27,7 +28,7 @@
 <p>한편 질소를 빨아들이는 힘은 뛰어납니다. 중국에서는 앵무새깃만 심은 인공 습지로 돼지 축사의 폐수를 걸렀습니다. 600일 동안 돌린 결과 암모니아가 평균 98.3% 줄었습니다. 앵무새깃이 직접 빨아들인 것도 있지만, 뿌리 둘레의 흙에 질소를 분해하는 세균이 늘어난 효과가 컸습니다. 영양분이 많은 도시 하천에서 이 풀이 유난히 무성한 것도 같은 성질 때문입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="추운 철 물 위에 누운 앵무새깃 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-winter.jpg" width="1400" height="840"/></figure>
 
-<h2>우리나라의 앵무새깃 기록</h2>
+<h2>우리나라의 앵무새깃</h2>
 <p>민물고기 분포 지도에는 30건이 있습니다. 2000년대 기록은 한 건뿐인데 2020년대 기록은 19건입니다. 영산강과 담양하천습지, 익산 금마저수지, 김해 화포천, 순천 동천, 제주 창고천에서 나왔습니다. 북쪽으로는 포천과 춘천에도 기록이 있습니다. 따뜻한 곳을 좋아하는 풀이지만 물속에 남은 줄기로 겨울을 넘깁니다. 기록이 늘어나는 속도를 보면 새로 자리 잡는 하천이 더 나올 것으로 보입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Myriophyllum_aquaticum">앵무새깃이 퍼진 하천을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">앵무새깃 인공 습지의 질소 제거 연구(2017), 북아메리카 식물지의 형태 기록, 영어·일본어 위키백과를 읽고 썼습니다.</p>

@@ -2,19 +2,19 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뿌리까지 그린 큰가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_natans-kr6-whole.jpg" width="1023" height="1500"/></figure>
 <!--more-->
 
-<h2>물에 뜬 잎의 주황색 마디</h2>
+<h2>큰가래의 뜬 잎</h2>
 <p>뜬잎은 길이 5~12cm, 너비 2~5cm입니다. 가죽처럼 두껍고 윤이 납니다. 잎맥은 활처럼 휘며 나란히 이어지고, 볕에 비추면 투명한 줄로 보입니다. 잎의 밑은 둥글거나 조금 파여 있습니다.</p>
 <p>잎자루와 잎이 만나는 자리를 보면 1~2cm쯤 색이 옅고 잘 휘는 마디가 있습니다. 큰가래를 다른 가래와 구별하는 특징입니다. 이 마디가 관절처럼 꺾여 물 높이가 조금 달라져도 잎이 물 위에 편평하게 눕습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎과 잎자루 사이의 마디" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_natans-kr6-leaf.jpg" width="900" height="461"/></figure>
 <p>잎의 숨구멍은 공기에 닿는 앞면에만 있습니다. 겉에 기름기가 있어 빗물이 구슬처럼 굴러 내립니다.</p>
 
-<h2>잎몸이 없는 물속잎</h2>
+<h2>큰가래의 물속잎</h2>
 <p>봄에 먼저 나오는 물속잎은 길이 12~30cm인데 너비는 2mm를 넘지 않습니다. 잎처럼 보이지만 잎몸이 생기지 않고 잎자루만 길어진 것입니다. 뜬잎이 수면을 덮고 꽃이 필 무렵이면 물속잎은 거의 삭아 없어집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가는 물속잎과 좁은 뜬잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_natans-kr6-water.jpg" width="1129" height="1500"/></figure>
 <table><tr><th></th><th>큰가래</th><th>가래</th></tr><tr><td>물속잎</td><td>바늘처럼 가늘고 잎몸이 없음</td><td>좁고 길지만 잎몸과 잎자루가 있음</td></tr><tr><td>뜬잎의 밑</td><td>둥글거나 조금 파임</td><td>좁아지며 잎자루로 이어짐</td></tr><tr><td>잎자루 끝</td><td>색이 옅은 마디가 있음</td><td>마디가 없음</td></tr><tr><td>주로 사는 곳</td><td>산지의 늪, 북부의 못과 강</td><td>논, 둠벙, 저수지</td></tr></table>
 <p>뜬잎만 보고는 틀리기 쉽습니다. 6월쯤 물속을 들여다보아 가는 물속잎이 남아 있는지 확인하는 것이 가장 확실합니다.</p>
 
-<h2>바람으로 하는 꽃가루받이</h2>
+<h2>큰가래의 꽃</h2>
 <p>늦봄부터 여름까지 굵은 꽃대가 물 위로 올라와 3~5cm의 이삭을 세웁니다. 꽃은 초록색이고 꽃잎이 없습니다. 꽃 하나가 네 부분으로 되어 있으며 바람이 꽃가루를 나릅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜬잎과 꽃이삭을 그린 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_natans-kr6-draw.jpg" width="1167" height="1500"/></figure>
 <p>꽃이 지면 꽃대가 물속으로 굽어 들어가고 열매는 물속에서 익습니다. 열매는 4~5mm이고 안에 씨가 하나 들어 있습니다. 껍질에 공기가 들어 있어 오래 떠다닙니다. 물새가 먹은 열매의 씨는 배 속에서 다 소화되지 않고 다른 못에 떨어지기도 합니다.</p>

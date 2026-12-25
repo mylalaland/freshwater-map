@@ -7,13 +7,13 @@
 <p>다른 <a href="/2026/11/barbatula-toni.html">종개</a>는 옆구리에 점이나 막대무늬가 있는데, 줄종개는 선이 그어진 것처럼 줄이 이어집니다. 꼬리지느러미가 시작되는 곳 위쪽에는 새까만 점이 하나 있습니다. 꼬리지느러미에는 화살 깃처럼 꺾인 줄무늬가 서너 줄 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="검은 점과 줄무늬가 있는 줄종개의 꼬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_tetralineata-kr6-tail.jpg" width="1400" height="933"/></figure>
 
-<h2>줄무늬가 바뀌는 수컷</h2>
+<h2>줄종개의 암컷과 수컷</h2>
 <p>학명 tetralineata는 줄이 네 개라는 뜻입니다. 등 가운데 양쪽으로 줄이 층층이 있어서 옆에서 보면 셋이나 넷으로 보입니다.</p>
 <p>수컷은 산란기가 되면 무늬가 달라집니다. 점으로 끊어졌던 줄이 이어지거나 짙어지는 것은 <a href="/2026/12/cobitis-hankugensis.html">기름종개</a> 무리의 수컷에서 흔히 보는 변화입니다. 그래서 여름에 잡은 수컷과 암컷을 나란히 놓으면 다른 종처럼 보이기도 합니다.</p>
 <p>수컷에게는 가슴지느러미에 골질반이라는 뼈판도 있습니다. 태어난 지 13~14개월이 지나야 생깁니다. 이 뼈판이 있으면 수컷입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등지느러미와 옆구리의 줄무늬" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_tetralineata-kr6-fin.jpg" width="1400" height="606"/></figure>
 
-<h2>1999년에 정리된 학명</h2>
+<h2>줄종개의 학명</h2>
 <p>줄종개는 오랫동안 유럽의 기름종개와 같은 이름(Cobitis taenia)으로 불렸습니다. 일본에 사는 줄무늬 종개와도 견주었지만 무늬가 달랐습니다. 1999년에 김익수와 동료들이 독립된 종으로 발표하면서 지금의 학명이 생겼습니다.</p>
 <p>섬진강에는 <a href="/2026/11/iksookimia-longicorpa.html">왕종개</a>도 삽니다. 이름이 비슷한 <a href="/2026/11/cobitis-nalbanti.html">점줄종개</a>는 한강, 금강, 동진강처럼 서해로 흐르는 강에 살고, 줄이 점으로 끊어져 있습니다.</p>
 <table><tr><th>이름</th><th>옆구리 무늬</th></tr><tr><td>줄종개</td><td>끊어지지 않은 갈색 줄</td></tr><tr><td>점줄종개</td><td>줄지어 있는 점</td></tr><tr><td>왕종개</td><td>아래로 뾰족한 굵은 막대무늬</td></tr></table>
@@ -30,7 +30,7 @@
 <p>암컷은 수컷보다 2~3cm 크고 수도 많습니다. 암컷 열 마리에 수컷은 여섯 마리가 안 되었습니다. 큰 줄종개를 잡았다면 암컷일 때가 많습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통에 담은 줄종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_tetralineata-kr6-glass.jpg" width="1400" height="556"/></figure>
 
-<h2>섬진강에서 동진강으로 넘어간 줄종개</h2>
+<h2>동진강으로 옮겨진 줄종개</h2>
 <p>미꾸리과 물고기는 바다를 건너지 못합니다. 강과 강 사이가 산이나 바다로 막히면 서로 만나지 못하고, 오래 지나면 다른 종이 됩니다. 낙동강에는 기름종개, 동해안 북부에는 <a href="/2026/11/cobitis-pacifica.html">북방종개</a>, 섬진강에는 줄종개가 사는 것이 그 결과입니다.</p>
 <p>그런데 줄종개는 지금 동진강에도 있습니다. 1930년대에 섬진강의 물을 동진강 쪽 논으로 보내는 물길이 생기면서 함께 넘어갔습니다. 동진강에는 원래 점줄종개가 살았고, 두 종은 섞여서 잡종을 낳았습니다. 1993년 연구에서는 잡종이 나오는 구간이 20km쯤 되었습니다. 2014년 연구에서는 그 구간에 순수한 점줄종개가 한 마리도 없었고, 순수한 줄종개는 7%였습니다. 나머지는 모두 잡종이었습니다. 다만 동진강 하류로 들어오는 지류에는 아직 점줄종개가 그대로 남아 있습니다.</p>
 <p>섬진강은 하구에 둑이 없고 모래톱이 많이 남아 있는 강입니다. 옛날에는 고운 모래가 많아 다사강이나 모래내라고도 불렸습니다. 줄종개는 그 모래에서 먹이를 찾고 겨울을 납니다.</p>

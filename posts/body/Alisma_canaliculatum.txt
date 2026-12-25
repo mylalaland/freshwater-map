@@ -1,12 +1,13 @@
 <p>택사는 논과 못가의 얕은 물에서 자라는 여러해살이풀입니다. 여름에 가느다란 꽃대가 층층이 갈라지고 작고 흰 꽃이 많이 핍니다. 전국의 습지에 나며 쇠태나물이라고도 부릅니다. 뿌리 쪽의 덩이줄기는 약재로 썼습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃대를 올린 택사" src="https://mylalaland.github.io/freshwater-map/posts/img/Alisma_canaliculatum-kr6-whole.jpg" width="1019" height="1100"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="택사" src="https://mylalaland.github.io/freshwater-map/posts/img/Alisma_canaliculatum-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 
-<h2>주걱처럼 길쭉한 잎</h2>
+<h2>택사의 잎</h2>
 <p>잎은 모두 뿌리에서 모여 납니다. 길고 좁은 모양이며 길이는 10~30cm, 폭은 1~4cm입니다. 양쪽 끝이 천천히 좁아져서 잎자루와 잎의 경계가 뚜렷하지 않습니다. 나란한 잎맥이 5~7줄 있습니다. 일본에서는 주걱 같은 잎이라고 하여 주걱택사라는 뜻의 이름으로 부릅니다. 중국 이름도 잎이 좁은 택사라는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃대를 올린 택사" src="https://mylalaland.github.io/freshwater-map/posts/img/Alisma_canaliculatum-kr6-whole.jpg" width="1019" height="1100"/></figure>
 <p>포기의 크기는 자리에 따라 크게 달라집니다. 물이 얕고 메마른 곳에서는 10cm만 되어도 꽃을 피웁니다. 좋은 자리에서는 꽃대가 130cm까지 솟습니다.</p>
 
-<h2>층층이 갈라지는 꽃대</h2>
+<h2>택사의 꽃</h2>
 <p>꽃은 7월부터 10월까지 핍니다. 꽃대의 마디마다 가지가 세 개 이상 돌려나고, 그 가지에서 다시 작은 가지가 갈라집니다. 멀리서 보면 우산살을 여러 층 쌓은 듯합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 뻗은 꽃대와 꽃봉오리" src="https://mylalaland.github.io/freshwater-map/posts/img/Alisma_canaliculatum-kr6-bud.jpg" width="1400" height="869"/></figure>
 <p>꽃 하나는 지름 1cm가 되지 않습니다. 흰 꽃잎이 석 장이고 가장자리가 고르지 않습니다. 옅은 분홍빛이 도는 것도 있습니다. 꽃잎 안쪽에는 노란 무늬가 있고 수술은 여섯 개입니다. 가운데에는 연두색 암술 여러 개가 고리 모양으로 둘러섭니다. 꽃은 하루만 피고 집니다. 대신 많은 봉오리가 날마다 조금씩 열려 여름 내내 꽃이 이어집니다.</p>
@@ -26,7 +27,7 @@
 <p>잎자루와 꽃대는 스펀지처럼 부드럽습니다. 물방개 무리는 이런 줄기 속에 알을 낳습니다. 사진 속의 꽃대에는 진딧물이 줄지어 붙어 즙을 빨고 있습니다. 작은 꽃에는 꽃등에와 작은 벌이 찾아옵니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="연못 위로 꽃대를 뻗은 택사" src="https://mylalaland.github.io/freshwater-map/posts/img/Alisma_canaliculatum-kr6-water.jpg" width="1250" height="1100"/></figure>
 
-<h2>택사 기록이 있는 습지</h2>
+<h2>택사를 볼 수 있는 곳</h2>
 <p>민물고기 분포 지도에는 87건이 있습니다. 1900년대 초의 수원과 1930년대의 표본부터 최근의 하천 조사까지 이어집니다. 제주 물영아리오름과 동백동산, 고창 운곡습지, 담양하천습지, 밀양 사자평처럼 이름난 습지에 많습니다. 하천에서는 천마천과 북한강, 당진천, 차탄천에서 나왔습니다. 강릉 경포와 울진, 백령도의 기록도 있습니다. 묵은논이나 못가에서 잎은 좁고 꽃대가 층층이 갈라진 흰 꽃을 만나면 잎의 밑을 살펴보십시오. 잎자루로 흘러내리듯 이어지면 택사입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Alisma_canaliculatum">택사가 자란 논과 습지를 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">한국민족문화대백과사전의 택사 항목, 승주군의 택사 재배 조사(1993), 일본 교토부 멸종위기종 자료집과 미카와 식물 관찰 자료를 읽고 썼습니다.</p>

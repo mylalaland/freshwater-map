@@ -13,7 +13,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미가 얕게 파인 꼬치동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreobagrus_brevicorpus-kr6-palm.jpg" width="937" height="1100"/></figure>
 <p>처음 이름을 붙인 사람은 일본의 모리 다메조로, 1936년의 일입니다. 속 이름은 여러 번 바뀌어 Coreobagrus, Pseudobagrus, Tachysurus로 적은 자료가 모두 있습니다. Coreobagrus는 한국의 동자개라는 뜻입니다.</p>
 
-<h2>밤에 움직이는 꼬치동자개</h2>
+<h2>꼬치동자개의 하루</h2>
 <p>낮에는 돌 밑에 숨어 있습니다. 2017년 9월에 낙동강의 지류인 대가천에서 움직이는 시간을 조사했더니, 해가 진 바로 다음과 해가 뜨기 전에 한 번씩 활발했습니다. 밤새 계속 돌아다니는 것이 아니라 두 번 나와서 먹이를 찾는 것입니다.</p>
 <p>메기 무리는 바닥을 더듬으며 다닌다고 생각하기 쉽지만, 꼬치동자개는 물의 중간 높이에서 헤엄치다가 먹이를 보면 다가가 빨아들였습니다. 먹이는 물속 곤충의 애벌레였습니다. 중요도를 따진 값으로 하루살이가 81%, 파리 무리와 날도래가 각각 9%쯤이었습니다. 몸이 클수록 큰 먹이를 먹었습니다.</p>
 

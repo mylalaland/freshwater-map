@@ -1,19 +1,19 @@
 <p>물여뀌는 연못과 저수지의 수면에 잎을 띄우는 마디풀과의 여러해살이풀입니다. 물이 마르면 땅에서도 자랍니다. 여름에 물 위로 분홍색이나 흰색의 꽃이삭을 세웁니다. 줄기는 물의 깊이에 따라 3m까지 길어집니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수면에 뜬 물여뀌의 잎과 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-whole.jpg" width="815" height="1100"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 마디마다 뿌리가 난 물여뀌 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-draw.jpg" width="997" height="1500"/></figure>
 <!--more-->
 
 <h2>물에서 자란 잎과 땅에서 자란 잎</h2>
 <p>물에 뜬 잎은 길쭉한 타원형입니다. 끝이 둥글고 밑이 살짝 들어갔으며, 표면은 매끈해서 물이 묻지 않습니다. 잎자루가 길어서 수위가 조금 바뀌어도 잎이 수면에 머뭅니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가운데 잎맥이 뚜렷한 뜬잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-leaves.jpg" width="1115" height="1100"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수면에 뜬 물여뀌의 잎과 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-whole.jpg" width="815" height="1100"/></figure>
 <p>땅에서 자란 줄기는 곧게 섭니다. 잎은 더 좁고 끝이 뾰족하며 잎자루가 짧습니다. 양쪽 면에는 짧은 털이 납니다. 두 모습이 너무 달라서 예전에는 서로 다른 식물로 이름을 붙이기도 했습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가운데 잎맥이 뚜렷한 뜬잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-leaves.jpg" width="1115" height="1100"/></figure>
 <table><tr><th></th><th>물에서 자란 모습</th><th>땅에서 자란 모습</th></tr><tr><td>줄기</td><td>길게 뻗어 물에 뜸</td><td>곧게 섬</td></tr><tr><td>잎</td><td>둥근 타원형, 매끈함</td><td>좁고 뾰족함, 털이 있음</td></tr><tr><td>잎자루</td><td>긺</td><td>짧음</td></tr></table>
 
-<h2>2013년에 비교한 두 모습의 유전자</h2>
+<h2>물여뀌의 유전자</h2>
 <p>2013년에 국내 연구자들이 아시아와 북아메리카의 물여뀌 107포기를 비교했습니다. 물에서 자란 것과 땅에서 자란 것은 잎의 크기와 모양, 잎자루 길이로 뚜렷이 나뉘었습니다. 그런데 같은 곳에서 자란 두 모습은 엽록체 유전자 네 구간이 완전히 같았습니다. 한 식물이 환경에 따라 몸을 바꾼 것입니다.</p>
 <p>지역에 따른 차이는 달랐습니다. 한국, 일본, 중국, 몽골의 물여뀌는 북아메리카와 영국의 것과 유전자와 생김새가 모두 구별되었습니다. 논문은 아시아의 물여뀌를 아무렌세(amurense)라는 변종으로 보자고 제안했습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 마디마다 뿌리가 난 물여뀌 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-draw.jpg" width="997" height="1500"/></figure>
 
-<h2>물 위의 꽃이삭</h2>
+<h2>물여뀌의 꽃</h2>
 <p>꽃은 7~9월에 핍니다. 길이 2~4cm의 짧고 통통한 이삭이 물 위로 올라옵니다. 작은 꽃이 빽빽하게 붙고 꽃잎처럼 보이는 것은 다섯 갈래로 갈라진 꽃받침입니다. 색은 분홍색이 많지만 흰색에 가까운 것도 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 올라온 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Persicaria_amphibia-kr6-flower.jpg" width="1008" height="1100"/></figure>
 <p>물여뀌에는 암술이 길고 수술이 짧은 꽃과, 암술이 짧고 수술이 긴 꽃이 따로 있습니다. 서로 다른 모양의 꽃끼리 꽃가루가 오가야 씨가 잘 맺힙니다. 한 포기가 뿌리줄기로 퍼져 연못을 다 덮으면 꽃이 모두 같은 모양이어서 씨가 적게 생깁니다. 이런 곳에서는 주로 줄기가 끊어지거나 마디에서 뿌리가 내려 늘어납니다.</p>
@@ -21,14 +21,14 @@
 <h2>다른 여뀌와 구별하는 방법</h2>
 <p>물가에는 여뀌 무리가 많습니다. 여뀌와 고마리, 가시여뀌는 물가의 땅에 뿌리를 내리고 줄기를 세웁니다. 잎을 수면에 넓게 띄우는 것은 물여뀌뿐입니다. <a href="/2026/11/potamogeton-distinctus.html">가래</a>와도 닮았지만, 물여뀌는 마디마다 얇은 막으로 된 잎집이 줄기를 감싸고 있습니다. 마디풀과 식물의 공통된 특징입니다. 가래의 꽃은 초록색이어서 꽃이 피면 바로 구별됩니다.</p>
 
-<h2>물의 깊이가 바뀌는 곳에 사는 힘</h2>
+<h2>물 깊이가 바뀔 때의 물여뀌</h2>
 <p>저수지는 농사철에 물을 빼고 장마에 다시 찹니다. 이런 곳에서는 물에만 사는 풀도, 땅에만 사는 풀도 오래 버티기 어렵습니다. 물여뀌는 물이 빠지면 줄기를 세워 땅의 잎을 내고, 다시 잠기면 새 줄기를 수면까지 뻗어 뜬잎을 냅니다. 땅속의 뿌리줄기에 양분을 모아 두기 때문에 가능한 일입니다.</p>
 <p>뜬잎은 숨구멍이 윗면에 있습니다. 아랫면은 물에 닿아 공기를 마실 수 없기 때문입니다. 땅에서 난 잎은 숨구멍이 아랫면에 더 많습니다. 같은 포기의 잎이라도 놓인 자리에 따라 안쪽의 구조까지 달라지는 것입니다. 연못가를 따라 걸으면 물 위에는 매끈한 잎이, 물가의 흙에는 털이 난 잎이 이어져 있는 모습을 한 번에 볼 수 있습니다. 두 잎이 한 뿌리줄기에서 나온 것인지 손으로 더듬어 확인해 보는 것도 재미있습니다. 겨울에는 물 위의 줄기와 잎이 모두 죽고 진흙 속의 뿌리줄기만 남습니다.</p>
 
-<h2>약과 먹을거리로 쓴 기록</h2>
+<h2>물여뀌의 쓰임새</h2>
 <p>학명의 암피비아(amphibia)는 개구리처럼 물과 땅에서 함께 산다는 뜻입니다. 북아메리카의 여러 원주민은 뿌리와 잎을 약으로 쓰고 어린순을 먹었습니다. 씨는 오리가 좋아하는 먹이입니다. 물에 잠긴 줄기 사이에는 물고기의 새끼와 작은 새우가 숨습니다.</p>
 
-<h2>북쪽의 옛 표본과 남쪽의 저수지</h2>
+<h2>물여뀌를 볼 수 있는 곳</h2>
 <p>지도에는 36건이 있습니다. 20세기 초의 표본은 원산, 회령, 신의주, 명천처럼 북쪽에 많습니다. 물여뀌는 본래 서늘한 곳에 많은 식물입니다. 남쪽에서는 창녕 우포늪, 제주 물영아리오름, 고양 장월평천, 영천 북안천에 기록이 있습니다. 오래된 저수지에서 줄기가 물에 뜬 채 분홍 이삭이 줄지어 보이면 물여뀌입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Persicaria_amphibia">물여뀌가 자라는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">물여뀌 종집단을 엽록체 DNA로 비교한 논문(2013)과 위키백과 영어판의 물여뀌 항목을 읽고 썼습니다.</p>

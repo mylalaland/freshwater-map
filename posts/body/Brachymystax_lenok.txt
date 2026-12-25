@@ -16,11 +16,11 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰 돌이 깔린 계곡 바닥의 열목어" src="https://mylalaland.github.io/freshwater-map/posts/img/Brachymystax_lenok-kr6-stream.jpg" width="1400" height="933"/></figure>
 <p>민물고기 분포 지도에는 184건이 있습니다. 방태천과 내린천, 북천, 오대산에서 내려오는 물줄기에 많고, 낙동강 물줄기에서는 봉화에 모여 있습니다.</p>
 
-<h2>물 위의 벌레와 물속의 벌레</h2>
+<h2>열목어의 먹이</h2>
 <p>계방천의 열목어 배 속에서는 물에 떨어진 뭍의 곤충이 가장 중요한 먹이로 나왔습니다. 전체의 37%를 차지했습니다. 날도래 애벌레가 36%, 하루살이 애벌레가 20%로 뒤를 이었습니다. 물낯과 바닥을 가리지 않고 먹는 셈입니다. 이웃한 물에서 산천어를 함께 조사했더니 산천어는 하루살이 애벌레를 절반 넘게 먹었고 뭍의 곤충은 3%가 되지 않았습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물낯으로 올라와 입을 벌린 열목어" src="https://mylalaland.github.io/freshwater-map/posts/img/Brachymystax_lenok-kr6-mouth.jpg" width="1166" height="1100"/></figure>
 
-<h2>겨울에 머무는 소와 봄의 이동</h2>
+<h2>열목어의 겨울나기와 이동</h2>
 <p>낙동강 상류에서는 열목어 여덟 마리의 몸에 전파 발신기를 넣어 12월부터 이듬해 5월까지 따라다녔습니다. 겨울에는 깊이 1m쯤 되는 소에 머물렀고 하루에 9m도 움직이지 않았습니다. 봄이 되자 하루에 96m씩 움직였습니다. 눈이 녹아 물이 불어나자 상류로 올라가는 개체가 나왔습니다. 한 마리는 24일 동안 4.65km를 올라갔습니다. 다른 몇 마리는 하류의 넓은 소로 내려가 여름을 났습니다.</p>
 <p>알은 얼음이 풀린 뒤 이른 봄에 자갈 사이에 낳습니다. 알을 낳을 무렵에는 몸이 붉어지고 지느러미에 무지갯빛이 돕니다. 새끼는 한 달쯤 지나 깨어납니다. 봉화의 조사에서는 몸길이 8~18cm를 한 살, 20~30cm를 두 살, 30cm가 넘으면 세 살 이상으로 보았습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 사이에 머무는 어린 열목어" src="https://mylalaland.github.io/freshwater-map/posts/img/Brachymystax_lenok-kr6-pair.jpg" width="1400" height="566"/></figure>

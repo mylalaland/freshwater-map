@@ -11,7 +11,7 @@
 <table><tr><th>견준 것</th><th>연어</th><th>대서양연어</th></tr><tr><td>학명</td><td>Oncorhynchus keta</td><td>Salmo salar</td></tr><tr><td>사는 바다</td><td>북태평양</td><td>북대서양</td></tr><tr><td>알을 낳은 뒤</td><td>모두 죽음</td><td>살아남아 다시 낳기도 함</td></tr><tr><td>우리나라에서 만나는 곳</td><td>가을의 동해안 하천</td><td>수입한 양식 연어</td></tr></table>
 <p>연어의 살이 붉은 것은 먹이로 먹은 갑각류의 색소 때문입니다. 분류로는 흰살생선에 듭니다. 양식 연어에게는 같은 색소를 사료에 넣어 줍니다.</p>
 
-<h2>자갈 속에서 보내는 겨울</h2>
+<h2>연어의 산란과 새끼</h2>
 <p>암컷은 물이 얕고 자갈이 깔린 곳에서 꼬리를 쳐서 구덩이를 팝니다. 구덩이에 알을 낳으면 수컷이 정액을 뿌리고, 암컷이 자갈로 덮습니다. 알은 지름 7~8mm로 민물고기의 알 가운데 매우 큽니다. 암컷 한 마리가 3,000개쯤 낳습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥에 올린 연어알" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-egg.jpg" width="1354" height="1100"/></figure>
 <p>알은 겨울 동안 자갈 속에 있다가 깨어납니다. 갓 나온 새끼는 배에 주황색 노른자를 달고 있습니다. 노른자를 다 쓸 때까지 자갈 틈에서 나오지 않습니다.</p>
@@ -25,7 +25,7 @@
 <p>강에 들어온 연어는 거의 먹지 않습니다. 몸에 쌓아 둔 지방으로 강을 오르고, 알을 낳은 다음 암수 모두 죽습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강을 거슬러 올라온 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-net.jpg" width="1400" height="829"/></figure>
 
-<h2>돌아오는 연어가 줄어든 하천</h2>
+<h2>줄어든 연어</h2>
 <p>우리나라에 돌아오는 연어는 많은 수가 부화장에서 태어나 놓아준 것입니다. 어미를 잡아 알을 받고, 겨울 동안 길러 봄에 강으로 보냅니다. 1990년대에는 놓아준 연어의 1.04%가 돌아왔는데 2010년대 이후에는 0.6%로 떨어졌습니다. 1,000마리를 보내면 여섯 마리가 돌아온다는 뜻입니다.</p>
 <p>가장 많이 오던 양양 남대천은 2013년 무렵 2만 6천 마리가 넘었으나 2022년에는 3천1백여 마리였습니다. 같은 기간 강릉 연곡천은 92%, 울산 태화강은 90%가 줄었습니다. 북쪽에 있는 고성 북천은 오히려 24배쯤 늘었습니다. 한국수산자원공단의 연구원은 북천의 물이 남대천보다 1~2℃ 차가운 것을 까닭으로 짐작했습니다.</p>
 <p>어린 연어가 바다까지 가는 길도 쉽지 않습니다. 태화강에서 놓아준 뒤를 살핀 연구에서는 <a href="/2026/12/micropterus-salmoides.html">배스</a>와 <a href="/2026/12/opsariichthys-uncirostris.html">끄리</a>, <a href="/2026/12/coreoperca-herzi.html">꺽지</a>, <a href="/2026/11/pseudaspius-hakonensis.html">황어</a>처럼 새끼를 먹는 물고기가 모든 조사 지점에서 나왔습니다. 연구자들은 이런 물고기가 덜 움직이는 1월 초순이나 밤에 놓아주는 것이 낫다고 보았습니다.</p>

@@ -1,13 +1,13 @@
 <p>다른 물풀이 시드는 겨울에 말즘은 자랍니다. 얼음 밑에서도 푸른 잎을 달고 있다가 봄에 부쩍 크고, 초여름이면 벌써 사라집니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 바닥에서 자라는 말즘" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-whole.jpg" width="1400" height="1050"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="말즘 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr6-draw.jpg" width="978" height="1500"/></figure>
 <!--more-->
 
 <h2>말즘의 잎과 줄기</h2>
 <p>온몸이 물속에 잠겨 삽니다. 잎은 길이가 손가락만 하고 폭이 좁으며, 가장자리가 물결처럼 구불구불합니다. 자세히 보면 잔톱니도 있습니다. 학명의 <i>crispus</i>도 구불구불하다는 뜻입니다. 물 위에 뜨는 잎은 없습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가장자리가 구불거리는 말즘 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-leaf.jpg" width="1100" height="1467"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="냇물 바닥에서 자라는 말즘" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-whole.jpg" width="1400" height="1050"/></figure>
 <p><a href="/2026/12/hydrilla-verticillata.html">검정말</a>과 자주 헷갈립니다. 잎이 붙은 모양을 보면 됩니다. 말즘은 한 마디에 잎이 하나씩 어긋나게 달리고, 검정말은 한 마디에 여러 장이 빙 둘러납니다. 잎이 어긋나고 물결 모양이면 말즘입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가장자리가 구불거리는 말즘 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-leaf.jpg" width="1100" height="1467"/></figure>
 <p>느린 냇물에서는 줄기가 물살을 따라 길게 눕고, 고인 연못에서는 위로 곧게 자라 물 위까지 닿습니다. 물이 조금 탁하거나 더러워도 잘 자라서 도시의 하천에서도 볼 수 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="말즘 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr6-draw.jpg" width="978" height="1500"/></figure>
 <p>같은 가래속의 물풀 가운데는 잎이 실처럼 가는 것도 있고, <a href="/2026/11/potamogeton-distinctus.html">가래</a>처럼 물 위에 잎을 띄우는 것도 있습니다. 그 가운데 말즘은 잎 가장자리만 보아도 알 수 있어서 이름을 익히기 쉬운 편입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살을 따라 누운 말즘" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_crispus-kr5-stream.jpg" width="1400" height="1050"/></figure>
 

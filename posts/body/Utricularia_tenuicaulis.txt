@@ -1,38 +1,39 @@
 <p>참통발은 못과 늪의 물에 떠서 자라는 식충식물입니다. 뿌리가 없고, 물속의 잎에 달린 작은 주머니로 물벼룩을 빨아들여 잡습니다. 여름에는 물 위로 노란 꽃을 올립니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못에 떠서 노란 꽃을 피운 참통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-pond.jpg" width="1400" height="875"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="참통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 
 <h2>참통발의 줄기와 잎</h2>
 <p>줄기는 물낯 바로 아래에서 옆으로 길게 자라 1m에 이르기도 합니다. 뿌리가 없어 바닥에 붙지 않고 물에 떠 있습니다. 바람이 불면 한쪽 물가로 몰려 엉킵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못에 떠서 노란 꽃을 피운 참통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-pond.jpg" width="1400" height="875"/></figure>
 <p>잎은 실처럼 가늘게 여러 번 갈라져 깃털이나 물고기 뼈처럼 보입니다. 물속에서는 빛과 양분을 받는 겉넓이가 넓을수록 좋으므로 잎이 잘게 나뉘었습니다. <a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>이나 <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>와 헷갈리기 쉬우나, 참통발의 잎에는 좁쌀만 한 주머니가 달려 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 펼쳐진 참통발의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-leaves.jpg" width="874" height="1100"/></figure>
 
-<h2>물벼룩을 잡는 주머니</h2>
+<h2>벌레잡이주머니</h2>
 <p>주머니는 1~4mm이고 물고기를 잡는 <a href="/2026/10/utricularia-japonica.html">통발</a>과 하는 일이 같습니다. 들어가기는 쉽고 나올 수는 없습니다. 통발이라는 이름도 여기에서 나왔습니다. 갓 생긴 주머니는 투명하고, 먹이를 여러 번 잡은 주머니는 속이 검게 변합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="검은 벌레잡이 주머니가 달린 참통발 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-trap.jpg" width="1400" height="852"/></figure>
 <p>먹이를 잡는 순서는 다음과 같습니다.</p>
 <ul><li>주머니 벽이 안의 물을 밖으로 퍼냅니다. 양쪽 벽이 안으로 오목하게 들어갑니다.</li><li>물벼룩이 입구에 난 털을 건드리면 문이 안쪽으로 열립니다.</li><li>오목하던 벽이 펴지면서 물과 물벼룩이 함께 빨려 들어갑니다.</li><li>문이 닫히고 소화액이 나옵니다. 몇 시간이면 먹이가 녹습니다.</li><li>15~30분 뒤에는 물을 다시 퍼내어 다음 사냥을 준비합니다.</li></ul>
 <p>빨아들이고 문을 닫는 데 걸리는 시간은 100분의 1초 남짓입니다. 파리지옥이 잎을 닫는 것보다 훨씬 빠릅니다. 물벼룩 말고도 모기 애벌레와 갓 깬 올챙이가 걸리기도 합니다.</p>
 
-<h2>다윈이 풀지 못한 문제</h2>
+<h2>주머니가 먹이를 빨아들이는 방법</h2>
 <p>찰스 다윈은 1875년에 쓴 『식충식물』에서 통발 무리를 한 장에 걸쳐 다루었습니다. 다윈은 주머니에 든 작은 동물을 세어 보고 통발이 벌레를 잡는다는 것을 확인했습니다. 그러나 동물이 머리로 문을 밀고 스스로 들어간다고 생각했습니다. 눈으로 볼 수 없을 만큼 빨리 일어나는 일이었기 때문입니다. 주머니가 물을 빨아들인다는 사실은 20세기에 들어서야 밝혀졌습니다.</p>
 
-<h2>여름에 피는 노란 꽃</h2>
+<h2>참통발의 꽃</h2>
 <p>7월부터 9월까지 물 위로 10~20cm의 꽃줄기가 올라오고 노란 꽃이 3~7송이 달립니다. 아랫입술 꽃잎이 치마처럼 넓게 퍼졌고 가운데의 볼록한 곳에 붉은 줄무늬가 있습니다. 이 무늬는 곤충에게 꿀이 있는 곳을 알려 줍니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉은 줄무늬가 있는 참통발 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-flower.jpg" width="1400" height="1050"/></figure>
 <p>물속에서는 작은 동물을 잡고 물 위에서는 벌을 부릅니다. 꽃이 높이 올라와 있어서 꽃가루를 옮기는 곤충이 주머니에 걸리는 일은 없습니다. 참통발은 씨를 잘 맺습니다. 꽃이 지면 자루가 아래로 굽고 둥근 열매가 익습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아래로 굽은 열매 자루와 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-back.jpg" width="1400" height="700"/></figure>
 
-<h2>통발과 참통발</h2>
+<h2>통발과 참통발 구별하기</h2>
 <p>우리나라에는 참통발과 아주 닮은 통발이 있습니다. 통발은 꽃이 피어도 씨를 거의 맺지 않습니다. 일본의 학자들은 통발이 참통발과 다른 한 종 사이에서 생긴 잡종이라는 것을 유전자로 밝혔습니다. 꽃만 보고는 구별하기 어렵고 열매와 겨울눈을 함께 살펴야 합니다. 책에 따라서는 참통발을 온 세계에 퍼진 Utricularia australis에 넣기도 합니다.</p>
 <table><tr><th></th><th>참통발</th><th>통발</th></tr><tr><th>열매</th><td>잘 맺음</td><td>거의 맺지 않음</td></tr><tr><th>퍼지는 방법</th><td>씨, 끊어진 줄기, 겨울눈</td><td>끊어진 줄기, 겨울눈</td></tr></table>
 
-<h2>겨울눈으로 겨울나기</h2>
+<h2>참통발의 겨울나기</h2>
 <p>가을이 되면 줄기 끝의 잎이 촘촘히 뭉쳐 둥근 겨울눈이 됩니다. 줄기는 썩어 없어지고 겨울눈만 바닥에 가라앉습니다. 강원도 고성의 천진호에서 통발의 한살이를 조사한 논문이 있습니다. 겨울눈은 얼음이 녹으면 떠올라 싹이 트고 4월부터 6월까지 빠르게 자랐습니다. 10월이 되면 줄기가 삭으면서 새 겨울눈을 만들었습니다. 참통발도 같은 방법으로 겨울을 납니다.</p>
 <p>이 조사에서 통발은 깊이 50~150cm인 트인 물에서 가장 크게 자랐습니다. 꽃이 핀 줄기는 6.3%뿐이었습니다. 못 전체에 통발이 있어도 노란 꽃은 드문드문 보일 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 곧게 선 참통발의 꽃줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_tenuicaulis-kr6-stalk.jpg" width="1294" height="1100"/></figure>
 
-<h2>참통발이 떠 있는 못</h2>
+<h2>참통발을 볼 수 있는 곳</h2>
 <p>민물고기 분포 지도에는 50건이 있습니다. 태안의 두웅습지와 상주 공검지, 제주 동백동산습지처럼 보호하는 습지에 기록이 있습니다. 세종의 못과 고양 일산 호수, 양산 원동습지, 합천 정양늪에서도 나왔습니다. 연이나 <a href="/2026/12/trapa-natans.html">마름</a> 사이에 노란 꽃이 서 있으면 물속을 들여다보십시오. 깃털 같은 잎에 검은 점이 줄지어 붙어 있을 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Utricularia_tenuicaulis">참통발이 기록된 못을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">천진호 통발의 한살이(2016)와 일본 통발의 잡종 기원(2005)을 다룬 논문, 다윈의 『식충식물』(1875), 영어 위키백과의 통발속 항목을 읽고 썼습니다.</p>

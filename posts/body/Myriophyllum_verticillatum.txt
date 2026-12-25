@@ -8,7 +8,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="마디가 뚜렷한 땅속줄기와 새로 돋은 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_verticillatum-kr6-root.jpg" width="697" height="973"/></figure>
 <p>학명의 verticillatum은 돌려난다는 뜻입니다. 마디마다 둥글게 달린 잎과 꽃을 보고 린네가 붙였습니다.</p>
 
-<h2>물 밖으로 나온 꽃이삭</h2>
+<h2>물수세미의 꽃</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초록색 잎 사이에 꽃이 층층이 달린 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_verticillatum-kr6-flower.jpg" width="766" height="900"/></figure>
 <p>여름부터 초가을까지 줄기 끝이 물 위로 올라와 꽃이 핍니다. 이삭의 마디마다 작은 잎이 달리고, 그 잎겨드랑이에 꽃이 하나씩 앉습니다. 위쪽에는 수꽃, 아래쪽에는 암꽃이 달립니다.</p>
 <p>이삭에 달린 잎은 물속의 잎과 다르게 생겼습니다. 길이가 짧고 빗살처럼 뻣뻣하며, 물 밖에서도 모양이 흐트러지지 않습니다. 꽃보다 두 배 넘게 긴 것이 많아 이삭 전체가 초록색으로 보입니다.</p>
@@ -26,7 +26,7 @@
 <p>1970년대에 미국 미시간대학교 연구자들이 겨울눈을 길러 보았습니다. 아직 줄기에 붙어 있을 때는 낮이 16시간인 곳에서 자라났고, 낮이 8시간인 곳에서는 가만히 있었습니다. 줄기에서 떨어진 뒤에는 깊이 잠들었습니다. 이때는 4도의 찬 곳에 한동안 두어야 잠이 완전히 깼습니다.</p>
 <p>가을볕에 물이 잠깐 따뜻해져도 떨어진 겨울눈은 좀처럼 싹트지 않습니다. 겨울 추위를 지낸 뒤 봄에 자랍니다. 싹이 틀 때는 뭉쳤던 잎이 먼저 뒤로 젖혀지고, 줄기가 늘어나고, 마지막에 뿌리가 나옵니다.</p>
 
-<h2>물방울을 밀어내는 잎</h2>
+<h2>물에 젖지 않는 잎</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="현미경으로 본 물수세미 잎의 갈라진 자리" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_verticillatum-kr6-leaf.jpg" width="1331" height="806"/></figure>
 <p>국립생태원 연구자들은 2024년에 물수세미의 잎을 조사했습니다. 잎에 작은 물방울을 떨어뜨리고 물방울이 잎과 이루는 각도를 쟀더니 평균 136도였습니다. 90도가 넘으면 물을 밀어내는 표면으로 봅니다. 물이 스미지 않고 구슬처럼 맺힌다는 뜻입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="전자현미경으로 본 잎 표면의 가는 돌기" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_verticillatum-kr6-surface.jpg" width="1328" height="800"/></figure>

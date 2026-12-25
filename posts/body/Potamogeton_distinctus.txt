@@ -1,5 +1,5 @@
 <p>가래는 논과 연못의 물 위에 길쭉한 잎을 띄우는 여러해살이 물풀입니다. 예전에는 논에서 가장 뽑기 힘든 잡초로 꼽혔습니다. 잎을 뜯어내도 땅속줄기가 남아 이듬해 다시 올라왔기 때문입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 잎을 띄운 가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-whole.jpg" width="1400" height="934"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-art.jpg" width="1510" height="1349"/></figure>
 <!--more-->
 
 <h2>물에 뜬 잎과 물속의 잎</h2>
@@ -17,6 +17,7 @@
 
 <h2>땅속의 겨울눈</h2>
 <p>가을이 되면 땅속줄기 끝에 바나나 송이처럼 휜 겨울눈이 생깁니다. 겨울에는 잎과 줄기가 모두 썩고 이 눈만 진흙 속에 남습니다. 봄에 새로 나는 가래는 대부분 씨가 아니라 겨울눈에서 나옵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 잎을 띄운 가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_distinctus-kr5-whole.jpg" width="1400" height="934"/></figure>
 <p>겨울눈이 묻힌 진흙에는 산소가 거의 없습니다. 식물은 대개 산소가 없으면 자라지 못하는데 가래의 겨울눈은 산소가 없을 때 줄기가 더 길게 자랍니다. 일본 연구자들이 그 방법을 자세히 밝혔습니다. 눈에 모아 둔 녹말을 산소 없이 분해해 힘을 얻고, 그 과정에서 알코올과 젖산이 생깁니다. </p>
 <p>그래서 가래의 싹은 깊은 진흙 속에서도 물이 있는 곳까지 올라올 수 있습니다. 싹이 가장 잘 나는 온도는 18~22℃로, 모내기 철의 논과 맞습니다.</p>
 

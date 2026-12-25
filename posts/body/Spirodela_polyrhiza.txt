@@ -1,9 +1,10 @@
 <p>꽃을 피우는 식물인데 줄기도 잎도 없습니다. 물에 뜬 초록 동전 한 닢이 몸의 전부입니다. 뿌리 몇 가닥을 늘어뜨리고, 둘이 되고, 넷이 되고, 한 달이면 논 한 귀퉁이를 덮습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="논물에 모인 개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Spirodela_polyrhiza-kr5-whole.jpg" width="1400" height="933"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Spirodela_polyrhiza-kr5-art.jpg" width="907" height="1107"/></figure>
 <!--more-->
 
 <h2>잎처럼 보이는 엽상체</h2>
 <p>동그란 판을 잎이라고 부르고 싶지만 식물학자들은 엽상체라고 합니다. 잎과 줄기가 나뉘기 전의 상태로 어른이 된 몸이기 때문입니다. 2014년에 유전체를 해독한 연구진은 이것을 '유형 성숙'으로 설명했습니다. 어린 꼴에서 어른 꼴로 넘어가게 하는 스위치가 꺼진 채 살아간다는 것입니다. 올챙이가 개구리가 되지 않고 새끼를 낳는 것과 비슷합니다. 개구리밥이라는 이름과 묘하게 어울립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="논물에 모인 개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Spirodela_polyrhiza-kr5-whole.jpg" width="1400" height="933"/></figure>
 <p>몸이 단순하니 설계도도 짧습니다. 유전체는 1억 5,800만 글자, 유전자는 19,623개입니다. 벼의 절반입니다. 발표 당시 외떡잎식물 가운데 가장 작은 유전체였습니다.</p>
 
 <h2>개구리밥과 좀개구리밥 구별하기</h2>

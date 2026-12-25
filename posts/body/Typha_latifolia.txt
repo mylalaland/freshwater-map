@@ -1,12 +1,12 @@
 <p>큰잎부들은 우리나라에 자라는 <a href="/2026/12/typha-orientalis.html">부들</a> 가운데 잎이 가장 넓고 이삭이 가장 굵습니다. 다 자라면 2m 안팎이 되고, 큰 것은 3m에 가깝습니다. 북반구의 물가에 널리 자라서 유럽과 북아메리카에서 부들이라고 하면 대개 이 풀을 말합니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-whole.jpg" width="1400" height="1017"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-draw.jpg" width="1239" height="1500"/></figure>
 <!--more-->
 
 <h2>큰잎부들의 생김새</h2>
 <p>잎은 너비가 2~4cm이고 푸른빛이 도는 초록색입니다. 부들의 잎은 1cm 안팎이어서 나란히 놓으면 바로 차이가 납니다. 잎 속에는 공기가 든 칸이 층층이 있습니다. 만지면 폭신합니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-spike.jpg" width="977" height="1100"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-whole.jpg" width="1400" height="1017"/></figure>
 <p>꽃은 6월과 7월에 핍니다. 줄기 끝의 가는 부분이 수꽃이고 바로 밑의 굵은 부분이 암꽃입니다. 수꽃이 꽃가루를 날리고 떨어지면 암꽃 이삭만 남아 갈색으로 익습니다. 이삭의 굵기는 2~3cm로 부들보다 뚱뚱합니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-draw.jpg" width="1239" height="1500"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-spike.jpg" width="977" height="1100"/></figure>
 
 <h2>부들, 애기부들과 구별하기</h2>
 <table><tr><th></th><th>큰잎부들</th><th>부들</th><th><a href="/2026/12/typha-angustifolia.html">애기부들</a></th></tr><tr><th>잎 너비</th><td>2~4cm</td><td>1cm 안팎</td><td>1cm 안팎</td></tr><tr><th>수꽃과 암꽃 사이</th><td>붙어 있음</td><td>붙어 있음</td><td>몇 cm 떨어짐</td></tr><tr><th>익은 이삭</th><td>굵고 진한 갈색</td><td>중간 굵기</td><td>가늘고 긺</td></tr><tr><th>꽃가루</th><td>네 알씩 붙어 있음</td><td>한 알씩 떨어짐</td><td>한 알씩 떨어짐</td></tr></table>
@@ -23,7 +23,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="풀어지는 큰잎부들의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-seed.jpg" width="789" height="1100"/></figure>
 <p>이 털은 가볍고 물에 잘 젖지 않습니다. 북아메리카의 원주민은 아기의 기저귀와 이불 속에 넣었습니다. 잎으로는 자리와 바구니를 엮었습니다.</p>
 
-<h2>3만 년 전의 부들 가루</h2>
+<h2>옛사람이 먹은 부들</h2>
 <p>빵의 역사는 밀보다 오래되었을지도 모릅니다. 2010년에 유럽의 연구자들은 이탈리아, 러시아, 체코의 구석기 유적에서 나온 돌 연장을 살폈습니다. 3만 년쯤 된 것들입니다. 갈고 찧은 자국 사이에 식물의 녹말 알갱이가 남아 있었는데, 이탈리아의 돌에서 나온 녹말은 부들 무리의 뿌리줄기에서 온 것으로 보였습니다. 알갱이의 크기는 큰잎부들보다 애기부들에 더 가까웠습니다.</p>
 <p>연구자들은 직접 뿌리줄기의 껍질을 벗겨 말리고 돌로 갈아 보았습니다. 고운 가루가 나왔고, 물에 개어 구우니 납작한 빵이 되었습니다. 부들의 뿌리줄기는 마른 무게의 절반이 넘게 녹말인 것도 있습니다. 농사를 짓기 2만 년 전에도 사람은 풀의 가루를 먹을 줄 알았던 것입니다.</p>
 <p>지금 못가의 부들을 캐어 먹는 것은 좋지 않습니다. 부들은 물속의 중금속까지 빨아들여 뿌리에 모아 둡니다. 물을 맑게 하려고 부들을 심는 것도 이 성질 때문입니다.</p>

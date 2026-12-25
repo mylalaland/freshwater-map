@@ -7,14 +7,14 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎 사이로 꽃줄기를 올린 가는흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_subglobosum-kr6-habit.jpg" width="471" height="1100"/></figure>
 <p>흑삼릉은 잎의 너비가 1cm를 넘는 것이 많고 줄기도 굵습니다. 가는흑삼릉은 그 절반도 안 되어서, 꽃이 없으면 사초나 벼 무리의 풀로 보입니다. 손끝으로 잎 뒷면을 만져 세로로 솟은 줄이 있는지 보면 흑삼릉 무리인지 알 수 있습니다.</p>
 
-<h2>암꽃과 수꽃이 달리는 순서</h2>
+<h2>가는흑삼릉의 꽃</h2>
 <p>꽃은 6월에서 8월에 핍니다. 가운데 꽃줄기는 길이가 20cm쯤이고 굵기는 2mm입니다. 아래에 암꽃 송이가 3~4개, 그 위에 수꽃 송이가 6~7개 달립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아래에는 암꽃 송이, 위에는 수꽃 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_subglobosum-kr6-flower.jpg" width="573" height="1100"/></figure>
 <p>잎겨드랑이에서 곁가지가 하나 더 나오기도 합니다. 곁가지에도 암꽃 송이 1~2개와 수꽃 송이 3~4개가 같은 순서로 달립니다. 가지가 하나나 둘뿐이라 흑삼릉보다 훨씬 성깁니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수술을 내민 수꽃 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_subglobosum-kr6-male.jpg" width="484" height="1100"/></figure>
 <p>수꽃 송이는 봉오리일 때 지름 5~6mm이다가, 수술이 자라 나오면 11~13mm로 두 배가 됩니다. 꽃가루를 날린 뒤에는 말라 떨어집니다. 그래서 늦여름에는 꽃줄기 위쪽이 비어 보입니다.</p>
 
-<h2>열매</h2>
+<h2>가는흑삼릉의 열매</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎겨드랑이에 붙은 열매 송이 그림" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_subglobosum-kr6-ink.jpg" width="1363" height="1100"/></figure>
 <p>열매는 7월에서 9월에 익습니다. 송이의 지름은 1cm쯤으로 손톱만 합니다. 우리나라 흑삼릉 무리 가운데 작은 편입니다. 송이는 자루 없이 꽃줄기에 바로 붙습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매의 겉과 속, 가로로 자른 면" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_subglobosum-kr6-fruit.jpg" width="1400" height="785"/></figure>
@@ -26,17 +26,17 @@
 <ul><li><b>잎의 너비:</b> 4mm가 넘지 않으면 가는흑삼릉일 수 있습니다.</li><li><b>꽃줄기:</b> 가지가 없거나 한두 개입니다.</li><li><b>열매 송이:</b> 익었을 때 지름이 1cm쯤이고 자루가 없습니다.</li></ul>
 <p>세 가지가 모두 맞아야 합니다. 잎은 자라는 곳에 따라 너비가 달라지므로 잎만 보고 이름을 정하지 않습니다.</p>
 
-<h2>고성의 연못에서 찾은 새 식물</h2>
+<h2>우리나라에서 찾은 과정</h2>
 <p>대구대학교 연구팀은 <a href="/2026/12/typha-orientalis.html">부들</a>과 흑삼릉의 유전자를 모으고 있었습니다. 그 가운데 겉모습도 유전자도 다른 것과 맞지 않는 흑삼릉이 있었습니다. 고성의 하천 하나와 바닷가 석호에서 나온 것이었습니다. 외국의 표본과 견주어 이름을 확인하고, 잎이 가늘다는 뜻으로 가는흑삼릉이라고 지었습니다.</p>
 <p>하천의 표본은 2009년에, 석호의 표본은 2011년부터 2014년 사이에 모은 것입니다. 이미 표본실에 있던 풀이 몇 해 뒤에야 제 이름을 얻었습니다.</p>
 <p>석호의 무리는 물이 들어오는 물길에 있었습니다. <a href="/2026/10/brasenia-schreberi.html">순채</a>와 각시수련이 함께 자라던 곳입니다. 물길이 흙으로 메워지면서 가는흑삼릉은 몇 포기만 남았습니다. 연구자들은 논문에서 이대로 두면 그 자리에서 사라진다고 적었습니다. 석호는 바다가 모래로 막혀 생긴 호수라 넓이가 작고, 물이 들고 나는 길 하나가 바뀌어도 물가의 풀이 크게 바뀝니다.</p>
 
-<h2>뉴질랜드에서 처음 발표된 풀</h2>
+<h2>가는흑삼릉의 학명과 분포</h2>
 <p>가는흑삼릉의 학명은 1888년에 뉴질랜드의 표본으로 지었습니다. 미국의 탐험 함대가 섬의 북쪽 바닷가에서 가져간 것이었습니다. 1890년에 러시아에서, 1898년과 1925년에도 다른 이름으로 발표되었습니다. 나중에 모두 같은 풀로 밝혀졌습니다.</p>
 <p>사는 곳은 러시아의 극동에서 중국, 한국, 일본, 베트남, 뉴기니, 오스트레일리아를 거쳐 뉴질랜드까지 이어집니다. 흑삼릉 무리는 대개 북반구의 서늘한 곳에 삽니다. 적도를 넘어 남반구까지 간 종은 드뭅니다. 뉴질랜드의 마오리 사람들은 이 풀을 마루라고 부릅니다.</p>
 <p>일본에서는 북쪽의 홋카이도 습원부터 오사카의 산속 연못까지 자랍니다. 일본 이름은 히메미쿠리로, 작은 흑삼릉이라는 뜻입니다.</p>
 
-<h2>지도에 있는 세 건의 기록</h2>
+<h2>우리나라의 가는흑삼릉</h2>
 <p>두 건은 고성 토성면의 것입니다. 하나는 2022년 6월에 찍은 사진이라, 무리가 그때까지 살아 있었다는 것을 알 수 있습니다. 나머지 하나는 1897년 8월 15일에 압록강 가의 후주고읍에서 캔 표본입니다. 그때는 우리나라에 이 풀이 있다고 정리한 사람이 없었습니다.</p>
 <p>고성과 압록강 사이는 멀고, 그 사이의 기록은 비어 있습니다. 북쪽의 못과 습지에 더 있을 가능성이 큽니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Sparganium_subglobosum">가는흑삼릉이 기록된 곳을 지도에서 보기 →</a></p>

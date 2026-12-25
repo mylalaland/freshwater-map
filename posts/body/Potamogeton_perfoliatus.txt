@@ -2,30 +2,30 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매이삭이 달린 넓은잎말" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-whole.jpg" width="957" height="1460"/></figure>
 <!--more-->
 
-<h2>줄기를 감싸는 잎</h2>
+<h2>넓은잎말의 잎</h2>
 <p>잎은 달걀 모양이고 길이가 2~11cm, 너비가 1~4cm입니다. 잎자루가 없습니다. 잎의 밑이 하트처럼 파여 양쪽 귀가 줄기를 둘러쌉니다. 줄기가 잎을 뚫고 지나간 것처럼 보여서 학명도 '잎을 꿰뚫은'이라는 뜻의 페르폴리아투스입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기를 감싼 잎과 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-draw.jpg" width="820" height="1250"/></figure>
 <p>잎은 얇고 반투명합니다. 가운데 잎맥 양쪽으로 가는 잎맥이 5~12개씩 나란합니다. 색은 사는 곳에 따라 밝은 초록색, 누런색, 갈색으로 달라집니다. 잎이 새로 날 때 싸고 있던 턱잎은 얇아서 금방 떨어집니다.</p>
 <p>잎이 넓은 다른 물풀과는 잎의 밑을 보고 나눕니다.</p>
 <table><tr><th></th><th>넓은잎말</th><th><a href="/2026/12/potamogeton-crispus.html">말즘</a></th><th><a href="/2026/10/potamogeton-wrightii.html">대가래</a></th></tr><tr><td>잎의 밑</td><td>줄기를 감쌈</td><td>줄기에 붙지만 감싸지 않음</td><td>긴 잎자루가 있음</td></tr><tr><td>잎의 모양</td><td>달걀 모양</td><td>좁고 길며 물결처럼 주름짐</td><td>길고 끝이 바늘처럼 뾰족함</td></tr><tr><td>자라는 때</td><td>봄에서 가을</td><td>겨울에서 초여름</td><td>봄에서 가을</td></tr></table>
 
-<h2>물속줄기와 땅속줄기</h2>
+<h2>넓은잎말의 줄기</h2>
 <p>줄기는 둥글고 길이가 3m까지 자랍니다. 바닥의 진흙 속에는 땅속줄기가 길게 기어가며 마디마다 뿌리를 내리고 새 줄기를 올립니다. 가을에는 땅속줄기 끝이 굵어져 양분을 모으고, 줄기와 잎이 죽은 뒤에도 남아 이듬해 싹을 냅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="마디에서 뿌리를 내리는 땅속줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-root.jpg" width="926" height="706"/></figure>
 <p>무리가 커지면 물살이 느려지고 떠다니던 흙이 가라앉습니다. 잎에는 물벌레와 날도래 애벌레가 붙어 살면서 잎을 갉아 먹습니다. 어린 물고기는 줄기 사이에 숨습니다.</p>
 
-<h2>네 부분으로 된 초록 꽃</h2>
+<h2>넓은잎말의 꽃</h2>
 <p>6월에서 9월 사이에 물 위로 짧은 이삭이 올라옵니다. 꽃 하나는 작은 초록 조각 네 장, 수술 네 개, 암술 네 개로 되어 있습니다. 바람과 물이 꽃가루를 옮깁니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 꽃 한 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-flower.jpg" width="651" height="535"/></figure>
 <p>꽃 하나에서 열매가 네 개까지 맺힙니다. 열매는 4mm쯤이고 올리브색입니다. 끝에 짧은 부리가 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한 꽃에서 자란 열매 네 개" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-fruit.jpg" width="873" height="781"/></figure>
 
-<h2>다른 가래와 만든 잡종</h2>
+<h2>넓은잎말의 잡종</h2>
 <p>넓은잎말은 가래속의 다른 종과 잡종을 잘 만듭니다. 말즘, 대가래, <a href="/2026/10/potamogeton-maackianus.html">새우가래</a>를 비롯해 열 종이 넘는 상대가 알려져 있습니다. 어떤 잡종은 씨를 맺지 못해도 땅속줄기로 늘어나 부모가 없는 곳까지 퍼집니다.</p>
 <p>우리나라에서도 이런 잡종이 나왔습니다. 2020년에 강원도 영월의 연당천에서 대가래와 넓은잎말 사이의 잡종이 발견되었습니다. 잎자루가 대가래보다 짧고, 잎의 밑은 줄기를 다 감싸지 못합니다. 두 부모의 중간인 모습입니다. 연구자들은 '<a href="/2026/10/potamogeton-anguillanus.html">얼치기대가래</a>'라는 이름을 붙였습니다. 이것도 저것도 아닌 중간치를 얼치기라고 합니다.</p>
 <p>일본 비와호에서도 같은 잡종이 흔하게 자랍니다. 학명의 앙귈라누스는 <a href="/2026/11/anguilla-japonica.html">뱀장어</a>를 가리키는 말로, 좁고 긴 잎이 물속에서 흔들리는 모양과 어울립니다.</p>
 
-<h2>오리의 먹이가 된 물풀</h2>
+<h2>넓은잎말을 먹는 동물</h2>
 <p>미국 동부에서는 이 풀을 '레드헤드 그라스'라고 합니다. 레드헤드는 머리가 붉은 오리입니다. 이 오리가 잘 먹는 풀이라 이름에 붙었습니다. 체서피크만에는 예전에 넓은잎말이 넓게 퍼져 있었습니다. 1960년대와 1970년대에 물이 탁해지면서 크게 줄었고, 지금은 씨와 모종을 심어 되살리는 일을 하고 있습니다.</p>
 <p>온몸이 물속에 있는 풀은 물이 탁해지면 볕을 받지 못합니다. 물에 뜨는 잎을 내는 <a href="/2026/12/trapa-natans.html">마름</a>이나 <a href="/2026/11/potamogeton-distinctus.html">가래</a>보다 먼저 사라집니다. 넓은잎말이 있다는 것은 바닥까지 볕이 드는 맑은 물이라는 뜻입니다.</p>
 

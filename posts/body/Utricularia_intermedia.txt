@@ -2,24 +2,24 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 개통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-whole.jpg" width="881" height="1238"/></figure>
 <!--more-->
 
-<h2>초록 줄기와 흰 줄기</h2>
+<h2>개통발의 두 가지 줄기</h2>
 <p>초록 줄기는 물속에 얕게 떠서 옆으로 뻗습니다. 잎이 양옆으로 촘촘하게 붙어 납작한 깃털처럼 보입니다. 이 줄기에는 벌레잡이주머니가 없거나 아주 드뭅니다. 흰 줄기는 아래로 내려가 삭은 풀과 이탄이 쌓인 무른 바닥으로 들어갑니다. 잎은 거의 없고 주머니만 줄지어 달립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆으로 뻗은 초록 줄기와 아래로 내려간 흰 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-draw.jpg" width="1275" height="745"/></figure>
 <p><a href="/2026/10/utricularia-japonica.html">통발</a>과 <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a>은 한 줄기에 잎과 주머니가 함께 납니다. 개통발은 두 가지 일을 서로 다른 줄기에 맡깁니다. 흰 줄기는 닻 노릇도 하여 포기가 얕은 물에서 떠내려가지 않습니다.</p>
 <p>주머니에는 작은 문이 달려 있습니다. 안의 물을 퍼내 벽이 오목해진 채로 기다리다가, 문 앞의 털에 동물이 닿으면 물과 함께 빨아들입니다. 물벼룩처럼 작은 동물이 들어갑니다. 주머니 속에는 세균과 말무리, 섬모충도 늘 살고 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="털이 난 벌레잡이주머니" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-trap.jpg" width="299" height="323"/></figure>
 
-<h2>납작한 잎과 가장자리의 가시</h2>
+<h2>개통발의 잎</h2>
 <p>잎은 밑에서부터 여러 번 둘로 갈라집니다. 갈래는 실처럼 둥글지 않고 납작하며, 가장자리에 아주 작은 가시가 줄지어 있습니다. 영어로는 '납작한 잎의 통발'이라고도 합니다. 꽃이 없을 때 개통발을 알아보는 가장 좋은 특징입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="여러 번 갈라진 납작한 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-leaf.jpg" width="847" height="759"/></figure>
 <table><tr><th></th><th>개통발</th><th>통발, 참통발</th><th><a href="/2026/10/utricularia-minor.html">좀통발</a></th></tr><tr><td>초록 줄기의 주머니</td><td>없거나 드묾</td><td>많음</td><td>있음</td></tr><tr><td>흰 줄기</td><td>따로 있고 주머니가 모여 달림</td><td>뚜렷하지 않음</td><td>있음</td></tr><tr><td>잎 갈래</td><td>납작하고 가장자리에 가시</td><td>실처럼 가늚</td><td>납작하고 가시가 거의 없음</td></tr><tr><td>꽃</td><td>노란색, 1cm가 넘음</td><td>노란색, 1cm가 넘음</td><td>연노란색, 7mm쯤</td></tr></table>
 
-<h2>노란 꽃과 겨울눈</h2>
+<h2>개통발의 꽃과 겨울눈</h2>
 <p>여름에 가는 꽃줄기가 물 위로 10~20cm 올라와 노란 꽃을 두세 송이 답니다. 꽃의 아랫입술은 넓고 편평하며, 가운데가 볼록하고 붉은 줄이 있습니다. 뒤쪽에는 가는 꿀주머니가 길게 뻗어 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앞에서 본 꽃과 뒤에서 본 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-flower.jpg" width="480" height="900"/></figure>
 <p>꽃은 드물게 핍니다. 영국과 아일랜드의 자료에는 같은 무리의 통발 가운데서도 꽃이 가장 적다고 나옵니다. 씨 대신 겨울눈으로 늘어납니다. 7월 끝 무렵부터 초록 줄기 끝에 잎이 뭉쳐 둥근 눈이 생기고, 얕은 물이 마르는 곳에서는 더 일찍 생깁니다. 줄기가 삭은 뒤 이 눈이 바닥에서 겨울을 나고 봄에 새 줄기를 냅니다.</p>
 
-<h2>갈색 물이 고인 늪</h2>
+<h2>개통발이 자라는 곳</h2>
 <p>개통발이 사는 물은 얕고 양분이 적습니다. 이탄이 우러나 옅은 갈색을 띠고 산성인 곳이 많습니다. 다른 물풀이 자라기 어려운 물이라 빽빽한 경쟁을 피할 수 있습니다. 모자라는 질소와 인은 주머니로 잡은 동물에서 얻습니다.</p>
 <p>이런 늪은 물길을 내거나 이탄을 파내면 사라집니다. 비료가 흘러들어 양분이 많아져도 말무리와 큰 풀에 덮여 없어집니다. 유럽에서는 그렇게 자라는 곳이 줄었습니다.</p>
 <p>유럽의 학자들은 개통발과 닮은 종을 여럿 가려냈습니다. 주머니 속의 네 갈래 털이 벌어진 각도를 현미경으로 재야 할 만큼 서로 비슷합니다. 2006년에는 미키 시게루의 우리나라 표본에서 닮은 종인 우트리쿨라리아 오크롤레우카가 확인되었습니다. 그러니 북쪽에서 모은 옛 개통발 표본도 다시 살펴볼 필요가 있습니다.</p>

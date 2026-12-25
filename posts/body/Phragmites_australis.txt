@@ -1,10 +1,11 @@
 <p>고구려의 신하들이 사냥터에서 갈댓잎을 하나씩 모자에 꽂았습니다. "나와 뜻이 같은 사람은 나를 따라 하라." 국상 창조리의 말이었습니다. 모두가 잎을 꽂은 그날 봉상왕은 왕위에서 쫓겨났고, 소금 장수로 떠돌던 을불이 미천왕이 되었습니다. 『삼국사기』에 적힌 300년 가을의 일입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갯벌에 선 갈대 무더기" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-whole.jpg" width="1600" height="1198"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈대 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr6-draw.jpg" width="892" height="1500"/></figure>
 <!--more-->
 <p>손만 뻗으면 잎을 딸 수 있을 만큼 갈대가 흔했기에 가능했던 신호입니다. 지금도 물가에 서면 가장 먼저 보이는 풀이 갈대입니다. 그런데 우리가 갈대라고 부르는 풀의 절반은 갈대가 아닐지도 모릅니다.</p>
 
 <h2>갈대와 억새, 달뿌리풀 구별하기</h2>
 <p>가을 산등성이를 하얗게 덮은 것은 갈대가 아니라 억새입니다. 갈대는 물을 떠나서는 살지 않습니다. 문제는 물가입니다. 비슷한 풀 넷이 섞여 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갯벌에 선 갈대 무더기" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-whole.jpg" width="1600" height="1198"/></figure>
 <table><tbody><tr><th>갈대</th><td>이삭이 크고 덥수룩하며 갈색. 하구와 갯벌, 고인 물가</td></tr><tr><th><a href="/2026/12/phragmites-japonicus.html">달뿌리풀</a></th><td>이삭이 엉성함. 기는줄기가 땅 위로 뻗음. 자갈 많은 냇물의 가운데와 위쪽</td></tr><tr><th>물억새</th><td>이삭이 은빛 흰색. 잎 가운데 흰 줄이 뚜렷함. 강가의 둔치</td></tr><tr><th>억새</th><td>물억새와 닮았으나 포기로 뭉쳐남. 산과 들</td></tr></tbody></table>
 <p>멀리서는 빛깔을, 가까이에서는 잎을 봅니다. 잎 한가운데 흰 줄이 또렷하면 억새 무리입니다. 갈대와 달뿌리풀 사이에서 망설여지면 발밑을 봅니다. 자갈밭 위로 붉은빛 도는 줄기가 몇 미터씩 달려가고 있으면 달뿌리풀입니다. 갈대는 그 줄기를 진흙 속에 숨겨 둡니다.</p>
 
@@ -18,7 +19,6 @@
 <p>키는 보통 1.5~4m이고 여름이 덥고 땅이 기름지면 6m까지 자랍니다. 그러나 갈대의 진짜 힘은 땅속에 있습니다. 뿌리줄기가 옆으로 뻗으며 마디마다 새 줄기를 올리는데, 조건이 맞으면 한 해에 5m 넘게 나아갑니다. 갯벌에 둥글게 선 갈대 무더기는 이렇게 가운데에서 바깥으로 넓어진 것이 많습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가을 갈대밭" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr5-field.jpg" width="1600" height="1067"/></figure>
 <p>짠물이 드나드는 곳에서도 버틴다는 점이 <a href="/2026/12/typha-orientalis.html">부들</a>이나 줄과 다릅니다. 순천만처럼 강이 바다와 만나는 자리에 갈대밭이 펼쳐지는 까닭입니다. 뿌리 둘레에는 작은 생물이 모여 살며 더러운 물의 찌꺼기를 분해합니다. 그래서 하수를 맑게 하는 인공 습지에 갈대를 심습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈대 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Phragmites_australis-kr6-draw.jpg" width="892" height="1500"/></figure>
 
 <h2>뿌리까지 공기를 보내는 방법</h2>
 <p>진흙 속에는 산소가 거의 없습니다. 그런데 갈대의 뿌리줄기는 1m 깊이에서도 살아 있습니다. 비결은 바람입니다. 살아 있는 잎집은 안과 밖의 습도 차이로 공기를 빨아들여 속 빈 줄기 아래로 밀어 보냅니다. 가만히 스며드는 것보다 다섯 배 넘게 빠릅니다. 밀려 내려간 공기는 뿌리줄기를 지나 지난해의 죽은 줄기로 빠져나옵니다.</p>

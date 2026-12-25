@@ -2,7 +2,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄밀어 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_nagoyae-kr6-side.jpg" width="1400" height="332"/></figure>
 <!--more-->
 
-<h2>뺨의 줄무늬와 푸른 배</h2>
+<h2>줄밀어의 생김새</h2>
 <p>전장은 보통 6~7cm이고 큰 것은 10cm에 이릅니다. 뺨과 아가미덮개에 불규칙한 적갈색 줄이 지나갑니다. 가슴지느러미가 시작되는 자리에는 초승달 모양 무늬가 한 개에서 세 개까지 있고, 꼬리지느러미에는 작은 점이 여섯 줄이나 일곱 줄로 늘어섭니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 줄밀어의 뺨과 가슴지느러미" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_nagoyae-kr6-diag.jpg" width="1400" height="732"/></figure>
 <p>다 자란 줄밀어는 배가 파랗게 변합니다. 푸른빛은 알을 밴 암컷이 더 진합니다. 일본 에히메현의 오즈에서는 이 물고기를 '아오바라'라고 부릅니다. 푸른 배라는 뜻입니다.</p>
@@ -14,14 +14,14 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸빛이 짙어진 줄밀어" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_nagoyae-kr6-palm.jpg" width="1400" height="988"/></figure>
 <p>연구자들은 비늘과 지느러미 줄기의 수도 셉니다. 전남 여수 금오도의 줄밀어는 제1등지느러미의 가시가 6개, 가슴지느러미의 연한 줄기가 18~19개, 옆구리의 비늘이 31~36개였습니다.</p>
 
-<h2>밤에 알을 낳고 수컷이 지키는 습성</h2>
+<h2>줄밀어의 산란</h2>
 <p>2025년에 줄밀어의 산란과 초기 성장을 수조에서 관찰한 논문이 나왔습니다. 수컷 한 마리가 산란할 자리를 차지하면 암컷이 한 마리에서 세 마리까지 들어왔습니다. 알은 자정부터 새벽 3시 사이에 낳았습니다. 암컷들이 사흘까지 한자리에 머문 일도 있었습니다. 알을 다 낳은 뒤에는 수컷이 남아 지켰습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥 위의 줄밀어" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_nagoyae-kr6-hand.jpg" width="1400" height="700"/></figure>
 <p>알은 길쭉한 모양으로 길이 2.65mm, 너비 0.9mm입니다. 26.1℃의 물에서 79시간, 사흘이 조금 지나 깨어났습니다.</p>
 <ul><li>깨어난 직후: 전장 4.35mm.</li><li>3일: 먹이를 먹기 시작합니다.</li><li>43일: 지느러미가 갖추어진 치어가 됩니다. 12.23mm.</li></ul>
 <p>갓 깬 새끼는 물살을 타고 바다로 내려갑니다. 바다에서 작은 플랑크톤을 먹고 자란 뒤 강으로 올라와 바닥 생활을 시작합니다. 이렇게 알을 낳는 일과 상관없이 강과 바다를 오가는 것을 양측회유라고 합니다. 줄밀어가 바다로 바로 이어지는 하천에 많은 것도 이 한살이와 관계가 있습니다.</p>
 
-<h2>나고야에서 온 학명과 한국의 기록</h2>
+<h2>줄밀어의 학명</h2>
 <p>학명은 Rhinogobius nagoyae입니다. 미국의 어류학자 조던과 실이 1906년에 일본 나고야의 표본으로 이름을 붙였습니다. 일본 이름은 '시마요시노보리'이고 '시마'는 줄무늬라는 말입니다.</p>
 <p>우리나라에서는 오랫동안 줄밀어를 밀어로 적었습니다. 두 종이 같은 하천에 살기도 하고 어린 것은 서로 많이 닮아서입니다. 2024년에 금오도의 밀망둑속 물고기를 형태와 유전자로 조사한 연구자들은 이 섬에 줄밀어만 산다는 것을 확인했습니다. 예전에 금오도에서 밀어로 적은 기록도 줄밀어였을 것으로 보았습니다. 오래된 조사표에 적힌 '밀어' 가운데 줄밀어가 더 있을 수 있습니다.</p>
 <p>같은 연구에서 줄밀어는 강원도의 작은 하천부터 전남 완도까지 이어서 나왔습니다. 경남의 줄밀어와 일본 규슈의 줄밀어는 유전자의 차이로 셈하면 약 6만 년 전에 갈라졌습니다. 빙하기에 바다가 물러나면 두 땅의 물고기가 가까워지고, 바닷물이 다시 차면 멀어집니다. 6만 년 전은 마지막 빙하기의 한가운데입니다.</p>

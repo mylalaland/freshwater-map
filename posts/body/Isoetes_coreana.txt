@@ -7,12 +7,12 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물이 얕게 고인 습지에서 자라는 참물부추" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_coreana-kr6-pond.jpg" width="1304" height="1536"/></figure>
 <p>꽃이 피지 않으므로 얼핏 보면 어린 골풀이나 부추로 여기기 쉽습니다. 포기를 살짝 헤쳐 잎의 밑동을 보면 다른 풀과 구별됩니다. 물부추 무리의 잎은 밑동이 넓적하고 희며, 그 안쪽에 포자를 담은 주머니가 들어 있습니다.</p>
 
-<h2>세 갈래로 나뉜 덩이줄기</h2>
+<h2>참물부추의 덩이줄기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가로로 자른 덩이줄기의 단면" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_coreana-kr6-corm.jpg" width="927" height="936"/></figure>
 <p>잎은 땅속의 짧은 덩이줄기에서 나옵니다. 덩이줄기를 가로로 자르면 하얀 살이 세 갈래로 나뉘어 있습니다. 대만과 일본의 물부추 무리도 대개 두세 갈래입니다. 갈래 사이의 골에서 뿌리가 나오고, 묵은 겉살은 까맣게 변해 떨어집니다.</p>
 <p>물부추 무리의 조상은 아주 오래되었습니다. 석탄기에 높이 수십 미터로 숲을 이룬 인목이 가까운 친척입니다. 인목은 모두 사라졌고, 손바닥 두 개 길이의 물부추 무리가 지금까지 남았습니다. 고사리보다 먼저 갈라져 나온 석송 무리에 들며, 전 세계에 180여 종이 있습니다.</p>
 
-<h2>잎 밑동에서 자라는 포자</h2>
+<h2>참물부추의 포자</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎 밑동에 박힌 포자주머니" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_coreana-kr6-spores.jpg" width="690" height="1080"/></figure>
 <p>포자는 두 가지입니다. 바깥쪽 잎에는 큰 포자, 안쪽 잎에는 작은 포자가 생깁니다. 큰 포자는 지름 0.4mm 안팎으로 맨눈에 하얀 모래알처럼 보이고, 작은 포자는 0.03mm 남짓한 가루입니다. 큰 포자에서 난세포가, 작은 포자에서 정자가 만들어집니다. 정자는 물을 헤엄쳐 난세포로 갑니다. 물이 없으면 새 포기가 생기지 못합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎 밑동 안쪽에 붙은 작은 혀 모양 조각" src="https://mylalaland.github.io/freshwater-map/posts/img/Isoetes_coreana-kr6-ligule.jpg" width="921" height="939"/></figure>
@@ -23,7 +23,7 @@
 <table><tr><th>종</th><th>큰 포자의 겉무늬</th><th>염색체 수</th><th>자라는 곳</th></tr><tr><td>참물부추</td><td>닭 볏처럼 솟은 줄</td><td>66개</td><td>본토의 하천과 습지</td></tr><tr><td>제주물부추</td><td>주름</td><td>44개</td><td>제주도</td></tr><tr><td>한라물부추</td><td>가시</td><td>44개</td><td>한라산</td></tr><tr><td>물부추</td><td>그물</td><td>일본의 것은 여러 가지</td><td>옛 기록만 있음</td></tr></table>
 <p>1906년 제주와 남쪽 지방에서 채집된 표본이 있지만 오랫동안 모두 일본 종과 같은 물부추로 불렀습니다. 1986년에 정영호와 최홍근이 큰 포자의 무늬가 다른 것을 찾아 참물부추를 새 종으로 발표했습니다. 2008년에는 제주도의 두 종도 따로 이름을 얻었습니다. 정작 일본과 같은 물부추는 그 뒤 우리나라에서 다시 발견되지 않았습니다.</p>
 
-<h2>두 조상이 섞여 생긴 종</h2>
+<h2>참물부추가 생긴 과정</h2>
 <p>참물부추의 염색체는 66개로, 기본이 되는 11개를 여섯 벌 가지고 있습니다. 두 벌을 가진 대만물부추와 견주면 세 배입니다. 연구자들이 유전자를 읽어 보니 참물부추에는 두 계통의 유전자가 함께 들어 있었습니다. 하나는 대만물부추와 가깝고, 다른 하나는 한라물부추와 가까웠습니다. 서로 다른 물부추가 섞인 뒤 염색체가 불어나면서 새 종이 된 것입니다.</p>
 <p>동아시아 물부추 무리의 먼 조상은 오스트레일리아 쪽에서 온 것으로 추정됩니다. 약 2천만 년도 더 전에 포자가 바다를 건너 옮겨 왔다는 설명입니다. 물새의 발에 묻은 진흙에 포자가 섞여 있었을 수 있습니다.</p>
 

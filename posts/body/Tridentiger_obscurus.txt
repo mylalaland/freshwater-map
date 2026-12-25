@@ -7,19 +7,19 @@
 <p>첫째 등지느러미의 가시는 실처럼 길게 뻗습니다. 비슷한 망둑어와 견줄 때 가장 먼저 보는 곳입니다. 가슴지느러미가 붙은 자리에는 누런 띠가 있습니다. 배지느러미는 둥근 빨판이라 돌 아랫면에도 거꾸로 붙어 있을 수 있습니다. 학명 obscurus는 어둡다는 뜻으로, 우리 이름의 검정과 뜻이 통합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통 속의 검정망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_obscurus-kr6-tank.jpg" width="1400" height="822"/></figure>
 
-<h2>민물검정망둑과 나뉜 해</h2>
+<h2>검정망둑과 민물검정망둑 구별하기</h2>
 <p>오랫동안 강 위쪽에 사는 것과 강어귀에 사는 것을 모두 검정망둑이라고 불렀습니다. 1972년에 일본에서 둘을 나누었고, 강에 사는 쪽이 <a href="/2026/12/tridentiger-brevispinis.html">민물검정망둑</a>이 되었습니다. 그보다 먼저 나온 책에서 '강의 검정망둑'이라고 한 것은 지금의 민물검정망둑일 수 있습니다.</p>
 <table><tr><th>보는 곳</th><th>검정망둑</th><th>민물검정망둑</th></tr><tr><td>첫째 등지느러미 가시</td><td>실처럼 길다</td><td>짧다</td></tr><tr><td>많은 곳</td><td>강어귀, 바닷가</td><td>강과 호수</td></tr></table>
 <p>바닷가 돌 밑에는 <a href="/2026/11/tridentiger-trigonocephalus.html">두줄망둑</a>도 함께 삽니다. 두줄망둑은 검은 줄 두 개가 또렷할 때가 많지만 몸빛이 어두워지면 검정망둑과 닮아 보입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="바닷속 바위에 올라앉은 검정망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_obscurus-kr6-sea.jpg" width="1400" height="910"/></figure>
 
-<h2>제주의 강어귀와 갯바위 웅덩이</h2>
+<h2>검정망둑이 사는 곳</h2>
 <p>2006년에 제주 검정망둑의 번식을 두 곳에서 견준 연구가 나왔습니다. 한 곳은 바닷물과 민물이 섞이는 강어귀, 다른 한 곳은 썰물 때 바위에 남는 웅덩이였습니다.</p>
 <p>강어귀에서는 5월부터 9월까지 알을 낳았습니다. 웅덩이에서는 3월에 시작해 7월에 끝났습니다. 웅덩이는 물이 적어 봄에 빨리 데워집니다. 대신 한여름에는 너무 뜨거워집니다. 조사하던 2004년 여름에는 웅덩이의 물이 30℃를 넘었고, 산란도 일찍 멈췄습니다. 같은 섬 안에서도 물이 데워지는 속도에 따라 번식 시기가 달라진 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앞에서 본 검정망둑의 얼굴" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_obscurus-kr6-face.jpg" width="1400" height="905"/></figure>
 <p>암컷 한 마리가 품은 알은 강어귀에서 1,200~12,000개, 웅덩이에서 2,400~13,900개쯤이었습니다. 몸이 클수록 알이 많았습니다. 웅덩이 쪽은 알을 낳는 기간이 짧지만 한 번에 품는 알의 수는 오히려 많았습니다.</p>
 
-<h2>빈 깡통도 알자리로 쓰는 수컷</h2>
+<h2>검정망둑의 산란</h2>
 <p>수컷은 돌 밑이나 굴 껍데기 속에 자리를 잡습니다. 물에 가라앉은 빈 깡통이나 병에 들어가 알을 지키는 모습도 알려져 있습니다. 입구가 좁고 천장이 있으면 알을 붙이기에 알맞기 때문입니다.</p>
 <p>한 수컷의 자리에 여러 암컷이 차례로 와서 알을 붙입니다. 수컷은 그 알을 모두 지킵니다. 지느러미를 흔들어 새 물을 보내고, 가까이 오는 물고기를 쫓습니다. 일본의 자료는 검정망둑이 대개 한 해를 산다고 적었습니다. 그렇다면 수컷이 알을 지키는 여름은 한 번뿐입니다.</p>
 
@@ -28,7 +28,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="밝은 곳에서 옅어진 검정망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_obscurus-kr6-oblique.jpg" width="1400" height="530"/></figure>
 <p>새끼는 처음에 물에 떠서 지냅니다. 강어귀에서 깨어난 새끼는 바다 쪽으로 나갔다가 자라면서 바닥으로 내려옵니다. 그런데 바다로 나가지 못하는 호수에 자리 잡은 무리도 있습니다. 일본 규슈의 이케다호에 사는 검정망둑은 호수에서 태어나 호수에서 자랍니다. 바다는 꼭 필요한 곳이 아니라, 새끼가 떠다닐 넓은 물이면 되는 모양입니다.</p>
 
-<h2>갈 때 살펴볼 곳</h2>
+<h2>검정망둑을 볼 수 있는 곳</h2>
 <p>강 하구 둑 아래, 갯벌 옆 돌무더기, 항구의 계단 밑이 좋습니다. 썰물 때 물이 발목쯤 남은 곳에서 돌을 하나 들추면 옆 돌로 짧게 도망칩니다. 멀리 가지 않으니 다시 찾기 쉽습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 올라온 옅은 갈색의 검정망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_obscurus-kr6-net.jpg" width="1400" height="557"/></figure>
 <p>돌은 살며시 제자리에 놓는 것이 좋습니다. 5월에서 9월 사이라면 돌 아랫면에 길쭉한 알이 빽빽하게 붙어 있을 수 있습니다. <a href="/2026/11/acanthogobius-flavimanus.html">문절망둑</a>이나 <a href="/2026/11/acanthogobius-hasta.html">풀망둑</a>처럼 먹으려고 잡는 물고기는 아니지만, 강어귀에서는 농어 같은 큰 물고기의 먹이가 됩니다.</p>

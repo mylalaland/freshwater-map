@@ -1,13 +1,13 @@
 <p>생이가래는 물에 떠서 사는 고사리 무리입니다. 꽃이 피지 않고 씨도 없습니다. 잎에 물방울을 떨어뜨리면 젖지 않고 또르르 굴러떨어집니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 생이가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-whole.jpg" width="1400" height="1050"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="생이가래 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr6-draw.jpg" width="1059" height="1500"/></figure>
 <!--more-->
 
 <h2>생이가래의 잎</h2>
 <p>생이가래는 줄기의 마디마다 잎이 세 장씩 납니다. 두 장은 물 위에 떠서 초록색 타원으로 마주 봅니다. 나머지 한 장은 물속으로 늘어져 갈색 실처럼 잘게 갈라집니다. 건져 보면 영락없는 뿌리지만 이것도 잎입니다. 생이가래에는 진짜 뿌리가 없습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="건져 놓은 생이가래. 갈색 실 같은 것이 물속 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-root.jpg" width="1200" height="1152"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 생이가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-whole.jpg" width="1400" height="1050"/></figure>
 <p>물속 잎은 뿌리가 할 일을 대신합니다. 물에 녹은 양분을 빨아들이고, 아래로 늘어져 바람이 불어도 뒤집히지 않게 중심을 잡아 줍니다. 작은 물벌레와 새끼 물고기는 이 갈색 잎 사이에 숨습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="건져 놓은 생이가래. 갈색 실 같은 것이 물속 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr5-root.jpg" width="1200" height="1152"/></figure>
 <p>크기는 물이 넉넉한지에 따라 다릅니다. 물 위 잎 하나는 1~1.5cm쯤이고, 줄기 하나가 10cm 가까이 이어지기도 합니다. <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>처럼 둥근 잎이 흩어져 있는 것이 아니라 새의 깃처럼 줄지어 있으면 생이가래입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="생이가래 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvinia_natans-kr6-draw.jpg" width="1059" height="1500"/></figure>
 
 <h2>물에 젖지 않는 잎</h2>
 <p>잎 표면을 확대하면 작은 돌기가 줄지어 있고 돌기마다 털이 네 가닥씩 돋아 있습니다. 털은 밀랍 같은 물질로 덮여 있어 물을 밀어냅니다. 빗방울은 털끝에 얹혀 있다가 굴러떨어집니다. 물속에 잠깐 눌러도 털 사이에 공기가 남아서 은빛으로 보이고, 손을 떼면 마른 채로 떠오릅니다.</p>

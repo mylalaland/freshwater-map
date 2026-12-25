@@ -2,24 +2,24 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎겨드랑이마다 열매가 달린 뿔말" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-whole.jpg" width="888" height="1369"/></figure>
 <!--more-->
 
-<h2>실처럼 가는 잎과 줄기</h2>
+<h2>뿔말의 생김새</h2>
 <p>줄기는 길이 50cm까지 자라고 가지를 많이 칩니다. 잎은 너비가 0.5mm 안팎으로 실에 가깝습니다. 두 장이나 세 장씩 한자리에서 마주납니다. 잎이 나는 곳에는 얇고 투명한 턱잎이 줄기를 싸고 있습니다.</p>
 <p>바닥으로는 희고 가는 줄기가 기어가며 마디에서 뿌리를 내립니다. 줄기가 끊어져도 마디가 있으면 다시 자랍니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="마디에서 뿌리를 내리며 뻗는 뿔말" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-draw.jpg" width="950" height="1500"/></figure>
 
-<h2>물속에서 하는 꽃가루받이</h2>
+<h2>뿔말의 꽃</h2>
 <p>수꽃과 암꽃이 한 포기에 따로 핍니다. 두 꽃이 같은 잎겨드랑이에 나란히 나는 일이 많습니다. 수꽃은 꽃잎도 꽃받침도 없이 수술 하나가 전부입니다. 암꽃은 작은 컵 모양의 막 안에 암술이 네 개쯤 모여 있습니다. 암술머리는 방패나 깔때기처럼 넓게 벌어집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="암꽃과 그 옆의 수술 하나" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-flower.jpg" width="562" height="900"/></figure>
 <p>물에 뜨는 꽃이삭을 내는 <a href="/2026/10/stuckenia-pectinata.html">솔잎가래</a>나 <a href="/2026/10/ruppia-maritima.html">줄말</a>과 달리, 뿔말의 꽃은 끝까지 물 위로 나오지 않습니다. 꽃가루는 둥글고 때로는 꽃밥 안에서부터 싹이 터 짧은 실 모양이 됩니다. 물에 풀려 떠다니다가 넓은 암술머리에 걸립니다. 바로 옆에 난 암꽃에 닿는 일도 많아 한 포기만 있어도 씨를 맺을 수 있습니다.</p>
 <p>꽃 피는 식물 가운데 꽃가루받이까지 물속에서 마치는 것은 많지 않습니다. <a href="/2026/11/najas-graminea.html">나자스말</a>과 <a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>, 바다의 거머리말이 뿔말과 같은 방법을 씁니다.</p>
 
-<h2>뿔이 달린 열매</h2>
+<h2>뿔말의 열매</h2>
 <p>열매는 두 개에서 다섯 개씩 모여 달립니다. 하나의 길이는 2~3mm이고 조금 휘어 있습니다. 등에는 톱니 같은 돌기가 있고 끝에는 암술대가 남아 뿔이 됩니다. 돌기가 있어 물새의 깃이나 다른 물풀에 잘 걸립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌기와 뿔이 있는 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-fruit.jpg" width="330" height="882"/></figure>
 <p>가는 물풀은 잎만 보면 서로 비슷합니다. 열매가 달린 모양을 보면 나눌 수 있습니다.</p>
 <table><tr><th></th><th>열매가 달리는 모양</th><th>잎이 나는 모양</th></tr><tr><td>뿔말</td><td>잎겨드랑이에 두 개에서 다섯 개, 뿔이 있음</td><td>두세 장이 마주남</td></tr><tr><td>줄말</td><td>긴 자루 끝에 하나씩 달려 우산살처럼 퍼짐</td><td>어긋남</td></tr><tr><td>솔잎가래</td><td>긴 꽃대의 이삭에 층층이 붙음</td><td>어긋남, 밑이 긴 칼집</td></tr><tr><td>나자스말</td><td>잎겨드랑이에 하나, 뿔이 없음</td><td>세 장쯤 모여 나고 톱니가 있음</td></tr></table>
 
-<h2>싹이 트는 물의 조건</h2>
+<h2>뿔말의 씨가 싹트는 조건</h2>
 <p>오스트레일리아에서 뿔말의 씨를 여러 조건에 두고 싹을 틔운 연구가 있습니다. 찬 물에서 싹이 잘 텄고, 미리 추위를 겪게 하면 더 잘 텄습니다. 소금기가 6‰, 바닷물의 6분의 1쯤 되면 싹이 트지 않았습니다. 다 자란 뿔말은 조금 짠 물을 견디지만 씨에서 깨어날 때는 민물에 가까운 물이 필요합니다. 겨울비와 눈 녹은 물로 소금기가 묽어지는 이른 봄이 알맞은 때입니다.</p>
 <p>오래 진흙에 묻혀 있던 씨가 새로 딴 씨보다 싹이 잘 텄습니다. 묻힌 씨는 49%, 새 씨는 36%였습니다. 물이 마르는 해가 있어도 진흙 속의 씨로 이어 갈 수 있습니다.</p>
 <p>미국 동부의 체서피크만에서는 봄 일찍 자라 씨를 떨구고 6월이면 스러집니다. 다른 물풀이 우거지기 전에 한살이를 마치는 것입니다. 물새는 열매뿐 아니라 줄기와 잎도 모두 먹습니다.</p>

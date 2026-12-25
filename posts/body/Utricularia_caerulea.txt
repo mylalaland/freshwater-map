@@ -1,34 +1,35 @@
 <p>이삭귀개는 햇볕이 잘 드는 습지에 사는 통발과의 작은 식충식물입니다. 8~10월에 5~15cm의 가는 꽃대를 세우고 연보라색 꽃을 피웁니다. 벌레를 잡는 주머니는 땅속에 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 이삭귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr6-whole.jpg" width="750" height="1100"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="이삭귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 
 <h2>이삭귀개라는 이름</h2>
 <p>꽃이 지면 꽃받침이 자라서 열매를 감쌉니다. 그 모습이 귀이개의 끝처럼 오목합니다. 같은 무리의 <a href="/2026/10/utricularia-bifida.html">땅귀개</a>는 노란 꽃이 피고 땅에 붙어 자랍니다. 이삭귀개는 꽃과 열매가 꽃대에 이삭처럼 줄지어 달려서 이 이름이 붙었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아래는 열매, 위는 꽃이 달린 꽃대" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr6-stalk.jpg" width="573" height="1100"/></figure>
 
-<h2>연보라색 꽃의 생김새</h2>
+<h2>이삭귀개의 꽃</h2>
 <p>꽃은 3~4mm로 아주 작습니다. 위아래 두 갈래로 갈라진 입술 모양이고 아래쪽이 더 넓습니다. 아래 꽃잎의 가운데는 볼록하고 흰 무늬가 있습니다. 꽃 뒤에는 뾰족한 꿀주머니가 앞쪽으로 뻗습니다. 꽃자루가 거의 없어 꽃이 꽃대에 바짝 붙어 있는 것이 특징입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃대에 바짝 붙은 연보라색 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr6-close.jpg" width="647" height="1100"/></figure>
 <p>땅귀개와 자주땅귀개는 꽃자루가 뚜렷합니다. 세 종은 같은 습지에서 함께 자라기도 합니다.</p>
 <table><tr><th></th><th>이삭귀개</th><th>땅귀개</th><th>자주땅귀개</th></tr><tr><td>꽃 색</td><td>연보라색</td><td>노란색</td><td>옅은 푸른 보라색</td></tr><tr><td>꽃자루</td><td>거의 없음</td><td>있음</td><td>있음</td></tr></table>
 
-<h2>땅속에서 벌레를 잡는 주머니</h2>
+<h2>벌레잡이주머니</h2>
 <p>땅 위에는 길이 몇 mm의 주걱 모양 잎이 드문드문 나옵니다. 그 밑의 젖은 흙 속으로 실 같은 땅속줄기가 뻗고, 여기에 좁쌀보다 작은 벌레잡이주머니가 달립니다. 주머니 안은 물을 뽑아내서 압력이 낮습니다. 입구의 털을 작은 벌레가 건드리면 뚜껑이 열리면서 물과 함께 빨려 들어갑니다. 흙 속의 물에 사는 원생동물과 아주 작은 벌레가 먹이입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 이삭귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr6-whole.jpg" width="750" height="1100"/></figure>
 <p>이삭귀개가 사는 습지는 질소와 인이 매우 적습니다. 벌레에서 모자란 양분을 얻기 때문에 다른 풀이 잘 자라지 못하는 곳에서 살 수 있습니다. 거꾸로 거름기가 많은 물이 들어오면 키 큰 풀에 가려 사라집니다.</p>
 
-<h2>사는 곳의 물과 흙</h2>
+<h2>이삭귀개가 자라는 땅</h2>
 <p>이삭귀개는 물에 깊이 잠기는 곳보다 물이 얕게 배어 있는 곳에서 자랍니다. 산비탈에서 샘물이 스며 나와 흙이 늘 젖어 있는 자리입니다. 둘레에는 끈끈이주걱, 땅귀개, 골풀, 이끼가 함께 납니다. 키 큰 풀이나 나무가 들어오면 그늘이 져서 꽃이 줄어듭니다. 예전에는 사람이 풀을 베고 소를 먹이면서 이런 습지가 트인 채로 남아 있었습니다.</p>
 <p>물길을 돌리거나 등산로가 나면서 습지가 마르는 것이 가장 큰 위험입니다. 뿌리가 없고 땅속줄기가 얕아서 흙이 며칠만 말라도 견디기 어렵습니다. 양산의 화엄늪과 무제치늪은 습지보호지역으로 정해져 정해진 길로만 다닐 수 있습니다.</p>
 
 <h2>한해살이와 여러해살이</h2>
 <p>따뜻한 곳에서는 땅속줄기가 살아남아 여러 해를 삽니다. 우리나라와 일본에서는 겨울에 대부분 죽고 씨에서 다시 나는 한해살이로 봅니다. 씨는 습지의 젖은 흙에 떨어져 봄에 싹이 틉니다. 처음에는 바늘 끝만 한 잎이 나오고, 여름이 지나면서 땅속에 주머니가 늘어납니다. 꽃은 다른 풀이 자라기를 멈추는 늦여름에 올라옵니다. 꽃대에는 비늘 같은 작은 조각만 있고 잎은 달리지 않습니다. 벌레를 잡는 주머니와 꽃이 땅속과 땅 위로 멀리 떨어져 있어서, 꽃가루를 옮기는 곤충이 먹이가 되는 일은 없습니다.</p>
 
-<h2>유전자의 차이가 없는 한국 집단</h2>
+<h2>이삭귀개의 유전자</h2>
 <p>이삭귀개는 아시아의 열대와 오스트레일리아, 아프리카까지 널리 삽니다. 한반도는 북쪽 끝에 가깝습니다. 2017년에 나온 논문은 남부지방 열 곳에서 땅귀개와 이삭귀개의 효소 단백질을 비교했습니다. 놀랍게도 종 안에서 어떤 차이도 나오지 않았습니다.</p>
 <p>연구자들은 빙하기가 끝나고 날이 따뜻해진 뒤 남쪽에서 한 번 들어온 적은 수의 식물이 퍼졌기 때문으로 보았습니다. 씨가 먼지처럼 작아서 물새의 발이나 바람을 따라 멀리 갈 수 있습니다. 유전자의 차이가 적은 식물은 병이나 기후 변화에 한꺼번에 약해질 수 있어 자생지 하나하나가 중요합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란히 핀 두 꽃대" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr6-flower.jpg" width="1110" height="1100"/></figure>
 
-<h2>산지 습지와 섬의 자생지</h2>
+<h2>이삭귀개를 볼 수 있는 곳</h2>
 <p>지도에는 73건이 있습니다. 신안군이 가장 많고 양산의 화엄늪과 무제치늪, 진도, 완도, 함평에 이어집니다. 물이 스며 나오는 산비탈이나 바위 위의 얇은 젖은 흙에 삽니다. 1902년 동래, 1912년 거제도, 1932년 북한산에서 만든 표본도 남아 있습니다. 북한산과 관악산에는 이제 살 만한 습지가 많이 사라졌습니다. 꽃대가 워낙 가늘어서 서서 보면 놓치기 쉽습니다. 9월에 습지의 풀 사이를 낮은 자세로 보면 연보라색 점처럼 보입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Utricularia_caerulea">이삭귀개가 자라는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">땅귀개와 이삭귀개의 유전적 다양성을 조사한 논문(2017)과 위키백과 영어판의 이삭귀개 항목을 읽고 썼습니다.</p>

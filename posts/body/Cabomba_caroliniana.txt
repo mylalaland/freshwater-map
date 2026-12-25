@@ -2,7 +2,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속잎과 물 위로 올라온 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-whole.jpg" width="894" height="1500"/></figure>
 <!--more-->
 
-<h2>부채처럼 갈라진 물속잎</h2>
+<h2>어항마름의 물속잎</h2>
 <p>줄기에 잎이 두 장씩 마주 붙습니다. 잎자루 끝에서 다섯에서 일곱 갈래로 나뉘고, 갈래마다 다시 두 갈래씩 여러 번 갈라집니다. 다 펴진 잎은 폭이 5cm쯤인 부채나 둥근 솔 모양입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="두 갈래로 거듭 갈라진 물속잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-leaf.jpg" width="636" height="572"/></figure>
 <p>줄기는 보통 1~2m이고 깊은 곳에서는 10m까지 자란 것도 있습니다. 온몸에 미끈미끈한 점액이 덮여 있습니다. 순채의 어린잎이 우무 같은 점액에 싸인 것과 닮은 점입니다. 초록색이 흔하지만 볕이 세면 붉은 갈색이 됩니다.</p>
@@ -10,14 +10,14 @@
 <p><a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>이나 <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>와 헷갈리기 쉽습니다. 세 가지는 잎이 붙는 방법을 보면 나눌 수 있습니다.</p>
 <table><tr><th></th><th>어항마름</th><th>붕어마름</th><th>이삭물수세미</th></tr><tr><td>한 마디의 잎</td><td>두 장이 마주 남</td><td>여러 장이 돌려남</td><td>네 장이 돌려남</td></tr><tr><td>잎의 모양</td><td>자루가 있는 부채</td><td>한두 번 갈라진 바늘</td><td>깃털</td></tr><tr><td>뿌리</td><td>있음</td><td>없음</td><td>있음</td></tr><tr><td>꽃</td><td>흰색, 6~15mm</td><td>눈에 띄지 않음</td><td>물 위의 작은 이삭</td></tr></table>
 
-<h2>꽃 필 때만 나오는 뜬 잎</h2>
+<h2>어항마름의 꽃과 뜬 잎</h2>
 <p>여름에 꽃이 필 무렵이면 줄기 끝에 다른 모양의 잎이 몇 장 나옵니다. 길이 1~3cm의 좁은 잎이 물에 뜹니다. 잎자루는 가장자리가 아니라 뒷면 가운데에 붙습니다. 꽃은 이 잎의 겨드랑이에서 한 송이씩 올라옵니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃 한 송이와 안쪽, 바깥쪽 꽃잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-flower.jpg" width="647" height="715"/></figure>
 <p>꽃은 희고 가운데가 노랗습니다. 꽃잎처럼 보이는 조각이 여섯 장입니다. 안쪽 석 장의 밑에는 귀처럼 생긴 돌기가 한 쌍 있고 여기에서 꿀이 나옵니다. 꽃은 이틀 동안 핍니다. 첫날에는 암술이 먼저 익고, 둘째 날에는 수술대가 길어지면서 꽃가루가 나옵니다. 주로 작은 파리가 찾아와 꽃가루를 옮깁니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="암술 세 개가 자란 어린 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-fruit.jpg" width="482" height="900"/></figure>
 <p>열매에는 겉에 돌기가 난 타원형 씨가 들어 있습니다. 옮겨 심은 나라에서는 씨보다 줄기로 늘어나는 일이 훨씬 많습니다.</p>
 
-<h2>끊어진 줄기로 퍼지는 물풀</h2>
+<h2>어항마름의 번식</h2>
 <p>늦여름이 되면 줄기가 잘 부러집니다. 떨어진 도막은 물에 떠서 6주에서 8주를 살고, 마디에서 뿌리를 내려 새 포기가 됩니다. 배나 그물에 걸려 다른 호수로 옮겨지기도 합니다. 물이 얼어도 얼음 밑에서 푸른 채로 겨울을 납니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 밑동에서 나온 수염뿌리" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-root.jpg" width="900" height="817"/></figure>
 <p>오스트레일리아에는 1967년에 들어왔습니다. 퀸즐랜드의 맥도널드 호수에서는 하루에 5cm씩 자란 기록이 있습니다. 수돗물로 쓰는 저수지를 메우고 토종 물풀을 밀어내서 나라에서 특별히 관리하는 잡초로 정했습니다. 요즘은 남아메리카에서 이 풀만 먹는 작은 바구미를 들여와 시험하고 있습니다. 애벌레가 줄기 속을 파먹어 줄기를 무너뜨립니다. 유럽연합은 사고파는 것을 막았습니다.</p>
@@ -26,7 +26,7 @@
 <p>일본에는 1929년에 도쿄의 고이시카와 식물원에서 처음 들여왔습니다. 들여온 사람이 하늘하늘한 잎을 보고 날개옷 물풀이라는 뜻의 하고로모모라는 이름을 붙였습니다. 1950년에는 도쿄 가까운 못에서 저절로 자라는 것이 발견되었습니다. 지금은 홋카이도에서 규슈까지 퍼졌고 중점 대책 외래종으로 올라 있습니다.</p>
 <p>어항의 물을 갈면서 남은 줄기를 도랑에 버린 것이 퍼진 길로 꼽힙니다. 값이 싸고 금붕어와 함께 팔려서 기르는 집이 많았습니다.</p>
 
-<h2>우리나라에서 나온 곳</h2>
+<h2>우리나라의 어항마름</h2>
 <p>민물고기 분포 지도에는 1건이 있습니다. 2018년 봄 하천 생물 조사에서 화순 지석천에서 나왔습니다. 지석천은 영산강으로 들어가는 큰 내입니다. 다른 해의 같은 자리 조사에는 이름이 보이지 않습니다. 자리를 잡고 퍼진 것인지, 버린 줄기가 떠내려가다 걸린 것인지는 이 기록만으로 알 수 없습니다.</p>
 <p>우리나라의 외래식물 목록에도 이름이 있습니다. 일본에서는 추운 홋카이도에서도 나왔으므로 우리나라의 못과 느린 내에서도 충분히 겨울을 날 수 있습니다. <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a> 무리의 외래종인 <a href="/2026/10/myriophyllum-aquaticum.html">앵무새깃</a>이 남부의 하천에 퍼진 길도 비슷했습니다.</p>
 <p>어항을 치울 때 남은 카봄바는 햇볕에 바싹 말려 쓰레기로 버리십시오. 짧은 도막에도 마디가 있으면 살아날 수 있습니다. 하천에서 부채 모양의 잎이 마주 난 풀을 보았다면 마디 하나와 잎 한 장이 함께 나오게 사진을 찍어 두면 됩니다. 흰 꽃까지 있으면 다른 물풀과 헷갈릴 일이 없습니다.</p>

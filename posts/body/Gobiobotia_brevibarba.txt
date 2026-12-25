@@ -7,27 +7,27 @@
 <p>수염은 네 쌍인데 아주 짧습니다. 학명 brevibarba가 짧은 수염이라는 뜻입니다. 입가에 한 쌍, 턱 밑에 세 쌍이 있습니다. 배에는 비늘이 없습니다. 속 이름 Gobiobotia는 모샘치 무리의 이름 Gobio와 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>를 닮은 물고기 Botia를 합친 말입니다. 돌상어는 미꾸리가 아니라 <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리에 들어가며, <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>나 모샘치와 가깝습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손 위에 올린 돌상어의 노란 지느러미" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobiobotia_brevibarba-kr6-hand.jpg" width="1400" height="576"/></figure>
 
-<h2>물살 속에서 버티는 몸</h2>
+<h2>센 물살에 맞는 몸</h2>
 <p>돌상어가 사는 여울에서는 어른도 다리에 힘을 주어야 서 있을 수 있습니다. 돌상어는 헤엄쳐서 버티지 않고 바닥에 붙습니다. 넓은 가슴지느러미를 옆으로 펴고 납작한 배를 돌에 대면 물이 몸을 위에서 눌러 줍니다. 위에서 보면 앞이 뾰족하고 옆으로 지느러미가 퍼져 있어서, 물이 머리 옆으로 갈라져 지나갑니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 비스듬히 본 돌상어" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobiobotia_brevibarba-kr6-oblique.jpg" width="1400" height="1074"/></figure>
 <p>움직일 때는 돌에서 돌로 짧게 튀듯이 옮겨 갑니다. 물 가운데로 떠올라 오래 헤엄치는 일은 드뭅니다. 돌 사이에 사는 물속 곤충의 애벌레를 먹습니다. 바닥에 가만히 있으면 얼룩무늬가 자갈과 섞여 찾기 어렵습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 바닥에 붙은 돌상어" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobiobotia_brevibarba-kr6-bottom.jpg" width="1400" height="751"/></figure>
 
-<h2>꾸구리와 돌상어</h2>
+<h2>꾸구리와 돌상어 구별하기</h2>
 <p>같은 속의 <a href="/2026/11/gobiobotia-macrocephala.html">꾸구리</a>도 여울에 살고 생김새가 비슷합니다. 꾸구리는 눈꺼풀이 있어서 밝은 곳에서 눈을 가늘게 닫습니다. 돌상어에는 그런 눈꺼풀이 없습니다. 꾸구리는 옆구리의 어두운 띠가 굵고 뚜렷하며 돌상어는 무늬가 잘게 흩어집니다.</p>
 <table><tr><th>보는 곳</th><th>돌상어</th><th>꾸구리</th></tr><tr><td>눈꺼풀</td><td>없음</td><td>있음</td></tr><tr><td>수염</td><td>아주 짧다</td><td>더 길다</td></tr><tr><td>알 지름</td><td>1.24mm</td><td>0.89mm</td></tr><tr><td>23℃ 안팎에서 깨는 시간</td><td>120시간</td><td>107시간</td></tr></table>
 <p><a href="/2026/10/gobiobotia-naktongensis.html">흰수마자</a>도 같은 속입니다. 흰수마자는 고운 모래가 깔린 곳에 살아서 돌상어와 자리가 겹치지 않습니다. 한 무리의 물고기가 돌과 모래로 나뉘어 산다고 볼 수 있습니다.</p>
 
-<h2>홍천강에서 살핀 돌상어의 봄</h2>
+<h2>돌상어의 산란</h2>
 <p>2001년에 홍천강의 돌상어를 조사한 논문이 나왔습니다. 돌상어는 깊이 20~50cm, 물살이 초속 0.6~1.3m인 여울에 있었습니다. 1초에 1m라면 빠르게 걷는 사람보다 조금 느린 정도입니다. 얕은 물에서 이 속도면 물결이 하얗게 부서집니다. 꾸구리가 사는 자리는 초속 0.4~1.2m로 조사되었으니, 돌상어가 조금 더 센 물살까지 들어가는 편입니다. 두 물고기는 같은 여울에서 함께 나오기도 합니다.</p>
 <p>산란은 5월, 물이 18~20℃일 때였습니다. 암컷 한 마리가 품은 알은 평균 2,040개였습니다. 같은 때 강에서는 <a href="/2026/12/coreoperca-herzi.html">꺽지</a>와 <a href="/2026/12/liobagrus-andersoni.html">퉁가리</a>도 번식을 준비합니다.</p>
 
-<h2>어미의 무늬를 갖추기까지 100일</h2>
+<h2>알과 새끼의 성장</h2>
 <p>2011년에는 알이 깨어나서 자라는 모습을 살핀 연구가 나왔습니다. 23℃에서 120시간, 닷새 만에 새끼가 나왔습니다. 길이는 5.5mm였습니다. 보름이 지나자 지느러미 살이 다 생겼고, 100일이 되자 어미와 같은 무늬가 나타났습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="이끼 낀 돌처럼 녹갈색인 돌상어" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobiobotia_brevibarba-kr6-green.jpg" width="1400" height="960"/></figure>
 <p>사람 손으로 새끼를 길러 내는 방법을 알아 두면 줄어든 강에 다시 풀어 줄 수 있습니다. 다만 풀어 줄 여울이 남아 있어야 합니다.</p>
 
-<h2>돌상어라는 이름과 멸종위기</h2>
+<h2>돌상어의 이름과 보호</h2>
 <p>돌 틈에 살고, 뾰족한 주둥이와 납작한 배가 상어를 떠올리게 해서 붙은 이름으로 보입니다. 1935년에 모리 다메조가 새로운 종으로 발표했습니다. 상어처럼 큰 물고기를 떠올렸다가 손가락만 한 크기를 보고 놀라는 사람이 많습니다.</p>
 <p>돌상어가 줄어든 가장 큰 원인은 여울이 없어진 것입니다. 보를 쌓으면 위쪽은 물이 깊어지고 느려집니다. 공사장에서 흙탕물이 내려오면 돌 틈이 막힙니다. 강바닥의 자갈을 퍼내도 마찬가지입니다. 강에 물이 많아도 얕고 빠른 곳이 없으면 돌상어는 살지 못합니다.</p>
 <p>허가 없이 잡으면 처벌을 받습니다. 족대질을 하다가 배가 납작하고 수염이 짧은 물고기가 들어왔다면 그 자리에서 바로 놓아주어야 합니다. 이 글과 지도에는 자세한 지점을 적지 않았습니다.</p>

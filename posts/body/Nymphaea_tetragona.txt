@@ -1,13 +1,13 @@
 <p>수련은 물 위에 둥근 잎을 띄우고 희거나 붉은 꽃을 피우는 물풀입니다. 연못에서 흔히 보지만 대부분은 외국에서 들여온 수련입니다. 우리나라에 저절로 자라는 것은 꽃과 잎이 작은 꼬마수련과 각시수련이며 아주 드뭅니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬마수련의 흰 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_tetragona-kr5-flower.jpg" width="1200" height="1039"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수련 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_tetragona-kr6-draw.jpg" width="1238" height="1348"/></figure>
 <!--more-->
 
 <h2>수련의 생김새</h2>
 <p>뿌리줄기는 진흙 속에 있고 거기서 긴 잎자루가 물낯까지 올라옵니다. 잎은 둥글고 한쪽이 깊게 갈라져 말굽처럼 보입니다. 잎의 윗면은 물이 묻지 않고, 숨구멍도 물에 닿지 않는 윗면에 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한쪽이 갈라진 둥근 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_tetragona-kr5-leaf.jpg" width="1300" height="975"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬마수련의 흰 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_tetragona-kr5-flower.jpg" width="1200" height="1039"/></figure>
 <p>꽃은 꽃자루 하나에 한 송이씩 달려 물낯에 뜹니다. 꽃받침은 네 장이고 꽃잎이 그 안쪽에 여러 겹 있습니다. 가운데에는 노란 수술이 많고, 그 안에 접시처럼 납작한 암술머리가 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한쪽이 갈라진 둥근 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_tetragona-kr5-leaf.jpg" width="1300" height="975"/></figure>
 <p>수련의 '수'는 물 수(水)가 아니라 잠잘 수(睡)입니다. 꽃이 낮에 열렸다가 저녁이면 닫히기 때문에 잠자는 <a href="/2026/12/nelumbo-nucifera.html">연꽃</a>이라는 이름이 붙었습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수련 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_tetragona-kr6-draw.jpg" width="1238" height="1348"/></figure>
 
 <h2>연못에서 보는 수련의 종류</h2>
 <p>2014년부터 두 해 동안 국립생물자원관과 대구대학교 연구팀이 전국의 수련 62곳을 조사했습니다. 결과는 이렇습니다.</p>

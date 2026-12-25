@@ -7,14 +7,14 @@
 <p>삼척 호산천에서 잡은 가장 큰 검정꾹저구는 꼬리지느러미를 뺀 길이가 10.5cm였습니다. 작은 하천의 망둑어로는 큰 편입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미를 편 검정꾹저구를 비스듬히 본 모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-oblique.jpg" width="1400" height="1075"/></figure>
 
-<h2>꾹저구 세 종의 구별</h2>
+<h2>비슷한 꾹저구 구별하기</h2>
 <p>우리나라에는 꾹저구 무리가 일곱 종 삽니다. 2010년에 표본을 모두 다시 살펴 정리한 결과입니다. 강에서 서로 헷갈리는 것은 꾹저구, 검정꾹저구, 무늬꾹저구 세 종입니다.</p>
 <table><tr><th>이름</th><th>첫째 등지느러미 뒤쪽의 검은 점</th><th>잡힌 것 가운데 큰 것</th></tr><tr><td>꾹저구</td><td>또렷하다</td><td>10.5cm</td></tr><tr><td>검정꾹저구</td><td>없다</td><td>10.5cm</td></tr><tr><td>무늬꾹저구</td><td>있다</td><td>8.5cm 이하</td></tr></table>
 <p>등지느러미를 펴서 뒤쪽 끝을 보는 것이 가장 빠릅니다. 검은 점이 뚜렷하면 꾹저구나 무늬꾹저구이고, 점이 없으면 검정꾹저구입니다. 길이는 삼척 호산천에서 조사한 값이고 꼬리지느러미를 빼고 잰 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 검정꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-hand.jpg" width="1400" height="1021"/></figure>
 <p>2001년에 이 세 종을 조사한 논문에는 검정꾹저구와 무늬꾹저구의 학명이 정해지지 않은 채 번호로 적혀 있습니다. 가까운 강에 흔한 물고기인데도 이름이 자리 잡은 것은 얼마 되지 않았습니다.</p>
 
-<h2>봄에 달라지는 암컷과 수컷의 빛깔</h2>
+<h2>검정꾹저구의 암컷과 수컷</h2>
 <p>물고기는 대개 수컷이 화려해집니다. 꾹저구 무리는 암컷도 뚜렷하게 바뀝니다. 알 낳을 때가 되면 검정꾹저구 암컷의 머리 아래와 배지느러미가 검어지고, 첫째 등지느러미 바깥쪽 3분의 1도 검게 물듭니다. 배는 짙은 노란색이 됩니다. 수컷은 머리 아래와 배지느러미, 뒷지느러미가 노랗게 바뀝니다.</p>
 <p>몸의 비율도 다릅니다. 수컷은 머리와 위턱이 길고, 암컷은 배가 높습니다. 위턱을 보면 가장 쉽습니다. 수컷의 위턱은 눈 뒤쪽을 훨씬 넘어갑니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얼룩무늬가 드러난 검정꾹저구의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-palm.jpg" width="1400" height="622"/></figure>

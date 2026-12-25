@@ -1,5 +1,5 @@
 <p>벗풀은 잎이 화살촉처럼 생긴 논풀입니다. 위로 뾰족한 잎 하나와 아래로 갈라진 두 갈래가 있어서 멀리서도 알아볼 수 있습니다. 한여름부터 하얀 꽃잎 세 장의 꽃이 층층이 핍니다. 농부에게는 뽑아도 다시 나는 잡초이고, 가까운 친척은 설날 상에 오르는 채소입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="논가에 핀 벗풀" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_trifolia-kr5-whole.jpg" width="1400" height="1050"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="벗풀" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_trifolia-kr5-art.jpg" width="1402" height="1410"/></figure>
 <!--more-->
 
 <h2>벗풀의 잎</h2>
@@ -10,6 +10,7 @@
 
 <h2>벗풀의 암꽃과 수꽃</h2>
 <p>꽃은 꽃줄기 마디마다 세 송이씩 돌려납니다. 아래쪽은 암꽃이고 위쪽은 수꽃입니다. 암꽃은 가운데에 초록색 둥근 덩어리가 있고, 수꽃에는 노란 수술이 모여 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="논가에 핀 벗풀" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_trifolia-kr5-whole.jpg" width="1400" height="1050"/></figure>
 <p>피는 순서도 아래에서 위입니다. 중국 후베이와 후난의 벗풀을 살핀 연구를 보면, 꽃줄기 하나에 암꽃이 1~3송이 있고 반나절 동안만 핍니다. 암꽃이 지고 나면 수꽃 1~24송이가 사흘에서 닷새에 걸쳐 핍니다. 암꽃이 필 때 같은 줄기의 수꽃은 아직 봉오리이므로 자기 꽃가루를 받지 않습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="벗풀의 수꽃과 초록 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_trifolia-kr5-flower.jpg" width="1300" height="629"/></figure>
 <p>꽃을 찾는 곤충은 파리와 벌, 꽃등에입니다. 2006년에 암꽃과 수꽃의 수를 똑같이 맞추어 놓고 곤충이 어디로 가는지 본 실험이 있습니다. 곤충은 수꽃을 더 좋아했습니다. 수꽃에는 먹을 꽃가루가 있기 때문일 것입니다. 암꽃은 여러 송이가 한꺼번에 피어 있을수록 곤충이 자주 왔습니다. 암꽃이 반나절에 몰아서 피는 것이 도움이 되는 셈입니다.</p>

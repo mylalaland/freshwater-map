@@ -1,13 +1,13 @@
 <p>부레옥잠은 뿌리를 땅에 박지 않고 물에 떠서 사는 풀입니다. 잎자루가 공처럼 부풀어 있고 그 안에 공기가 들어 있습니다. 여름에 연보라색 꽃을 피워 연못에 많이 띄웁니다. 우리나라에서는 겨울에 얼어 죽지만, 따뜻한 나라에서는 뱃길을 막을 만큼 불어나는 풀입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 부레옥잠" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr5-whole.jpg" width="1400" height="1050"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부레옥잠 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr6-draw.jpg" width="998" height="1500"/></figure>
 <!--more-->
 
 <h2>부레옥잠의 잎자루와 뿌리</h2>
 <p>잎자루를 잘라 보면 속이 스펀지처럼 구멍이 숭숭 나 있습니다. 구멍마다 공기가 차 있어 물에 뜹니다. 물고기의 부레와 같은 일을 한다고 해서 부레옥잠이라는 이름이 붙었습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="둥글게 부푼 부레옥잠의 잎자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr5-bulb.jpg" width="1200" height="1601"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 부레옥잠" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr5-whole.jpg" width="1400" height="1050"/></figure>
 <p>잎자루의 모양은 자리에 따라 달라집니다. 물 위에 띄엄띄엄 떠 있으면 짧고 둥글게 부풉니다. 여러 포기가 빽빽하게 모이면 볕을 더 받으려고 길게 자라고 부푼 곳도 거의 없어집니다. 붐비는 곳에서는 서로 기대어 서 있으므로 뜨는 힘이 덜 필요합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="둥글게 부푼 부레옥잠의 잎자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr5-bulb.jpg" width="1200" height="1601"/></figure>
 <p>물속으로는 검보라색 뿌리가 수염처럼 늘어집니다. 뿌리에 잔털이 많아서 물에 떠다니는 찌꺼기가 잘 걸리고, 작은 물고기와 새우가 그 사이에 숨습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부레옥잠 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr6-draw.jpg" width="998" height="1500"/></figure>
 
 <h2>부레옥잠의 꽃</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부레옥잠의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Pontederia_crassipes-kr5-flower.jpg" width="1300" height="976"/></figure>

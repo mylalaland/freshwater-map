@@ -1,5 +1,5 @@
 <p>이름이 한 글자입니다. 줄. 물가에 벼보다 크고 <a href="/2026/12/phragmites-australis.html">갈대</a>보다 부드러운 풀이 허리 넘게 우거져 있으면 줄일 때가 많습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 우거진 줄" src="https://mylalaland.github.io/freshwater-map/posts/img/Zizania_latifolia-kr5-whole.jpg" width="1400" height="934"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄" src="https://mylalaland.github.io/freshwater-map/posts/img/Zizania_latifolia-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 
 <h2>줄과 갈대 구별하기</h2>
@@ -13,6 +13,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 줄 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Zizania_latifolia-kr5-grain.jpg" width="1200" height="800"/></figure>
 <p>열매는 길쭉하고 껍질을 벗기면 검은빛이 돕니다. 이것이 고미(菰米), 옛 중국에서 여섯 곡식의 하나로 꼽던 쌀입니다. 당나라 시인 두보는 가을 연못을 노래하며 물결에 떠도는 고미가 검은 구름처럼 가라앉는다고 썼습니다. 북아메리카 원주민이 카누를 타고 거두던 '와일드 라이스'는 줄의 바다 건너 사촌입니다. 마트에서 파는 길고 까만 쌀이 그것입니다.</p>
 <p>맛이 좋은데 왜 논에서 사라졌을까요. 줄의 낟알은 익는 대로 하나씩 떨어집니다. 한 이삭이 다 익기를 기다리면 절반은 이미 물속에 있습니다. 사람은 떨어지지 않는 벼를 골라 길렀고, 줄은 야생으로 남았습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 우거진 줄" src="https://mylalaland.github.io/freshwater-map/posts/img/Zizania_latifolia-kr5-whole.jpg" width="1400" height="934"/></figure>
 
 <h2>줄기를 먹는 채소, 교백</h2>
 <p>중국에서는 줄을 다른 까닭으로 기릅니다. 교백(茭白)이라고 하는 채소입니다. 껍질을 벗긴 모양이 죽순을 닮았습니다. 깜부기균의 하나인 <i>Ustilago esculenta</i>가 줄기 속에 들어가면 줄기 밑동이 어린아이 팔뚝만큼 부풀고 희고 아삭해집니다. 그 대신 꽃을 피우지 못합니다. 곡식이던 풀이 병에 걸려 채소가 된 것입니다. 약 이천 년 전부터 농부들은 잘 부푸는 포기를 골라 뿌리를 나누어 심었습니다. 풀을 길들이면서 곰팡이까지 함께 길들였습니다.</p>

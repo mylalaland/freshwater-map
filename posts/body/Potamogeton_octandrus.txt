@@ -1,8 +1,8 @@
 <p>애기가래는 연못과 느린 도랑에서 자라는 작은 물풀입니다. 물 위에는 손톱만 한 타원형 잎이 뜨고, 물속에는 실처럼 가는 잎이 엉켜 있습니다. <a href="/2026/11/potamogeton-distinctus.html">가래</a>를 줄여 놓은 듯하다고 하여 애기가래라고 합니다. 아프리카에서 아시아를 지나 오스트레일리아까지 널리 퍼져 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 잎을 띄운 애기가래 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_octandrus-kr6-whole.jpg" width="1400" height="839"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="애기가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_octandrus-kr5-art.jpg" width="1510" height="1132"/></figure>
 <!--more-->
 
-<h2>두 가지로 나는 잎</h2>
+<h2>물 위의 잎과 물속의 잎</h2>
 <p>물에 뜨는 잎은 길이 1.5~3cm이고 너비는 1cm 안팎입니다. 끝이 뾰족하고 윗면이 연한 녹색이며, 나란히 뻗은 잎맥이 여러 줄 보입니다. 꽃이 필 무렵 꽃이삭 바로 아래에 두 장씩 마주납니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물방울이 맺힌 애기가래의 뜨는 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_octandrus-kr6-leaf.jpg" width="1400" height="1048"/></figure>
 <p>물속의 잎은 너비가 1mm도 안 됩니다. 길이는 2~6cm이고 부드러워 물 밖으로 꺼내면 줄기에 달라붙습니다. 봄부터 초여름까지는 물속 잎만 있어서 <a href="/2026/10/potamogeton-pusillus.html">실말</a>이나 <a href="/2026/11/najas-graminea.html">나자스말</a>로 잘못 보기 쉽습니다. 두 가지 잎 사이에는 반쯤 넓어진 중간 모양의 잎도 납니다.</p>
@@ -11,6 +11,7 @@
 
 <h2>애기가래의 꽃과 열매</h2>
 <p>꽃은 6월부터 9월까지 핍니다. 뜨는 잎 겨드랑이에서 꽃대가 1~2cm 올라오고, 꽃이 몇 송이씩 층을 지어 붙습니다. 꽃잎이 없고 빛깔도 연두색이어서 눈에 잘 띄지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 잎을 띄운 애기가래 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_octandrus-kr6-whole.jpg" width="1400" height="839"/></figure>
 <p>학명의 octandrus는 수술이 여덟이라는 뜻입니다. 가래속의 꽃은 수술이 넷이니 이름과 실제가 맞지 않습니다. 한번 정한 학명은 뜻이 틀려도 고치지 않는 것이 원칙이라 그대로 씁니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손가락 위의 애기가래 열매 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_octandrus-kr6-fruit.jpg" width="1384" height="1100"/></figure>
 <p>열매는 길이 2mm쯤이고 둥글납작합니다. 배 쪽은 거의 곧고 등 쪽에는 잔물결 같은 턱이 있습니다. 끝에는 짧은 부리가 남습니다. 여름이 끝나면 줄기 하나에 열매 이삭이 여럿 달리고, 익은 열매는 바닥으로 가라앉습니다.</p>
@@ -21,11 +22,11 @@
 <table><tr><th>종류</th><th>뜨는 잎</th><th>열매</th></tr><tr><td>애기가래</td><td>길이 1.5~3cm</td><td>등이 매끈하거나 잔물결 모양, 짧은 부리</td></tr><tr><td>가는가래</td><td>길이 1.5~3cm</td><td>등에 볏 같은 돌기, 긴 부리</td></tr><tr><td>가래</td><td>길이 5~10cm</td><td>등에 낮은 턱</td></tr><tr><td>실말</td><td>없음</td><td>작고 둥글며 매끈함</td></tr></table>
 <p>일본에서는 애기가래와 실말 사이에 생긴 잡종도 알려졌습니다. 뜨는 잎이 드물게 나고 열매가 잘 여물지 않는 포기가 있으면 잡종일 수 있습니다.</p>
 
-<h2>씨와 겨울눈으로 겨울을 나는 풀</h2>
+<h2>애기가래의 겨울나기</h2>
 <p>가을이 되면 줄기 끝에 잎이 촘촘히 모여 겨울눈이 됩니다. 몸은 삭아 없어지고 겨울눈은 바닥에 떨어져 봄을 기다립니다. 씨도 진흙 속에 묻혀 겨울을 납니다. 물이 마르는 해에는 겨울눈이 죽어도 씨가 남습니다. 준설을 하거나 물을 새로 댄 못에서 갑자기 나타나는 것은 이 씨 덕분입니다.</p>
 <p>줄기가 약해 물살이 센 강에서는 살지 못합니다. 작은 하천에서는 보 위쪽이나 물풀 무리 뒤처럼 물이 느려지는 자리에 모여 있습니다. 물이 고이거나 천천히 흐르고 깊이가 1m를 넘지 않는 곳을 좋아합니다. 잎이 물낯을 드문드문 덮으므로 햇빛이 물속까지 들어갑니다. <a href="/2026/11/oryzias-latipes.html">송사리</a>와 <a href="/2026/11/aphyocypris-chinensis.html">왜몰개</a>는 실 같은 잎 사이에 숨고, 실잠자리는 뜬 잎에 앉아 물속 줄기에 알을 낳습니다. 작은 우렁이도 잎 뒷면에 붙어 지냅니다.</p>
 
-<h2>애기가래의 옛 기록과 요즘 기록</h2>
+<h2>애기가래를 볼 수 있는 곳</h2>
 <p>민물고기 분포 지도에는 81건이 있습니다. 1900년대와 1910년대의 표본이 여섯 건이고 1930년대와 1960년대 표본도 있습니다. 2010년 이후에는 서른여덟 건이 나왔습니다. 수원 서호천, 창원 사림지, 상주 공검지, 고창 운곡습지, 합천 정양늪, 제주 옹포천에 기록이 있습니다. 서울 중랑천과 성남 운중천처럼 도시의 하천에도 있습니다.</p>
 <p>7월과 8월에 연잎이 덮지 않은 얕은 못 가장자리를 보면 찾을 수 있습니다. 물이 맑으면 둑에서도 보입니다. <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>보다 크고 길쭉한 잎이 줄지어 떠 있으면 하나를 살며시 들어 보세요. 실 같은 물속 잎이 딸려 올라오고, 열매가 있으면 이름까지 확인됩니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Potamogeton_octandrus">애기가래가 자란 못과 도랑을 지도에서 보기 →</a></p>

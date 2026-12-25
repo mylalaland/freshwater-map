@@ -7,7 +7,7 @@
 <p>비늘이 아주 잘아서 손에 올리면 매끈합니다. 등지느러미가 시작되는 자리의 검은 점은 물 밖에서 내려다봐도 보입니다. 계곡에서 만난 작은 물고기가 금강모치인지 버들치인지 알고 싶다면 이 점부터 찾으면 됩니다. <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>에는 이 점과 주황 띠가 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손 위에서 등지느러미 점이 보이는 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-hand.jpg" width="1400" height="705"/></figure>
 
-<h2>옛 책에 따로 적히지 않은 금강모치</h2>
+<h2>금강모치라는 이름</h2>
 <p>서유구가 쓴 『난호어목지』와 『전어지』에는 버들치가 나옵니다. 금강모치로 볼 만한 이름은 보이지 않습니다. 크기와 사는 곳이 비슷하니 옛사람들은 둘을 함께 버들치로 불렀을 수 있습니다.</p>
 <p>학명도 여러 번 바뀌었습니다. 예전에는 <a href="/2026/10/phoxinus-phoxinus.html">연준모치</a>와 같은 속에 넣어 Phoxinus라고 적었고, 지금은 버들치와 같은 속에 넣어 Rhynchocypris로 적는 일이 많습니다. 종 이름 kumgangensis는 금강산에서 온 말입니다.</p>
 
@@ -16,7 +16,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="계곡 바위 사이를 헤엄치는 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-stone.jpg" width="1400" height="656"/></figure>
 <p>동해로 흐르는 고성 남강에도 삽니다. 연구자들은 하천쟁탈로 설명합니다. 물이 땅을 깎다가 옆 강의 상류를 빼앗아 오는 일입니다. 물길이 바뀔 때 그 안에 살던 금강모치도 함께 넘어갔다는 것입니다. 작은 물고기가 사는 곳을 보고 옛날 강이 어떻게 흘렀는지 짐작할 수 있습니다.</p>
 
-<h2>봄에 자갈 속으로 들어가는 산란</h2>
+<h2>금강모치의 산란</h2>
 <p>남한강과 북한강 상류를 조사한 연구가 산란 모습을 자세히 적었습니다. 때는 4월 초에서 5월 중순, 물은 11~14℃였습니다. 깊이 35cm쯤 되고 지름 2~6cm 자갈이 깔린 여울이었습니다.</p>
 <p>금강모치는 자갈 위에 알을 뿌리지 않습니다. 여러 마리가 바닥 속 5~15cm까지 파고들어 그 안에서 알을 낳습니다. 한 무리에 암컷이 하나면 수컷은 일곱쯤이었습니다. 암컷 한 마리의 알은 평균 1,616개였습니다. 자갈 틈에는 찬물이 흐르고, 알은 떠내려가거나 다른 물고기에게 먹힐 걱정이 줄어듭니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-oblique.jpg" width="1400" height="539"/></figure>

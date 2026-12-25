@@ -7,31 +7,31 @@
 <p>눈이 크고 입가에 짧은 수염이 한 쌍 있습니다. 비늘 가장자리가 어두워서 등 쪽은 그물을 씌운 것처럼 보입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 점몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_multimaculatus-kr6-oblique.jpg" width="1400" height="819"/></figure>
 
-<h2>1984년 영덕 오십천에서 발표된 물고기</h2>
+<h2>점몰개의 발견과 학명</h2>
 <p>점몰개는 일본의 호소야 겐조와 우리나라의 전상린이 1984년에 이름을 붙였습니다. 기준이 된 표본은 영덕 오십천에서 나왔습니다. 학명 multimaculatus는 점이 많다는 뜻입니다.</p>
 <p>그 전에도 동해안 사람들은 이 물고기를 보았을 것입니다. 하지만 <a href="/2026/11/squalidus-japonicus.html">몰개</a> 무리는 모두 작고 은빛이라 한데 묶어 부르기 쉽습니다. 점과 비늘, 수염을 하나하나 견준 뒤에야 다른 종이라는 것이 드러났습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란히 놓인 점몰개 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_multimaculatus-kr6-three.jpg" width="1400" height="580"/></figure>
 
-<h2>동해안의 좁은 분포</h2>
+<h2>점몰개가 사는 곳</h2>
 <p>점몰개가 사는 곳은 형산강, 영덕 오십천, 죽산천, 송천천, 회야강과 울산 태화강 줄기의 척과천입니다. 모두 태백산맥 남쪽 끝에서 동쪽 바다로 흐르는 짧은 하천입니다. 산 너머 낙동강에는 <a href="/2026/12/squalidus-gracilis.html">긴몰개</a>와 몰개가 삽니다.</p>
 <p>짧은 하천은 서로 이어져 있지 않습니다. 하구를 나서면 바로 짠 바다라 옆 하천으로 옮겨 가기도 어렵습니다. 한 하천에서 사라지면 다시 채워질 길이 거의 없습니다.</p>
 <table><tr><th>이름</th><th>옆구리 무늬</th><th>사는 곳</th><th>알이 깨는 시간</th></tr><tr><td>점몰개</td><td>검은 점 6~12개</td><td>경상도 동해안 하천</td><td>24℃에서 65시간</td></tr><tr><td>몰개</td><td>흐린 띠</td><td>서해와 남해로 흐르는 강</td><td>49시간</td></tr><tr><td>긴몰개</td><td>옆줄을 따라 잔점</td><td>서해와 남해로 흐르는 강</td><td>62~69시간</td></tr></table>
 
-<h2>돌에 붙은 조류를 먹는 척과천 점몰개</h2>
+<h2>점몰개의 먹이</h2>
 <p>2021년에 울산 척과천의 점몰개를 살핀 논문이 나왔습니다. 물 깊이는 평균 68cm, 바닥은 모래가 많은 곳이었습니다. 물살이 세지 않은 곳에 무리를 지어 살았습니다.</p>
 <p>뱃속을 열어 보니 먹이의 95% 이상이 돌과 모래에 붙은 조류였습니다. <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리의 작은 물고기는 벌레와 조류를 함께 먹는 것이 많은데, 이곳 점몰개는 거의 조류만 먹은 셈입니다. 조류를 먹으면 벌레가 줄어드는 철에도 굶지 않습니다. 대신 바닥에 햇빛이 드는 얕고 맑은 물이 있어야 이 먹이가 자랍니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위 그물에 올라온 점몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_multimaculatus-kr6-net.jpg" width="1400" height="854"/></figure>
 
-<h2>한여름의 산란</h2>
+<h2>점몰개의 산란</h2>
 <p>봄에 알을 낳는 민물고기가 많습니다. 같은 하천의 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>도 봄에 번식을 마칩니다. 그런데 척과천의 점몰개는 7월과 8월에 알을 낳았습니다. 물은 24~25℃였습니다. 암컷 한 마리가 품은 알은 평균 1,395개이고, 몸속에 있을 때 지름은 0.67mm였습니다.</p>
 <p>7~8월은 장마와 태풍이 오는 때입니다. 동해안의 짧은 하천은 비가 오면 금세 불어나고 며칠이면 다시 줄어듭니다. 알이 사흘이 안 되어 깨어나는 것은 이런 하천에서 도움이 될 것입니다.</p>
 
-<h2>알에서 80일</h2>
+<h2>알과 새끼의 성장</h2>
 <p>2017년 연구에서 물에 나온 알은 0.8~0.9mm였습니다. 24℃에서 65시간 만에 새끼가 깨어났고, 길이는 2.5~3.1mm였습니다. 30일이 지나 지느러미가 갖추어졌습니다. 80일 뒤에는 2.6~3.6cm로 자랐습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥에 올린 점몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squalidus_multimaculatus-kr6-hand.jpg" width="1400" height="833"/></figure>
 <p>척과천에서는 크기로 나이를 가늠했습니다. 5cm가 안 되면 한 살, 5~7cm는 두 살, 7~9cm는 세 살, 9cm를 넘으면 네 살로 보았습니다. 흔히 보이는 점몰개는 두 살 무렵입니다.</p>
 
-<h2>도시 옆 하천의 점몰개</h2>
+<h2>울산의 하천에 사는 점몰개</h2>
 <p>점몰개는 멸종위기종으로 지정되지 않았습니다. 그래도 사는 하천을 손으로 꼽을 수 있고, 척과천이나 형산강처럼 큰 도시를 지나는 곳이 많습니다. 하천을 곧게 펴고 모래를 걷어 내면 먹이가 붙을 바닥과 쉴 곳이 함께 줄어듭니다.</p>
 <p>다른 강의 물고기가 들어오는 것도 걱정거리입니다. 동해안 하천에는 원래 없던 물고기가 낚시나 방류로 들어온 일이 여러 번 있었습니다. 몰개 무리끼리 섞여 잡종이 생기면 점몰개만의 특징이 흐려질 수 있습니다. 경주나 영덕의 냇가에서 점이 줄지어 찍힌 작은 물고기를 보았다면, 세계에서 이 근처에만 사는 물고기를 본 것입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Squalidus_multimaculatus">점몰개가 사는 하천을 지도에서 보기 →</a></p>

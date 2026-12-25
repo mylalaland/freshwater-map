@@ -1,12 +1,13 @@
 <p>조름나물은 찬 습지와 얕은 못에서 자라는 여러해살이풀입니다. 잎이 세 장씩 모여 나고 봄에 털이 달린 흰 꽃을 피웁니다. 북반구의 추운 지방에 널리 퍼져 있지만 우리나라에서는 강원도를 중심으로 몇몇 습지에만 있습니다. 멸종위기 야생생물로 보호해 왔습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="습지에서 자라는 조름나물" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-whole.jpg" width="1031" height="1100"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옛 도감에 실린 조름나물의 꽃과 땅속줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-draw.jpg" width="1027" height="1500"/></figure>
 <!--more-->
 
-<h2>세 장씩 달린 잎</h2>
+<h2>조름나물의 잎</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="습지에서 자라는 조름나물" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-whole.jpg" width="1031" height="1100"/></figure>
 <p>잎자루가 길고 그 끝에 작은 잎이 세 장 붙습니다. 작은 잎은 길쭉한 타원형이고 두껍습니다. 윗면은 매끈하고 가장자리는 밋밋하거나 물결처럼 조금 굽습니다. 잎자루의 밑은 넓어져서 줄기를 감쌉니다. 학명의 trifoliata도 잎이 세 장이라는 뜻입니다. 콩잎과 닮아서 영어로는 늪에 나는 콩이라는 이름이 붙었습니다. 실제로는 콩과가 아니라 조름나물과이고, 우리나라의 <a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a>이나 <a href="/2026/12/nymphoides-indica.html">어리연꽃</a>과 가까운 친척입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="작은 잎이 세 장씩 달린 조름나물" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-leaf.jpg" width="1341" height="1100"/></figure>
 
-<h2>털이 난 흰 꽃</h2>
+<h2>조름나물의 꽃</h2>
 <p>꽃은 4월 말부터 6월 사이에 핍니다. 잎보다 높이 솟은 꽃대에 꽃봉오리가 여러 개 달리고, 아래에서 위로 차례차례 열립니다. 봉오리는 연한 분홍색인데 피고 나면 안쪽이 흽니다. 꽃잎은 다섯 갈래로 갈라져 뒤로 젖혀지고, 안쪽에 희고 긴 털이 빽빽하게 납니다. 가까이에서 보면 흰 실을 풀어 놓은 듯합니다. 수술의 꽃밥은 짙은 자주색이라 흰 꽃에서 도드라집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="털이 달린 조름나물의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-flower.jpg" width="1145" height="1100"/></figure>
 <p>속명 메니안테스는 차례로 열리는 꽃이라는 그리스 말에서 왔다고 합니다.</p>
@@ -18,17 +19,16 @@
 <h2>물에 뜨는 씨와 굵은 땅속줄기</h2>
 <p>열매는 둥글고 씨는 누런 갈색으로 반들거립니다. 씨는 물에 잘 떠서 습지의 물길을 따라 퍼집니다. 물새가 먹고 멀리 옮기기도 합니다. 그린란드의 조름나물은 기러기 같은 새가 옮긴 씨에서 시작되었다고 봅니다.</p>
 <p>한 습지 안에서는 땅속줄기로 더 많이 불어납니다. 손가락 굵기의 땅속줄기가 진흙과 물이끼 속을 길게 뻗으며 마디마다 잎을 올립니다. 줄기가 서로 얽히면 물 위에 떠 있는 풀밭이 되기도 합니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옛 도감에 실린 조름나물의 꽃과 땅속줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-draw.jpg" width="1027" height="1500"/></figure>
 <p>땅속줄기를 잘라 심어 늘리는 실험도 했습니다. 길이 4~10cm로 자른 도막이 가장 잘 자랐고, 마디가 몇 개인지는 상관이 없었습니다.</p>
 
-<h2>거름기가 적은 습지에 사는 풀</h2>
+<h2>조름나물이 자라는 습지</h2>
 <p>조름나물은 물이 차고 거름기가 적은 습지의 가장자리에 납니다. 그런데 2011년의 실험에서는 거름기가 많은 논흙에 심은 것이 훨씬 잘 자랐습니다. 땅속줄기의 무게가 물이끼에 심은 것의 네 배나 되었습니다. 메마른 곳을 좋아해서가 아니라, 기름진 곳에서는 키 큰 풀에게 밀려나기 때문에 습지에 남은 것으로 볼 수 있습니다. 둘레에서 거름 섞인 물이 흘러들면 <a href="/2026/12/phragmites-australis.html">갈대</a> 같은 풀이 들어와 조름나물이 그늘에 묻힙니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="조름나물이 자라는 습지의 물웅덩이" src="https://mylalaland.github.io/freshwater-map/posts/img/Menyanthes_trifoliata-kr6-pool.jpg" width="1269" height="1100"/></figure>
 
-<h2>쓴맛과 잠을 부르는 풀</h2>
+<h2>조름나물의 이름과 쓰임</h2>
 <p>잎과 뿌리는 아주 씁니다. 유럽에서는 입맛을 돋우는 약으로 썼고, 스웨덴의 농부들은 맥주를 만들 때 홉 대신 잎을 넣기도 했습니다. 중국에서는 수채(睡菜)라고 부릅니다. 잠자는 나물이라는 뜻입니다. 1678년에 나온 『광동신어』에는 먹으면 잠이 잘 온다고 적혀 있습니다. 우리 이름 조름나물도 졸음과 소리가 닮아 이 이름과 함께 이야기되곤 합니다.</p>
 
-<h2>압록강 표본과 강원도의 습지</h2>
+<h2>우리나라의 조름나물</h2>
 <p>민물고기 분포 지도에는 25건이 있습니다. 1890년대에 압록강과 장진강 언저리에서 딴 표본이 일곱 점이고, 혜산진과 나남, 두만강 어귀의 표본도 있습니다. 남쪽에서는 강원도의 산골 습지와 대암산 용늪, 대관령, 오대산에 기록이 있고 봉화 석포면에서도 나왔습니다. 빙하기에 남쪽까지 내려왔다가 날이 풀린 뒤 서늘한 습지에만 남은 식물로 봅니다. 일본에서도 교토의 못에 외따로 자라는 조름나물이 있는 풀밭을 천연기념물로 보호합니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Menyanthes_trifoliata">조름나물이 자란 습지를 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">우리나라 조름나물의 꽃가루 형태(2023), 땅속줄기 증식(2012), 기질별 생장(2011)을 다룬 논문과 그린란드의 조름나물 연구(1987), 영어·일본어 위키백과를 읽고 썼습니다.</p>

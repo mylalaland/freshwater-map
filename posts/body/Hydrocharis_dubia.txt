@@ -1,9 +1,10 @@
 <p>잎을 뒤집어 보아야 이름을 알 수 있는 풀이 있습니다. 자라풀 잎의 뒷면 한가운데에는 볼록한 공기주머니가 붙어 있습니다. 그 모양과 그물 무늬가 자라의 등딱지를 닮았습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자라풀 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrocharis_dubia-kr5-whole.jpg" width="1400" height="932"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자라풀" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrocharis_dubia-kr5-art.jpg" width="1510" height="1328"/></figure>
 <!--more-->
 
 <h2>자라풀이라는 이름</h2>
 <p>일본 이름은 '돗치카가미'입니다. 한자로 별경(鼈鏡), 자라의 거울이라고 씁니다. 반들거리는 둥근 잎을 자라가 얼굴을 비추어 보는 거울로 본 것입니다. 한 나라는 앞면을, 한 나라는 뒷면을 보고 같은 동물을 떠올렸습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자라풀 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Hydrocharis_dubia-kr5-whole.jpg" width="1400" height="932"/></figure>
 <p>학명은 <i>Hydrocharis dubia</i>입니다. 앞의 것은 그리스 말로 물의 우아함, 뒤의 것은 라틴 말로 의심스럽다는 뜻입니다. 이름을 붙인 학자가 유럽의 자라풀과 다른 종인지 끝내 자신하지 못한 흔적입니다. 두 종은 지금 따로 봅니다.</p>
 
 <h2>잎 뒷면의 공기주머니</h2>
