@@ -42,7 +42,7 @@
     '방류 기록도 서식지로 보고 따로 표시합니다. 같은 곳·같은 해 기록은 하나로 묶었습니다.': ['Release records are shown separately. Records at the same place and year are merged.', '放流記録も生息地として別に示します。同じ場所・同じ年の記録はまとめています。', '放流记录也视为栖息地并单独标示。同地同年的记录已合并。'],
     '지도': ['map', '地図', '地图'],
     '전국자연환경조사 공개 자료에 이 종의 기록이 없습니다. 공개 자료에는 멸종위기종이 대부분 빠져 있습니다.': ['The public national-survey data has no record of this species; most endangered species are left out of it.', '全国自然環境調査の公開資料にこの種の記録はありません。公開資料では絶滅危惧種がほぼ除かれています。', '全国自然环境调查公开数据中没有此物种记录，公开数据基本不含濒危物种。'],
-    '시기': ['Period', '時期', '时期'], '2000년 이후': ['Since 2000', '2000年以降', '2000年以后'], '전체 시기': ['All periods', '全期間', '全部时期'], '해 정하기…': ['Choose years…', '年を指定…', '指定年份…'], '년부터': ['from', '年から', '年起'], '년까지': ['to', '年まで', '年止'], '보기': ['Show', '表示', '显示'], '해 모름': ['Year unknown', '年不明', '年份不详'],
+    '시기': ['Period', '時期', '时期'], '2000년 이후 (북쪽은 모든 시기)': ['Since 2000 (north: all years)', '2000年以降（北部は全期間）', '2000年以后（北部为全部时期）'], '2000년 이후': ['Since 2000', '2000年以降', '2000年以后'], '전체 시기': ['All periods', '全期間', '全部时期'], '해 정하기…': ['Choose years…', '年を指定…', '指定年份…'], '년부터': ['from', '年から', '年起'], '년까지': ['to', '年まで', '年止'], '보기': ['Show', '表示', '显示'], '해 모름': ['Year unknown', '年不明', '年份不详'],
     '1945년 이전': ['Before 1945', '1945年以前', '1945年以前'], '1945~1959': ['1945–1959', '1945~1959', '1945~1959'], '1960년대': ['1960s', '1960年代', '1960年代'], '1970년대': ['1970s', '1970年代', '1970年代'], '1980년대': ['1980s', '1980年代', '1980年代'],
     '1990년대': ['1990s', '1990年代', '1990年代'], '2000년대': ['2000s', '2000年代', '2000年代'], '2010년대': ['2010s', '2010年代', '2010年代'], '2020년대': ['2020s', '2020年代', '2020年代'], '시기별 지점': ['Sites by period', '時期別の地点', '各时期地点'],
     '이 시기에는 기록이 없습니다. 지도 왼쪽 위에서 시기를 바꿔 보세요.': ['No records in this period. Change the period at the top left of the map.', 'この時期の記録はありません。地図左上で時期を変えてください。', '此时期没有记录。请在地图左上角更改时期。'],
@@ -132,7 +132,7 @@
   // 시기 고르기: 'new'(2000년 이후, 기본), 'all'(전체), 또는 D.eras 번호(연대). 해를 모르는 기록은 늘 보임
   function eraMenu() {
     var sel = $('select', ui.old);
-    sel.innerHTML = '<option value="new">' + T('2000년 이후') + '</option><option value="all">' + T('전체 시기') + '</option><option value="range">' + T('해 정하기…') + '</option>' +
+    sel.innerHTML = '<option value="new">' + T('2000년 이후 (북쪽은 모든 시기)') + '</option><option value="all">' + T('전체 시기') + '</option><option value="range">' + T('해 정하기…') + '</option>' +
       D.eras.slice(1).map(function (e, i) { return '<option value="' + (i + 1) + '">' + T(e[2]) + '</option>'; }).reverse().join('');
     var box = $('.fw-rng', ui.old), i0 = $('.y0', box), i1 = $('.y1', box), NOW = new Date().getFullYear();
     i0.max = i1.max = NOW;
@@ -152,12 +152,12 @@
   // 'r2005-2014' 처럼 해를 직접 정한 시기 (2026-12-23)
   function rng() { var m = /^r(\d{3,4})-(\d{3,4})$/.exec(st.era || ''); return m ? [+m[1], +m[2]] : null; }
   // y1: 마지막 해, y0: 처음 해, ys: 기록이 있는 해들(있으면). 해를 모르는 기록은 늘 보임
-  function eraOk(y1, y0, ys) {
-    if (!y1 || st.era === 'all') return true; if (st.era === 'new') return y1 >= (D.old || 2000);
+  function eraOk(y1, y0, ys, north) {
+    if (!y1 || st.era === 'all') return true; if (st.era === 'new') return !!north || y1 >= (D.old || 2000); // 북쪽은 자료가 드물어 모든 시기
     var r = rng(); if (r) { ys = ys || [y0 || y1, y1]; for (var i = 0; i < ys.length; i++) if (ys[i] >= r[0] && ys[i] <= r[1]) return true; return false; }
     return eraOf(y1) === +st.era;
   }
-  function ptOk(p) { return eraOk(p[4], p[3], p[10]); }
+  function ptOk(p) { return eraOk(p[4], p[3], p[10], p[11]); }
   function eraLabel() { var r = rng(); return r ? r[0] + '–' + r[1] : st.era === 'new' ? T('2000년 이후') : st.era === 'all' ? T('전체 시기') : T(D.eras[+st.era][2]); }
   function siteFeats() {
     var f = [];
@@ -165,7 +165,7 @@
       var r = rng(), m = 0;
       if (r) for (var e = 1; e < D.eras.length; e++) if (D.eras[e][0] <= r[1] && D.eras[e][1] >= r[0]) m |= 1 << e;
       var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? ((s[4] & m) || (s[4] & 1) ? s[2] : 0) : ((s[4] & (1 << +st.era)) || (s[4] & 1) ? s[2] : 0);
-      if (n > 0) f.push({ type: 'Feature', id: i, properties: { n: n }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } });
+      if (n > 0) f.push({ type: 'Feature', id: i, properties: { n: n, v: s[5] ? 1 : 0 }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } });
     });
     return { type: 'FeatureCollection', features: f };
   }
@@ -186,7 +186,7 @@
   function initMap() {
     map = new maplibregl.Map({
       container: ui.map, style: 'https://tiles.openfreemap.org/styles/liberty',
-      bounds: [[124.2, 33.0], [130.9, 43.1]], fitBoundsOptions: { padding: 10 }, attributionControl: { compact: true }
+      bounds: [[124.0, 33.0], [131.0, 43.6]], fitBoundsOptions: { padding: 10 }, attributionControl: { compact: true }
       // 휴대폰에서도 한 손가락으로 지도를 움직임 (두 손가락 요구는 불편하다는 의견, 2026-12-23). 쪽 스크롤은 지도 밖 여백과 목록에서
     });
     map.addControl(new maplibregl.FullscreenControl({ container: ui.box }), 'top-right');
@@ -204,7 +204,8 @@
         layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-size': 11, 'text-font': ['Noto Sans Regular'] }, paint: { 'text-color': '#fff' } });
       map.addLayer({ id: 'site', type: 'circle', source: 'sites', filter: ['!', ['has', 'point_count']],
         paint: { 'circle-color': ['interpolate', ['linear'], ['get', 'n'], 1, '#d9c7a1', 8, '#b39a6b', 20, '#7a5a1d'],
-          'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 3.5, 13, 7], 'circle-stroke-color': '#fff', 'circle-stroke-width': 1 } });
+          'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, ['case', ['==', ['get', 'v'], 1], 7, 3.5], 13, ['case', ['==', ['get', 'v'], 1], 16, 7]],
+          'circle-opacity': ['case', ['==', ['get', 'v'], 1], .35, 1], 'circle-stroke-color': ['case', ['==', ['get', 'v'], 1], '#7a5a1d', '#fff'], 'circle-stroke-width': 1 } });
       // 고른 하천의 지점
       map.addSource('wsites', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'wsite', type: 'circle', source: 'wsites',
@@ -212,8 +213,8 @@
       // 고른 종
       map.addSource('pts', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'pts-vague', type: 'circle', source: 'pts', filter: ['>', ['get', 'v'], 0],
-        paint: { 'circle-color': ['get', 'c'], 'circle-opacity': .08, 'circle-stroke-color': ['get', 'c'], 'circle-stroke-width': 1, 'circle-stroke-opacity': .5,
-          'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 5, 4, 12, 40] } });
+        paint: { 'circle-color': ['get', 'c'], 'circle-opacity': .2, 'circle-stroke-color': ['get', 'c'], 'circle-stroke-width': 1.2, 'circle-stroke-opacity': .85,
+          'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 5, 7, 12, 40] } });
       map.addLayer({ id: 'pts', type: 'circle', source: 'pts', filter: ['==', ['get', 'v'], 0],
         paint: { 'circle-color': ['get', 'c'], 'circle-radius': ['interpolate', ['linear'], ['zoom'], 5, 3.5, 10, 5.5, 14, 8],
           'circle-stroke-color': '#fff', 'circle-stroke-width': 1.3 } });
@@ -292,7 +293,8 @@
   function fitPts(feats) {
     if (!feats.length) return;
     var b = new maplibregl.LngLatBounds();
-    feats.forEach(function (f) { if (!f.properties.v) b.extend(f.geometry.coordinates); });
+    var ex = feats.filter(function (f) { return !f.properties.v; }).length; // 정확한 지점이 절반이 안 되면(북한 종) 넓은 범위 기록까지 넣어 맞춤
+    feats.forEach(function (f) { if (!f.properties.v || ex * 2 < feats.length) b.extend(f.geometry.coordinates); });
     if (b.isEmpty()) feats.forEach(function (f) { b.extend(f.geometry.coordinates); });
     map.fitBounds(b, { padding: 40, maxZoom: 12, duration: 600 });
   }
@@ -340,14 +342,15 @@
     busy(true);
     Promise.all(Object.keys(keys).map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
       busy(false);
-      var here = {}, near = {}, wn = {};
+      var here = {}, near = {}, wn = {}, wide = 0;
       tiles.forEach(function (list) {
         list.forEach(function (s) {
           var dy = (s[0] / 1000 - lat) * 111, dx = (s[1] / 1000 - lon) * 88, d = Math.sqrt(dx * dx + dy * dy);
           if (d > 1) return;
           var exact = d < 0.06;
+          if (s[4] && !exact) return; if (exact && s[4]) wide = Math.max(wide, s[4]);
           if (exact && s[2] >= 0) wn[D.waters[s[2]]] = 1;
-          s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5])) return; var o = exact ? here : near; if (!o[x[0]] || o[x[0]] < x[1]) o[x[0]] = x[1]; });
+          s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5], x[6])) return; var o = exact ? here : near; if (!o[x[0]] || o[x[0]] < x[1]) o[x[0]] = x[1]; });
         });
       });
       Object.keys(here).forEach(function (k) { delete near[k]; });
@@ -359,9 +362,9 @@
       function grp(o) { // 물고기와 수초를 나눔
         return ['fish', 'plants'].map(function (g) { var x = {}; Object.keys(o).forEach(function (k) { if (D.species[k].g === g) x[k] = o[k]; }); var n = Object.keys(x).length;
           return n ? '<div class="s" style="margin-top:4px"><b>' + T(g === 'fish' ? '물고기' : '수초') + '</b> ' + n + '</div><ul>' + li(x) + '</ul>' : ''; }).join(''); }
-      var h = '<h4>' + esc(Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div>' + grp(here) +
+      var h = '<h4>' + esc(Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(here).length + ')</div>' + (wide ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(wide / 1000)) + 'km</div>' : '') + grp(here) +
         (Object.keys(near).length ? '<div class="s" style="margin-top:6px">' + T('1km 안') + ' (' + Object.keys(near).length + ')</div>' + grp(near) : '') +
-        goLinks(lat.toFixed(4), lon.toFixed(4), Object.keys(wn)[0] || '');
+        (wide ? '' : goLinks(lat.toFixed(4), lon.toFixed(4), Object.keys(wn)[0] || ''));
       popup.setLngLat(c).setHTML(h).addTo(map); popTop();
       Array.prototype.forEach.call(popup.getElement().querySelectorAll('[data-sp]'), function (a) { a.onclick = function () { popup.remove(); go('sp=' + a.getAttribute('data-sp')); }; });
     });
@@ -499,7 +502,7 @@
   function eraChips() {
     var box = $('.fw-eras', ui.side); if (!box || !st.pts) return;
     var c = {}; st.pts.forEach(function (p) { var e = eraOf(p[4]); c[e] = (c[e] || 0) + 1; });
-    var nNew = st.pts.filter(function (p) { return p[4] >= (D.old || 2000); }).length;
+    var nNew = st.pts.filter(function (p) { return p[11] || p[4] >= (D.old || 2000); }).length;
     var r = rng(), items = (r ? [[st.era, eraLabel(), st.pts.filter(ptOk).length]] : []).concat([['new', T('2000년 이후'), nNew], ['all', T('전체 시기'), st.pts.length]]).concat(D.eras.map(function (e, i) { return [String(i), T(e[2]), c[i] || 0]; }).slice(1).reverse().filter(function (x) { return x[2]; }));
     box.innerHTML = '<div class="fw-head" style="margin-top:6px"><b>' + T('시기별 지점') + '</b><span>' + (c[0] ? T('해 모름') + ' ' + fmt(c[0]) : '') + '</span></div><div class="fw-chips" style="margin-top:8px">' +
       items.map(function (x) { return '<button class="chip" data-era="' + x[0] + '" aria-pressed="' + (st.era === x[0]) + '">' + esc(x[1]) + ' ' + fmt(x[2]) + '</button>'; }).join('') + '</div>';
@@ -745,7 +748,7 @@
     Promise.all(keys.map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
       busy(false); if (st.water !== w) return;
       var f = [];
-      tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return eraOk(x[1], x[4], x[5]); })) return;
+      tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return eraOk(x[1], x[4], x[5], x[6]); })) return;
         f.push({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }); });
       map.getSource('wsites').setData({ type: 'FeatureCollection', features: f });
       ui.hint.textContent = D.waters[w] + ' · ' + fmt(f.length) + ' ' + T('지점') + (f.length ? '' : ' — ' + T('이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.'));
