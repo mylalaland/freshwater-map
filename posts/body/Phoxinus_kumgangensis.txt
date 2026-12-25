@@ -11,6 +11,10 @@
 <p>서유구가 쓴 『난호어목지』와 『전어지』에는 버들치가 나옵니다. 금강모치로 볼 만한 이름은 보이지 않습니다. 크기와 사는 곳이 비슷하니 옛사람들은 둘을 함께 버들치로 불렀을 수 있습니다.</p>
 <p>학명도 여러 번 바뀌었습니다. 예전에는 <a href="/2026/09/phoxinus-phoxinus.html">연준모치</a>와 같은 속에 넣어 Phoxinus라고 적었고, 지금은 버들치와 같은 속에 넣어 Rhynchocypris로 적는 일이 많습니다. 종 이름 kumgangensis는 금강산에서 온 말입니다.</p>
 
+<h2>산골에서 부르던 금강모치</h2>
+<p>금강모치라는 이름은 일제강점기에 물고기를 연구한 우치다 게이타로가 금강산에서 난 물고기라고 붙인 것입니다. 산골 사람들에게는 그전부터 쓰던 말이 있었습니다. 홍천에서는 버들쟁이와 산버들치, 양구에서는 버드랑치와 빗장이, 평창에서는 강피라미라고 했습니다. 무주에서는 산피리라고 했습니다. 버들치와 한 무리로 본 이름이 많습니다.</p>
+<p>평창의 용버들치와 인제의 용머들쟁이는 용이 붙은 이름입니다. 옆구리의 주황 띠가 유난히 고운 데에서 나왔을 수도 있고, 용이 산다는 깊은 소에 떼 지어 있어서 붙었을 수도 있습니다. 뜻을 적어 둔 기록은 찾지 못했습니다.</p>
+
 <h2>금강모치가 사는 강</h2>
 <p>한강 상류와 북쪽의 대동강과 압록강 상류에 삽니다. 여름에도 물이 차고 바닥에 자갈이 깔린 곳입니다. 금강에서는 무주 남대천 상류에만 있습니다. 한강과 금강은 하구가 멀리 떨어져 있어서, 이 작은 물고기가 바다를 거쳐 옮겨 갔다고 보기는 어렵습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="계곡 바위 사이를 헤엄치는 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-stone.jpg" width="1400" height="656"/></figure>
@@ -32,4 +36,4 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 물에서 만난 금강모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Phoxinus_kumgangensis-kr6-stream.jpg" width="1400" height="705"/></figure>
 <p>금강 물줄기에서 이 물고기가 사는 곳은 이렇게 좁습니다. 여름 물이 미지근해지거나 자갈 틈이 흙으로 메워지면 옮겨 갈 데가 없습니다. 바로 아래에 다른 계곡이 있어도 더운 강을 지나야 하기 때문입니다. 같은 찬물에 사는 <a href="/2026/11/brachymystax-lenok.html">열목어</a>, <a href="/2026/11/cottus-koreanus.html">둑중개</a>와 함께 상류의 물이 얼마나 차고 맑은지 보여 주는 물고기로 꼽힙니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Phoxinus_kumgangensis">금강모치가 사는 곳을 지도에서 보기 →</a></p>
-<p style="font-size:.85em;opacity:.75">한강 상류의 생활사(2000), 어천의 생태(2019), 무주 구천동의 개체군(2020) 논문을 읽고 썼습니다.</p>
+<p style="font-size:.85em;opacity:.75">경상북도 민물고기연구센터의 방언과 이름 유래 글, 한강 상류의 생활사(2000), 어천의 생태(2019), 무주 구천동의 개체군(2020) 논문을 읽고 썼습니다.</p>
