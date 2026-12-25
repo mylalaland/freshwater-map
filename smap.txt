@@ -24,12 +24,13 @@
 <p class="smap-all"><button type="button" data-open="1"><span class="l-ko">모두 펼치기</span></button><button type="button"><span class="l-ko">모두 접기</span></button></p>
 <section>
 <details open>
-<summary><h2><span class="l-ko">도구</span> <small>8</small></h2></summary>
+<summary><h2><span class="l-ko">도구</span> <small>9</small></h2></summary>
 <ul>
 <li><a href="/p/miat.html">miaT</a><em><span class="l-ko">자리 배치, 1인 1역, 뽑기를 명단 하나로</span></em></li>
 <li><a href="/p/seat-allocation.html">자리 뽑기</a><em><span class="l-ko">자리만 빠르게 정할 때</span></em></li>
 <li><a href="/p/mia-classroom-jobs.html">1인 1역할</a><em><span class="l-ko">역할만 나눌 때</span></em></li>
 <li><a href="/p/mia-drawing-lots.html">추첨 뽑기</a><em><span class="l-ko">번호나 이름을 뽑을 때</span></em></li>
+<li><a href="/p/freshwater-map.html">민물고기 수초 분포 지도</a><em><span class="l-ko">어느 하천에 어떤 물고기·수초가 사는지</span></em></li>
 <li><a href="https://quiz.slowi.com">Booquiz</a><em><span class="l-ko">퀴즈 만들기</span></em></li>
 <li><a href="https://music.slowi.com">Slowi Music</a><em><span class="l-ko">구글 드라이브 음악 플레이어</span></em></li>
 <li><a href="/p/school-bell-bot.html">Schoolbeller</a><em><span class="l-ko">학교종이 알림장 자동 작성</span></em></li>
