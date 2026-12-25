@@ -173,9 +173,8 @@
   function siteFeats() {
     var f = [];
     D.sites.forEach(function (s, i) {
-      var r = rng(), m = 0;
-      if (r) for (var e = 1; e < D.eras.length; e++) if (D.eras[e][0] <= r[1] && D.eras[e][1] >= r[0]) m |= 1 << e;
-      var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? ((s[4] & m) || (s[4] & 1) ? s[2] : 0) : ((s[4] & (1 << +st.era)) || (s[4] & 1) ? s[2] : 0);
+      var r = rng();
+      var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? (D.ysets[D.sy[i]].some(function (y) { return !y || (y >= r[0] && y <= r[1]); }) ? s[2] : 0) : ((s[4] & (1 << +st.era)) || (s[4] & 1) ? s[2] : 0);
       if (n > 0) f.push({ type: 'Feature', id: i, properties: { n: n, v: s[5] ? 1 : 0, la: s[0], lo: s[1] }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } });
     });
     return { type: 'FeatureCollection', features: f };
