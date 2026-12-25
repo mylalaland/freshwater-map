@@ -1,6 +1,11 @@
-<p>좀통발은 물에 떠서 사는 <a href="/2026/10/utricularia-japonica.html">통발</a> 무리 가운데 몸집이 작은 종입니다. 꽃은 7mm쯤이고 색이 아주 옅은 노란색입니다. 북반구의 서늘한 늪에 널리 살지만 우리나라의 기록은 몇 건뿐입니다.</p>
+<p>1908년 제주도에서 만든 표본에 라틴말로 '논에서 기는 것'이라고 적혀 있습니다. 그때는 논에서도 볼 수 있던 좀통발입니다. 지금 우리나라에 남은 기록은 네 건뿐입니다. 꽃도 7mm쯤으로 작고 빛깔도 아주 옅습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆으로 뻗은 줄기에서 꽃대를 올린 좀통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-whole.jpg" width="861" height="900"/></figure>
 <!--more-->
+
+<h2>우리나라의 좀통발</h2>
+<p>민물고기 분포 지도에는 4건이 있습니다. 가장 오래된 것은 1891년 충청남도 예산에서 모은 표본입니다. 다음은 1908년 제주도의 표본 두 점입니다. 이름표에는 라틴말로 '논에서 기는 것'이라고 적혀 있습니다. 그때는 제주의 논에도 <a href="/2026/10/utricularia-japonica.html">통발</a> 무리가 살았습니다. 나머지 하나는 2026년 세종에서 적은 조사 기록입니다.</p>
+<p>옛 표본의 이름이 지금도 맞는지는 확인이 필요합니다. 우리나라의 물에 사는 통발은 오랫동안 이름이 뒤섞였고, 2008년에야 통발과 <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a>을 다시 나누었습니다. 덜 자란 참통발도 줄기가 가늘어 좀통발처럼 보입니다. 세종의 기록도 꽃을 보기 전에는 단정하기 어렵습니다.</p>
+<p>좀통발로 보이는 것을 찾았을 때는 꽃을 옆에서 찍은 사진이 가장 쓸모가 있습니다. 꿀주머니의 길이가 드러나기 때문입니다. 꽃이 없으면 잎 한 장을 흰 접시의 물에 펴 놓고 갈래의 모양을 찍고, 본 다음에는 그 자리에 돌려놓으면 됩니다.</p>
 
 <h2>좀통발의 생김새</h2>
 <p>줄기는 실처럼 가늘고 물속에서 옆으로 뻗습니다. 잎은 길이 1cm 안팎이며 여러 번 갈라집니다. 갈래는 납작하고 끝이 뾰족합니다. 벌레잡이주머니는 2mm를 잘 넘지 않습니다.</p>
@@ -13,7 +18,7 @@
 <h2>좀통발의 꽃</h2>
 <p>6월부터 9월 사이에 물 위로 8cm쯤 되는 꽃줄기가 섭니다. 꽃은 두 송이에서 여섯 송이까지 달립니다. 길이는 7mm쯤으로 통발의 절반입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위와 옆에서 본 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-flower.jpg" width="972" height="800"/></figure>
-<p>아랫입술은 길쭉하고 가장자리가 아래로 말려 있습니다. 뒤쪽의 꿀주머니는 아주 짧고 뭉툭해서 없는 것처럼 보입니다. 통발과 <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a>, 개통발은 꿀주머니가 길게 튀어나옵니다. 꽃이 피었다면 이것만으로도 가릴 수 있습니다.</p>
+<p>아랫입술은 길쭉하고 가장자리가 아래로 말려 있습니다. 뒤쪽의 꿀주머니는 아주 짧고 뭉툭해서 없는 것처럼 보입니다. 통발과 참통발, 개통발은 꿀주머니가 길게 튀어나옵니다. 꽃이 피었다면 이것만으로도 가릴 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옅은 노란색의 좀통발 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-ph1.jpg" width="1400" height="1001"/></figure>
 <table><tr><th></th><th>좀통발</th><th><a href="/2026/10/utricularia-tenuicaulis.html">참통발</a></th><th><a href="/2026/10/utricularia-bifida.html">땅귀개</a></th></tr><tr><td>꽃</td><td>연노란색, 7mm쯤</td><td>진한 노란색, 1.5cm쯤</td><td>노란색, 1cm가 안 됨</td></tr><tr><td>꿀주머니</td><td>짧고 뭉툭함</td><td>또렷하게 튀어나옴</td><td>아래로 뾰족함</td></tr><tr><td>몸</td><td>얕은 물속에 뜨거나 바닥에 붙음</td><td>물에 뜸</td><td>젖은 땅에 붙음</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 줄기를 그린 옛 도감의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-draw.jpg" width="934" height="1500"/></figure>
@@ -28,10 +33,5 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="습지에 무리 지어 핀 좀통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-ph3.jpg" width="1400" height="933"/></figure>
 <p>눈에 잘 띄지 않아 실제보다 적게 기록된다는 지적도 있습니다. 꽃이 없으면 물속의 가는 풀 한 가닥이라 식물을 조사하는 사람도 지나치기 쉽습니다.</p>
 <p>학명의 미노르(minor)는 더 작다는 뜻입니다. 린네가 1753년에 통발속의 이름을 정할 때, 큰 통발에는 흔하다는 뜻의 이름을 주고 이 종에는 작다는 뜻의 이름을 주었습니다. 속 이름 우트리쿨라리아는 작은 가죽 주머니라는 라틴말에서 왔습니다.</p>
-
-<h2>우리나라의 좀통발</h2>
-<p>민물고기 분포 지도에는 4건이 있습니다. 가장 오래된 것은 1891년 충청남도 예산에서 모은 표본입니다. 다음은 1908년 제주도의 표본 두 점입니다. 이름표에는 라틴말로 '논에서 기는 것'이라고 적혀 있습니다. 그때는 제주의 논에도 통발 무리가 살았습니다. 나머지 하나는 2026년 세종에서 적은 조사 기록입니다.</p>
-<p>옛 표본의 이름이 지금도 맞는지는 확인이 필요합니다. 우리나라의 물에 사는 통발은 오랫동안 이름이 뒤섞였고, 2008년에야 통발과 참통발을 다시 나누었습니다. 덜 자란 참통발도 줄기가 가늘어 좀통발처럼 보입니다. 세종의 기록도 꽃을 보기 전에는 단정하기 어렵습니다.</p>
-<p>좀통발로 보이는 것을 찾았을 때는 꽃을 옆에서 찍은 사진이 가장 쓸모가 있습니다. 꿀주머니의 길이가 드러나기 때문입니다. 꽃이 없으면 잎 한 장을 흰 접시의 물에 펴 놓고 갈래의 모양을 찍고, 본 다음에는 그 자리에 돌려놓으면 됩니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Utricularia_minor">좀통발이 기록된 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">영국식물학회의 퍼매너주 식물지, 우리나라 통발과 참통발의 분류를 다룬 논문(2008)을 읽고 썼습니다.</p>

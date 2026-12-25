@@ -1,6 +1,10 @@
-<p>대가래는 흐르는 물속에서 긴 잎을 늘어뜨리고 자라는 여러해살이풀입니다. 잎이 대나무 잎을 닮아 대가래라고 합니다. 일본 이름은 조릿대 잎을 닮은 말이라는 뜻이고, 중국에서도 대나무 잎에 빗대어 부릅니다. 여름에 남한강이나 갑천의 다리 위에서 내려다보면 물살을 따라 일렁이는 초록색 띠를 볼 수 있습니다.</p>
+<p>여름에 남한강이나 갑천의 다리 위에서 내려다보면 물살을 따라 일렁이는 초록색 띠가 보입니다. 물속에 대나무 숲이 누워 있는 듯합니다. 잎이 댓잎을 닮은 대가래입니다. 강바닥이 드러나도 쉽게 죽지 않는 풀입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="대가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
+
+<h2>물이 줄었을 때의 대가래</h2>
+<p>가뭄이나 보의 수문을 여는 일로 강바닥이 드러나면 대부분의 물속 풀은 말라 죽습니다. 대가래는 잎을 새로 바꾸어 냅니다. 물속에서 나던 얇고 긴 잎 대신 짧고 두꺼운 잎을 땅 위에 폅니다. 일본 이시카와현의 조사 기록에도 물이 빠지면 뭍에서 자라는 모습으로 바뀌어 무성해진다고 적혀 있습니다. 물이 다시 차면 물속 잎으로 돌아갑니다. 겨울에는 땅속의 겨울눈으로 지냅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 잎을 펼친 대가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-whole.jpg" width="1100" height="1100"/></figure>
 
 <h2>대가래의 잎과 줄기</h2>
 <p>가래속 식물에는 물 위에 뜨는 잎을 내는 종류가 많습니다. 대가래는 잎이 모두 물속에 잠깁니다. 잎은 길고 납작하며 너비는 0.7~3cm입니다. 가장자리가 물결처럼 주름지고 가운데 잎맥이 노랗게 도드라집니다. 끝은 갑자기 좁아져 뾰족한 침이 됩니다.</p>
@@ -14,10 +18,6 @@
 <p>땅속에서는 뿌리줄기가 자갈과 모래 사이를 옆으로 뻗습니다. 큰물에 윗부분이 뜯겨 나가도 뿌리줄기가 남아 다시 싹을 냅니다. 떠내려간 줄기도 마디에서 뿌리를 내립니다.</p>
 <p>무리 안쪽은 물이 느려서 <a href="/2026/12/zacco-platypus.html">피라미</a>와 <a href="/2026/12/pungtungia-herzi.html">돌고기</a>의 어린 물고기가 숨기에 좋습니다. 잎에는 하루살이 애벌레와 다슬기가 붙어 삽니다. 물살이 느려진 자리에는 고운 흙이 가라앉아 다른 물풀도 뿌리를 내립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강바닥에서 무리 지어 자라는 대가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-bed.jpg" width="1400" height="945"/></figure>
-
-<h2>물이 줄었을 때의 대가래</h2>
-<p>가뭄이나 보의 수문을 여는 일로 강바닥이 드러나면 대부분의 물속 풀은 말라 죽습니다. 대가래는 잎을 새로 바꾸어 냅니다. 물속에서 나던 얇고 긴 잎 대신 짧고 두꺼운 잎을 땅 위에 폅니다. 일본 이시카와현의 조사 기록에도 물이 빠지면 뭍에서 자라는 모습으로 바뀌어 무성해진다고 적혀 있습니다. 물이 다시 차면 물속 잎으로 돌아갑니다. 겨울에는 땅속의 겨울눈으로 지냅니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 잎을 펼친 대가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_wrightii-kr6-whole.jpg" width="1100" height="1100"/></figure>
 
 <h2>대가래의 꽃과 열매</h2>
 <p>꽃은 7월부터 9월 사이에 핍니다. 줄기 끝에서 통통한 꽃대가 올라오고 그 끝에 작은 연두색 꽃이 다닥다닥 붙습니다. 꽃잎이 없어 멀리서는 꽃인 줄 알기 어렵습니다. 이삭은 물 위로 조금 나와 바람에 꽃가루를 날립니다. 꽃가루받이가 끝나면 물속으로 숙이고, 길이 2~3mm의 열매가 익습니다.</p>

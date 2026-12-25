@@ -1,17 +1,17 @@
-<p>중고기는 재첩 속에 알을 낳는 물고기입니다. 손톱만 한 재첩에 알을 한두 개씩만 넣습니다. 누런 꼬리지느러미의 위와 아래에 검은 줄이 한 줄씩 있어서 다른 물고기와 쉽게 구별됩니다.</p>
+<p>중고기의 '중'은 스님입니다. 먹어도 채소를 먹는 것처럼 담백해서 스님의 물고기라고 했다는 풀이가 이백 년 전 책에 나옵니다. 알 낳는 자리도 남다릅니다. 손톱만 한 재첩 속에 한두 개씩 넣어 둡니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="중고기 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_nigripinnis-kr4-side.jpg" width="1400" height="517"/></figure>
 <!--more-->
+
+<h2>중고기라는 이름의 유래</h2>
+<p>중고기의 옛 이름은 승어(僧魚)입니다. 승은 스님이라는 뜻입니다. 조선 후기에 서유구가 쓴 『난호어목지』에는 이 물고기가 한글로 '쥬ᇰ곡이'라고 적혀 있고, 이름의 까닭도 나옵니다. 기름기가 없고 맛이 담백해서 먹어도 채소를 먹는 것과 다르지 않아 승어라 부른다는 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 중고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_nigripinnis-kr6-oblique.jpg" width="1400" height="519"/></figure>
+<p>『세종실록』 지리지에도 함경도 경원의 토산물에 승어라는 이름이 있습니다. 다만 옛 책의 승어가 지금의 중고기와 꼭 같은 종인지는 분명하지 않습니다. 『난호어목지』에는 비늘이 없다는 설명도 붙어 있는데, 중고기에는 비늘이 있습니다.</p>
 
 <h2>중고기의 생김새</h2>
 <p>다 자라면 10~16cm입니다. 몸은 길고 옆으로 조금 납작하며, 입은 작고 주둥이 아래에 있습니다. 등은 어두운 풀빛이고 옆구리에는 검은 얼룩이 흩어져 있습니다. 등지느러미에도 검은 띠가 있습니다.</p>
 <p>가장 눈에 띄는 것은 꼬리입니다. 두 갈래로 갈라진 노란 꼬리의 위쪽과 아래쪽에 굵은 검은 줄이 하나씩 지나갑니다. 비슷하게 생긴 <a href="/2026/12/sarcocheilichthys-variegatus.html">참중고기</a>의 꼬리에는 이 줄이 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="혼인색을 띤 중고기 수컷" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_nigripinnis-kr4-male.jpg" width="1400" height="565"/></figure>
 <p>5월과 6월, 알 낳는 철의 수컷은 빛깔이 달라집니다. 눈이 붉어지고 가슴지느러미와 배지느러미가 짙은 주황색이 됩니다. 몸에는 노란빛이 돌고 등은 거의 검게 보입니다. 이때는 꼬리의 검은 줄이 흐려지는 개체도 있어 몸빛과 얼룩을 함께 보아야 합니다.</p>
-
-<h2>중고기라는 이름의 유래</h2>
-<p>중고기의 옛 이름은 승어(僧魚)입니다. 승은 스님이라는 뜻입니다. 조선 후기에 서유구가 쓴 『난호어목지』에는 이 물고기가 한글로 '쥬ᇰ곡이'라고 적혀 있고, 이름의 까닭도 나옵니다. 기름기가 없고 맛이 담백해서 먹어도 채소를 먹는 것과 다르지 않아 승어라 부른다는 것입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 중고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Sarcocheilichthys_nigripinnis-kr6-oblique.jpg" width="1400" height="519"/></figure>
-<p>『세종실록』 지리지에도 함경도 경원의 토산물에 승어라는 이름이 있습니다. 다만 옛 책의 승어가 지금의 중고기와 꼭 같은 종인지는 분명하지 않습니다. 『난호어목지』에는 비늘이 없다는 설명도 붙어 있는데, 중고기에는 비늘이 있습니다.</p>
 
 <h2>중고기가 알을 낳는 조개</h2>
 <p>전남 불갑천과 지석천에서 민물조개를 모아 하나하나 열어 본 연구가 있습니다. 2007년에 발표되었습니다. 두 하천의 조개는 모두 7종이었는데 중고기 알은 엷은재첩과 재첩에서만 나왔습니다. <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리가 알을 낳는 큰 조개에는 하나도 없었습니다.</p>

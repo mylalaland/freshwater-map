@@ -1,4 +1,4 @@
-<p>좀개구리밥은 논과 연못의 수면에 떠서 자라는 작은 풀입니다. 초록색 알갱이 하나의 길이가 3~5mm이고 그 밑에 뿌리가 한 가닥 달려 있습니다. 여름에는 며칠 만에 두 배로 늘어나 물을 덮습니다.</p>
+<p><a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>이라고 부르며 건져 놀던 풀을 뒤집어 뿌리를 세어 본 적이 있나요. 뿌리가 여러 가닥이면 개구리밥이고, 딱 한 가닥이면 좀개구리밥입니다. 여름 논에서는 며칠 만에 두 배로 불어나 물을 초록으로 덮습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="좀개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_aequinoctialis-kr5-art.jpg" width="1094" height="1281"/></figure>
 <!--more-->
 
@@ -8,7 +8,7 @@
 <p>엽상체 양쪽에는 작은 주머니가 있습니다. 여기서 새 엽상체가 자라 나와 한동안 어미에 붙어 있습니다. 두세 개가 붙은 모습이 흔한 것은 이 때문입니다. 다 자라면 떨어져 나가 따로 떠다닙니다.</p>
 
 <h2>개구리밥과 구별하는 방법</h2>
-<p>이름은 비슷하지만 <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>은 속이 다른 식물입니다. 뒤집어서 뿌리를 세어 보면 쉽게 알 수 있습니다.</p>
+<p>이름은 비슷하지만 개구리밥은 속이 다른 식물입니다. 뒤집어서 뿌리를 세어 보면 쉽게 알 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수면을 덮은 좀개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_aequinoctialis-kr6-whole.jpg" width="1400" height="1008"/></figure>
 <table><tr><th></th><th>좀개구리밥</th><th><a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a></th></tr><tr><td>길이</td><td>3~5mm</td><td>5~8mm</td></tr><tr><td>뿌리</td><td>한 가닥</td><td>5~11가닥</td></tr><tr><td>뒷면</td><td>연한 초록색</td><td>자주색</td></tr><tr><td>겨울</td><td>주로 씨로 남음</td><td>겨울눈이 바닥에 가라앉음</td></tr></table>
 <p>두 식물은 같은 논에서 섞여 자라는 일이 많습니다. 옛 책에서는 물에 뜨는 풀을 묶어 부평이라고 했습니다. 조선 후기의 『물명고』에는 부평, 『동의보감』에는 수평으로 나옵니다. 정한 곳 없이 떠도는 처지를 부평초 같다고 하는 말도 이 풀에서 왔습니다.</p>

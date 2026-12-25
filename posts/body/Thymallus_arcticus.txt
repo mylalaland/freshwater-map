@@ -1,6 +1,10 @@
-<p>사루기는 압록강 상류의 찬 물에 사는 <a href="/2026/10/oncorhynchus-keta.html">연어</a>과의 물고기입니다. 돛처럼 크게 펼쳐지는 등지느러미가 특징입니다. 남녘에는 살지 않습니다. 살기라고도 합니다.</p>
+<p>압록강 상류의 사람들이 살기라고 부르던 물고기가 있습니다. 등지느러미를 펴면 돛단배 같습니다. <a href="/2026/10/oncorhynchus-keta.html">연어</a> 집안이지만 가을이 아니라 얼음이 풀리는 봄에 알을 낳습니다. 남녘의 강에는 없어 이름도 낯선 사루기입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="사루기 무리의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Thymallus_arcticus-kr6-side.jpg" width="1510" height="700"/></figure>
 <!--more-->
+
+<h2>살기와 사루기</h2>
+<p>우리말 이름은 본래 살기였습니다. 여진말이나 함경도 말에서 물고기를 이르던 말에서 왔다고 합니다. 일본 사람들이 이것을 사루키라고 적었고, 그 소리가 다시 우리말로 들어와 사루기가 되었다고 합니다. 북녘에서는 지금도 사루기라고 합니다. 자료를 찾을 때는 두 이름을 모두 넣어 보아야 합니다.</p>
+<p>속 이름 티말루스는 유럽의 풀 백리향에서 왔습니다. 갓 잡은 이 무리의 살에서 백리향 냄새가 난다고 린네가 지은 이름입니다.</p>
 
 <h2>사루기의 생김새</h2>
 <p>몸은 길고 옆으로 납작합니다. 등은 푸른 잿빛, 옆구리는 은빛이 돌고 앞쪽에 작은 검은 점이 흩어져 있습니다. 비늘은 <a href="/2026/09/salvelinus-malma.html">곤들매기</a>나 <a href="/2026/10/oncorhynchus-masou.html">산천어</a>보다 크고 줄지어 늘어서서 한 장 한 장이 잘 보입니다. 압록강의 것은 20cm쯤 자랍니다.</p>
@@ -21,10 +25,6 @@
 
 <h2>연어과의 다른 물고기와 구별하기</h2>
 <table><tr><th>이름</th><th>등지느러미</th><th>비늘</th><th>알 낳는 때</th></tr><tr><td>사루기</td><td>길고 높음, 색점이 줄지음</td><td>크고 또렷함</td><td>봄</td></tr><tr><td><a href="/2026/11/brachymystax-lenok.html">열목어</a></td><td>짧음, 작은 점</td><td>잘음</td><td>봄</td></tr><tr><td><a href="/2026/10/oncorhynchus-masou.html">산천어</a></td><td>짧음</td><td>잘음</td><td>가을</td></tr><tr><td><a href="/2026/09/salvelinus-malma.html">곤들매기</a></td><td>짧음</td><td>아주 잘음</td><td>가을</td></tr></table>
-
-<h2>살기와 사루기</h2>
-<p>우리말 이름은 본래 살기였습니다. 여진말이나 함경도 말에서 물고기를 이르던 말에서 왔다고 합니다. 일본 사람들이 이것을 사루키라고 적었고, 그 소리가 다시 우리말로 들어와 사루기가 되었다고 합니다. 북녘에서는 지금도 사루기라고 합니다. 자료를 찾을 때는 두 이름을 모두 넣어 보아야 합니다.</p>
-<p>속 이름 티말루스는 유럽의 풀 백리향에서 왔습니다. 갓 잡은 이 무리의 살에서 백리향 냄새가 난다고 린네가 지은 이름입니다.</p>
 
 <h2>바뀌고 있는 학명</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등지느러미를 편 북아메리카의 사루기 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Thymallus_arcticus-kr6-hand.jpg" width="1245" height="1100"/></figure>

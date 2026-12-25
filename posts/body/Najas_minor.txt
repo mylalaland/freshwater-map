@@ -1,17 +1,22 @@
-<p>가는가지나자스말은 저수지와 느린 하천의 물속에 잠겨 사는 한해살이 물풀입니다. 바늘처럼 가는 잎이 바깥쪽으로 활처럼 휘고, 잎 가장자리에 작은 톱니가 있어 톱니나자스말이라고도 합니다. 줄기는 손으로 건드리기만 해도 똑똑 부러집니다.</p>
+<p>건드리기만 해도 줄기가 똑똑 부러지는 물풀이 있습니다. 약해서 금세 사라질 것 같은데 오히려 부러진 조각으로 퍼집니다. 북아메리카에서는 본래 살던 <a href="/2026/11/najas-graminea.html">나자스말</a>을 밀어냈습니다. 잎이 바깥으로 활처럼 휘는 가는가지나자스말입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎이 바깥으로 휜 가는가지나자스말 전체 모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-whole.jpg" width="977" height="1500"/></figure>
 <!--more-->
+
+<h2>씨와 줄기 조각으로 퍼지는 방법</h2>
+<p>씨는 길이가 2~3mm인 긴 타원 모양입니다. 겉에 가로로 넓은 그물눈이 사다리처럼 줄지어 있습니다. 한 줄에 그물눈이 60개가 넘어 <a href="/2026/10/najas-gracillima.html">실나자스말</a>의 세 배쯤 됩니다. 씨 하나로도 종을 가늠할 수 있는 드문 물풀입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에서 건진 줄기 끝" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph2.jpg" width="1357" height="1100"/></figure>
+<p>가을이 되면 포기는 죽고 씨가 바닥에 남아 이듬해 싹이 틉니다. 여름 동안에는 부러진 줄기도 새 포기가 됩니다. 물결에 끊긴 가지가 씨를 단 채 떠내려가면 새 자리에 씨까지 함께 옮겨 갑니다.</p>
 
 <h2>가는가지나자스말의 생김새</h2>
 <p>줄기는 가늘고 여러 번 갈라져 덤불처럼 됩니다. 잎은 길이 1~3cm, 너비 1mm 안팎입니다. 두 장씩 마주나지만 겨드랑이에서 새 가지가 바로 돋아 여러 장이 뭉쳐난 듯 보입니다. 끝으로 갈수록 잎이 짧은 간격으로 모여 새의 깃털처럼 보이고, 일본에서는 새 깃털 물풀이라는 뜻으로 도리게모라고 부릅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="톱니가 있는 잎과 그물 무늬가 있는 씨" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-parts.jpg" width="1318" height="1000"/></figure>
 <p>잎의 밑동은 넓어져 줄기를 감쌉니다. 이 부분을 잎집이라고 합니다. 가는가지나자스말의 잎집은 위쪽이 반듯하게 잘린 모양이고 가장자리에도 잔 톱니가 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가지가 빽빽하게 갈라진 가는가지나자스말 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-draw.jpg" width="900" height="877"/></figure>
-<p>속 이름 Najas는 그리스 신화에 나오는 물의 요정 나이아스에서 왔습니다. 우리말 이름 <a href="/2026/11/najas-graminea.html">나자스말</a>도 이 학명을 그대로 읽은 것입니다.</p>
+<p>속 이름 Najas는 그리스 신화에 나오는 물의 요정 나이아스에서 왔습니다. 우리말 이름 나자스말도 이 학명을 그대로 읽은 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈고리처럼 휜 가는가지나자스말의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph1.jpg" width="1055" height="1100"/></figure>
 
 <h2>우리나라의 나자스말 종류</h2>
-<p>오랫동안 우리나라에는 나자스말 무리가 세 종만 있는 것으로 알았습니다. 2009년에 표본을 다시 살피면서 <a href="/2026/09/najas-chinensis.html">동아나자스말</a>과 큰톱니나자스말이 새로 확인되었고, <a href="/2026/10/najas-gracillima.html">실나자스말</a>까지 모두 여섯 종이 되었습니다.</p>
+<p>오랫동안 우리나라에는 나자스말 무리가 세 종만 있는 것으로 알았습니다. 2009년에 표본을 다시 살피면서 <a href="/2026/09/najas-chinensis.html">동아나자스말</a>과 큰톱니나자스말이 새로 확인되었고, 실나자스말까지 모두 여섯 종이 되었습니다.</p>
 <table><tr><th>종</th><th>암수 포기</th><th>꽃밥의 방</th><th>눈에 띄는 점</th></tr><tr><td><a href="/2026/10/najas-marina.html">큰나자스말</a></td><td>따로</td><td>4개</td><td>잎과 열매가 가장 큼</td></tr><tr><td><a href="/2026/11/najas-graminea.html">나자스말</a></td><td>같음</td><td>1개 또는 4개</td><td>잎집 끝이 귀처럼 뾰족함</td></tr><tr><td><a href="/2026/10/najas-gracillima.html">실나자스말</a></td><td>같음</td><td>1개</td><td>씨의 그물눈이 세로로 긺</td></tr><tr><td><a href="/2026/09/najas-chinensis.html">동아나자스말</a></td><td>같음</td><td>4개</td><td>잎집이 둥긂</td></tr><tr><td>가는가지나자스말</td><td>같음</td><td>1개</td><td>잎이 바깥으로 휨</td></tr><tr><td>큰톱니나자스말</td><td>같음</td><td>4개</td><td>가는가지나자스말과 거의 같음</td></tr></table>
 <p>가장 어려운 짝은 가는가지나자스말과 큰톱니나자스말입니다. 2012년에 여섯 종의 잎과 꽃, 씨에서 서른두 가지를 재어 통계로 견준 연구가 있습니다. 다른 종은 잎으로 나뉘었지만 이 둘은 겹쳤습니다. 분명한 차이는 수꽃의 꽃밥 안에 있는 방의 수뿐이었습니다. 가는가지나자스말은 한 개, 큰톱니나자스말은 네 개입니다. 꽃밥을 가로로 잘라 현미경으로 보아야 이름을 정할 수 있습니다.</p>
 
@@ -24,11 +29,6 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가로로 자른 줄기(왼쪽)와 잎(오른쪽). L은 공기 통로" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-cut.jpg" width="1876" height="1000"/></figure>
 <p>프랑스에서 19세기에 그린 해부 그림을 보면 이 풀의 속이 잘 드러납니다. 줄기의 가운데에는 가는 관다발 하나가 있고, 그 둘레를 공기 통로가 바퀴살처럼 둘러쌉니다. 잎에도 가운데 잎맥의 양쪽으로 공기 통로가 한 줄씩 있습니다.</p>
 <p>물이 몸을 받쳐 주므로 단단한 조직은 거의 없습니다. 공기 통로는 줄기를 띄우고 산소를 뿌리까지 보냅니다. 줄기가 쉽게 부러지는 것도 이런 속 때문입니다.</p>
-
-<h2>씨와 줄기 조각으로 퍼지는 방법</h2>
-<p>씨는 길이가 2~3mm인 긴 타원 모양입니다. 겉에 가로로 넓은 그물눈이 사다리처럼 줄지어 있습니다. 한 줄에 그물눈이 60개가 넘어 실나자스말의 세 배쯤 됩니다. 씨 하나로도 종을 가늠할 수 있는 드문 물풀입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에서 건진 줄기 끝" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph2.jpg" width="1357" height="1100"/></figure>
-<p>가을이 되면 포기는 죽고 씨가 바닥에 남아 이듬해 싹이 틉니다. 여름 동안에는 부러진 줄기도 새 포기가 됩니다. 물결에 끊긴 가지가 씨를 단 채 떠내려가면 새 자리에 씨까지 함께 옮겨 갑니다.</p>
 
 <h2>북아메리카와 일본의 가는가지나자스말</h2>
 <p>가는가지나자스말은 유럽과 아시아, 북아프리카에 본래 삽니다. 북아메리카에는 20세기에 들어갔습니다. 오하이오주에서는 1971년에 이미 찬물에 살던 토박이 나자스말이 줄고 가는가지나자스말이 늘었다는 보고가 나왔습니다. 물이 흐려지고 따뜻해진 저수지와 인공 못이 늘어난 것이 원인으로 꼽혔습니다. 지금은 미국 동부 여러 주에서 배와 낚시를 방해하는 외래 물풀로 관리합니다.</p>

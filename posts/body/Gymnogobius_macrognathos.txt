@@ -1,6 +1,11 @@
-<p>왜꾹저구는 바닷물이 드나드는 갯벌에 사는 작은 망둑엇과 물고기입니다. 다 자라도 5cm 안팎입니다. 스스로 굴을 파지 않고 쏙이나 새우 무리가 판 구멍에 들어가 살고, 그 안에서 알을 돌봅니다.</p>
+<p>물이 빠진 서천 갯벌에 난 구멍 속에는 바다로 따라 나가지 않은 물고기가 숨어 있습니다. 쏙이나 새우가 판 굴을 빌려 사는 왜꾹저구입니다. 5cm도 안 되는 몸에 턱이 유난히 큽니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="왜꾹저구의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-side.jpg" width="1510" height="527"/></figure>
 <!--more-->
+
+<h2>왜꾹저구가 사는 곳</h2>
+<p>모래와 펄이 섞인 갯벌에 삽니다. 물이 빠지면 많은 물고기가 바다로 나가지만, 왜꾹저구는 갯벌에 뚫린 구멍으로 들어갑니다. 구멍의 주인은 쏙과 쏙붙이입니다. 굴이 깊어 물이 빠진 뒤에도 바닥에 물이 고여 있고, 한여름에도 바깥보다 서늘합니다. 겨울의 찬 바람도 막아 줍니다.</p>
+<p>물이 들어오면 굴 밖으로 나와 바닥 가까이에서 작은 새우 무리와 갯지렁이를 먹습니다. 위험을 느끼면 가까운 구멍으로 재빨리 들어갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통 벽을 따라 오르는 왜꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-up.jpg" width="1400" height="935"/></figure>
 
 <h2>왜꾹저구의 생김새</h2>
 <p>몸은 가늘고 길며 머리가 조금 납작합니다. 살은 반쯤 비쳐 보이고 누런빛을 띱니다. 옆구리에는 어두운 가로띠가 여덟 개 안팎 있습니다. 등지느러미는 둘로 나뉘며, 지느러미마다 작은 검은 점이 줄지어 있습니다.</p>
@@ -13,11 +18,6 @@
 <table><tr><th>이름</th><th>사는 곳</th><th>눈에 띄는 점</th></tr><tr><td>왜꾹저구</td><td>강어귀와 바닷가의 갯벌</td><td>몸이 작고 입이 눈 뒤까지 찢어짐</td></tr><tr><td><a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a></td><td>하천 중류와 하류</td><td>몸이 굵고 첫째 등지느러미 뒤에 검은 점</td></tr><tr><td><a href="/2026/09/gymnogobius-opperiens.html">무늬꾹저구</a></td><td>동해로 흐르는 하천의 여울</td><td>알 낳을 때 암컷의 배가 노란 띠를 띰</td></tr><tr><td><a href="/2026/11/gymnogobius-breunigii.html">날망둑</a></td><td>강어귀와 바닷가 호수</td><td>몸이 가늘고 알 낳을 때 암컷이 검어짐</td></tr></table>
 <p>일본에는 치쿠젠망둑이라는 아주 닮은 종이 있습니다. 그 종은 아래턱에 수염 같은 돌기가 있고, 왜꾹저구에는 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="턱 아래에 돌기가 없는 왜꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-two.jpg" width="1400" height="748"/></figure>
-
-<h2>왜꾹저구가 사는 곳</h2>
-<p>모래와 펄이 섞인 갯벌에 삽니다. 물이 빠지면 많은 물고기가 바다로 나가지만, 왜꾹저구는 갯벌에 뚫린 구멍으로 들어갑니다. 구멍의 주인은 쏙과 쏙붙이입니다. 굴이 깊어 물이 빠진 뒤에도 바닥에 물이 고여 있고, 한여름에도 바깥보다 서늘합니다. 겨울의 찬 바람도 막아 줍니다.</p>
-<p>물이 들어오면 굴 밖으로 나와 바닥 가까이에서 작은 새우 무리와 갯지렁이를 먹습니다. 위험을 느끼면 가까운 구멍으로 재빨리 들어갑니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통 벽을 따라 오르는 왜꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-up.jpg" width="1400" height="935"/></figure>
 
 <h2>왜꾹저구의 산란</h2>
 <p>봄에 알을 낳습니다. 일본 이바라키현에서는 3~5월입니다. 일본 연구자들이 쏙붙이의 굴에 굳는 재료를 부어 모양을 떠 보니, 굴의 한쪽이 넓혀지고 그 벽과 천장에 알이 붙어 있었습니다. 왜꾹저구가 남의 굴을 조금 고쳐 알 낳는 방으로 쓴 것입니다.</p>

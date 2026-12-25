@@ -1,4 +1,4 @@
-<p>강준치는 강과 큰 호수에 사는 은빛 물고기입니다. 보통 50cm쯤이고 1m 넘게 자란 것도 있습니다. 바다에 사는 준치와 닮아 강준치라고 하지만 집안은 아주 다릅니다. 준치는 청어 쪽이고 강준치는 <a href="/2026/12/zacco-platypus.html">피라미</a>나 <a href="/2026/11/hemiculter-leucisculus.html">살치</a>에 가깝습니다.</p>
+<p>'썩어도 준치'라는 말의 준치는 바닷물고기입니다. 강에도 준치가 있습니다. 은빛 몸이 어른 팔보다 길게 자라는 강준치입니다. 낚시에 걸리면 힘은 대단한데 가시가 많아 반기는 사람이 드뭅니다. 낙동강에는 본래 없던 물고기입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강준치 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-side.jpg" width="1400" height="476"/></figure>
 <!--more-->
 
@@ -7,7 +7,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 강준치 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-oblique.jpg" width="937" height="932"/></figure>
 <p>비늘은 작고 은빛이 강합니다. 등은 푸른 갈색이고 배는 흽니다. 배지느러미 뒤쪽의 배에는 칼날처럼 날카로운 모서리가 있습니다.</p>
 <table><tr><th></th><th>강준치</th><th><a href="/2026/12/opsariichthys-uncirostris.html">끄리</a></th><th><a href="/2026/11/hemiculter-leucisculus.html">살치</a></th></tr><tr><th>큰 것의 길이</th><td>1m 안팎</td><td>30cm 안팎</td><td>20cm 안팎</td></tr><tr><th>입</th><td>위로 거의 곧게 섬</td><td>옆에서 보면 갈고리처럼 굽음</td><td>작고 비스듬함</td></tr><tr><th>옆줄 비늘</th><td>82~93개</td><td>50개 안팎</td><td>50개 안팎</td></tr></table>
-<p>어린 강준치는 살치와 닮아서 자주 섞입니다. 옆줄의 비늘이 훨씬 촘촘하면 강준치입니다.</p>
+<p>어린 강준치는 <a href="/2026/11/hemiculter-leucisculus.html">살치</a>와 닮아서 자주 섞입니다. 옆줄의 비늘이 훨씬 촘촘하면 강준치입니다.</p>
 
 <h2>강준치의 먹이</h2>
 <p>어릴 때는 물벼룩과 물벌레를 먹습니다. 자라면서 새우와 작은 물고기를 더 많이 먹습니다. 낙동강의 강준치 몸에 든 질소를 분석해 보니 먹이사슬에서의 자리가 약 3에서 3.6까지였습니다. 숫자가 클수록 위쪽의 포식자입니다. 몸이 클수록 높은 숫자가 나왔습니다.</p>

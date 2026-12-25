@@ -1,6 +1,11 @@
-<p>말은 흐르는 물속에서 자라는 <a href="/2026/11/potamogeton-distinctus.html">가래</a> 무리의 물풀입니다. 버들잎처럼 길고 좁은 잎이 물살을 따라 눕습니다. 한 글자로 된 이름이 그대로 정식 이름입니다.</p>
+<p>이름이 딱 한 글자인 물풀이 있습니다. '말'입니다. 옛사람들은 물속에서 자라는 풀을 모두 말이라고 부르며 나물로 먹거나 거름으로 썼습니다. 그 넓은 이름이 이제는 버들잎처럼 길쭉한 잎을 물살에 맡기고 사는 이 풀 하나의 것이 되었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="말의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_oxyphyllus-kr6-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
+
+<h2>말이라는 이름</h2>
+<p>말은 물속에 사는 풀을 두루 이르는 옛말입니다. <a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>과 <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a>도 말이라고 불렀고, 바닷말의 말도 같은 말입니다. 옛사람들은 물속에서 건진 말을 나물로 먹거나 거름으로 썼습니다. 여러 물풀을 부르던 말이 식물학에서는 이 종 하나의 이름으로 정해졌습니다.</p>
+<p>일본에서는 잎이 버들잎을 닮았다고 야나기모라고 부릅니다. 버들 말이라는 뜻입니다. 우리나라의 자료에도 버들말즘이라는 이름으로 적힌 것이 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 바닥에서 자라는 말" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_oxyphyllus-kr6-stone.jpg" width="1400" height="945"/></figure>
 
 <h2>말의 생김새</h2>
 <p>줄기는 가늘고 조금 납작하며 가지를 많이 칩니다. 잎은 길이 5~12cm, 너비 2~3mm쯤의 좁은 띠 모양이고 잎자루가 없습니다. 가장자리는 매끈합니다. 끝은 차츰 좁아져 뾰족해집니다. 학명의 옥시필루스는 뾰족한 잎이라는 뜻입니다.</p>
@@ -13,7 +18,7 @@
 <p>포기가 많은 내에서는 이삭 수백 개가 한꺼번에 올라와 물낯이 누르스름해 보입니다. 열매는 3mm쯤이고 한쪽 등에 낮은 줄이 있습니다.</p>
 
 <h2>흐르는 물에 사는 말</h2>
-<p>말은 가래 무리 가운데 흐르는 물을 좋아하는 쪽입니다. 맑은 내와 논으로 물을 대는 도랑, 샘물이 솟는 물길에 많습니다. 고인 못에서는 드물게 나옵니다.</p>
+<p>말은 <a href="/2026/11/potamogeton-distinctus.html">가래</a> 무리 가운데 흐르는 물을 좋아하는 쪽입니다. 맑은 내와 논으로 물을 대는 도랑, 샘물이 솟는 물길에 많습니다. 고인 못에서는 드물게 나옵니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살에 누운 말" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_oxyphyllus-kr6-flow.jpg" width="1400" height="1050"/></figure>
 <p>물살이 센 곳에서는 줄기가 바닥에 붙어 눕고 잎이 머리카락처럼 한쪽으로 쏠립니다. 줄기와 잎이 부드럽게 휘어 물의 힘을 흘려보냅니다. 뿌리줄기는 자갈 사이로 뻗어 포기를 붙듭니다.</p>
 <p>겨울에도 물속에 푸른 잎이 남아 있습니다. 샘물이 드는 도랑은 겨울에도 물이 차갑지 않아서 한겨울에도 자란 포기를 볼 수 있습니다. 가지 끝이 뭉쳐 단단한 겨울눈을 만들기도 합니다. 이 눈이 떨어져 떠내려가면 새 포기가 됩니다.</p>
@@ -26,11 +31,6 @@
 <h2>말의 잡종</h2>
 <p>가래 무리는 다른 종과 쉽게 섞입니다. 일본에서는 말과 <a href="/2026/10/potamogeton-pusillus.html">실말</a>의 잡종, 말과 새우가래의 잡종, 말과 <a href="/2026/10/potamogeton-octandrus.html">애기가래</a>의 잡종이 저마다 이름을 얻었습니다. 교토의 가모강에서 처음 찾은 것에는 강의 이름이, 비와호에서 찾은 것에는 호수의 이름이 붙었습니다.</p>
 <p>잡종은 씨를 맺지 못하는 일이 많지만 줄기 조각으로 퍼져 한 물길을 채우기도 합니다. 말을 닮았는데 잎의 너비나 끝 모양이 어중간하다면 잡종일 수 있습니다.</p>
-
-<h2>말이라는 이름</h2>
-<p>말은 물속에 사는 풀을 두루 이르는 옛말입니다. <a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>과 <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a>도 말이라고 불렀고, 바닷말의 말도 같은 말입니다. 옛사람들은 물속에서 건진 말을 나물로 먹거나 거름으로 썼습니다. 여러 물풀을 부르던 말이 식물학에서는 이 종 하나의 이름으로 정해졌습니다.</p>
-<p>일본에서는 잎이 버들잎을 닮았다고 야나기모라고 부릅니다. 버들 말이라는 뜻입니다. 우리나라의 자료에도 버들말즘이라는 이름으로 적힌 것이 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 바닥에서 자라는 말" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_oxyphyllus-kr6-stone.jpg" width="1400" height="945"/></figure>
 
 <h2>우리나라의 말</h2>
 <p>지도에는 1897년부터 2022년까지의 기록 스물두 건이 있습니다. 절반이 넘는 열두 건이 표본입니다. 1897년에는 압록강의 상류에서, 1901년에는 제물포와 수원에서 채집되었습니다. 제물포는 지금의 인천입니다.</p>

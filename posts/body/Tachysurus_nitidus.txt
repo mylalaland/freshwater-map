@@ -1,6 +1,10 @@
-<p>밀자개는 큰 강의 하류에 사는 <a href="/2026/12/tachysurus-fulvidraco.html">동자개</a> 무리의 물고기입니다. 동자개보다 작고 수염이 짧으며 몸에 옅은 줄이 길게 지나갑니다. 금강과 영산강, 한강 하류에서 볼 수 있습니다.</p>
+<p>어쩌다 그물에 온몸이 샛노란 <a href="/2026/11/silurus-asotus.html">메기</a> 무리의 물고기가 올라오는 일이 있습니다. 검은 색소를 만들지 못하는 밀자개입니다. 보통의 밀자개는 갈색 몸에 옅은 줄이 지나가고, 큰 강의 하류에서 <a href="/2026/12/tachysurus-fulvidraco.html">동자개</a>와 섞여 잡힙니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆구리에 밝은 줄이 지나가는 밀자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Tachysurus_nitidus-kr6-side.jpg" width="1400" height="594"/></figure>
 <!--more-->
+
+<h2>몸 전체가 노란 밀자개</h2>
+<p>드물게 온몸이 노란 밀자개가 잡힙니다. 검은 색소를 만들지 못하면 갈색 띠가 사라지고 노란색과 붉은색만 남습니다. 메기와 미꾸리에서도 이런 물고기가 나옵니다. 사진의 밀자개는 자를 대고 잰 길이가 9cm쯤입니다. 다른 종이 아니며, 지느러미와 몸의 모양은 보통 밀자개와 같습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="온몸이 노란 밀자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Tachysurus_nitidus-kr6-gold.jpg" width="1400" height="835"/></figure>
 
 <h2>밀자개의 생김새</h2>
 <p>보통 10~15cm이고 큰 것은 19cm까지 자란 기록이 있습니다. 비늘이 없고 몸이 미끈합니다. 옅은 살색 바탕에 검은 갈색의 넓은 띠가 머리 뒤부터 꼬리까지 이어지고, 옆줄을 따라 밝은 선이 하나 지나갑니다. 자라면서 띠가 옅어져 몸 전체가 누르스름하게 보이기도 합니다.</p>
@@ -15,10 +19,6 @@
 <h2>밀자개의 학명</h2>
 <p>학명 nitidus는 빛난다는 뜻입니다. 1874년에 프랑스의 소바주와 다브리 드 티에르상이 중국 창장강의 물고기를 보고 이름을 붙였습니다. 다브리 드 티에르상은 중국에서 영사로 일하면서 물고기와 양식 방법을 조사해 책으로 낸 사람입니다.</p>
 <p>속 이름은 책마다 다릅니다. 우리나라 도감에는 Leiocassis, 중국 논문에는 Pelteobagrus로 적은 것이 많고, 요즘은 동자개와 같은 Tachysurus로 묶습니다. 옛 자료를 찾을 때는 세 가지를 모두 넣어 보아야 합니다. 중국에서는 광택황상어라고 하는데 역시 빛난다는 뜻이 들어 있습니다.</p>
-
-<h2>몸 전체가 노란 밀자개</h2>
-<p>드물게 온몸이 노란 밀자개가 잡힙니다. 검은 색소를 만들지 못하면 갈색 띠가 사라지고 노란색과 붉은색만 남습니다. <a href="/2026/11/silurus-asotus.html">메기</a>와 미꾸리에서도 이런 물고기가 나옵니다. 사진의 밀자개는 자를 대고 잰 길이가 9cm쯤입니다. 다른 종이 아니며, 지느러미와 몸의 모양은 보통 밀자개와 같습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="온몸이 노란 밀자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Tachysurus_nitidus-kr6-gold.jpg" width="1400" height="835"/></figure>
 
 <h2>밀자개의 산란</h2>
 <p>밀자개의 산란은 중국 창장강의 싼샤댐에서 자세히 조사했습니다. 2014년부터 2017년까지 흐르는 강, 고인 저수지, 그 중간의 밀자개를 견주었습니다.</p>

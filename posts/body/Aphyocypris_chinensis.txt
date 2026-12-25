@@ -1,18 +1,18 @@
-<p>왜몰개는 논 옆의 도랑이나 얕은 웅덩이에 사는 작은 물고기입니다. 다 자라도 6cm쯤입니다. <a href="/2026/11/oryzias-latipes.html">송사리</a>로 잘못 아는 사람이 많지만 <a href="/2026/12/zacco-platypus.html">피라미</a>와 같은 잉어목의 물고기입니다.</p>
+<p>논도랑에서 <a href="/2026/11/oryzias-latipes.html">송사리</a>를 떴다고 좋아하며 통에 담아 보면 송사리가 아닌 것이 섞여 있습니다. 등지느러미가 몸 가운데쯤에 있고 옆구리가 은은하게 빛나면 왜몰개입니다. 크기도 노는 자리도 비슷해서 옛 어른들도 그냥 송사리라고 불렀습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="왜몰개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-side.jpg" width="1400" height="574"/></figure>
 <!--more-->
-
-<h2>왜몰개의 생김새</h2>
-<p>몸은 짧고 통통하며 뒤쪽이 납작합니다. 등은 갈색이고 배는 은빛입니다. 옆구리에는 희미한 검은 띠가 있는데 꼬리 쪽으로 갈수록 진해집니다. 눈이 크고 입은 위를 향합니다. 수염은 없습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 왜몰개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-oblique.jpg" width="1400" height="529"/></figure>
-<p>옆줄은 가슴지느러미 위쪽까지만 있고 그 뒤로는 없습니다. 알 낳을 때가 되면 수컷의 몸은 금빛이 돌고 머리에 작은 돌기가 납니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="금빛이 도는 왜몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-hand.jpg" width="1385" height="1100"/></figure>
 
 <h2>송사리와 구별하기</h2>
 <p>사는 곳과 크기가 비슷해서 한 뜰채에 함께 들기도 합니다. 등지느러미의 자리를 보면 쉽게 알 수 있습니다.</p>
 <table><tr><th></th><th>왜몰개</th><th><a href="/2026/11/oryzias-latipes.html">송사리</a></th></tr><tr><th>등지느러미</th><td>몸 가운데쯤</td><td>꼬리 가까이</td></tr><tr><th>꼬리지느러미</th><td>둘로 갈라짐</td><td>끝이 반듯함</td></tr><tr><th>크기</th><td>4~6cm</td><td>3~4cm</td></tr><tr><th>옆구리의 비늘</th><td>크고 반짝임</td><td>빛이 덜함</td></tr></table>
 <p>이름에 '<a href="/2026/11/squalidus-japonicus.html">몰개</a>'가 들어 있어도 몰개나 <a href="/2026/12/squalidus-gracilis.html">긴몰개</a>와는 다른 무리입니다. 몰개 무리는 입가에 수염이 한 쌍 있고 흐르는 물을 좋아합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 왜몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-water.jpg" width="1400" height="766"/></figure>
+
+<h2>왜몰개의 생김새</h2>
+<p>몸은 짧고 통통하며 뒤쪽이 납작합니다. 등은 갈색이고 배는 은빛입니다. 옆구리에는 희미한 검은 띠가 있는데 꼬리 쪽으로 갈수록 진해집니다. 눈이 크고 입은 위를 향합니다. 수염은 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 왜몰개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-oblique.jpg" width="1400" height="529"/></figure>
+<p>옆줄은 가슴지느러미 위쪽까지만 있고 그 뒤로는 없습니다. 알 낳을 때가 되면 수컷의 몸은 금빛이 돌고 머리에 작은 돌기가 납니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="금빛이 도는 왜몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-hand.jpg" width="1385" height="1100"/></figure>
 
 <h2>물 온도와 산란</h2>
 <p>충남 부여의 농사용 물길에서 1년 동안 왜몰개를 잡아 알집을 살핀 연구가 있습니다. 3월부터 5월까지 알이 자라고 6월과 7월에 알을 낳았습니다. 암컷은 3.8cm, 수컷은 3.3cm만 되어도 어른이었습니다. 몸이 무거운 암컷일수록 알이 많았습니다. 암컷이 수컷보다 많아서 비율이 1.4 대 1이었습니다.</p>

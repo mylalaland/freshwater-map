@@ -1,11 +1,6 @@
-<p>실망둑은 이름처럼 실같이 가늘고 긴 망둑어입니다. 다 자라도 5cm 안팎이고 굵기는 연필심보다 조금 굵습니다. 강어귀의 갯벌에 살면서 쏙이 파 놓은 굴에 들어가 지냅니다.</p>
+<p>갯벌에 난 작은 구멍의 주인은 대개 쏙입니다. 그런데 그 굴에는 남몰래 들어와 사는 식구가 있습니다. 굵기가 연필심보다 조금 굵고 길이는 새끼손가락만 한 실망둑입니다. 굴을 빌려 살면서 알까지 그 안에 낳습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="실망둑 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Eutaeniichthys_gilli-kr6-side.jpg" width="1400" height="316"/></figure>
 <!--more-->
-
-<h2>실망둑의 생김새</h2>
-<p>몸이 끈처럼 길고 머리는 작습니다. 옆구리에는 검은 줄 하나가 주둥이에서 꼬리까지 곧게 이어집니다. 줄의 위쪽은 누런 갈색이고 배는 옅은 살구색입니다. 위턱보다 주둥이가 앞으로 나와 입을 덮습니다.</p>
-<p>앞쪽 등지느러미는 가시가 세 개뿐이고 아주 작아서 접으면 보이지 않습니다. 보통 망둑어는 이 가시가 여섯 개쯤 됩니다. 뒤쪽 등지느러미는 낮고 길게 꼬리 가까이까지 이어집니다. 좁은 굴을 드나들 때 걸리는 것이 없는 몸입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앞쪽 등지느러미를 세운 실망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Eutaeniichthys_gilli-kr6-second.jpg" width="1400" height="277"/></figure>
 
 <h2>실망둑이 사는 굴</h2>
 <p>쏙은 새우와 가재를 닮은 갯벌 동물입니다. 갯벌에 와이 자 모양의 깊은 굴을 파고 삽니다. 실망둑은 스스로 굴을 파지 않고 이 굴에 들어갑니다. 천적을 피하고, 썰물 때 마르지 않는 물속에 머물 수 있습니다.</p>
@@ -13,6 +8,11 @@
 <table><tr><th>조사한 것</th><th>결과</th></tr><tr><td>실망둑이 나온 굴</td><td>30개 가운데 3개</td></tr><tr><td>딱총새우 무리가 나온 굴</td><td>30개 가운데 13개</td></tr><tr><td>실망둑이 들어 있던 굴의 길이</td><td>50~80cm</td></tr><tr><td>한 굴에 든 실망둑</td><td>한 마리</td></tr></table>
 <p>수조에서 지켜본 일본 연구에서는 하루의 4분의 1에서 절반을 굴 안에서 보냈습니다. 나머지 시간에는 굴 밖으로 나와 있었습니다. 움직임이 빨라서 굴 어귀를 건드리면 다른 쪽 구멍으로 빠져나갑니다. 이 때문에 실제로 사는 수보다 적게 잡히기 쉽습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란히 놓인 실망둑 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Eutaeniichthys_gilli-kr6-pair.jpg" width="1400" height="371"/></figure>
+
+<h2>실망둑의 생김새</h2>
+<p>몸이 끈처럼 길고 머리는 작습니다. 옆구리에는 검은 줄 하나가 주둥이에서 꼬리까지 곧게 이어집니다. 줄의 위쪽은 누런 갈색이고 배는 옅은 살구색입니다. 위턱보다 주둥이가 앞으로 나와 입을 덮습니다.</p>
+<p>앞쪽 등지느러미는 가시가 세 개뿐이고 아주 작아서 접으면 보이지 않습니다. 보통 망둑어는 이 가시가 여섯 개쯤 됩니다. 뒤쪽 등지느러미는 낮고 길게 꼬리 가까이까지 이어집니다. 좁은 굴을 드나들 때 걸리는 것이 없는 몸입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앞쪽 등지느러미를 세운 실망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Eutaeniichthys_gilli-kr6-second.jpg" width="1400" height="277"/></figure>
 
 <h2>실망둑의 산란</h2>
 <p>알도 쏙의 굴에 낳습니다. 일본에서는 5~8월이 산란기입니다. 갓 깨어난 새끼는 3.6mm이고, 다 자란 것 가운데 가장 큰 기록은 꼬리지느러미를 빼고 5cm입니다. 먹이는 작은 갑각류와 갯벌 바닥의 유기물입니다. 타이완 연구진은 갓 깬 작은 새우 새끼를 먹이면서 수조에서 한 해 넘게 길렀습니다.</p>

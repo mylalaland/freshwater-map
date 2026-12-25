@@ -1,6 +1,11 @@
-<p>앵무새깃은 남아메리카 아마존강이 고향인 물풀입니다. 연한 초록색 잎이 새의 깃털처럼 가늘게 갈라져 있어 이런 이름이 붙었습니다. 국가 식물 목록의 이름은 앵무새깃물수세미이고, 꽃집에서는 물채송화라고도 부릅니다. 연못을 꾸미려고 들여온 것이 지금은 전국의 하천과 저수지에서 저절로 자랍니다.</p>
+<p>꽃집에서 물채송화라며 파는 화분을 본 적이 있을 것입니다. 연한 초록 잎이 앵무새 깃털 같아 앵무새깃이라고도 합니다. 아마존이 고향인 이 풀이 화분에서 나와 하천으로 들어가면 이야기가 달라집니다. 베면 벨수록 더 넓게 퍼집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr5-art.jpg" width="1172" height="1410"/></figure>
 <!--more-->
+
+<h2>세계로 퍼진 앵무새깃</h2>
+<p>미국에서는 1890년대에 워싱턴에서 처음 발견되었습니다. 일본에는 1920년 무렵 들어왔고, 고베의 스마데라라는 절 연못에서 처음 야생으로 자란 것이 확인되었습니다. 지금은 일본의 41개 도도부현에서 자랍니다. 일본은 이 풀을 특정외래생물로 정해 기르거나 옮기는 일을 막고 있습니다. 뉴질랜드와 미국 여러 주에서도 팔 수 없습니다.</p>
+<p>물 위를 두껍게 덮으면 물속으로 햇빛이 들지 못합니다. <a href="/2026/12/hydrilla-verticillata.html">검정말</a>이나 <a href="/2026/12/potamogeton-crispus.html">말즘</a> 같은 풀이 자랄 자리를 잃고, 그 풀에 붙어 살던 작은 동물의 종류도 줄어듭니다. 농수로에서는 물길을 막습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="하천 둑을 따라 물 위로 뻗은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-bank.jpg" width="1400" height="930"/></figure>
 
 <h2>앵무새깃의 잎과 줄기</h2>
 <p>잎은 줄기 마디마다 4~6장씩 돌려납니다. 잎 하나의 길이는 2~7cm이고, 가운데 잎줄기를 따라 실 같은 조각이 16~36개 달립니다. 물 밖의 잎은 회색이 도는 연두색이고 겉에 밀랍 같은 층이 있습니다. 비를 맞아도 물방울이 굴러떨어집니다.</p>
@@ -17,11 +22,6 @@
 <p>앵무새깃은 암그루와 수그루가 따로 있습니다. 그런데 남아메리카 밖에서는 수그루가 발견된 적이 없습니다. 북아메리카와 일본에 퍼진 것은 모두 암그루라서 꽃이 피어도 씨가 생기지 않습니다. 꽃은 잎겨드랑이에 달리는데 크기가 2mm도 안 됩니다. 꽃잎은 거의 없고 하얀 암술머리만 보입니다.</p>
 <p>씨 대신 줄기로 늘어납니다. 줄기가 끊어지면 조각마다 뿌리를 내려 새 포기가 됩니다. 큰물이 지면 조각이 하류로 떠내려가고, 배나 물새에 묻어 다른 물로 가기도 합니다. 수족관이나 연못에서 솎아 낸 줄기를 하천에 버린 것도 퍼진 원인입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="징검다리 옆 하천에 자리 잡은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-stream.jpg" width="1400" height="867"/></figure>
-
-<h2>세계로 퍼진 앵무새깃</h2>
-<p>미국에서는 1890년대에 워싱턴에서 처음 발견되었습니다. 일본에는 1920년 무렵 들어왔고, 고베의 스마데라라는 절 연못에서 처음 야생으로 자란 것이 확인되었습니다. 지금은 일본의 41개 도도부현에서 자랍니다. 일본은 이 풀을 특정외래생물로 정해 기르거나 옮기는 일을 막고 있습니다. 뉴질랜드와 미국 여러 주에서도 팔 수 없습니다.</p>
-<p>물 위를 두껍게 덮으면 물속으로 햇빛이 들지 못합니다. <a href="/2026/12/hydrilla-verticillata.html">검정말</a>이나 <a href="/2026/12/potamogeton-crispus.html">말즘</a> 같은 풀이 자랄 자리를 잃고, 그 풀에 붙어 살던 작은 동물의 종류도 줄어듭니다. 농수로에서는 물길을 막습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="하천 둑을 따라 물 위로 뻗은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-bank.jpg" width="1400" height="930"/></figure>
 
 <h2>앵무새깃의 제거와 쓰임</h2>
 <p>잎 겉의 밀랍층 때문에 제초제가 잘 듣지 않습니다. 예초기로 베면 줄기 조각이 사방으로 흩어져 오히려 더 넓게 퍼집니다. 그래서 뿌리째 뽑아 물 밖으로 옮겨 말리는 방법을 씁니다. 하류에 그물을 쳐서 떠내려가는 조각까지 건져야 합니다. 한 번으로 끝나지 않고 몇 해 동안 되풀이해야 합니다.</p>

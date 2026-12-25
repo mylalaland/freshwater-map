@@ -1,6 +1,11 @@
-<p>올방개는 논과 얕은 연못에 나는 사초과의 여러해살이풀입니다. 잎이 없이 둥근 줄기만 곧게 올라오고 줄기 끝에 이삭이 하나씩 달립니다. 높이는 40~80cm입니다. 땅속에 생기는 검은 덩이줄기는 예전에 먹을거리였습니다.</p>
+<p>먹을 것이 모자라던 때에는 논을 갈다가 나온 콩알만 한 검은 덩이를 주워 먹었습니다. 껍질을 벗기면 속이 희고 아삭한 올방개입니다. 올방개묵도 있습니다. 논 주인에게는 아무리 뽑아도 돌아오는 가장 지독한 잡초였습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="올방개" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_kuroguwai-kr5-art.jpg" width="1138" height="1396"/></figure>
 <!--more-->
+
+<h2>올방개의 덩이줄기</h2>
+<p>가을이 되면 땅속줄기 끝에 지름 6~10mm의 검은 덩이가 생깁니다. 껍질을 벗기면 속이 희고 아삭합니다. 먹을 것이 모자라던 때에는 논을 갈 때 나온 올방개를 주워 먹었습니다. 올방개묵이라는 말도 여기서 나왔습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="이삭이 달린 올방개 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_kuroguwai-kr6-whole.jpg" width="1400" height="933"/></figure>
+<p>한자로는 오우(烏芋)라고 적는데 검은 토란이라는 뜻입니다. 일본의 옛 노래책 만엽집에는 '에구'라는 이름으로 나옵니다. 중국 요리에 들어가는 아삭하고 둥근 뿌리채소도 올방개와 가까운 <a href="/2026/10/eleocharis-dulcis.html">남방개</a>를 크게 개량한 것입니다. 덩이의 지름이 2~3cm로 올방개보다 훨씬 큽니다.</p>
 
 <h2>올방개의 줄기</h2>
 <p>올방개의 줄기는 지름 3~4mm이고 매끈한 초록색입니다. 속은 비어 있고 가로막이 촘촘하게 있어 칸이 나뉩니다. 마른 줄기에서는 이 마디가 겉에서도 보입니다. 줄기를 손으로 훑어 누르면 막이 터지면서 톡톡 소리가 납니다.</p>
@@ -10,11 +15,6 @@
 <h2>올방개의 꽃이삭</h2>
 <p>꽃은 7~10월에 핍니다. 이삭은 길이 3cm쯤의 원통 모양인데 줄기와 굵기가 거의 같습니다. 멀리서 보면 이삭이 있는지 알아보기 어렵습니다. 비늘조각이 나선으로 붙어 있고 그 사이로 암술과 수술이 나옵니다. 한 이삭에서 암술이 먼저 나오고 수술이 뒤에 나옵니다. 그래서 제 꽃가루를 받는 일이 줄어듭니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 올방개의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_kuroguwai-kr6-flower.jpg" width="812" height="1100"/></figure>
-
-<h2>올방개의 덩이줄기</h2>
-<p>가을이 되면 땅속줄기 끝에 지름 6~10mm의 검은 덩이가 생깁니다. 껍질을 벗기면 속이 희고 아삭합니다. 먹을 것이 모자라던 때에는 논을 갈 때 나온 올방개를 주워 먹었습니다. 올방개묵이라는 말도 여기서 나왔습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="이삭이 달린 올방개 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_kuroguwai-kr6-whole.jpg" width="1400" height="933"/></figure>
-<p>한자로는 오우(烏芋)라고 적는데 검은 토란이라는 뜻입니다. 일본의 옛 노래책 만엽집에는 '에구'라는 이름으로 나옵니다. 중국 요리에 들어가는 아삭하고 둥근 뿌리채소도 올방개와 가까운 <a href="/2026/10/eleocharis-dulcis.html">남방개</a>를 크게 개량한 것입니다. 덩이의 지름이 2~3cm로 올방개보다 훨씬 큽니다.</p>
 
 <h2>논에서 없애기 어려운 잡초</h2>
 <p>올방개는 우리나라 논에서 가장 없애기 어려운 잡초로 꼽힙니다. 씨보다 덩이줄기로 퍼지기 때문입니다. 1990년에 나온 조사에서 덩이는 땅속 10~15cm에 가장 많았습니다. 덩이의 22%쯤은 싹을 내지 않고 잠들어 있었습니다. 깊은 곳일수록 잠든 덩이가 많아서, 15~20cm에서는 60%가 잠들어 있었습니다.</p>

@@ -1,6 +1,11 @@
-<p>실잎매화마름은 물속에 실 같은 잎을 달고 물 위에 흰 꽃을 피우는 미나리아재비 무리입니다. 우리나라에 사는 <a href="/2026/12/ranunculus-kadzusensis.html">매화마름</a>의 가까운 친척이고 북반구에 널리 퍼져 있습니다. 우리말 이름이 정해지지 않아 학명의 '머리카락 같은 잎'이라는 뜻을 따라 적었습니다.</p>
+<p>에베레스트로 가는 길의 높은 호수에도 이 풀이 삽니다. 물속에는 머리카락 같은 잎을, 물 위에는 매화를 닮은 흰 꽃을 답니다. 우리 논에 있는 <a href="/2026/12/ranunculus-kadzusensis.html">매화마름</a>의 친척입니다. 우리말 이름이 정해지지 않아 학명의 뜻을 따라 실잎매화마름이라고 적었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 열매가 달린 실잎매화마름의 두 가지" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-whole.jpg" width="758" height="1251"/></figure>
 <!--more-->
+
+<h2>높은 산 호수의 실잎매화마름</h2>
+<p>유럽과 시베리아, 몽골, 캄차카, 북아메리카까지 북반구의 거의 모든 곳에 삽니다. 히말라야 에베레스트 산 둘레의 높은 호수와 웅덩이에서도 자랍니다. 물풀 가운데 가장 높은 데 사는 무리에 듭니다. 물이 얼어붙는 때가 길어도 짧은 여름 동안 꽃을 피우고 씨를 남깁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물낯을 덮은 흰 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-ph3.jpg" width="1400" height="913"/></figure>
+<p>느린 개울과 연못, 도랑을 좋아합니다. 물이 마르기도 하고 불기도 하는 곳에서는 두 가지 잎을 번갈아 내며 버팁니다.</p>
 
 <h2>실잎매화마름의 잎</h2>
 <p>잎은 모두 물속에 있고 물에 뜨는 넓은 잎은 없습니다. 잎 하나가 여러 번 갈라져 둥근 솔처럼 됩니다. 길이는 줄기의 마디 사이보다 짧습니다. 물에서 건지면 갈래가 힘없이 한데 모여 붓끝처럼 됩니다.</p>
@@ -22,11 +27,6 @@
 <p>비가 와서 물이 불면 꽃이 물속에 잠깁니다. 꽃봉오리가 잠긴 채로 제 꽃가루를 받아 씨를 맺는 일도 있습니다. 꽃이 지면 꽃자루가 굽어 열매를 물속으로 내립니다. 작은 열매 16~33개가 둥근 공처럼 모입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 지고 열매가 익는 가지" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-fruit.jpg" width="447" height="900"/></figure>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="흰 꽃잎과 노란 수술" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-ph2.jpg" width="1400" height="1050"/></figure>
-
-<h2>높은 산 호수의 실잎매화마름</h2>
-<p>유럽과 시베리아, 몽골, 캄차카, 북아메리카까지 북반구의 거의 모든 곳에 삽니다. 히말라야 에베레스트 산 둘레의 높은 호수와 웅덩이에서도 자랍니다. 물풀 가운데 가장 높은 데 사는 무리에 듭니다. 물이 얼어붙는 때가 길어도 짧은 여름 동안 꽃을 피우고 씨를 남깁니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물낯을 덮은 흰 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-ph3.jpg" width="1400" height="913"/></figure>
-<p>느린 개울과 연못, 도랑을 좋아합니다. 물이 마르기도 하고 불기도 하는 곳에서는 두 가지 잎을 번갈아 내며 버팁니다.</p>
 
 <h2>매화마름과 구별하기</h2>
 <p>우리나라의 매화마름은 1929년에 일본 학자 마키노가 이름을 붙였습니다. 한때는 실잎매화마름의 변종으로 보기도 했습니다. 두 풀은 물속 잎과 흰 꽃이 거의 같아서 눈으로 가르기 어렵습니다.</p>

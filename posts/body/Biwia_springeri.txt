@@ -1,6 +1,11 @@
-<p>왜매치는 물살이 느린 개울의 모래 바닥에 사는 작은 물고기입니다. 지느러미마다 검은 점이 촘촘히 박혀 있습니다. <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>를 줄여 놓은 듯한 생김새이고, 우리나라에만 삽니다.</p>
+<p><a href="/2026/12/pseudogobio-esocinus.html">모래무지</a> 새끼를 한 줌 잡았다고 생각했는데 지느러미마다 검은 점이 촘촘하다면, 새끼가 아니라 다 자란 왜매치입니다. 우리나라에만 사는 작은 물고기인데 학명에는 미국 사람의 이름과 일본 호수의 이름이 들어 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="지느러미에 점무늬가 있는 왜매치" src="https://mylalaland.github.io/freshwater-map/posts/img/Biwia_springeri-kr6-side.jpg" width="1400" height="565"/></figure>
 <!--more-->
+
+<h2>왜매치의 이름과 학명</h2>
+<p>왜매치는 1973년에 루마니아의 버너레스쿠와 날반트가 새로운 종으로 발표했습니다. 학명 springeri는 미국 국립자연사박물관의 빅터 스프링어를 기린 것입니다. 기준이 된 표본을 스프링어가 우리나라에서 모았기 때문입니다.</p>
+<p>속 이름은 아직 의견이 갈립니다. 외국 자료는 일본 비와호에서 온 이름인 Biwia를 많이 쓰고, 우리나라 논문은 <a href="/2026/11/abbottina-rivularis.html">버들매치</a>와 같은 Abbottina를 써 왔습니다. 도감마다 학명이 다르게 적혀 있어도 같은 물고기입니다.</p>
+<p>우리 이름의 왜는 작다는 뜻으로 보입니다. <a href="/2026/11/aphyocypris-chinensis.html">왜몰개</a>, <a href="/2026/09/gymnogobius-macrognathos.html">왜꾹저구</a>처럼 가까운 종보다 작은 물고기에 이 말을 붙인 예가 있습니다.</p>
 
 <h2>왜매치의 생김새</h2>
 <p>길이는 6~8cm입니다. 배 쪽이 납작하고 머리는 짧고 뭉툭합니다. 등은 누런 갈색이고 배는 은백색입니다. 옆구리와 등에는 검은 얼룩이 있으며, 등지느러미와 꼬리지느러미에 짧은 점이 줄지어 있습니다. 입은 아래를 향하고 입가에 짧은 수염이 한 쌍 있습니다.</p>
@@ -8,11 +13,6 @@
 <p>모래 바닥에는 닮은 물고기가 여럿 삽니다. 크기와 머리를 먼저 보면 도움이 됩니다.</p>
 <table><tr><th>이름</th><th>다 자란 길이</th><th>머리와 주둥이</th></tr><tr><td>왜매치</td><td>6~8cm</td><td>짧고 뭉툭하다</td></tr><tr><td><a href="/2026/11/abbottina-rivularis.html">버들매치</a></td><td>10cm 안팎</td><td>둥글고 이마가 높다</td></tr><tr><td><a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a></td><td>5~10cm</td><td>왜매치보다 길고 입술에 돌기가 많다</td></tr><tr><td><a href="/2026/12/pseudogobio-esocinus.html">모래무지</a></td><td>15~25cm</td><td>아주 길고 뾰족하다</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통에 담은 왜매치" src="https://mylalaland.github.io/freshwater-map/posts/img/Biwia_springeri-kr6-tank.jpg" width="1400" height="742"/></figure>
-
-<h2>왜매치의 이름과 학명</h2>
-<p>왜매치는 1973년에 루마니아의 버너레스쿠와 날반트가 새로운 종으로 발표했습니다. 학명 springeri는 미국 국립자연사박물관의 빅터 스프링어를 기린 것입니다. 기준이 된 표본을 스프링어가 우리나라에서 모았기 때문입니다.</p>
-<p>속 이름은 아직 의견이 갈립니다. 외국 자료는 일본 비와호에서 온 이름인 Biwia를 많이 쓰고, 우리나라 논문은 <a href="/2026/11/abbottina-rivularis.html">버들매치</a>와 같은 Abbottina를 써 왔습니다. 도감마다 학명이 다르게 적혀 있어도 같은 물고기입니다.</p>
-<p>우리 이름의 왜는 작다는 뜻으로 보입니다. <a href="/2026/11/aphyocypris-chinensis.html">왜몰개</a>, <a href="/2026/09/gymnogobius-macrognathos.html">왜꾹저구</a>처럼 가까운 종보다 작은 물고기에 이 말을 붙인 예가 있습니다.</p>
 
 <h2>왜매치가 사는 곳과 먹이</h2>
 <p>1995년에 청주 무심천에서 왜매치를 3월부터 11월까지 조사했습니다. 물이 고이다시피 하고 바닥에 진흙과 모래가 쌓인 곳에 가장 많았습니다. 6cm가 넘는 큰 것은 물살이 약한 여울에서도 꽤 많이 나왔습니다.</p>

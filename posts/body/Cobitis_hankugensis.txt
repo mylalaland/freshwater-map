@@ -1,6 +1,11 @@
-<p>기름종개는 낙동강의 모랫바닥에 사는 작은 물고기입니다. 손가락만 한 몸에 검은 점과 줄이 나란히 늘어서 있습니다. 이 물고기가 유전학자들에게 유명한 까닭은 무늬가 아니라 새끼를 낳는 방식 때문입니다. 낙동강의 어떤 곳에는 기름종개와 <a href="/2026/11/iksookimia-longicorpa.html">왕종개</a> 사이에서 태어난 암컷들이 살고 있습니다.</p>
+<p>손에 쥐면 기름을 바른 듯 빠져나가는 낙동강의 작은 물고기를 유전학자들이 여러 해째 들여다보고 있습니다. 모랫바닥에 사는 기름종개입니다. 이웃에 사는 <a href="/2026/11/iksookimia-longicorpa.html">왕종개</a>와 짝을 지어 낳은 새끼가 거의 암컷뿐이고, 그 암컷이 알을 만드는 방법이 아주 별나기 때문입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="기름종개 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_hankugensis-kr4-side.jpg" width="1400" height="324"/></figure>
 <!--more-->
+
+<h2>왕종개와의 잡종</h2>
+<p>왕종개는 몸집이 크고 자갈이 있는 여울을 좋아합니다. 기름종개는 모래를 좋아합니다. 보통은 사는 자리가 다르지만, 낙동강 상류의 몇몇 하천에서는 두 종이 만납니다. 그곳에서 잡종이 생겼습니다.</p>
+<p>이 잡종은 염색체 수로 알아볼 수 있습니다. 기름종개는 염색체가 48개, 왕종개는 50개입니다. 처음 생긴 잡종은 양쪽에서 절반씩 받아 49개입니다. 그런데 이곳에는 73개나 74개를 가진 것도 많습니다. 염색체를 세 벌 가진 물고기입니다.</p>
+<table><tr><th>구분</th><th>염색체 수</th><th>기름종개에게 받은 것</th><th><a href="/2026/11/iksookimia-longicorpa.html">왕종개</a>에게 받은 것</th></tr><tr><td>기름종개</td><td>48</td><td>두 벌</td><td>없음</td></tr><tr><td>두 벌 잡종</td><td>49</td><td>한 벌</td><td>한 벌</td></tr><tr><td>세 벌 잡종 1</td><td>73</td><td>두 벌</td><td>한 벌</td></tr><tr><td>세 벌 잡종 2</td><td>74</td><td>한 벌</td><td>두 벌</td></tr><tr><td><a href="/2026/11/iksookimia-longicorpa.html">왕종개</a></td><td>50</td><td>없음</td><td>두 벌</td></tr></table>
 
 <h2>기름종개의 생김새</h2>
 <p>몸길이는 10cm 안팎입니다. 몸이 가늘고 길며 옆으로 납작합니다. 등 한가운데와 옆구리에 짙은 갈색 무늬가 네 줄로 이어지는데, 가장 아래 줄은 크고 둥근 점이 띄엄띄엄 놓인 모양입니다. 꼬리지느러미에는 갈색 띠가 여러 겹 있고, 꼬리가 시작되는 곳 위쪽에 검은 점이 하나 있습니다.</p>
@@ -12,11 +17,6 @@
 <p>기름종개의 학명은 여러 번 바뀌었습니다. 1939년 우치다는 유럽의 기름종개와 같은 종으로 보았습니다. 1987년에는 중국의 종과 같다고 고쳐졌습니다. 2003년에 김익수와 동료들이 중국 표본과 견주어 보고 우리나라에만 사는 다른 종이라고 밝혔습니다. 그때 붙은 이름이 한국을 넣은 Cobitis hankugensis입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 기름종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_hankugensis-kr6-oblique.jpg" width="1400" height="465"/></figure>
 <p>주로 낙동강과 형산강 물줄기에 삽니다. 옛 책에는 다른 강의 종개 무리도 기름종개라고 적힌 것이 많습니다. 지금은 강마다 <a href="/2026/12/iksookimia-koreensis.html">참종개</a>, <a href="/2026/11/cobitis-nalbanti.html">점줄종개</a> 같은 다른 종으로 나뉘어 있습니다.</p>
-
-<h2>왕종개와의 잡종</h2>
-<p>왕종개는 몸집이 크고 자갈이 있는 여울을 좋아합니다. 기름종개는 모래를 좋아합니다. 보통은 사는 자리가 다르지만, 낙동강 상류의 몇몇 하천에서는 두 종이 만납니다. 그곳에서 잡종이 생겼습니다.</p>
-<p>이 잡종은 염색체 수로 알아볼 수 있습니다. 기름종개는 염색체가 48개, 왕종개는 50개입니다. 처음 생긴 잡종은 양쪽에서 절반씩 받아 49개입니다. 그런데 이곳에는 73개나 74개를 가진 것도 많습니다. 염색체를 세 벌 가진 물고기입니다.</p>
-<table><tr><th>구분</th><th>염색체 수</th><th>기름종개에게 받은 것</th><th><a href="/2026/11/iksookimia-longicorpa.html">왕종개</a>에게 받은 것</th></tr><tr><td>기름종개</td><td>48</td><td>두 벌</td><td>없음</td></tr><tr><td>두 벌 잡종</td><td>49</td><td>한 벌</td><td>한 벌</td></tr><tr><td>세 벌 잡종 1</td><td>73</td><td>두 벌</td><td>한 벌</td></tr><tr><td>세 벌 잡종 2</td><td>74</td><td>한 벌</td><td>두 벌</td></tr><tr><td><a href="/2026/11/iksookimia-longicorpa.html">왕종개</a></td><td>50</td><td>없음</td><td>두 벌</td></tr></table>
 
 <h2>잡종 암컷이 알을 만드는 방법</h2>
 <p>세 벌 잡종은 거의 암컷입니다. 수컷이 태어나기도 하지만, 2024년 연구에 따르면 염색체가 제대로 짝을 짓지 못해 새끼를 만들지 못합니다.</p>

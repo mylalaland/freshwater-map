@@ -1,6 +1,11 @@
-<p>남방통발은 못과 늪에 떠서 사는 식충식물입니다. 뿌리가 없고 잎에 달린 작은 주머니로 물벼룩 같은 동물을 잡습니다. 우리말 이름이 아직 정해지지 않아 이 글에서는 학명의 뜻을 따라 남방통발로 적습니다. 다윈이 주머니를 자세히 관찰해 책으로 남긴 <a href="/2026/10/utricularia-japonica.html">통발</a>이 바로 이 종입니다.</p>
+<p>찰스 다윈이 바늘과 머리카락으로 찔러 가며 들여다보던 풀이 있습니다. 작은 동물이 어떻게 주머니에 갇히는지 알고 싶었던 것입니다. 그때 본 풀이 남방통발입니다. 우리말 이름이 정해지지 않아 학명의 뜻을 따라 적었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃줄기를 올린 남방통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-whole.jpg" width="795" height="977"/></figure>
 <!--more-->
+
+<h2>주머니가 먹이를 빨아들이는 방법</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주머니 입구를 막는 얇은 문" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-valve.jpg" width="1234" height="648"/></figure>
+<p>주머니 입구에는 안쪽으로만 열리는 얇은 문이 있습니다. 다윈은 약한 동물이 어떻게 이 문을 밀고 들어가는지 알아내려고 여러 실험을 했습니다. 바늘과 머리카락을 넣어 보고, 파란 유리 가루와 0.4mm의 나무토막을 문 위에 올려놓았습니다. 토막을 살살 움직이면 어느 순간 눈앞에서 사라졌고, 갈라 보면 주머니 안에 있었습니다. 다윈은 동물이 머리를 쐐기처럼 밀어 넣고 들어간다고 결론지었습니다.</p>
+<p>실제로는 주머니가 빨아들인 것입니다. 주머니는 물을 밖으로 퍼내어 안쪽의 압력을 낮춰 두었다가, 문이 건드려지면 물과 함께 먹이를 삼킵니다. 2017년에 고속 카메라로 잰 결과 물벼룩이 잡히는 데 평균 0.009초가 걸렸습니다. 나무토막이 사라지는 순간을 다윈이 보지 못한 것이 당연합니다.</p>
 
 <h2>남방통발의 줄기와 잎</h2>
 <p>줄기는 물낯 가까이에서 옆으로 뻗습니다. 잎은 둘로 갈라지기를 거듭해서 다 자란 잎 하나의 끝이 스무 갈래에서 서른 갈래가 됩니다. 잎 하나에 주머니가 적게는 8개, 많게는 75개까지 달립니다. 물에 떠서 살기 때문에 싹이 튼 직후에도 뿌리를 내리지 않습니다.</p>
@@ -9,13 +14,8 @@
 
 <h2>벌레잡이주머니</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 벌레잡이 주머니" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-trap.jpg" width="943" height="659"/></figure>
-<p>다윈은 1875년에 『식충식물』을 냈습니다. 통발 장에서 주로 다룬 것이 영국 햄프셔와 콘월에서 받은 남방통발입니다. 그때 이름은 우트리쿨라리아 네글렉타였습니다. 이 글의 주머니 그림도 그 책에 실린 그림입니다.</p>
+<p>다윈은 1875년에 『식충식물』을 냈습니다. <a href="/2026/10/utricularia-japonica.html">통발</a> 장에서 주로 다룬 것이 영국 햄프셔와 콘월에서 받은 남방통발입니다. 그때 이름은 우트리쿨라리아 네글렉타였습니다. 이 글의 주머니 그림도 그 책에 실린 그림입니다.</p>
 <p>주머니는 길이 2.5mm쯤 되고 속이 비칩니다. 다윈은 긴 털 두 가닥이 달린 주머니의 모습이 물벼룩 같은 작은 갑각류를 빼닮았다고 적었습니다. 아들 프랜시스와 함께 주머니를 갈라 보니 한 주머니에 갑각류가 열 마리까지 들어 있었습니다. 모래알이 든 것도 있었습니다.</p>
-
-<h2>주머니가 먹이를 빨아들이는 방법</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주머니 입구를 막는 얇은 문" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-valve.jpg" width="1234" height="648"/></figure>
-<p>주머니 입구에는 안쪽으로만 열리는 얇은 문이 있습니다. 다윈은 약한 동물이 어떻게 이 문을 밀고 들어가는지 알아내려고 여러 실험을 했습니다. 바늘과 머리카락을 넣어 보고, 파란 유리 가루와 0.4mm의 나무토막을 문 위에 올려놓았습니다. 토막을 살살 움직이면 어느 순간 눈앞에서 사라졌고, 갈라 보면 주머니 안에 있었습니다. 다윈은 동물이 머리를 쐐기처럼 밀어 넣고 들어간다고 결론지었습니다.</p>
-<p>실제로는 주머니가 빨아들인 것입니다. 주머니는 물을 밖으로 퍼내어 안쪽의 압력을 낮춰 두었다가, 문이 건드려지면 물과 함께 먹이를 삼킵니다. 2017년에 고속 카메라로 잰 결과 물벼룩이 잡히는 데 평균 0.009초가 걸렸습니다. 나무토막이 사라지는 순간을 다윈이 보지 못한 것이 당연합니다.</p>
 
 <h2>주머니 속의 털</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주머니 안쪽에 난 네 갈래 털" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-hair.jpg" width="1350" height="816"/></figure>

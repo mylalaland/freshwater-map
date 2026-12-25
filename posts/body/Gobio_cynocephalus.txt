@@ -1,6 +1,10 @@
-<p>모샘치는 모래와 자갈이 깔린 강바닥에 사는 작은 물고기입니다. 입가에 수염이 한 쌍 있고 옆구리에 검은 점이 줄지어 있습니다. 압록강 북쪽부터 아무르강까지 넓게 퍼져 있으며, 우리나라에서는 북쪽 하천에서만 기록되었습니다.</p>
+<p>대전의 국립중앙과학관에는 함경남도 신포에서 온 물고기가 있습니다. 2002년, 그곳에 원자력발전소를 짓던 때에 얻은 것입니다. <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>처럼 바닥에 사는 모샘치인데, 남한의 강에는 없어 도감에서나 이름을 보는 물고기입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모샘치의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobio_cynocephalus-kr6-side.jpg" width="1510" height="561"/></figure>
 <!--more-->
+
+<h2>우리나라의 모샘치</h2>
+<p>지도의 세 건은 모두 2002년 5월에 함경남도 신포 가까이의 호만포호와 현금호에서 얻은 것입니다. 두 호수는 바닷가에 있는 민물 호수이고 남대천 물줄기와 이어집니다. 그 무렵 신포에서는 원자력발전소를 짓는 일이 남북과 여러 나라의 약속으로 진행되고 있었습니다. 이때 얻은 물고기는 지금 대전의 국립중앙과학관에 있습니다. 북쪽의 민물고기가 남한의 박물관에 들어온 드문 예입니다.</p>
+<p>압록강과 두만강에도 산다고 여러 도감에 적혀 있습니다. 다만 위치와 날짜가 함께 남은 자료는 이 지도에 아직 없습니다. 남한에서 모샘치를 보았다면 <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>나 어린 누치일 가능성이 큽니다. 입가의 수염과 옆구리 점의 줄 수를 살피면 가려낼 수 있습니다.</p>
 
 <h2>모샘치의 생김새</h2>
 <p>몸은 가늘고 길며 앞쪽이 둥급니다. 보통 10cm 안팎이고 큰 것은 19cm까지 자랍니다. 등은 갈색이고 배는 은백색입니다. 옆구리 가운데를 따라 어두운 점이 여덟에서 열두 개쯤 있습니다. 등지느러미와 꼬리지느러미에는 작은 점이 줄을 이룹니다.</p>
@@ -8,7 +12,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥에 올린 모샘치" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobio_cynocephalus-kr6-palm.jpg" width="1400" height="699"/></figure>
 
 <h2>닮은 물고기와 구별하기</h2>
-<p>남한의 하천에서 비슷한 자리를 차지하는 물고기는 <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>, <a href="/2026/12/hemibarbus-labeo.html">누치</a>, <a href="/2026/12/hemibarbus-longirostris.html">참마자</a>, <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>입니다. 모래무지는 주둥이가 훨씬 길고 입술에 돌기가 많습니다. 참마자는 몸에 작은 점이 여러 줄로 있습니다. 돌마자는 몸이 작고 가슴에 비늘이 없습니다. 모샘치는 수염이 뚜렷하고 옆구리의 큰 점이 한 줄입니다.</p>
+<p>남한의 하천에서 비슷한 자리를 차지하는 물고기는 모래무지, <a href="/2026/12/hemibarbus-labeo.html">누치</a>, 참마자, <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>입니다. 모래무지는 주둥이가 훨씬 길고 입술에 돌기가 많습니다. 참마자는 몸에 작은 점이 여러 줄로 있습니다. 돌마자는 몸이 작고 가슴에 비늘이 없습니다. 모샘치는 수염이 뚜렷하고 옆구리의 큰 점이 한 줄입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란히 놓은 모샘치 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobio_cynocephalus-kr6-three.jpg" width="1400" height="1027"/></figure>
 <p>북쪽에는 자그사니 무리처럼 더 가까운 친척도 있습니다. 2026년에 중국 연구자들이 이 무리를 다시 정리하면서 부레의 크기를 기준으로 삼았습니다. 모샘치 무리는 부레가 길어 몸속 공간의 3분의 2쯤을 차지합니다. 물살이 센 바닥에 붙어 사는 친척은 부레가 절반쯤으로 줄어 있습니다. 부레가 작으면 물에 뜨는 힘이 약해 바닥에 머물기 쉽습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="풀밭에서 손에 든 모샘치" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobio_cynocephalus-kr6-hand.jpg" width="1400" height="758"/></figure>
@@ -22,9 +26,5 @@
 <h2>유럽의 모샘치와 나뉜 과정</h2>
 <p>한동안은 유럽에서 아시아까지 사는 모샘치를 모두 한 종으로 보았습니다. 사는 땅이 워낙 넓어 지역마다 아종의 이름을 붙였습니다. 옛 도감에서 모샘치의 학명이 Gobio gobio로 나오는 것은 이 때문입니다. 유전자를 견주게 되면서 유럽과 동아시아의 무리가 오래전에 갈라졌음이 드러났습니다. 지금 동아시아의 것은 Gobio cynocephalus로 씁니다.</p>
 <p>이 학명은 1869년에 디보프스키가 붙였습니다. 폴란드의 독립운동에 참여했다가 시베리아로 유배된 동물학자입니다. 유배지 가까이 흐르는 아무르강 상류의 물고기를 모아 여러 새 종을 발표했습니다. <a href="/2026/09/leuciscus-waleckii.html">야레</a>도 같은 해에 그가 이름 붙인 물고기입니다. cynocephalus는 개의 머리라는 뜻입니다. 길고 뭉툭한 주둥이가 개를 닮았다고 본 것입니다.</p>
-
-<h2>우리나라의 모샘치</h2>
-<p>지도의 세 건은 모두 2002년 5월에 함경남도 신포 가까이의 호만포호와 현금호에서 얻은 것입니다. 두 호수는 바닷가에 있는 민물 호수이고 남대천 물줄기와 이어집니다. 그 무렵 신포에서는 원자력발전소를 짓는 일이 남북과 여러 나라의 약속으로 진행되고 있었습니다. 이때 얻은 물고기는 지금 대전의 국립중앙과학관에 있습니다. 북쪽의 민물고기가 남한의 박물관에 들어온 드문 예입니다.</p>
-<p>압록강과 두만강에도 산다고 여러 도감에 적혀 있습니다. 다만 위치와 날짜가 함께 남은 자료는 이 지도에 아직 없습니다. 남한에서 모샘치를 보았다면 참마자나 어린 누치일 가능성이 큽니다. 입가의 수염과 옆구리 점의 줄 수를 살피면 가려낼 수 있습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Gobio_cynocephalus">모샘치가 기록된 호수를 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">중국의 모샘치 무리를 정리한 2026년 논문과 피시베이스의 모샘치 항목을 읽고 썼습니다.</p>

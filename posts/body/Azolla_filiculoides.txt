@@ -1,6 +1,10 @@
-<p>큰물개구리밥은 물에 떠서 사는 1~2cm쯤의 작은 고사리입니다. 이름은 <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>이지만 꽃이 피지 않고 홀씨로 번식합니다. 가을이 깊어지면 초록색이던 연못이 붉게 변합니다.</p>
+<p>가을이 깊어지면 초록색이던 연못이 하루가 다르게 붉어지는 일이 있습니다. 물감을 푼 것 같지만 다가가 건져 보면 손톱만 한 풀입니다. 큰물개구리밥은 이름과 달리 <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>이 아니라 물에 떠서 사는 고사리입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰물개구리밥 한 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Azolla_filiculoides-kr6-whole.jpg" width="822" height="864"/></figure>
 <!--more-->
+
+<h2>붉은색으로 변하는 잎</h2>
+<p>날이 추워지거나 볕이 너무 강하거나 양분이 모자라면 잎에 붉은 색소가 쌓입니다. 한 연못 안에서도 볕을 많이 받는 가장자리가 먼저 붉어지고, 그늘진 곳은 초록색으로 남습니다. 붉어진 포기가 모두 죽는 것은 아닙니다. 봄에 따뜻해지면 살아남은 줄기 끝에서 다시 초록 잎이 나옵니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초록 포기와 붉은 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Azolla_filiculoides-kr6-red.jpg" width="1400" height="933"/></figure>
 
 <h2>큰물개구리밥의 잎</h2>
 <p>줄기는 여러 번 갈라지고 그 위에 작은 잎이 기와처럼 겹쳐 붙습니다. 잎 하나는 위아래 두 조각으로 나뉘어 있습니다. 위 조각은 두껍고 초록색이며 물 위에 나옵니다. 아래 조각은 얇고 색이 옅으며 물에 잠겨 몸을 띄웁니다. 줄기 아래로는 실 같은 뿌리가 물속에 늘어집니다.</p>
@@ -12,10 +16,6 @@
 <h2>개구리밥, 생이가래와 다른 점</h2>
 <table><tr><th></th><th>큰물개구리밥</th><th><a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a></th><th><a href="/2026/12/salvinia-natans.html">생이가래</a></th></tr><tr><td>무리</td><td>고사리 무리</td><td>꽃 피는 식물</td><td>고사리 무리</td></tr><tr><td>모양</td><td>비늘 같은 잎이 겹침</td><td>편평한 잎 모양의 몸</td><td>타원형 잎이 두 줄로 마주남</td></tr><tr><td>뿌리</td><td>있음</td><td>여러 가닥이 있음</td><td>없음. 물속 잎이 뿌리처럼 보임</td></tr><tr><td>추울 때</td><td>붉게 변함</td><td>겨울눈이 되어 가라앉음</td><td>홀씨주머니를 남기고 죽음</td></tr></table>
 <p>가장 닮은 것은 <a href="/2026/09/azolla-pinnata.html">물개구리밥</a>입니다. 맨눈으로는 나누기 어렵습니다. 잎 겉의 털이 세포 하나로 되어 있는지, 홀씨에 닻처럼 생긴 털이 어떻게 달렸는지를 현미경으로 봅니다. 그래서 우리나라 기록에는 두 이름이 섞여 있을 수 있습니다.</p>
-
-<h2>붉은색으로 변하는 잎</h2>
-<p>날이 추워지거나 볕이 너무 강하거나 양분이 모자라면 잎에 붉은 색소가 쌓입니다. 한 연못 안에서도 볕을 많이 받는 가장자리가 먼저 붉어지고, 그늘진 곳은 초록색으로 남습니다. 붉어진 포기가 모두 죽는 것은 아닙니다. 봄에 따뜻해지면 살아남은 줄기 끝에서 다시 초록 잎이 나옵니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초록 포기와 붉은 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Azolla_filiculoides-kr6-red.jpg" width="1400" height="933"/></figure>
 
 <h2>잎 속에 사는 남세균</h2>
 <p>잎의 위 조각 안에는 작은 빈방이 있습니다. 그 안에 남세균이 삽니다. 남세균은 공기 속의 질소를 식물이 쓸 수 있는 형태로 바꾸고, 큰물개구리밥은 그 질소를 받아 자랍니다. 홀씨로 번식할 때에도 남세균이 함께 다음 세대로 넘어갑니다. 밖에서 새로 얻지 않고 대대로 물려받습니다.</p>

@@ -1,4 +1,4 @@
-<p>꾹저구는 강과 바다를 오가며 사는 망둑어입니다. 동해안의 하천에 특히 많아서 강릉에서는 꾹저구로 탕을 끓입니다. 입이 눈 뒤까지 찢어질 만큼 크고, 앞쪽 등지느러미 뒤에 검은 점이 하나 있습니다.</p>
+<p>"저구새가 꾹 집어 먹은 고기입니다." 송강 정철이 강릉 연곡에서 탕을 맛있게 먹고 이름을 묻자 마을 사람들이 이렇게 답했다고 합니다. 그래서 꾹저구라는 이름이 되었다는 이야기입니다. 강릉에서는 지금도 이 물고기로 탕을 끓입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꾹저구 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_urotaenia-kr4-side.jpg" width="1400" height="389"/></figure>
 <!--more-->
 

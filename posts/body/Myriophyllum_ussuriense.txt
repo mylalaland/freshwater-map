@@ -1,6 +1,13 @@
-<p>선물수세미는 얕은 물과 진흙땅에서 자라는 <a href="/2026/11/haloragis-micrantha.html">개미탑</a>과의 여러해살이풀입니다. <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a> 무리에서 몸이 작은 편이고, 물 밖에 나와 곧게 서서 자라는 일이 많습니다. 암꽃과 수꽃이 서로 다른 그루에 핍니다.</p>
+<p>여름에 저수지 물이 빠지면 바닥에 드러난 물풀은 대개 누렇게 마릅니다. 그런데 그 진흙 위에 꼿꼿이 서는 물풀이 있습니다. 물이 줄면 잎을 바꾸어 땅에서 살고, 물이 차면 다시 물속 잎을 내는 선물수세미입니다. 이름의 '선'도 서 있다는 뜻입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="선물수세미의 줄기와 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_ussuriense-kr6-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
+
+<h2>물이 마르는 곳에서 사는 방법</h2>
+<p>선물수세미는 물 높이가 자주 바뀌는 곳에 잘 맞습니다. 물이 줄면 잎을 두껍고 짧게 바꾸고 줄기를 세워 땅에서 자랍니다. 물이 다시 차면 갈라진 물속 잎을 냅니다. 이렇게 두 모습을 오가므로 여름에 바닥이 드러나는 저수지 가장자리나 묵은논에서도 견딥니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물이 빠진 진흙에 퍼진 선물수세미" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_ussuriense-kr6-mud.jpg" width="1400" height="1051"/></figure>
+<p>겨울에는 땅 위의 줄기가 마르고 가늘고 긴 겨울눈으로 지냅니다. 물속에 잠긴 줄기는 푸른 채로 겨울을 나기도 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="다른 풀 사이에서 곧게 선 선물수세미" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_ussuriense-kr6-mixed.jpg" width="1400" height="1009"/></figure>
+<p>물이 맑고 거름기가 적은 못을 좋아합니다. 둘레의 풀이 크게 자라 햇빛을 가리면 밀려납니다. 물이 차고 빠지면서 큰 풀이 자리를 잡지 못하는 가장자리가 이 풀에게 알맞은 곳입니다. 저수지의 물 높이를 늘 같게 두거나 둑을 콘크리트로 덮으면 이런 가장자리가 없어집니다.</p>
 
 <h2>선물수세미의 생김새</h2>
 <p>줄기는 가늘고 거의 가지를 치지 않습니다. 물속에서는 50cm쯤까지 자라지만, 물가의 땅에서는 6~20cm에 그칩니다. 땅속줄기가 진흙 속을 옆으로 뻗으며 새 줄기를 올립니다.</p>
@@ -14,14 +21,7 @@
 
 <h2>물수세미 무리와 구별하기</h2>
 <table><tr><th>이름</th><th>그루</th><th>한 마디의 잎</th><th>물 밖의 잎</th></tr><tr><td>선물수세미</td><td>암수딴그루</td><td>3~4장</td><td>바늘 모양, 거의 갈라지지 않음</td></tr><tr><td><a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a></td><td>암수한그루</td><td>4~6장</td><td>깃처럼 갈라지고 초록색</td></tr><tr><td><a href="/2026/09/myriophyllum-oguraense.html">긴동아물수세미</a></td><td>암수한그루</td><td>4~6장</td><td>깃처럼 갈라지고 푸른 흰빛</td></tr><tr><td><a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a></td><td>암수한그루</td><td>4장 안팎</td><td>꽃이삭만 물 위로 나옴</td></tr></table>
-<p>2014년에 우리나라의 물수세미 무리를 정리한 논문이 이 차이를 검색표로 실었습니다. 물에 잠겨 꽃이 없을 때는 어린 물수세미와 헷갈리기 쉽습니다. 한 마디의 잎 수와 물속 잎의 길이를 함께 재어 보아야 합니다.</p>
-
-<h2>물이 마르는 곳에서 사는 방법</h2>
-<p>선물수세미는 물 높이가 자주 바뀌는 곳에 잘 맞습니다. 물이 줄면 잎을 두껍고 짧게 바꾸고 줄기를 세워 땅에서 자랍니다. 물이 다시 차면 갈라진 물속 잎을 냅니다. 이렇게 두 모습을 오가므로 여름에 바닥이 드러나는 저수지 가장자리나 묵은논에서도 견딥니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물이 빠진 진흙에 퍼진 선물수세미" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_ussuriense-kr6-mud.jpg" width="1400" height="1051"/></figure>
-<p>겨울에는 땅 위의 줄기가 마르고 가늘고 긴 겨울눈으로 지냅니다. 물속에 잠긴 줄기는 푸른 채로 겨울을 나기도 합니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="다른 풀 사이에서 곧게 선 선물수세미" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_ussuriense-kr6-mixed.jpg" width="1400" height="1009"/></figure>
-<p>물이 맑고 거름기가 적은 못을 좋아합니다. 둘레의 풀이 크게 자라 햇빛을 가리면 밀려납니다. 물이 차고 빠지면서 큰 풀이 자리를 잡지 못하는 가장자리가 이 풀에게 알맞은 곳입니다. 저수지의 물 높이를 늘 같게 두거나 둑을 콘크리트로 덮으면 이런 가장자리가 없어집니다.</p>
+<p>2014년에 우리나라의 <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a> 무리를 정리한 논문이 이 차이를 검색표로 실었습니다. 물에 잠겨 꽃이 없을 때는 어린 물수세미와 헷갈리기 쉽습니다. 한 마디의 잎 수와 물속 잎의 길이를 함께 재어 보아야 합니다.</p>
 
 <h2>선물수세미의 이름과 분포</h2>
 <p>학명의 ussuriense는 아무르강의 갈래인 우수리강에서 온 말입니다. 러시아에서 일한 식물학자 레겔이 우수리강 쪽의 식물로 처음 발표했고, 막시모비치가 지금의 이름으로 고쳤습니다. 우리 이름의 선은 서 있다는 뜻입니다. 물에 누워 자라는 다른 물수세미와 달리 줄기가 물 밖에 선 모습을 나타냅니다. 일본 이름 다치모도 서 있는 물풀이라는 뜻이어서, 두 나라의 이름이 같은 점을 가리킵니다.</p>

@@ -1,10 +1,15 @@
-<p>바다빙어는 찬 바다에서 살다가 봄에 강어귀로 올라와 알을 낳는 물고기입니다. 갓 잡은 몸에서 오이 냄새가 납니다. 우리나라에서는 강 하구에서 드물게 기록되었습니다.</p>
+<p>생선에서 오이 냄새가 난다면 믿기 어렵지만, 갓 잡은 바다빙어를 코에 대면 정말 그렇습니다. 겨울이면 바닷물이 어는 찬 바다에서도 피가 얼지 않고 살다가 봄에 강어귀로 올라와 알을 낳습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="바다빙어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Osmerus_mordax-kr6-side.jpg" width="1510" height="435"/></figure>
 <!--more-->
 
+<h2>바다빙어의 오이 냄새</h2>
+<p>바다빙어 무리는 갓 잡았을 때 오이나 수박 껍질 같은 냄새를 풍깁니다. 일본에서는 이 냄새를 따서 규리우오, 곧 오이 물고기라고 부릅니다. 속명 오스메루스도 냄새가 난다는 뜻의 그리스 말에서 왔습니다.</p>
+<p>냄새는 몸의 기름이 효소와 만나 부서지면서 생깁니다. 오이를 잘랐을 때 나는 냄새와 같은 종류의 물질입니다. <a href="/2026/12/plecoglossus-altivelis.html">은어</a>에게서 수박 냄새가 나는 것도 같은 까닭입니다. 시간이 지나면 냄새가 옅어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 바다빙어" src="https://mylalaland.github.io/freshwater-map/posts/img/Osmerus_mordax-kr6-hand.jpg" width="1400" height="557"/></figure>
+
 <h2>바다빙어의 생김새</h2>
 <p>몸은 가늘고 길며 길이는 보통 15~25cm입니다. 등은 푸른빛이 도는 갈색이고 옆구리는 은빛입니다. 빛을 받으면 옆구리가 보랏빛과 분홍빛으로 반짝입니다. 비늘은 얇고 잘 떨어집니다.</p>
-<p>등지느러미는 몸의 가운데에 있습니다. 그 뒤에는 작은 기름지느러미가 하나 더 있습니다. <a href="/2026/10/oncorhynchus-keta.html">연어</a>와 <a href="/2026/12/plecoglossus-altivelis.html">은어</a>, <a href="/2026/11/hypomesus-nipponensis.html">빙어</a>에게도 있는 지느러미입니다.</p>
+<p>등지느러미는 몸의 가운데에 있습니다. 그 뒤에는 작은 기름지느러미가 하나 더 있습니다. <a href="/2026/10/oncorhynchus-keta.html">연어</a>와 은어, <a href="/2026/11/hypomesus-nipponensis.html">빙어</a>에게도 있는 지느러미입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 바다빙어" src="https://mylalaland.github.io/freshwater-map/posts/img/Osmerus_mordax-kr6-swim.jpg" width="1400" height="497"/></figure>
 
 <h2>바다빙어의 이</h2>
@@ -14,11 +19,6 @@
 <h2>빙어·은어와 구별하기</h2>
 <table><tr><th>이름</th><th>입</th><th>크기</th><th>사는 곳</th></tr><tr><td>바다빙어</td><td>크고 뾰족한 이가 있음</td><td>15~25cm</td><td>찬 바다, 산란기에 강 하구</td></tr><tr><td><a href="/2026/11/hypomesus-nipponensis.html">빙어</a></td><td>작고 이가 잘 보이지 않음</td><td>10~15cm</td><td>호수와 저수지, 바닷가</td></tr><tr><td><a href="/2026/12/plecoglossus-altivelis.html">은어</a></td><td>입술에 빗살 같은 이가 있음</td><td>15~25cm</td><td>맑은 강과 바닷가</td></tr></table>
 <p>빙어도 원래 바다와 강을 오가던 물고기입니다. 지금 겨울 낚시로 잡는 빙어는 저수지에 풀어 놓은 것의 후손이 대부분입니다. 두 종은 입의 크기를 보면 가장 쉽게 가릴 수 있습니다. 입의 끝이 눈의 뒤쪽까지 닿으면 바다빙어입니다.</p>
-
-<h2>바다빙어의 오이 냄새</h2>
-<p>바다빙어 무리는 갓 잡았을 때 오이나 수박 껍질 같은 냄새를 풍깁니다. 일본에서는 이 냄새를 따서 규리우오, 곧 오이 물고기라고 부릅니다. 속명 오스메루스도 냄새가 난다는 뜻의 그리스 말에서 왔습니다.</p>
-<p>냄새는 몸의 기름이 효소와 만나 부서지면서 생깁니다. 오이를 잘랐을 때 나는 냄새와 같은 종류의 물질입니다. 은어에게서 수박 냄새가 나는 것도 같은 까닭입니다. 시간이 지나면 냄새가 옅어집니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 바다빙어" src="https://mylalaland.github.io/freshwater-map/posts/img/Osmerus_mordax-kr6-hand.jpg" width="1400" height="557"/></figure>
 
 <h2>얼음 바다를 견디는 몸</h2>
 <p>바닷물은 영하 1.8℃쯤에서 업니다. 대부분의 물고기는 그보다 높은 온도에서 피가 얼기 때문에 겨울에 깊은 곳으로 옮겨 갑니다. 북아메리카의 바다빙어는 얼음 밑에서 그대로 겨울을 납니다.</p>

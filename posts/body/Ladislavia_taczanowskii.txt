@@ -1,6 +1,10 @@
-<p>새미는 강원도와 경기 북부의 산골 계곡에 사는 물고기입니다. 등지느러미에 검은 무늬가 있고 옆구리에 짙은 줄이 지나갑니다. 찬물에서만 살 수 있어 사는 곳이 줄고 있고, 2022년에 멸종위기 야생생물 II급이 되었습니다.</p>
+<p>시베리아로 유배된 폴란드 사람이 아무르강 가에서 물고기를 모으다가 이름을 붙인 물고기가 있습니다. 우리나라에서는 강원도와 경기 북부의 산골 계곡에 사는 새미입니다. 찬물에서만 살 수 있어 사는 곳이 줄었고, 2022년에 멸종위기 야생생물 II급이 되었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 새미" src="https://mylalaland.github.io/freshwater-map/posts/img/Ladislavia_taczanowskii-kr6-side.jpg" width="1400" height="486"/></figure>
 <!--more-->
+
+<h2>새미의 학명</h2>
+<p>새미의 학명을 지은 사람은 폴란드의 디보프스키입니다. 그는 러시아에 맞선 봉기에 가담했다가 시베리아로 유배되었습니다. 그곳에서 바이칼호와 아무르강의 동물을 조사했고, 1869년에 이 물고기를 발표했습니다.</p>
+<p>속 이름 Ladislavia와 종 이름 taczanowskii는 모두 한 사람에게서 왔습니다. 바르샤바에서 박물관을 맡고 있던 브와디스와프 타차노프스키입니다. 앞은 이름, 뒤는 성입니다. 이 속에는 새미 한 종만 있습니다.</p>
 
 <h2>새미의 생김새</h2>
 <p>흔히 10cm 안팎이고 큰 것은 14cm까지 자랍니다. 몸이 통통하고 주둥이가 둥글며 입은 아래를 향합니다. 입가에 짧은 수염이 한 쌍 있습니다. 옆구리의 검은 줄은 꼬리로 갈수록 짙어지고 꼬리지느러미 앞에서 큰 점처럼 끝납니다.</p>
@@ -8,10 +12,6 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가슴지느러미 테두리가 주황색인 새미" src="https://mylalaland.github.io/freshwater-map/posts/img/Ladislavia_taczanowskii-kr6-oblique.jpg" width="1400" height="941"/></figure>
 <p><a href="/2026/12/pungtungia-herzi.html">돌고기</a>와 헷갈리기 쉽습니다. 돌고기는 주둥이가 길고 끝이 뭉툭하며 입술이 두껍습니다. 새미는 주둥이가 짧고, 등지느러미 가운데에 검은 띠가 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나란히 있는 어린 새미 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Ladislavia_taczanowskii-kr6-pair.jpg" width="1400" height="532"/></figure>
-
-<h2>새미의 학명</h2>
-<p>새미의 학명을 지은 사람은 폴란드의 디보프스키입니다. 그는 러시아에 맞선 봉기에 가담했다가 시베리아로 유배되었습니다. 그곳에서 바이칼호와 아무르강의 동물을 조사했고, 1869년에 이 물고기를 발표했습니다.</p>
-<p>속 이름 Ladislavia와 종 이름 taczanowskii는 모두 한 사람에게서 왔습니다. 바르샤바에서 박물관을 맡고 있던 브와디스와프 타차노프스키입니다. 앞은 이름, 뒤는 성입니다. 이 속에는 새미 한 종만 있습니다.</p>
 
 <h2>새미가 사는 곳과 먹이</h2>
 <p>2020년에 방태천 상류의 계곡에서 2월부터 12월까지 새미를 조사했습니다. 잡힌 물고기는 일곱 종이었습니다. <a href="/2026/11/phoxinus-kumgangensis.html">금강모치</a>가 56%, 새미가 34%로 두 종이 거의 전부였습니다. 물이 차서 다른 물고기가 들어오기 어려운 곳입니다. 새미는 바위와 큰 돌이 많은 여울에 살았습니다.</p>

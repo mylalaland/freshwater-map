@@ -1,6 +1,11 @@
-<p>얼룩새코미꾸리는 낙동강 물줄기에만 사는 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>과 물고기입니다. 주황빛 도는 노란 몸에 검은 얼룩이 빽빽합니다. 사는 곳이 좁고 수가 적어 멸종위기 야생생물 I급으로 보호합니다.</p>
+<p>낙동강 상류의 돌 밑에는 표범 무늬를 한 <a href="/2026/12/misgurnus-mizolepis.html">미꾸라지</a>가 있습니다. 주황빛 도는 노란 몸에 검은 얼룩이 빽빽한 얼룩새코미꾸리입니다. 한 번에 알을 2만 개 넘게 품는데도 수가 줄어 멸종위기 야생생물 I급이 되었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="온몸에 검은 얼룩이 있는 얼룩새코미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Koreocobitis_naktongensis-kr6-side.jpg" width="1400" height="362"/></figure>
 <!--more-->
+
+<h2>얼룩새코미꾸리의 산란 방법</h2>
+<p>2010년 4월에는 수조에서 알을 낳는 모습도 관찰했습니다. 성숙을 돕는 호르몬을 주사하고 11~12시간이 지나자 산란이 시작되었습니다. 그 전까지는 바닥에서 쉬다가 헤엄치기를 되풀이했습니다. 수컷 한 마리와 암컷 한 마리가 짝을 짓습니다. 수컷은 가슴지느러미에 있는 뼈판을 암컷의 등지느러미 뒤에 대고 몸을 동그랗게 감았습니다. 짝짓기는 한 번으로 끝나기도 하고 열여덟 번까지 이어지기도 했습니다.</p>
+<p>알을 낳은 뒤에는 돌보지 않았습니다. 짝을 짓지 않은 다른 얼룩새코미꾸리가 떨어진 알을 먹기도 했습니다. 알을 2만 개씩 낳아도 어른이 되는 것은 아주 적은 셈입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="민물가마우지에게 잡힌 얼룩새코미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Koreocobitis_naktongensis-kr6-catch.jpg" width="1400" height="1047"/></figure>
 
 <h2>얼룩새코미꾸리의 생김새</h2>
 <p>길이는 보통 10~15cm입니다. 몸은 길고 머리가 뾰족합니다. 주둥이가 앞으로 길게 나와 있고 입은 아래를 향합니다. 입가에는 수염이 세 쌍 있습니다. 등지느러미와 꼬리지느러미에는 검은 점이 줄지어 있고 바탕은 주황색입니다.</p>
@@ -8,7 +13,7 @@
 <table><tr><th>이름</th><th>사는 강</th><th>학명이 발표된 해</th></tr><tr><td><a href="/2026/12/koreocobitis-rotundicaudata.html">새코미꾸리</a></td><td>한강, 임진강</td><td>1929년</td></tr><tr><td>얼룩새코미꾸리</td><td>낙동강</td><td>2000년</td></tr></table>
 
 <h2>얼룩새코미꾸리의 학명</h2>
-<p>낙동강에도 새코미꾸리가 산다는 것은 전부터 알려져 있었습니다. 2000년에 김익수, 박종영, 날반트가 한강의 것과 견주어 다른 종으로 발표했습니다. 학명 naktongensis는 낙동강에서 온 말입니다. 속 이름 Koreocobitis는 한국의 미꾸리라는 뜻이고, 이 속의 물고기는 세계에서 한반도에만 있습니다.</p>
+<p>낙동강에도 새코미꾸리가 산다는 것은 전부터 알려져 있었습니다. 2000년에 김익수, 박종영, 날반트가 한강의 것과 견주어 다른 종으로 발표했습니다. 학명 naktongensis는 낙동강에서 온 말입니다. 속 이름 Koreocobitis는 한국의 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>라는 뜻이고, 이 속의 물고기는 세계에서 한반도에만 있습니다.</p>
 <p>이름을 얻은 지 5년 만인 2005년에 멸종위기 야생생물이 되었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 얼룩새코미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Koreocobitis_naktongensis-kr6-hand.jpg" width="1400" height="876"/></figure>
 
@@ -20,11 +25,6 @@
 <h2>산란기와 알의 수</h2>
 <p>산란기는 5월과 6월, 물이 17~20℃일 때입니다. 암컷 한 마리가 품은 알은 평균 22,643개였고 많은 것은 3만 개를 넘었습니다. 같은 미꾸리과인 <a href="/2026/11/iksookimia-yongdokensis.html">동방종개</a>의 알이 2,300개쯤이니 열 배나 됩니다. 대신 알이 작아서 지름이 0.87mm입니다.</p>
 <p>2009년에 알의 발생을 살핀 연구에서는 20℃에서 38시간 만에 새끼가 나오기 시작했습니다. 갓 나온 새끼는 2.5~2.8mm이고 입이 아직 열리지 않았습니다. 일주일이 지나자 4.5~5.2mm로 자라면서 노른자를 다 썼고, 50일째에 지느러미가 모두 갖추어졌습니다. 이때 길이는 2.1~2.7cm였습니다.</p>
-
-<h2>얼룩새코미꾸리의 산란 방법</h2>
-<p>2010년 4월에는 수조에서 알을 낳는 모습도 관찰했습니다. 성숙을 돕는 호르몬을 주사하고 11~12시간이 지나자 산란이 시작되었습니다. 그 전까지는 바닥에서 쉬다가 헤엄치기를 되풀이했습니다. 수컷 한 마리와 암컷 한 마리가 짝을 짓습니다. 수컷은 가슴지느러미에 있는 뼈판을 암컷의 등지느러미 뒤에 대고 몸을 동그랗게 감았습니다. 짝짓기는 한 번으로 끝나기도 하고 열여덟 번까지 이어지기도 했습니다.</p>
-<p>알을 낳은 뒤에는 돌보지 않았습니다. 짝을 짓지 않은 다른 얼룩새코미꾸리가 떨어진 알을 먹기도 했습니다. 알을 2만 개씩 낳아도 어른이 되는 것은 아주 적은 셈입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="민물가마우지에게 잡힌 얼룩새코미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Koreocobitis_naktongensis-kr6-catch.jpg" width="1400" height="1047"/></figure>
 
 <h2>얼룩새코미꾸리가 줄어든 이유</h2>
 <p>댐과 보가 생기고, 바닥의 자갈을 퍼내고, 물이 더러워지면서 수가 크게 줄었습니다. 물이 깊어지고 바닥에 진흙이 쌓이면 돌 틈이 막혀 숨을 곳과 먹이가 함께 없어집니다.</p>

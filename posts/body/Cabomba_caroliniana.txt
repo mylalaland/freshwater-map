@@ -1,11 +1,15 @@
-<p>어항마름은 이름 그대로 어항에 넣어 기르던 물풀입니다. 수족관에서는 카봄바라고 합니다. 고향은 아메리카이고, 우리나라에서는 2018년 화순 지석천의 조사에서 한 번 나왔습니다. <a href="/2026/10/brasenia-schreberi.html">순채</a>와 같은 과에 듭니다.</p>
+<p>금붕어 어항을 꾸며 본 사람이라면 깃털처럼 하늘거리는 물풀을 기억할 것입니다. 수족관에서 카봄바라고 파는 어항마름입니다. 어항의 물을 갈며 버린 줄기 한 도막이 도랑에서 새 포기가 되기도 합니다. 우리나라에서는 2018년에 화순의 지석천에서 한 번 나왔습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속잎과 물 위로 올라온 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-whole.jpg" width="894" height="1500"/></figure>
 <!--more-->
+
+<h2>일본에 퍼진 어항마름</h2>
+<p>일본에는 1929년에 도쿄의 고이시카와 식물원에서 처음 들여왔습니다. 들여온 사람이 하늘하늘한 잎을 보고 날개옷 물풀이라는 뜻의 하고로모모라는 이름을 붙였습니다. 1950년에는 도쿄 가까운 못에서 저절로 자라는 것이 발견되었습니다. 지금은 홋카이도에서 규슈까지 퍼졌고 중점 대책 외래종으로 올라 있습니다.</p>
+<p>어항의 물을 갈면서 남은 줄기를 도랑에 버린 것이 퍼진 길로 꼽힙니다. 값이 싸고 금붕어와 함께 팔려서 기르는 집이 많았습니다.</p>
 
 <h2>어항마름의 물속잎</h2>
 <p>줄기에 잎이 두 장씩 마주 붙습니다. 잎자루 끝에서 다섯에서 일곱 갈래로 나뉘고, 갈래마다 다시 두 갈래씩 여러 번 갈라집니다. 다 펴진 잎은 폭이 5cm쯤인 부채나 둥근 솔 모양입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="두 갈래로 거듭 갈라진 물속잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-leaf.jpg" width="636" height="572"/></figure>
-<p>줄기는 보통 1~2m이고 깊은 곳에서는 10m까지 자란 것도 있습니다. 온몸에 미끈미끈한 점액이 덮여 있습니다. 순채의 어린잎이 우무 같은 점액에 싸인 것과 닮은 점입니다. 초록색이 흔하지만 볕이 세면 붉은 갈색이 됩니다.</p>
+<p>줄기는 보통 1~2m이고 깊은 곳에서는 10m까지 자란 것도 있습니다. 온몸에 미끈미끈한 점액이 덮여 있습니다. <a href="/2026/10/brasenia-schreberi.html">순채</a>의 어린잎이 우무 같은 점액에 싸인 것과 닮은 점입니다. 초록색이 흔하지만 볕이 세면 붉은 갈색이 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎이 달린 줄기와 뿌리, 잎 한 장의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-draw.jpg" width="747" height="900"/></figure>
 <p><a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>이나 <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>와 헷갈리기 쉽습니다. 세 가지는 잎이 붙는 방법을 보면 나눌 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부채처럼 펼쳐진 물속잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-ph1.jpg" width="1400" height="1050"/></figure>
@@ -23,10 +27,6 @@
 <p>늦여름이 되면 줄기가 잘 부러집니다. 떨어진 도막은 물에 떠서 6주에서 8주를 살고, 마디에서 뿌리를 내려 새 포기가 됩니다. 배나 그물에 걸려 다른 호수로 옮겨지기도 합니다. 물이 얼어도 얼음 밑에서 푸른 채로 겨울을 납니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 밑동에서 나온 수염뿌리" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-root.jpg" width="900" height="817"/></figure>
 <p>오스트레일리아에는 1967년에 들어왔습니다. 퀸즐랜드의 맥도널드 호수에서는 하루에 5cm씩 자란 기록이 있습니다. 수돗물로 쓰는 저수지를 메우고 토종 물풀을 밀어내서 나라에서 특별히 관리하는 잡초로 정했습니다. 요즘은 남아메리카에서 이 풀만 먹는 작은 바구미를 들여와 시험하고 있습니다. 애벌레가 줄기 속을 파먹어 줄기를 무너뜨립니다. 유럽연합은 사고파는 것을 막았습니다.</p>
-
-<h2>일본에 퍼진 어항마름</h2>
-<p>일본에는 1929년에 도쿄의 고이시카와 식물원에서 처음 들여왔습니다. 들여온 사람이 하늘하늘한 잎을 보고 날개옷 물풀이라는 뜻의 하고로모모라는 이름을 붙였습니다. 1950년에는 도쿄 가까운 못에서 저절로 자라는 것이 발견되었습니다. 지금은 홋카이도에서 규슈까지 퍼졌고 중점 대책 외래종으로 올라 있습니다.</p>
-<p>어항의 물을 갈면서 남은 줄기를 도랑에 버린 것이 퍼진 길로 꼽힙니다. 값이 싸고 금붕어와 함께 팔려서 기르는 집이 많았습니다.</p>
 
 <h2>우리나라의 어항마름</h2>
 <p>민물고기 분포 지도에는 1건이 있습니다. 2018년 봄 하천 생물 조사에서 화순 지석천에서 나왔습니다. 지석천은 영산강으로 들어가는 큰 내입니다. 다른 해의 같은 자리 조사에는 이름이 보이지 않습니다. 자리를 잡고 퍼진 것인지, 버린 줄기가 떠내려가다 걸린 것인지는 이 기록만으로 알 수 없습니다.</p>

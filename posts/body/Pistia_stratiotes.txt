@@ -1,6 +1,11 @@
-<p>물상추는 상추 포기를 물에 띄워 놓은 것처럼 생긴 풀입니다. 뿌리를 땅에 내리지 않고 떠서 삽니다. 열대가 고향이어서 우리나라에서는 겨울을 나지 못하지만, 여름 한철에는 연못 하나를 금방 덮습니다.</p>
+<p>2001년에 부산의 서낙동강 쪽 물길에서 상추처럼 생긴 풀이 물을 가득 메운 일이 있었습니다. 뿌리를 땅에 내리지 않고 떠서 사는 물상추입니다. 겨울에 얼어 죽지 않았다면 더 큰일이 되었을 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물상추 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Pistia_stratiotes-kr6-draw.jpg" width="941" height="1500"/></figure>
 <!--more-->
+
+<h2>낙동강에 퍼진 물상추</h2>
+<p>우리나라 강에서도 물상추가 크게 불어난 일이 있습니다. 2001년 6월, 부산의 서낙동강으로 이어진 물길에서 물상추와 <a href="/2026/12/pontederia-crassipes.html">부레옥잠</a>이 흘러들었습니다. 여름 동안 강 전체로 퍼져 두 풀이 서낙동강에서 가장 많은 풀이 되었습니다.</p>
+<p>그해 조사한 연구자들은 본디 살던 물풀이 줄었다고 적었습니다. 겨울 철새가 먹는 <a href="/2026/12/trapa-natans.html">마름</a>과 <a href="/2026/11/vallisneria-natans.html">나사말</a>, <a href="/2026/12/potamogeton-crispus.html">말즘</a>이 줄었고, 드문 풀인 <a href="/2026/12/euryale-ferox.html">가시연</a>과 <a href="/2026/12/hydrocharis-dubia.html">자라풀</a>도 자리를 빼앗겼습니다.</p>
+<p>그런데 2002년에서 2004년 사이에 다시 조사했을 때 물상추와 부레옥잠은 보이지 않았습니다. 겨울에 모두 얼어 죽은 것으로 보입니다. 사라진 줄 알았던 <a href="/2026/12/nymphoides-indica.html">어리연꽃</a>과 <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>는 이때 다시 나왔습니다.</p>
 
 <h2>물상추의 잎</h2>
 <p>잎은 줄기 없이 한가운데에서 둥글게 돌려납니다. 길이는 2~15cm이고 끝이 넓습니다. 잎맥이 나란히 깊게 파여 주름치마처럼 보입니다. 잎 속에는 공기가 든 구멍이 많아 두껍고 가볍습니다.</p>
@@ -20,14 +25,9 @@
 
 <h2>물상추와 부레옥잠 구별하기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부레옥잠과 함께 연못을 덮은 물상추" src="https://mylalaland.github.io/freshwater-map/posts/img/Pistia_stratiotes-kr5-pond.jpg" width="1400" height="1050"/></figure>
-<p>연못에는 두 풀을 함께 띄우는 일이 많습니다. 위의 그림에서도 연보라색 꽃은 <a href="/2026/12/pontederia-crassipes.html">부레옥잠</a>이고, 나머지 연두색 포기가 거의 물상추입니다.</p>
+<p>연못에는 두 풀을 함께 띄우는 일이 많습니다. 위의 그림에서도 연보라색 꽃은 부레옥잠이고, 나머지 연두색 포기가 거의 물상추입니다.</p>
 <ul><li>잎: 물상추는 털이 많고 주름이 깊습니다. 부레옥잠은 매끈하고 반들거립니다.</li><li>잎자루: 물상추에는 없습니다. 부레옥잠은 공처럼 부푼 잎자루가 있습니다.</li><li>꽃: 물상추 꽃은 작아서 거의 보이지 않습니다. 부레옥잠은 연보라색 꽃이 크게 핍니다.</li></ul>
 <p>어린 물상추는 <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>과 섞여 있기도 합니다. 주름과 털이 보이면 물상추입니다.</p>
-
-<h2>낙동강에 퍼진 물상추</h2>
-<p>우리나라 강에서도 물상추가 크게 불어난 일이 있습니다. 2001년 6월, 부산의 서낙동강으로 이어진 물길에서 물상추와 부레옥잠이 흘러들었습니다. 여름 동안 강 전체로 퍼져 두 풀이 서낙동강에서 가장 많은 풀이 되었습니다.</p>
-<p>그해 조사한 연구자들은 본디 살던 물풀이 줄었다고 적었습니다. 겨울 철새가 먹는 <a href="/2026/12/trapa-natans.html">마름</a>과 <a href="/2026/11/vallisneria-natans.html">나사말</a>, <a href="/2026/12/potamogeton-crispus.html">말즘</a>이 줄었고, 드문 풀인 <a href="/2026/12/euryale-ferox.html">가시연</a>과 <a href="/2026/12/hydrocharis-dubia.html">자라풀</a>도 자리를 빼앗겼습니다.</p>
-<p>그런데 2002년에서 2004년 사이에 다시 조사했을 때 물상추와 부레옥잠은 보이지 않았습니다. 겨울에 모두 얼어 죽은 것으로 보입니다. 사라진 줄 알았던 <a href="/2026/12/nymphoides-indica.html">어리연꽃</a>과 <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>는 이때 다시 나왔습니다.</p>
 
 <h2>유럽에서 겨울을 나는 물상추</h2>
 <p>추운 나라라고 해서 늘 안심할 수는 없습니다. 슬로베니아의 한 호수에는 따뜻한 샘물이 솟습니다. 2001년에 처음 발견된 물상추가 이 물에서 겨울을 넘기고, 10년쯤 지나 호수의 94%를 덮었습니다.</p>

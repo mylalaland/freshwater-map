@@ -1,6 +1,10 @@
-<p>칼루가는 아무르강에 사는 거대한 <a href="/2026/09/acipenser-sinensis.html">철갑상어</a>입니다. 길이 5.6m, 무게 1톤까지 자란 기록이 있어 세계에서 가장 큰 민물고기 가운데 하나로 꼽습니다. 우리나라에서는 압록강 하구에서 기록되었습니다.</p>
+<p>길이 5.6m에 무게가 1톤. 바다의 상어가 아니라 강에 사는 물고기의 기록입니다. 아무르강의 칼루가는 <a href="/2026/10/oncorhynchus-keta.html">연어</a>가 올라오는 길목에서 기다렸다가 통째로 삼킵니다. 우리나라에서는 압록강 하구에서 한 번 기록되었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="어린 칼루가의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Huso_dauricus-kr6-side.jpg" width="1510" height="456"/></figure>
 <!--more-->
+
+<h2>칼루가의 먹이</h2>
+<p>첫해의 새끼는 물속 곤충의 애벌레와 새우를 먹습니다. 한 해가 지나면 작은 물고기를 쫓기 시작합니다. 어른이 되면 연어와 청어, <a href="/2026/09/osmerus-mordax.html">바다빙어</a>, <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리를 먹습니다. 가을에 연어가 아무르강을 거슬러 오를 때는 칼루가도 그 길목에 모입니다. <a href="/2026/09/acipenser-sinensis.html">철갑상어</a> 무리가 대부분 바닥의 조개와 벌레를 먹는 것과 견주면 드문 식성입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미 위쪽이 긴 칼루가" src="https://mylalaland.github.io/freshwater-map/posts/img/Huso_dauricus-kr6-tail.jpg" width="1400" height="656"/></figure>
 
 <h2>칼루가의 생김새</h2>
 <p>몸은 길고 원통 모양이며 주둥이가 뾰족합니다. 비늘 대신 뼈로 된 판이 등과 옆구리, 배에 다섯 줄로 놓입니다. 어릴 때는 이 판의 끝이 날카롭고, 자라면서 닳아 무뎌집니다. 등은 녹색이 도는 잿빛이고 배는 누런 흰색입니다. 꼬리지느러미는 위쪽이 길게 뻗습니다.</p>
@@ -11,10 +15,6 @@
 <h2>다른 철갑상어와 구별하기</h2>
 <table><tr><th>이름</th><th>입</th><th>가장 큰 길이</th><th>주로 사는 곳</th></tr><tr><td>칼루가</td><td>초승달 모양으로 크게 열림</td><td>5m 넘게 자람</td><td>아무르강과 오호츠크해</td></tr><tr><td><a href="/2026/09/acipenser-sinensis.html">철갑상어</a></td><td>작고 가로로 열림</td><td>4~5m</td><td>양쯔강과 서해, 동중국해</td></tr><tr><td><a href="/2026/09/acipenser-baerii.html">시베리아철갑상어</a></td><td>작고 가로로 열림</td><td>2m쯤</td><td>시베리아의 강, 양식장</td></tr></table>
 <p>양식장에서는 칼루가와 아무르철갑상어를 섞은 잡종을 많이 기릅니다. 빨리 자라고 알의 질이 좋기 때문입니다. 잡종은 생김새가 두 어미의 중간이라 사진만으로 가리기 어렵습니다.</p>
-
-<h2>칼루가의 먹이</h2>
-<p>첫해의 새끼는 물속 곤충의 애벌레와 새우를 먹습니다. 한 해가 지나면 작은 물고기를 쫓기 시작합니다. 어른이 되면 <a href="/2026/10/oncorhynchus-keta.html">연어</a>와 청어, <a href="/2026/09/osmerus-mordax.html">바다빙어</a>, <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리를 먹습니다. 가을에 연어가 아무르강을 거슬러 오를 때는 칼루가도 그 길목에 모입니다. 철갑상어 무리가 대부분 바닥의 조개와 벌레를 먹는 것과 견주면 드문 식성입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미 위쪽이 긴 칼루가" src="https://mylalaland.github.io/freshwater-map/posts/img/Huso_dauricus-kr6-tail.jpg" width="1400" height="656"/></figure>
 
 <h2>칼루가의 산란과 수명</h2>
 <p>아주 천천히 자랍니다. 알을 처음 낳는 때는 열네 살에서 스물세 살 사이입니다. 그 뒤에도 해마다 낳지 않습니다. 수컷은 서너 해, 암컷은 너덧 해에 한 번 산란에 참여합니다. 오월 끝에서 칠월 사이에 물살이 있는 자갈 바닥에 알을 낳습니다. 여든 살까지 산 기록이 있습니다. 물이 따뜻한 해에는 암컷이 한 해 일찍 알을 낳기도 합니다.</p>

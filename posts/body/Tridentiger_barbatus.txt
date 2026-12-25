@@ -1,6 +1,12 @@
-<p>아작망둑은 서해의 갯벌과 강어귀에 사는 망둑어입니다. 머리의 아래쪽과 턱에 짧은 수염이 줄지어 있어 다른 망둑어와 쉽게 구별됩니다. 털수염이 난 듯한 얼굴이 눈에 띕니다. 바닷물에도 살고 소금기가 거의 없는 강물에도 삽니다.</p>
+<p>콧수염에 턱수염까지 기른 듯한 물고기가 서해 갯벌에 삽니다. 이름도 재미있는 아작망둑입니다. 1997년에는 태평양 건너 샌프란시스코만에서도 발견되었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아작망둑 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_barbatus-kr6-side.jpg" width="1400" height="518"/></figure>
 <!--more-->
+
+<h2>미국으로 건너간 아작망둑</h2>
+<p>아작망둑은 동아시아의 바닷가가 고향입니다. 1997년에 미국 캘리포니아의 샌프란시스코만에서 처음 발견되었습니다. 아시아를 오가는 큰 배가 균형을 잡으려고 싣는 물에 어린 물고기가 섞여 갔을 것으로 봅니다.</p>
+<p>샌프란시스코만에는 <a href="/2026/11/tridentiger-bifasciatus.html">민물두줄망둑</a>과 <a href="/2026/11/tridentiger-trigonocephalus.html">두줄망둑</a>도 먼저 건너가 살고 있었습니다. 뒤늦게 온 아작망둑이 요즘 조사에서는 두 종을 합친 것보다 많이 잡힙니다. 미국의 조사에서 아작망둑이 나온 물의 온도는 7~22℃였습니다. 소금기는 민물과 다름없는 곳에서 바닷물에 가까운 곳까지 걸쳐 있었습니다. 이렇게 넓게 견디는 힘이 낯선 바다에 자리 잡는 데에 도움이 되었습니다.</p>
+<p>2024년에는 중국의 연구자들이 망둑어 다섯 종의 유전체를 훑어보았습니다. 아작망둑과 <a href="/2026/11/acanthogobius-flavimanus.html">문절망둑</a>처럼 다른 나라로 퍼져 나간 종이 새 환경을 견디는 데에 어떤 유전자를 쓰는지 찾으려는 연구였습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 아작망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_barbatus-kr6-net.jpg" width="1400" height="692"/></figure>
 
 <h2>아작망둑의 생김새</h2>
 <p>다 자라면 10~12cm쯤 됩니다. 머리는 크고 넓적하며 몸은 뒤로 갈수록 가늘어집니다. 누런 갈색 바탕에 짙은 갈색 띠가 예닐곱 줄 비스듬히 있습니다. 띠의 짙기는 바닥의 빛깔과 기분에 따라 달라집니다.</p>
@@ -8,7 +14,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앞에서 본 아작망둑의 얼굴" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_barbatus-kr6-front.jpg" width="1400" height="848"/></figure>
 
 <h2>아작망둑의 수염</h2>
-<p>눈 아래와 아래턱을 따라 살로 된 짧은 수염이 여러 줄 있습니다. 앞에서 보면 콧수염과 턱수염을 기른 얼굴처럼 보입니다. 이름이 비슷한 <a href="/2026/11/tridentiger-bifasciatus.html">민물두줄망둑</a>이나 <a href="/2026/11/tridentiger-trigonocephalus.html">두줄망둑</a>에게는 이런 수염이 없습니다.</p>
+<p>눈 아래와 아래턱을 따라 살로 된 짧은 수염이 여러 줄 있습니다. 앞에서 보면 콧수염과 턱수염을 기른 얼굴처럼 보입니다. 이름이 비슷한 민물두줄망둑이나 두줄망둑에게는 이런 수염이 없습니다.</p>
 <p>학명의 바르바투스는 수염이 있다는 뜻입니다. 일본에서는 쇼키하제라고 부릅니다. 쇼키는 옛이야기에서 귀신을 쫓는 신 종규입니다. 우리나라에서도 종규의 그림을 문에 붙여 나쁜 기운을 막았습니다. 그림 속의 종규는 눈을 부릅뜨고 수염이 덥수룩합니다.</p>
 
 <h2>아작망둑의 빨판</h2>
@@ -22,12 +28,6 @@
 <h2>아작망둑의 먹이</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="입을 벌린 아작망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_barbatus-kr6-mouth.jpg" width="1400" height="884"/></figure>
 <p>입이 크고 턱에는 끝이 세 갈래인 이가 줄지어 있습니다. 바닥에 가만히 있다가 가까이 온 새우와 갯지렁이, 옆새우, 작은 물고기를 덥석 뭅니다. 물속에서는 바닥의 돌이나 굴 껍데기 틈에 몸을 반쯤 숨기고 있습니다. 헤엄쳐 다니며 쫓기보다 기다리는 쪽입니다. 속명 트리덴티게르도 이가 세 갈래라는 데에서 나왔습니다.</p>
-
-<h2>미국으로 건너간 아작망둑</h2>
-<p>아작망둑은 동아시아의 바닷가가 고향입니다. 1997년에 미국 캘리포니아의 샌프란시스코만에서 처음 발견되었습니다. 아시아를 오가는 큰 배가 균형을 잡으려고 싣는 물에 어린 물고기가 섞여 갔을 것으로 봅니다.</p>
-<p>샌프란시스코만에는 민물두줄망둑과 두줄망둑도 먼저 건너가 살고 있었습니다. 뒤늦게 온 아작망둑이 요즘 조사에서는 두 종을 합친 것보다 많이 잡힙니다. 미국의 조사에서 아작망둑이 나온 물의 온도는 7~22℃였습니다. 소금기는 민물과 다름없는 곳에서 바닷물에 가까운 곳까지 걸쳐 있었습니다. 이렇게 넓게 견디는 힘이 낯선 바다에 자리 잡는 데에 도움이 되었습니다.</p>
-<p>2024년에는 중국의 연구자들이 망둑어 다섯 종의 유전체를 훑어보았습니다. 아작망둑과 <a href="/2026/11/acanthogobius-flavimanus.html">문절망둑</a>처럼 다른 나라로 퍼져 나간 종이 새 환경을 견디는 데에 어떤 유전자를 쓰는지 찾으려는 연구였습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물에 든 아작망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_barbatus-kr6-net.jpg" width="1400" height="692"/></figure>
 
 <h2>우리나라의 아작망둑</h2>
 <p>지도에는 1999년부터 2019년까지의 기록 서른세 건이 있습니다. 한 건만 빼고 모두 표본입니다. 강어귀의 갯골은 그물을 치지 않으면 살피기 어려워 눈으로 보고 적은 기록이 거의 없습니다. 강화도에서 가장 많이 나왔습니다. 인천의 서구와 연평도, 화성의 서신면, 홍성, 군산에서도 채집되었습니다. 모두 갯벌이 넓게 드러나는 서해의 바닷가입니다.</p>

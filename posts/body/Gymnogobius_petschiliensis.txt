@@ -1,6 +1,10 @@
-<p>검정꾹저구는 바다에서 가까운 맑은 하천에 사는 망둑어입니다. <a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a>와 너무 닮아서 오래도록 따로 구별하지 않았습니다. 어릴 때는 바닥에 앉지 않고 물 가운데 떠서 헤엄치는 점이 다른 망둑어와 다릅니다.</p>
+<p>강릉에서 꾹저구탕 한 그릇을 시키면 그 안에 세 가지 물고기가 섞여 있을지도 모릅니다. <a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a>와 <a href="/2026/09/gymnogobius-opperiens.html">무늬꾹저구</a>, 그리고 가장 까만 검정꾹저구입니다. 워낙 닮아서 오래도록 하나로 여겼습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 검정꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-side.jpg" width="1400" height="374"/></figure>
 <!--more-->
+
+<h2>동해안 하천의 꾹저구탕</h2>
+<p>학명 petschiliensis는 중국 발해만 근처의 옛 지명 페칠리에서 온 말입니다. 1924년에 스웨덴의 렌달이 붙였습니다. 우리나라에서는 바다로 바로 흘러드는 짧은 하천에 많습니다.</p>
+<p>강릉과 삼척에는 꾹저구탕을 파는 집이 있습니다. 고추장을 풀어 끓이는 탕인데, 여기 들어가는 물고기를 모두 꾹저구라고 부릅니다. 생김새가 비슷하니 검정꾹저구와 무늬꾹저구도 함께 끓였을 것입니다. 하구에 보가 생겨 새끼가 올라오지 못하면 세 종이 함께 줄어듭니다.</p>
 
 <h2>검정꾹저구의 생김새</h2>
 <p>머리가 위아래로 납작하고 입이 큽니다. 몸은 긴 원통 모양이고 꼬리 쪽은 옆으로 납작합니다. 누런 갈색 바탕에 검은 얼룩이 있고, 꼬리지느러미가 시작되는 자리에 커다란 검은 점이 하나 있습니다. 둘째 등지느러미와 꼬리지느러미에는 점줄이 있어 부채를 편 것처럼 보입니다.</p>
@@ -8,7 +12,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미를 편 검정꾹저구를 비스듬히 본 모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-oblique.jpg" width="1400" height="1075"/></figure>
 
 <h2>비슷한 꾹저구 구별하기</h2>
-<p>우리나라에는 꾹저구 무리가 일곱 종 삽니다. 2010년에 표본을 모두 다시 살펴 정리한 결과입니다. 강에서 서로 헷갈리는 것은 꾹저구, 검정꾹저구, <a href="/2026/09/gymnogobius-opperiens.html">무늬꾹저구</a> 세 종입니다.</p>
+<p>우리나라에는 꾹저구 무리가 일곱 종 삽니다. 2010년에 표본을 모두 다시 살펴 정리한 결과입니다. 강에서 서로 헷갈리는 것은 꾹저구, 검정꾹저구, 무늬꾹저구 세 종입니다.</p>
 <table><tr><th>이름</th><th>첫째 등지느러미 뒤쪽의 검은 점</th><th>잡힌 것 가운데 큰 것</th></tr><tr><td><a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a></td><td>또렷하다</td><td>10.5cm</td></tr><tr><td>검정꾹저구</td><td>없다</td><td>10.5cm</td></tr><tr><td><a href="/2026/09/gymnogobius-opperiens.html">무늬꾹저구</a></td><td>있다</td><td>8.5cm 이하</td></tr></table>
 <p>등지느러미를 펴서 뒤쪽 끝을 보는 것이 가장 빠릅니다. 검은 점이 뚜렷하면 꾹저구나 무늬꾹저구이고, 점이 없으면 검정꾹저구입니다. 길이는 삼척 호산천에서 조사한 값이고 꼬리지느러미를 빼고 잰 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 검정꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-hand.jpg" width="1400" height="1021"/></figure>
@@ -29,9 +33,5 @@
 <p>알에서 나온 새끼는 물살을 타고 바다로 내려갑니다. 바다에서 자란 뒤 다시 강으로 올라옵니다. 이때는 투명한 몸에 꼬리의 검은 점만 또렷합니다.</p>
 <p>강에 들어온 어린 물고기는 여러 마리가 모여 물 가운데 떠 있습니다. 일본 이름 우키고리는 떠 있는 망둑이라는 뜻입니다. 검정꾹저구는 앞에 먹물을 뜻하는 말을 붙여 스미우키고리라고 합니다. 자라면서 차츰 바닥으로 내려가 돌 옆에 앉습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸을 구부린 검정꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_petschiliensis-kr6-curl.jpg" width="1400" height="769"/></figure>
-
-<h2>동해안 하천의 꾹저구탕</h2>
-<p>학명 petschiliensis는 중국 발해만 근처의 옛 지명 페칠리에서 온 말입니다. 1924년에 스웨덴의 렌달이 붙였습니다. 우리나라에서는 바다로 바로 흘러드는 짧은 하천에 많습니다.</p>
-<p>강릉과 삼척에는 꾹저구탕을 파는 집이 있습니다. 고추장을 풀어 끓이는 탕인데, 여기 들어가는 물고기를 모두 꾹저구라고 부릅니다. 생김새가 비슷하니 검정꾹저구와 무늬꾹저구도 함께 끓였을 것입니다. 하구에 보가 생겨 새끼가 올라오지 못하면 세 종이 함께 줄어듭니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Gymnogobius_petschiliensis">검정꾹저구가 사는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">꾹저구 무리의 암수 차이와 나이(2001), 분류(2010) 논문을 읽고 썼습니다.</p>

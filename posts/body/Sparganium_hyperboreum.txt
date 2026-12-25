@@ -1,6 +1,11 @@
-<p>좁은잎흑삼릉은 북극 둘레의 찬 못에 사는 작은 <a href="/2026/11/sparganium-erectum.html">흑삼릉</a>입니다. 잎이 물낯에 누워 떠 있고, 밤송이 같은 열매를 두세 개 답니다. 한반도에서는 함경북도의 높은 늪에서 1930년대에 채집되었습니다. 우리나라에서 자라는 흑삼릉 무리 가운데 몸집이 작은 편입니다.</p>
+<p>스웨덴 북쪽 끝 라플란드의 목사가 이름을 남긴 풀입니다. 북극 둘레의 찬 못에 누운 듯 떠서 사는 좁은잎흑삼릉입니다. 한반도에서도 1930년대에 함경북도의 높은 늪에서 채집되었습니다. 키는 작고 밤송이 같은 열매를 두세 개 답니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜨는 긴 잎을 가진 좁은잎흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-whole.jpg" width="860" height="1500"/></figure>
 <!--more-->
+
+<h2>좁은잎흑삼릉의 학명</h2>
+<p>학명의 뒤에는 레스타디우스라는 이름이 붙습니다. 스웨덴 북쪽 라플란드의 목사이자 식물학자 라르스 레비 레스타디우스입니다. 사미족의 피를 이어받았고 사미말로 설교했습니다. 북유럽에서는 식물학자보다 그의 이름을 딴 신앙 운동으로 더 유명합니다. 교구를 돌아다니며 북쪽 산의 식물을 모았고, 이 작은 <a href="/2026/11/sparganium-erectum.html">흑삼릉</a>에 히페르보레움이라는 이름을 지었습니다. 북풍 너머라는 뜻으로, 옛 그리스 사람들이 북쪽 끝에 산다고 믿은 사람들의 이름과 같은 말입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="『덴마크 식물지』에 실린 좁은잎흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-draw.jpg" width="944" height="1500"/></figure>
+<p>이 그림은 덴마크 왕실에서 펴낸 『덴마크 식물지』의 한 장입니다. 1761년에 시작해 백 년 넘게 이어서 펴낸 책이라 뒤쪽 권에는 북극에 가까운 땅의 식물도 들어갔습니다.</p>
 
 <h2>좁은잎흑삼릉의 생김새</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 곳에서 자란 작은 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-young.jpg" width="482" height="1008"/></figure>
@@ -20,11 +25,6 @@
 <p>열매 한 알은 길이 2~5mm이고 누런 갈색입니다. 송이 전체도 가시가 덜 뾰족해서 다른 흑삼릉보다 둥글둥글합니다. 열매가 익기 전이라면 암꽃의 암술머리가 짧은지를 봅니다. 길이가 0.5mm도 되지 않습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가 진흙에 놓인 열매 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-ph2.jpg" width="1400" height="933"/></figure>
 <table><tr><th></th><th>좁은잎흑삼릉</th><th><a href="/2026/11/sparganium-erectum.html">흑삼릉</a></th></tr><tr><td>키</td><td>10~40cm</td><td>1m 안팎</td></tr><tr><td>잎</td><td>너비 2~4mm, 물에 뜸</td><td>곧게 서고 뒷면이 튀어나옴</td></tr><tr><td>꽃줄기</td><td>가지가 없음</td><td>가지를 침</td></tr><tr><td>열매 끝</td><td>부리가 없음</td><td>뾰족한 부리가 있음</td></tr></table>
-
-<h2>좁은잎흑삼릉의 학명</h2>
-<p>학명의 뒤에는 레스타디우스라는 이름이 붙습니다. 스웨덴 북쪽 라플란드의 목사이자 식물학자 라르스 레비 레스타디우스입니다. 사미족의 피를 이어받았고 사미말로 설교했습니다. 북유럽에서는 식물학자보다 그의 이름을 딴 신앙 운동으로 더 유명합니다. 교구를 돌아다니며 북쪽 산의 식물을 모았고, 이 작은 흑삼릉에 히페르보레움이라는 이름을 지었습니다. 북풍 너머라는 뜻으로, 옛 그리스 사람들이 북쪽 끝에 산다고 믿은 사람들의 이름과 같은 말입니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="『덴마크 식물지』에 실린 좁은잎흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-draw.jpg" width="944" height="1500"/></figure>
-<p>이 그림은 덴마크 왕실에서 펴낸 『덴마크 식물지』의 한 장입니다. 1761년에 시작해 백 년 넘게 이어서 펴낸 책이라 뒤쪽 권에는 북극에 가까운 땅의 식물도 들어갔습니다.</p>
 
 <h2>좁은잎흑삼릉이 자라는 곳</h2>
 <p>북유럽의 라플란드와 시베리아, 알래스카, 캐나다, 그린란드처럼 북극을 둘러싼 땅에 널리 삽니다. 양분이 적고 맑으며 물살이 없는 얕은 못을 좋아합니다. 아시아에서는 사할린과 쿠릴 열도, 일본 북쪽으로 내려오고 한반도의 북부가 남쪽 끝에 가깝습니다. 일본 이름은 쿠릴 열도의 흑삼릉이라는 뜻의 지시마미쿠리입니다.</p>

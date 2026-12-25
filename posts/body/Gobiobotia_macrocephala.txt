@@ -1,4 +1,4 @@
-<p>꾸구리는 눈을 덮는 막을 여닫는 물고기입니다. 밝은 곳에서는 막이 좁게 닫혀 눈동자가 세로로 가늘어 보이고, 어두워지면 둥글게 열립니다. 임진강과 한강, 금강의 여울에만 사는 한국 고유종이며 멸종위기 야생생물 II급입니다.</p>
+<p>고양이는 밝은 데서 눈동자가 세로로 가늘어집니다. 물고기 가운데에도 그런 눈을 가진 것이 있습니다. 꾸구리입니다. 눈을 덮는 막이 있어 낮에는 좁게 닫고 밤에는 둥글게 엽니다. 임진강과 한강, 금강의 여울에만 사는 우리나라 고유종이며 멸종위기 야생생물 II급입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꾸구리 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobiobotia_macrocephala-kr4-side.jpg" width="1400" height="522"/></figure>
 <!--more-->
 

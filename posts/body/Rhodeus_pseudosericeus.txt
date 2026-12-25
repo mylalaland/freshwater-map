@@ -1,16 +1,16 @@
-<p>한강납줄개는 살아 있는 조개 속에 알을 낳는 <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리의 물고기입니다. 물살이 느리고 물풀이 많은 하천에 삽니다. 2001년에 새로운 종으로 발표되었고 멸종위기 야생생물 II급으로 보호합니다.</p>
+<p>횡성의 금계천에서 잡은 4.5cm짜리 물고기 한 마리가 새로운 종의 기준이 되었습니다. 그전까지는 유럽의 <a href="/2026/09/rhodeus-sericeus.html">납줄개</a>와 같은 물고기로 여겼습니다. 2001년에 제 이름을 얻은 한강납줄개입니다. 지금은 멸종위기 야생생물 II급입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 한강납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_pseudosericeus-kr6-side.jpg" width="1400" height="618"/></figure>
 <!--more-->
-
-<h2>한강납줄개의 생김새</h2>
-<p>길이는 5~8cm이고 몸이 옆으로 납작합니다. 몸높이가 높아 위아래로 볼록한 나뭇잎 모양입니다. 등은 갈색이고 배 쪽으로 갈수록 밝아집니다. 옆구리 가운데에서 꼬리까지 푸른빛이 도는 가는 줄이 이어집니다. 수염은 없습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통에 담은 한강납줄개 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_pseudosericeus-kr6-three.jpg" width="1400" height="781"/></figure>
-<p>같은 <a href="/2026/09/rhodeus-sericeus.html">납줄개</a> 무리에는 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와 <a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a>가 있습니다. 세 종은 크기가 비슷하고 푸른 줄도 모두 있어서 헷갈리기 쉽습니다. 한강납줄개는 이 가운데 몸집이 큰 편이고 등지느러미가 넓습니다.</p>
 
 <h2>한강납줄개의 학명과 이름</h2>
 <p>처음 기준으로 삼은 물고기는 강원도 횡성의 금계천에서 잡은 4.5cm짜리입니다. 그전까지는 유럽과 아무르강 쪽에 사는 납줄개와 같은 종으로 여겼습니다. 2001년에 일본의 아라이와 우리나라의 연구자들이 다른 점을 밝혀 새 이름을 붙였습니다. 학명 pseudosericeus는 납줄개(sericeus)와 비슷하지만 다르다는 뜻입니다.</p>
 <p>이름은 한강납줄개지만 한강에만 살지는 않습니다. 충청남도의 무한천과 보령 대천천에도 삽니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="은빛이 도는 한강납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_pseudosericeus-kr6-net.jpg" width="1400" height="724"/></figure>
+
+<h2>한강납줄개의 생김새</h2>
+<p>길이는 5~8cm이고 몸이 옆으로 납작합니다. 몸높이가 높아 위아래로 볼록한 나뭇잎 모양입니다. 등은 갈색이고 배 쪽으로 갈수록 밝아집니다. 옆구리 가운데에서 꼬리까지 푸른빛이 도는 가는 줄이 이어집니다. 수염은 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통에 담은 한강납줄개 세 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_pseudosericeus-kr6-three.jpg" width="1400" height="781"/></figure>
+<p>같은 납줄개 무리에는 <a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와 <a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a>가 있습니다. 세 종은 크기가 비슷하고 푸른 줄도 모두 있어서 헷갈리기 쉽습니다. 한강납줄개는 이 가운데 몸집이 큰 편이고 등지느러미가 넓습니다.</p>
 
 <h2>한강납줄개가 사는 곳</h2>
 <p>흑천에서 가장 많이 나온 자리는 물이 천천히 흐르고 <a href="/2026/12/phragmites-japonicus.html">달뿌리풀</a>과 버드나무가 물가에 우거진 곳입니다. 바닥에는 모래와 진흙이 깔려 있었습니다. 암컷이 조금 더 많아서 암컷 열 마리에 수컷은 여덟 마리꼴이었습니다.</p>
@@ -30,6 +30,6 @@
 <h2>한강납줄개의 분포와 줄어든 이유</h2>
 <p>2012년부터 2017년까지 214곳을 조사해 44곳에서 찾았습니다. 한강 물줄기가 35곳, 대천천이 5곳, 삽교천 물줄기가 4곳입니다. 새로 알게 된 하천도 네 곳 있었지만, 횡성댐 둘레와 흑천 하류, 무한천, 대천천에서는 수가 크게 줄었습니다. 댐과 하천 공사, 더러워진 물, <a href="/2026/12/micropterus-salmoides.html">배스</a>가 원인으로 꼽혔습니다.</p>
 <p>조개가 사라지면 한강납줄개도 알을 낳을 수 없습니다. 작은말조개는 모래와 진흙 바닥에 묻혀 살므로 바닥을 파내는 공사에 약합니다.</p>
-<p>다른 종과 섞이는 일도 있습니다. 가평 상천천에서는 떡납줄갱이와의 잡종이, 보령 대천천에서는 납자루 암컷과의 잡종으로 보이는 물고기가 나왔습니다. 여러 종이 같은 조개를 나누어 쓰다 보면 이런 일이 생깁니다. 조개가 적을수록 한 조개에 여러 종이 몰리기 쉬우니, 한강납줄개를 보호하려면 작은말조개가 사는 모래와 진흙 바닥도 함께 지켜야 합니다.</p>
+<p>다른 종과 섞이는 일도 있습니다. 가평 상천천에서는 떡납줄갱이와의 잡종이, 보령 대천천에서는 <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 암컷과의 잡종으로 보이는 물고기가 나왔습니다. 여러 종이 같은 조개를 나누어 쓰다 보면 이런 일이 생깁니다. 조개가 적을수록 한 조개에 여러 종이 몰리기 쉬우니, 한강납줄개를 보호하려면 작은말조개가 사는 모래와 진흙 바닥도 함께 지켜야 합니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Rhodeus_pseudosericeus">한강납줄개가 사는 하천을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">난발생(2006), 흑천의 산란(2017, 2020), 분포와 멸종 위협 평가(2018) 논문을 읽고 썼습니다.</p>

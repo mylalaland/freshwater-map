@@ -1,4 +1,4 @@
-<p>올챙이자리는 논과 얕은 못의 물속에 사는 한해살이풀입니다. 줄기가 거의 없어서 가는 잎이 뿌리에서 한꺼번에 모여 납니다. 잎은 물이 깊으면 60cm까지 자랍니다. 우리나라의 기록은 1900년부터 지금까지 열 건뿐입니다.</p>
+<p>백 년 전 서울 오류동은 논이었습니다. 1900년 가을 그 논에서 뽑은 물풀 하나가 표본으로 남아 있습니다. 가는 잎이 한데 모여 나는 올챙이자리입니다. 그때부터 지금까지 우리나라에서 나온 기록이 모두 열 건뿐입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎이 모여 난 올챙이자리" src="https://mylalaland.github.io/freshwater-map/posts/img/Blyxa_aubertii-kr6-art.jpg" width="1510" height="1159"/></figure>
 <!--more-->
 

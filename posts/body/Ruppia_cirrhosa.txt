@@ -1,11 +1,17 @@
-<p>나선줄말은 바닷물과 민물이 섞이는 석호와 갯가 웅덩이에 잠겨 자라는 여러해살이 물풀입니다. 꽃이 진 뒤 긴 꽃자루가 용수철처럼 감깁니다. 우리나라의 기록은 1972년 전북 위도에서 채집한 표본 하나입니다. 우리말 이름이 정해지지 않아 이 글에서는 나선줄말로 적습니다.</p>
+<p>꽃이 지고 나면 긴 꽃자루가 용수철처럼 돌돌 감겨 열매를 물속으로 끌어내리는 풀이 있습니다. 1972년 6월 부안 앞바다의 위도에서 한 번 채집된 풀입니다. 우리말 이름이 정해지지 않아 감기는 꽃자루를 따라 나선줄말이라고 적습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가지를 길게 뻗은 나선줄말" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-whole.jpg" width="1267" height="1074"/></figure>
 <!--more-->
+
+<h2>나선 모양의 꽃자루</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매를 단 채 여러 번 감긴 꽃자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-coil.jpg" width="599" height="1500"/></figure>
+<p>열매가 익는 동안 긴 꽃자루가 감깁니다. 물낯에 있던 열매를 물속으로 끌어내리는 것입니다. 비슷한 방법을 민물의 <a href="/2026/11/vallisneria-natans.html">나사말</a>도 씁니다. 나사말도 암꽃이 물낯에서 꽃가루를 받고 나면 꽃자루가 감깁니다. 두 풀은 가까운 친척이 아닌데 같은 방법을 쓰고 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="용수철처럼 감긴 꽃자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-ph1.jpg" width="869" height="1100"/></figure>
+<p>학명의 키르호사는 덩굴손처럼 감긴다는 뜻이고, 요즘 쓰는 학명 스피랄리스도 나선이라는 뜻입니다. 그런데 물이 얕은 곳에서는 꽃자루가 길어질 필요가 없어 감기지 않은 포기도 많습니다. 감긴 것이 없다고 하여 <a href="/2026/10/ruppia-maritima.html">줄말</a>이라고 단정하지는 못합니다.</p>
 
 <h2>나선줄말의 생김새</h2>
 <p>진흙 속을 기는 땅속줄기에서 가는 줄기가 해마다 올라옵니다. 줄기는 60cm까지 자라고 가지를 많이 칩니다. 잎은 길이 12cm, 너비 1mm쯤이며 끝이 뭉툭합니다. 잎끝에는 아주 작은 톱니가 있습니다. 잎의 밑동은 얇은 칼집이 되어 줄기를 감쌉니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="『덴마크 식물지』에 실린 나선줄말" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-draw.jpg" width="1288" height="1277"/></figure>
-<p>이 그림은 18세기 『덴마크 식물지』의 한 장입니다. 그때는 <a href="/2026/10/ruppia-maritima.html">줄말</a>과 나선줄말을 나누지 않고 모두 줄말이라고 불렀습니다. 물이 얕고 잔잔한 곳에서는 이런 포기가 얽혀 바닥을 두껍게 덮습니다.</p>
+<p>이 그림은 18세기 『덴마크 식물지』의 한 장입니다. 그때는 줄말과 나선줄말을 나누지 않고 모두 줄말이라고 불렀습니다. 물이 얕고 잔잔한 곳에서는 이런 포기가 얽혀 바닥을 두껍게 덮습니다.</p>
 
 <h2>나선줄말의 꽃</h2>
 <p>꽃자루 하나에 꽃이 두 송이 달립니다. 꽃 한 송이는 수술 두 개와 암술 몇 개가 전부입니다. 수술마다 꽃밥이 두 칸으로 벌어져 있어서 노란 꽃밥이 넷인 것처럼 보입니다.</p>
@@ -14,12 +20,6 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃가루받이가 끝나고 자루가 길어지는 씨방" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-flower.jpg" width="328" height="275"/></figure>
 <p>꽃가루받이가 끝나면 씨방마다 자루가 자라기 시작합니다. 처음에는 한곳에 붙어 있던 씨방들이 우산살처럼 벌어집니다. 자루는 다 자라면 3cm쯤 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="우산살처럼 벌어진 열매 자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-umbel.jpg" width="796" height="900"/></figure>
-
-<h2>나선 모양의 꽃자루</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매를 단 채 여러 번 감긴 꽃자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-coil.jpg" width="599" height="1500"/></figure>
-<p>열매가 익는 동안 긴 꽃자루가 감깁니다. 물낯에 있던 열매를 물속으로 끌어내리는 것입니다. 비슷한 방법을 민물의 <a href="/2026/11/vallisneria-natans.html">나사말</a>도 씁니다. 나사말도 암꽃이 물낯에서 꽃가루를 받고 나면 꽃자루가 감깁니다. 두 풀은 가까운 친척이 아닌데 같은 방법을 쓰고 있습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="용수철처럼 감긴 꽃자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-ph1.jpg" width="869" height="1100"/></figure>
-<p>학명의 키르호사는 덩굴손처럼 감긴다는 뜻이고, 요즘 쓰는 학명 스피랄리스도 나선이라는 뜻입니다. 그런데 물이 얕은 곳에서는 꽃자루가 길어질 필요가 없어 감기지 않은 포기도 많습니다. 감긴 것이 없다고 하여 줄말이라고 단정하지는 못합니다.</p>
 
 <h2>줄말과 구별하기</h2>
 <table><tr><th></th><th>나선줄말</th><th><a href="/2026/10/ruppia-maritima.html">줄말</a></th></tr><tr><td>꽃자루</td><td>4~30cm, 열매 자루보다 훨씬 긺</td><td>짧아서 열매 자루와 비슷함</td></tr><tr><td>열매</td><td>좌우가 거의 같은 병 모양</td><td>한쪽으로 기운 부리 모양</td></tr><tr><td>잎끝</td><td>뭉툭함</td><td>뾰족함</td></tr></table>

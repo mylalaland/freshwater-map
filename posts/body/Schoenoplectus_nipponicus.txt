@@ -1,4 +1,4 @@
-<p>물고랭이는 늪과 못, 논에서 자라는 사초과의 여러해살이풀입니다. 줄기가 날카로운 세모꼴이고 꽃이삭이 줄기 옆에 달린 듯 보입니다. 제주도의 높은 습지에서 서해의 섬까지 흩어져 자랍니다.</p>
+<p>한라산 1100고지 습지의 나무 길을 걷다 보면 물이 얕게 고인 자리에 가는 풀이 꼿꼿이 서 있습니다. 줄기를 살짝 돌려 만지면 모서리가 세 개 잡힙니다. 물고랭이입니다. 서해의 섬에서도 자라고, 일본에서는 논에 들어와 농부를 애먹입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물고랭이의 줄기와 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_nipponicus-kr6-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 

@@ -1,4 +1,4 @@
-<p>큰나자스말은 연못과 느린 강의 물속에 잠겨 사는 한해살이 수초입니다. 잎 가장자리에 가시 같은 톱니가 있어 만지면 까슬까슬합니다. 꽃도 물속에서 피고 꽃가루도 물속에서 옮겨집니다.</p>
+<p>물풀은 부드러울 것 같지만 이 풀은 맨손으로 움켜쥐면 따끔합니다. 잎 가장자리에 가시 같은 톱니가 늘어서 있습니다. <a href="/2026/11/najas-graminea.html">나자스말</a> 무리에서 가장 억센 큰나자스말입니다. 꽃도 물속에서 피고 꽃가루도 물속으로 떠다닙니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰나자스말의 가지와 꽃, 열매 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_marina-kr6-draw.jpg" width="1035" height="1500"/></figure>
 <!--more-->
 
@@ -7,7 +7,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수면 아래에서 가지를 뻗은 큰나자스말" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_marina-kr6-whole.jpg" width="1400" height="695"/></figure>
 <p>영어로는 가시 물요정, 일본어로는 가시나무 같은 말이라는 뜻의 이바라모라고 부릅니다. 속 이름 나야스(Najas)는 그리스 신화에서 샘과 강에 사는 요정 나이아스의 이름입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="톱니가 크게 난 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_marina-kr6-leaves.jpg" width="1281" height="1100"/></figure>
-<p>우리나라에는 나자스말속이 여러 종 있습니다. <a href="/2026/11/najas-graminea.html">나자스말</a>과 톱니나자스말은 잎이 실처럼 가늘고 톱니도 돋보기로 보아야 보입니다. 잎의 톱니가 맨눈에 뚜렷하면 큰나자스말입니다.</p>
+<p>우리나라에는 나자스말속이 여러 종 있습니다. 나자스말과 톱니나자스말은 잎이 실처럼 가늘고 톱니도 돋보기로 보아야 보입니다. 잎의 톱니가 맨눈에 뚜렷하면 큰나자스말입니다.</p>
 
 <h2>큰나자스말의 꽃</h2>
 <p>큰나자스말은 암그루와 수그루가 따로 있습니다. 꽃은 7~9월에 잎겨드랑이에 붙어 핍니다. 꽃잎이 없고 크기는 몇 mm여서 거의 눈에 띄지 않습니다.</p>

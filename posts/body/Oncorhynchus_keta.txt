@@ -1,6 +1,12 @@
-<p>연어는 강에서 태어나 북태평양에서 자란 뒤, 알을 낳으러 태어난 강으로 돌아오는 물고기입니다. 우리나라에서는 10월과 11월에 동해안의 하천으로 올라옵니다. 식탁에 자주 오르는 노르웨이 연어와는 다른 종입니다.</p>
+<p>10월이 되면 양양 남대천의 얕은 여울에서 등지느러미가 물 밖으로 나온 채 거슬러 오르는 큰 물고기를 볼 수 있습니다. 몇 해 전 손가락만 한 몸으로 이 강을 떠났던 연어입니다. 식탁에 자주 오르는 노르웨이 연어와는 다른 종입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="산란기의 붉은 무늬가 나타난 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-side.jpg" width="1400" height="619"/></figure>
 <!--more-->
+
+<h2>태어난 강으로 돌아오는 시기</h2>
+<p>바다에서 3~5년을 자란 연어가 강으로 돌아옵니다. 2022년 울산 태화강으로 돌아온 암컷의 나이를 조사했더니 세 살이 68.3%, 네 살이 18.3%, 두 살이 13.3%였습니다.</p>
+<p>나이는 이석이라는 귓속의 작은 돌로 압니다. 나무의 나이테처럼 줄이 생기기 때문입니다. 부화장에서는 물의 온도를 바꾸어 이석에 정해진 무늬를 만든 뒤 놓아줍니다. 몇 해 뒤 돌아온 연어의 이석을 보면 어느 부화장에서 언제 나왔는지 알 수 있습니다.</p>
+<p>강에 들어온 연어는 거의 먹지 않습니다. 몸에 쌓아 둔 지방으로 강을 오르고, 알을 낳은 다음 암수 모두 죽습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강을 거슬러 올라온 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-net.jpg" width="1400" height="829"/></figure>
 
 <h2>연어의 생김새</h2>
 <p>몸길이는 70cm까지 자랍니다. 몸은 길고 둥근 통 모양이며 머리는 원뿔처럼 뾰족합니다. 등지느러미와 꼬리지느러미 사이에 작은 기름지느러미가 있습니다. <a href="/2026/10/oncorhynchus-masou.html">송어</a>, 산천어, <a href="/2026/11/brachymystax-lenok.html">열목어</a>도 가지고 있는 연어 무리의 특징입니다.</p>
@@ -18,12 +24,6 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노른자를 단 연어 새끼" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-alevin.jpg" width="1400" height="467"/></figure>
 <p>봄이 되면 자갈 밖으로 나와 물속 곤충을 먹습니다. 강에 있을 때는 옆구리에 타원형 무늬가 줄지어 있는데, 6cm쯤 자라 바다로 갈 무렵이면 무늬가 없어지고 은빛이 됩니다. 산천어나 송어의 새끼가 한 해 넘게 강에 머무는 것과 달리, 연어는 태어난 봄에 바로 바다로 내려갑니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="몸이 은빛으로 바뀐 어린 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-young.jpg" width="1400" height="586"/></figure>
-
-<h2>태어난 강으로 돌아오는 시기</h2>
-<p>바다에서 3~5년을 자란 연어가 강으로 돌아옵니다. 2022년 울산 태화강으로 돌아온 암컷의 나이를 조사했더니 세 살이 68.3%, 네 살이 18.3%, 두 살이 13.3%였습니다.</p>
-<p>나이는 이석이라는 귓속의 작은 돌로 압니다. 나무의 나이테처럼 줄이 생기기 때문입니다. 부화장에서는 물의 온도를 바꾸어 이석에 정해진 무늬를 만든 뒤 놓아줍니다. 몇 해 뒤 돌아온 연어의 이석을 보면 어느 부화장에서 언제 나왔는지 알 수 있습니다.</p>
-<p>강에 들어온 연어는 거의 먹지 않습니다. 몸에 쌓아 둔 지방으로 강을 오르고, 알을 낳은 다음 암수 모두 죽습니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="강을 거슬러 올라온 연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-net.jpg" width="1400" height="829"/></figure>
 
 <h2>줄어든 연어</h2>
 <p>우리나라에 돌아오는 연어는 많은 수가 부화장에서 태어나 놓아준 것입니다. 어미를 잡아 알을 받고, 겨울 동안 길러 봄에 강으로 보냅니다. 1990년대에는 놓아준 연어의 1.04%가 돌아왔는데 2010년대 이후에는 0.6%로 떨어졌습니다. 1,000마리를 보내면 여섯 마리가 돌아온다는 뜻입니다.</p>

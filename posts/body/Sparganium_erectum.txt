@@ -1,22 +1,22 @@
-<p>흑삼릉은 물가의 진흙에 뿌리를 내리고 1m 안팎으로 서는 여러해살이풀입니다. <a href="/2026/12/typha-orientalis.html">부들</a>과 같은 과에 듭니다. 여름에 가시 돋친 공처럼 생긴 열매를 줄줄이 달아서 멀리서도 알아볼 수 있습니다. 우리나라에서는 자라는 곳이 많지 않은 물풀입니다.</p>
+<p>여름 물가에서 도깨비방망이처럼 생긴 초록 공이 줄줄이 달린 풀을 보았다면 흑삼릉입니다. 뾰족한 가시 하나하나가 열매 한 알입니다. 옛 의학책에 삼릉이라는 약재로 나오지만, 우리나라에서 자라는 곳은 많지 않습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="흑삼릉 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_erectum-kr6-draw.jpg" width="929" height="1500"/></figure>
 <!--more-->
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매가 달린 흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_erectum-kr5-heads.jpg" width="1300" height="974"/></figure>
-
-<h2>흑삼릉의 생김새</h2>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃줄기를 올린 흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_erectum-kr5-whole.jpg" width="1100" height="1649"/></figure>
-<p>잎은 좁고 길며 곧게 섭니다. 부들이나 <a href="/2026/12/acorus-calamus.html">창포</a>의 잎과 비슷하지만 잎의 뒷면 가운데가 세로로 튀어나와 있습니다. 밑동을 자르면 세모꼴입니다. 이름의 '삼릉'은 세 모서리라는 뜻입니다.</p>
-<p>진흙 속에는 옆으로 뻗는 뿌리줄기와 둥근 덩이줄기가 있습니다. 덩이줄기를 말린 것이 한약재 삼릉입니다. 뭉친 피를 푸는 약으로 썼습니다. 집에서 캐어 쓰는 풀은 아닙니다.</p>
-
-<h2>흑삼릉의 꽃</h2>
-<p>꽃은 6월에서 8월에 핍니다. 꽃줄기가 가지를 치고, 가지마다 동그란 꽃송이가 여러 개 달립니다. 아래쪽의 큰 것이 암꽃 송이이고 위쪽의 작은 것이 수꽃 송이입니다. 한 송이는 아주 작은 꽃 수십 송이가 뭉친 것입니다.</p>
-<p>꽃잎처럼 화려한 부분은 없습니다. 암꽃은 길이 3~4mm의 희고 가는 암술머리를 내밀어 꽃가루를 받습니다. 수꽃 송이는 꽃가루를 날리고 나면 말라 떨어지므로 가을에는 아래쪽의 열매 송이만 남습니다.</p>
 
 <h2>흑삼릉의 열매</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="모서리가 진 열매가 모인 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_erectum-kr5-fruit.jpg" width="1300" height="974"/></figure>
 <p>열매 송이는 둥글고 겉에 뾰족한 부분이 빽빽하게 나 있습니다. 뾰족한 부분 하나하나가 열매 한 알입니다. 끝에 남은 가는 실은 암술머리가 마른 것입니다. 익으면 초록색에서 갈색으로 변하고 한 알씩 떨어집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="마른 흑삼릉 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_erectum-kr5-seed.jpg" width="1200" height="899"/></figure>
 <p>마른 열매는 겉이 가볍고 푹신하며 속에 단단한 씨가 있습니다. 그래서 물에 떨어지면 한동안 떠다닙니다. 우리나라 만경강에서 받은 열매도 처음에는 모두 물에 떴습니다. 차고 젖은 곳에 석 달을 두자 98%가 가라앉았습니다. 가을에 떨어져 물을 따라 퍼진 뒤 겨울을 지나며 바닥에 내려앉는 것입니다.</p>
+
+<h2>흑삼릉의 생김새</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃줄기를 올린 흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_erectum-kr5-whole.jpg" width="1100" height="1649"/></figure>
+<p>잎은 좁고 길며 곧게 섭니다. <a href="/2026/12/typha-orientalis.html">부들</a>이나 <a href="/2026/12/acorus-calamus.html">창포</a>의 잎과 비슷하지만 잎의 뒷면 가운데가 세로로 튀어나와 있습니다. 밑동을 자르면 세모꼴입니다. 이름의 '삼릉'은 세 모서리라는 뜻입니다.</p>
+<p>진흙 속에는 옆으로 뻗는 뿌리줄기와 둥근 덩이줄기가 있습니다. 덩이줄기를 말린 것이 한약재 삼릉입니다. 뭉친 피를 푸는 약으로 썼습니다. 집에서 캐어 쓰는 풀은 아닙니다.</p>
+
+<h2>흑삼릉의 꽃</h2>
+<p>꽃은 6월에서 8월에 핍니다. 꽃줄기가 가지를 치고, 가지마다 동그란 꽃송이가 여러 개 달립니다. 아래쪽의 큰 것이 암꽃 송이이고 위쪽의 작은 것이 수꽃 송이입니다. 한 송이는 아주 작은 꽃 수십 송이가 뭉친 것입니다.</p>
+<p>꽃잎처럼 화려한 부분은 없습니다. 암꽃은 길이 3~4mm의 희고 가는 암술머리를 내밀어 꽃가루를 받습니다. 수꽃 송이는 꽃가루를 날리고 나면 말라 떨어지므로 가을에는 아래쪽의 열매 송이만 남습니다.</p>
 
 <h2>씨가 싹 트는 조건</h2>
 <p>2017년에 서울대학교 연구팀이 흑삼릉의 씨를 여러 조건에 두고 싹이 트는지 살폈습니다.</p>

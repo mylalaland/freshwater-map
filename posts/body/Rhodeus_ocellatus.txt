@@ -1,11 +1,15 @@
-<p>흰줄납줄개는 저수지와 논 가까운 수로에 사는 납작한 민물고기입니다. 다 자라도 5~8cm인데, 봄이면 수컷의 배와 뺨이 장미처럼 붉어집니다. 암컷은 살아 있는 조개의 몸속에 알을 낳습니다.</p>
+<p>일본에서는 이 물고기를 장미납줄개라는 뜻의 이름으로 부릅니다. 봄이면 수컷의 배와 뺨이 장미처럼 붉어지기 때문입니다. 그 고운 물고기가 일본에서는 토종을 사라지게 한 골칫거리가 되었습니다. 우리나라 저수지와 논가 수로에 사는 흰줄납줄개입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="혼인색을 띤 흰줄납줄개 수컷 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_ocellatus-kr4-side.jpg" width="1600" height="666"/></figure>
 <!--more-->
+
+<h2>일본으로 건너간 흰줄납줄개</h2>
+<p>1942년에 중국에서 일본으로 <a href="/2026/09/ctenopharyngodon-idella.html">초어</a>와 백련어 새끼를 들여올 때 흰줄납줄개가 섞여 들어갔습니다. 일본에는 아주 가까운 토종 <a href="/2026/09/rhodeus-sericeus.html">납줄개</a>가 살고 있었습니다. 둘은 생김새도 비슷하고 알을 낳는 방법도 같아서 곧 섞였습니다. 지금 일본에는 잡종이 되지 않은 토종이 사는 못이 몇 군데 남지 않았습니다.</p>
+<p>일본에서는 이 물고기를 다이리쿠바라타나고라고 부릅니다. 다이리쿠는 대륙, 바라는 장미, 타나고는 <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리를 가리킵니다. 대륙에서 온 장밋빛 납자루라는 뜻입니다.</p>
 
 <h2>흰줄납줄개의 생김새</h2>
 <p>등이 높이 솟고 몸은 옆으로 납작합니다. 입에는 수염이 없고 눈이 큽니다. 몸 가운데에서 꼬리 쪽으로 청록색 줄이 이어지는데 앞뒤 끝이 뾰족합니다. 이름에는 '흰줄'이 들어 있지만 살아 있을 때 이 줄은 푸른색에 가깝습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="흰줄납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_ocellatus-kr3-photo.jpg" width="1600" height="840"/></figure>
-<p>봄이 되면 수컷은 눈이 붉어지고 뺨과 가슴과 배가 장밋빛으로 물듭니다. 어깨 언저리의 비늘은 빛을 받는 쪽에 따라 연두색에서 파란색으로 바뀝니다. 영어로는 장밋빛 <a href="/2026/09/rhodeus-sericeus.html">납줄개</a>라는 뜻으로 rosy bitterling이라고 합니다.</p>
+<p>봄이 되면 수컷은 눈이 붉어지고 뺨과 가슴과 배가 장밋빛으로 물듭니다. 어깨 언저리의 비늘은 빛을 받는 쪽에 따라 연두색에서 파란색으로 바뀝니다. 영어로는 장밋빛 납줄개라는 뜻으로 rosy bitterling이라고 합니다.</p>
 
 <h2>각시붕어와 구별하기</h2>
 <p><a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와 많이 닮았습니다. 흰줄납줄개가 조금 더 크고 등이 더 높습니다. 확실하게 가르려면 비늘과 지느러미를 셉니다. 납줄개 무리는 옆줄이 꼬리까지 이어지지 않고 아가미 바로 뒤에서 끊깁니다.</p>
@@ -26,9 +30,5 @@
 <h2>흰줄납줄개가 사는 곳</h2>
 <p>물살이 거의 없고 물풀이 우거진 곳을 좋아합니다. 들판의 수로, 저수지, 큰 강의 아래쪽에서 볼 수 있습니다. 안성천, 공릉천, 고부천, 와탄천처럼 서해로 흐르는 하천에 기록이 많습니다. 물속 벌레와 실지렁이, 돌에 붙은 돌말을 먹습니다. 망성어, 흰납줄개라고 부르는 곳도 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="배가 은빛인 흰줄납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_ocellatus-kr6-body.jpg" width="1400" height="760"/></figure>
-
-<h2>일본으로 건너간 흰줄납줄개</h2>
-<p>1942년에 중국에서 일본으로 <a href="/2026/09/ctenopharyngodon-idella.html">초어</a>와 백련어 새끼를 들여올 때 흰줄납줄개가 섞여 들어갔습니다. 일본에는 아주 가까운 토종 납줄개가 살고 있었습니다. 둘은 생김새도 비슷하고 알을 낳는 방법도 같아서 곧 섞였습니다. 지금 일본에는 잡종이 되지 않은 토종이 사는 못이 몇 군데 남지 않았습니다.</p>
-<p>일본에서는 이 물고기를 다이리쿠바라타나고라고 부릅니다. 다이리쿠는 대륙, 바라는 장미, 타나고는 <a href="/2026/12/tanakia-lanceolata.html">납자루</a> 무리를 가리킵니다. 대륙에서 온 장밋빛 납자루라는 뜻입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Rhodeus_ocellatus">흰줄납줄개가 사는 물줄기를 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">박재민·한경호(2018)의 논문, 떡납줄갱이와 흰줄납줄개의 잡종을 다룬 논문(2021), 어류도감(fishillust.com), 위키백과를 읽고 썼습니다.</p>

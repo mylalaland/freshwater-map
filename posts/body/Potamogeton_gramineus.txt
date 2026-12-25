@@ -1,6 +1,11 @@
-<p>실가래는 물속에 가늘고 짧은 잎을 많이 다는 북쪽의 물풀입니다. 물이 깊으면 가는 잎만 내고, 얕으면 물 위에 작고 둥근 잎을 띄웁니다. 우리나라에는 1897년부터 1908년 사이의 옛 표본 세 점만 남아 있습니다.</p>
+<p>1897년 여름, 압록강과 장진강이 만나는 곳에서 누군가 이 물풀을 뜯어 종이에 눌러 두었습니다. 그 뒤로 우리나라에 남은 표본은 두 점이 더 있을 뿐입니다. 깊은 물과 얕은 물에서 딴 풀처럼 모습을 바꾸는 실가래입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="둥근 뜬 잎과 가는 물속잎이 함께 달린 실가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_gramineus-kr6-whole.jpg" width="973" height="1500"/></figure>
 <!--more-->
+
+<h2>물 깊이에 따라 달라지는 모습</h2>
+<p>실가래의 모습은 세 가지로 나뉩니다. 가는 물속잎만 있는 것, 둥근 뜬 잎만 있는 것, 두 가지가 다 있는 것입니다. 깊은 물에서는 뜬 잎을 내지 않습니다. 물이 줄어 진흙 바닥이 드러나면 짧은 줄기에 두꺼운 잎만 단 땅 위의 모습이 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜬 잎 없이 가는 잎만 단 실가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_gramineus-kr6-draw.jpg" width="791" height="1500"/></figure>
+<p>옛 학자들은 이 모습들을 저마다 다른 종으로 보고 이름을 붙였습니다. 잎 모양이 여러 가지라는 뜻의 헤테로필루스도 그 가운데 하나입니다. 지금은 모두 린네가 1753년에 지은 그라미네우스로 합쳤습니다. 풀잎을 닮았다는 뜻입니다. 영어 이름은 '잎이 여러 가지인 <a href="/2026/11/potamogeton-distinctus.html">가래</a>'입니다.</p>
 
 <h2>실가래의 잎</h2>
 <p>물속잎은 자루가 없이 줄기에 바로 붙습니다. 길이 4~9cm, 너비 5~12mm이고 끝이 뾰족하며 조금 휩니다. 가지에 달린 잎은 이보다 더 작습니다. 얇고 옅은 초록색이며 가운데 잎맥은 희게 보입니다. 가장자리에는 눈에 잘 띄지 않는 작은 톱니가 있습니다.</p>
@@ -8,11 +13,6 @@
 <p>물 위에 뜬 잎은 생김새가 아주 다릅니다. 길이 2~7cm의 타원 모양이고 두꺼우며 긴 자루가 있습니다. 줄기 끝에 몇 장이 모여 납니다. 같은 포기의 위와 아래를 따로 보면 서로 다른 풀로 여길 만합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜬 잎과 붉은 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_gramineus-kr6-ph1.jpg" width="1400" height="927"/></figure>
 <p>줄기는 1m가 안 되는 것이 많고 가지를 많이 칩니다. 땅속줄기는 희고 가늘며, 끝이 굵어져 겨울을 납니다.</p>
-
-<h2>물 깊이에 따라 달라지는 모습</h2>
-<p>실가래의 모습은 세 가지로 나뉩니다. 가는 물속잎만 있는 것, 둥근 뜬 잎만 있는 것, 두 가지가 다 있는 것입니다. 깊은 물에서는 뜬 잎을 내지 않습니다. 물이 줄어 진흙 바닥이 드러나면 짧은 줄기에 두꺼운 잎만 단 땅 위의 모습이 됩니다.</p>
-<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜬 잎 없이 가는 잎만 단 실가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_gramineus-kr6-draw.jpg" width="791" height="1500"/></figure>
-<p>옛 학자들은 이 모습들을 저마다 다른 종으로 보고 이름을 붙였습니다. 잎 모양이 여러 가지라는 뜻의 헤테로필루스도 그 가운데 하나입니다. 지금은 모두 린네가 1753년에 지은 그라미네우스로 합쳤습니다. 풀잎을 닮았다는 뜻입니다. 영어 이름은 '잎이 여러 가지인 <a href="/2026/11/potamogeton-distinctus.html">가래</a>'입니다.</p>
 
 <h2>실가래의 꽃과 열매</h2>
 <p>6월에서 8월 사이에 물 위로 짧은 이삭이 섭니다. 이삭을 받치는 꽃대는 위로 갈수록 굵어져서 줄기보다 두껍습니다. 실가래를 알아보는 데 도움이 되는 특징입니다.</p>
