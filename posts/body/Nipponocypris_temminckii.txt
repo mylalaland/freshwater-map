@@ -5,7 +5,7 @@
 <h2>갈겨니와 참갈겨니의 차이</h2>
 <p><a href="/2026/12/zacco-platypus.html">피라미</a>와 견주면 갈겨니는 머리도 눈도 큽니다. 그리고 동자 위에 붉은 반달이 얹혀 있습니다. 이 반달이 오랫동안 갈겨니의 표시였는데, 2005년에 반달이 없는 무리가 <a href="/2026/12/nipponocypris-koreanus.html">참갈겨니</a>라는 다른 종으로 갈라져 나갔습니다. 옛 책과 기록에 '갈겨니'라고 적힌 물고기의 많은 수가 지금의 참갈겨니입니다. 오래된 기록을 읽을 때는 어느 강에서 잡았는지를 함께 보아야 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 갈겨니" src="https://mylalaland.github.io/freshwater-map/posts/img/Nipponocypris_temminckii-kr6-oblique.jpg" width="1400" height="614"/></figure>
-<table><tbody><tr><th></th><th>갈겨니</th><th>참갈겨니</th></tr><tr><th>동자 위 붉은 반달</th><td>있음</td><td>없음</td></tr><tr><th>등에서 옆줄까지 비늘</th><td>10.5~12.5줄</td><td>9~10줄</td></tr><tr><th>가슴지느러미 앞의 붉은 띠</th><td>없음</td><td>있는 무리가 많음</td></tr><tr><th>사는 강</th><td>동진강, 영산강, 섬진강, 탐진강, 낙동강</td><td>영산강을 뺀 대부분의 강</td></tr></tbody></table>
+<table><tbody><tr><th></th><th>갈겨니</th><th><a href="/2026/12/nipponocypris-koreanus.html">참갈겨니</a></th></tr><tr><th>동자 위 붉은 반달</th><td>있음</td><td>없음</td></tr><tr><th>등에서 옆줄까지 비늘</th><td>10.5~12.5줄</td><td>9~10줄</td></tr><tr><th>가슴지느러미 앞의 붉은 띠</th><td>없음</td><td>있는 무리가 많음</td></tr><tr><th>사는 강</th><td>동진강, 영산강, 섬진강, 탐진강, 낙동강</td><td>영산강을 뺀 대부분의 강</td></tr></tbody></table>
 <p>비늘이 잘아서 옆줄을 따라 46~56개나 됩니다.</p>
 
 <h2>갈겨니가 좋아하는 물</h2>

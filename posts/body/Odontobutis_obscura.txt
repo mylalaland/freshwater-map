@@ -8,7 +8,7 @@
 
 <h2>동사리, 얼록동사리와 다른 점</h2>
 <p>우리나라에는 <a href="/2026/12/odontobutis-platycephala.html">동사리</a> 무리가 세 종 삽니다. 생김새가 비슷해서 옆구리의 얼룩과 머리 모양을 함께 봅니다.</p>
-<table><tr><th>이름</th><th>사는 곳</th><th>눈여겨볼 점</th></tr><tr><td>남방동사리</td><td>거제도</td><td>첫째 얼룩이 앞쪽 등지느러미의 가운데에서 시작함</td></tr><tr><td>동사리</td><td>서해와 남해로 흐르는 강, 낙동강</td><td>머리가 삽처럼 납작하고 넓음</td></tr><tr><td><a href="/2026/12/odontobutis-interrupta.html">얼록동사리</a></td><td>한강, 금강 등 서해로 흐르는 강</td><td>옆구리의 얼룩이 잘게 부서져 있음</td></tr></table>
+<table><tr><th>이름</th><th>사는 곳</th><th>눈여겨볼 점</th></tr><tr><td>남방동사리</td><td>거제도</td><td>첫째 얼룩이 앞쪽 등지느러미의 가운데에서 시작함</td></tr><tr><td><a href="/2026/12/odontobutis-platycephala.html">동사리</a></td><td>서해와 남해로 흐르는 강, 낙동강</td><td>머리가 삽처럼 납작하고 넓음</td></tr><tr><td><a href="/2026/12/odontobutis-interrupta.html">얼록동사리</a></td><td>한강, 금강 등 서해로 흐르는 강</td><td>옆구리의 얼룩이 잘게 부서져 있음</td></tr></table>
 <p>또 한 가지는 머리의 감각 구멍입니다. 물고기는 물의 떨림을 느끼는 가는 관이 머리뼈를 따라 지나갑니다. 남방동사리는 눈 위와 뺨에 이 관이 없습니다. 연구자들은 1999년에 산양천에서 잡은 네 마리를 이 두 가지로 확인하고, 우리나라 동사리 가운데 가장 남쪽에 산다는 뜻으로 남방동사리라는 이름을 지었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등에 넓은 검은 띠가 있는 남방동사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_obscura-kr6-back.jpg" width="805" height="1100"/></figure>
 
@@ -29,6 +29,6 @@
 <h2>남방동사리가 사는 곳</h2>
 <p>2016년과 그 뒤의 조사에서 거제도의 하천 18곳을 뒤졌지만 남방동사리가 나온 곳은 산양천과 그 물이 모이는 구천천, 부춘천뿐이었습니다. 꼭대기의 작은 물줄기에서 하류까지 두루 살았고, 바닷물이 섞이는 맨 아래쪽에는 없었습니다. 사는 자리에는 모두 주먹보다 큰 돌이 바닥의 절반을 넘었습니다. 알을 붙일 천장과 숨을 틈이 있어야 하기 때문입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="바닥에 돌이 깔린 거제도의 맑은 하천" src="https://mylalaland.github.io/freshwater-map/posts/img/Odontobutis_obscura-kr6-habitat.jpg" width="774" height="1100"/></figure>
-<p>민물고기 분포 지도에는 수원과 안양, 여수에서 나온 오래된 표본도 있습니다. 1911년과 1950년대의 것으로, 우리나라의 동사리 무리를 모두 이 학명으로 부르던 때에 붙인 이름표입니다. 지금의 동사리나 얼록동사리로 보는 것이 맞습니다. 거제도 밖에는 확인된 곳이 없습니다.</p>
+<p>민물고기 분포 지도에는 수원과 안양, 여수에서 나온 오래된 표본도 있습니다. 1911년과 1950년대의 것으로, 우리나라의 동사리 무리를 모두 이 학명으로 부르던 때에 붙인 이름표입니다. 지금의 동사리나 <a href="/2026/12/odontobutis-interrupta.html">얼록동사리</a>로 보는 것이 맞습니다. 거제도 밖에는 확인된 곳이 없습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Odontobutis_obscura">남방동사리 기록을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">남방동사리를 처음 보고한 논문(1999), 분포와 사는 곳을 다룬 논문(2021), 개체 수를 조사한 논문(2024), 일본어 위키백과를 읽고 썼습니다.</p>

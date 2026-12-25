@@ -11,7 +11,7 @@
 
 <h2>택사와 다른 점</h2>
 <p>우리나라에는 비슷한 풀이 둘 있습니다. 이름이 그냥 택사(<i>Alisma canaliculatum</i>)인 풀과 질경이택사입니다. 잎의 밑부분을 보면 구별됩니다.</p>
-<table><tr><th></th><th>질경이택사</th><th>택사</th></tr><tr><th>잎 모양</th><td>넓은 달걀 모양</td><td>좁고 긴 창 모양</td></tr><tr><th>잎 밑</th><td>둥글거나 살짝 들어감</td><td>점점 좁아져 잎자루로 이어짐</td></tr><tr><th>잎 너비</th><td>넓은 것은 10cm 안팎</td><td>1~4cm</td></tr></table>
+<table><tr><th></th><th>질경이택사</th><th><a href="/2026/11/alisma-canaliculatum.html">택사</a></th></tr><tr><th>잎 모양</th><td>넓은 달걀 모양</td><td>좁고 긴 창 모양</td></tr><tr><th>잎 밑</th><td>둥글거나 살짝 들어감</td><td>점점 좁아져 잎자루로 이어짐</td></tr><tr><th>잎 너비</th><td>넓은 것은 10cm 안팎</td><td>1~4cm</td></tr></table>
 <p>같은 택사과의 <a href="/2026/12/sagittaria-trifolia.html">벗풀</a>도 논에 흔합니다. 벗풀은 잎이 화살촉처럼 갈라져 있어 헷갈리지 않습니다.</p>
 
 <h2>질경이택사의 꽃</h2>

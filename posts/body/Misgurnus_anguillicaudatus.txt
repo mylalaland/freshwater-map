@@ -3,7 +3,7 @@
 <!--more-->
 
 <h2>미꾸리와 미꾸라지 구별하기</h2>
-<table><tbody><tr><th></th><th>미꾸리</th><th>미꾸라지</th></tr><tr><th>몸통</th><td>둥긂</td><td>옆으로 납작함</td></tr><tr><th>가장 긴 수염</th><td>짧은 편</td><td>길게 늘어짐</td></tr><tr><th>꼬리자루</th><td>위아래가 밋밋함</td><td>위아래로 칼날 같은 살이 섬</td></tr><tr><th>꼬리 시작점 위쪽</th><td>작고 또렷한 검은 점</td><td>점이 없거나 흐림</td></tr></tbody></table>
+<table><tbody><tr><th></th><th>미꾸리</th><th><a href="/2026/12/misgurnus-mizolepis.html">미꾸라지</a></th></tr><tr><th>몸통</th><td>둥긂</td><td>옆으로 납작함</td></tr><tr><th>가장 긴 수염</th><td>짧은 편</td><td>길게 늘어짐</td></tr><tr><th>꼬리자루</th><td>위아래가 밋밋함</td><td>위아래로 칼날 같은 살이 섬</td></tr><tr><th>꼬리 시작점 위쪽</th><td>작고 또렷한 검은 점</td><td>점이 없거나 흐림</td></tr></tbody></table>
 <p>네 가지 가운데 냇가에서 가장 쓸모 있는 것은 꼬리의 점입니다. 미끄러워서 오래 들고 볼 수 없으니 한곳만 보는 편이 낫습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 미꾸리" src="https://mylalaland.github.io/freshwater-map/posts/img/Misgurnus_anguillicaudatus-kr6-oblique.jpg" width="1400" height="487"/></figure>
 <p>그런데도 답이 안 나오는 개체가 있습니다. 두 종은 섞이기도 해서, 겉모습만으로 가를 수 없는 잡종을 유전자로 가려내는 연구가 따로 있을 정도입니다.</p>

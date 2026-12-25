@@ -9,7 +9,7 @@
 
 <h2>돌마자, 모래주사와 다른 점</h2>
 <p>모래주사속의 물고기는 모두 비슷하게 생겼습니다. 우리나라에는 됭경모치, <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>, <a href="/2026/10/microphysogobio-koreensis.html">모래주사</a>, <a href="/2026/10/microphysogobio-rapidus.html">여울마자</a>, <a href="/2026/11/microphysogobio-longidorsalis.html">배가사리</a>가 있습니다. 가까이에서 볼 때는 지느러미와 입술이 도움이 됩니다.</p>
-<table><tr><th></th><th>됭경모치</th><th>돌마자</th><th>모래주사</th></tr><tr><td>지느러미</td><td>투명하고 점이 없음</td><td>작은 점이 있음</td><td>작은 점이 있음</td></tr><tr><td>윗입술의 돌기</td><td>거의 없음</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td>몸</td><td>아주 가늚</td><td>조금 통통함</td><td>길고 가늚</td></tr></table>
+<table><tr><th></th><th>됭경모치</th><th><a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a></th><th><a href="/2026/10/microphysogobio-koreensis.html">모래주사</a></th></tr><tr><td>지느러미</td><td>투명하고 점이 없음</td><td>작은 점이 있음</td><td>작은 점이 있음</td></tr><tr><td>윗입술의 돌기</td><td>거의 없음</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td>몸</td><td>아주 가늚</td><td>조금 통통함</td><td>길고 가늚</td></tr></table>
 <p>가슴지느러미 앞쪽의 배에 비늘이 없는 것도 됭경모치의 특징입니다. 모래주사는 이 자리에 비늘이 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통에 넣고 본 됭경모치" src="https://mylalaland.github.io/freshwater-map/posts/img/Microphysogobio_jeoni-kr6-tank.jpg" width="1400" height="499"/></figure>
 

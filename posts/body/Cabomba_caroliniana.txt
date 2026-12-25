@@ -9,7 +9,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎이 달린 줄기와 뿌리, 잎 한 장의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-draw.jpg" width="747" height="900"/></figure>
 <p><a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a>이나 <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>와 헷갈리기 쉽습니다. 세 가지는 잎이 붙는 방법을 보면 나눌 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부채처럼 펼쳐진 물속잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Cabomba_caroliniana-kr6-ph1.jpg" width="1400" height="1050"/></figure>
-<table><tr><th></th><th>어항마름</th><th>붕어마름</th><th>이삭물수세미</th></tr><tr><td>한 마디의 잎</td><td>두 장이 마주 남</td><td>여러 장이 돌려남</td><td>네 장이 돌려남</td></tr><tr><td>잎의 모양</td><td>자루가 있는 부채</td><td>한두 번 갈라진 바늘</td><td>깃털</td></tr><tr><td>뿌리</td><td>있음</td><td>없음</td><td>있음</td></tr><tr><td>꽃</td><td>흰색, 6~15mm</td><td>눈에 띄지 않음</td><td>물 위의 작은 이삭</td></tr></table>
+<table><tr><th></th><th>어항마름</th><th><a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a></th><th><a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a></th></tr><tr><td>한 마디의 잎</td><td>두 장이 마주 남</td><td>여러 장이 돌려남</td><td>네 장이 돌려남</td></tr><tr><td>잎의 모양</td><td>자루가 있는 부채</td><td>한두 번 갈라진 바늘</td><td>깃털</td></tr><tr><td>뿌리</td><td>있음</td><td>없음</td><td>있음</td></tr><tr><td>꽃</td><td>흰색, 6~15mm</td><td>눈에 띄지 않음</td><td>물 위의 작은 이삭</td></tr></table>
 
 <h2>어항마름의 꽃과 뜬 잎</h2>
 <p>여름에 꽃이 필 무렵이면 줄기 끝에 다른 모양의 잎이 몇 장 나옵니다. 길이 1~3cm의 좁은 잎이 물에 뜹니다. 잎자루는 가장자리가 아니라 뒷면 가운데에 붙습니다. 꽃은 이 잎의 겨드랑이에서 한 송이씩 올라옵니다.</p>

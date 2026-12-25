@@ -14,7 +14,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="층층이 돌려난 꽃과 봉오리" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_sagittifolia-kr6-flower.jpg" width="604" height="987"/></figure>
 <p>꽃잎은 흰색이고 밑에 자주색 무늬가 있습니다. 수술의 꽃밥도 자주색입니다. 벗풀은 꽃잎이 밑까지 희고 꽃밥이 노란색이라 꽃만 보면 금방 나눌 수 있습니다. 꿀은 씨방 밑에 고이며 꽃등에가 많이 찾아옵니다. 물이 불어 꽃이 잠기면 봉오리를 열지 않고 제 꽃가루로 씨를 맺기도 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="세로로 자른 수꽃의 자주색 꽃밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_sagittifolia-kr6-section.jpg" width="900" height="421"/></figure>
-<table><tr><th></th><th>유럽쇠귀나물</th><th>벗풀</th><th>쇠귀나물</th></tr><tr><td>꽃잎의 밑</td><td>자주색</td><td>흰색</td><td>흰색</td></tr><tr><td>꽃밥</td><td>자주색</td><td>노란색</td><td>노란색</td></tr><tr><td>덩이줄기</td><td>호두만 함</td><td>콩알만 함</td><td>밤톨보다 큼</td></tr><tr><td>사는 곳</td><td>유럽과 시베리아의 강</td><td>동아시아의 논과 늪</td><td>논에 심어 가꿈</td></tr></table>
+<table><tr><th></th><th>유럽쇠귀나물</th><th><a href="/2026/12/sagittaria-trifolia.html">벗풀</a></th><th>쇠귀나물</th></tr><tr><td>꽃잎의 밑</td><td>자주색</td><td>흰색</td><td>흰색</td></tr><tr><td>꽃밥</td><td>자주색</td><td>노란색</td><td>노란색</td></tr><tr><td>덩이줄기</td><td>호두만 함</td><td>콩알만 함</td><td>밤톨보다 큼</td></tr><tr><td>사는 곳</td><td>유럽과 시베리아의 강</td><td>동아시아의 논과 늪</td><td>논에 심어 가꿈</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가운데가 짙은 자주색인 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Sagittaria_sagittifolia-kr6-ph2.jpg" width="1400" height="1050"/></figure>
 
 <h2>유럽쇠귀나물의 열매와 덩이줄기</h2>

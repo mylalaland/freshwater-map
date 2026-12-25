@@ -5,7 +5,7 @@
 <h2>백조어의 생김새</h2>
 <p>몸길이는 보통 20~30cm입니다. 몸은 길고 옆으로 납작합니다. 등은 푸른빛이 도는 갈색이고 옆구리와 배는 은백색입니다. 등지느러미와 꼬리지느러미는 조금 어둡고 나머지 지느러미는 옅습니다.</p>
 <p>배 가운데에는 칼날처럼 얇게 솟은 모서리가 있습니다. 백조어는 이 모서리가 가슴지느러미 아래에서 시작해 항문 앞까지 이어집니다. 강준치는 배지느러미 뒤에만 있습니다. 두 종을 구별할 때 가장 먼저 살피는 곳입니다. 염색체는 두 종 모두 48개여서 수로는 구별되지 않습니다.</p>
-<table><tr><th></th><th>백조어</th><th>강준치</th></tr><tr><th>몸길이</th><td>20~30cm</td><td>50cm 안팎, 1m를 넘기도 함</td></tr><tr><th>배의 모서리</th><td>가슴지느러미 아래부터 항문 앞까지</td><td>배지느러미 뒤부터 항문 앞까지</td></tr><tr><th>보호</th><td>멸종위기 야생생물 II급</td><td>지정되지 않음</td></tr></table>
+<table><tr><th></th><th>백조어</th><th><a href="/2026/11/chanodichthys-erythropterus.html">강준치</a></th></tr><tr><th>몸길이</th><td>20~30cm</td><td>50cm 안팎, 1m를 넘기도 함</td></tr><tr><th>배의 모서리</th><td>가슴지느러미 아래부터 항문 앞까지</td><td>배지느러미 뒤부터 항문 앞까지</td></tr><tr><th>보호</th><td>멸종위기 야생생물 II급</td><td>지정되지 않음</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="채집 통에 담긴 백조어" src="https://mylalaland.github.io/freshwater-map/posts/img/Culter_alburnus-kr6-tray.jpg" width="1400" height="553"/></figure>
 <p>어린 강준치는 크기까지 백조어와 비슷합니다. 배를 손끝으로 쓸어 보면 백조어는 앞쪽부터 날이 서 있고, 강준치는 앞쪽이 둥급니다. <a href="/2026/11/hemiculter-leucisculus.html">살치</a>도 가슴지느러미 아래부터 날이 있지만 입이 작고 앞을 향합니다.</p>
 

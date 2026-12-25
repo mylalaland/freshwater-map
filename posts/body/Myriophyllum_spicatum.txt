@@ -12,7 +12,7 @@
 
 <h2>물수세미, 붕어마름과 구별하기</h2>
 <table><tr><th></th><th>이삭물수세미</th><th><a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a></th><th><a href="/2026/11/ceratophyllum-demersum.html">붕어마름</a></th></tr><tr><td>물속의 잎</td><td>깃털 모양</td><td>깃털 모양</td><td>Y자로 갈라짐</td></tr><tr><td>꽃이 달린 곳의 잎</td><td>아주 작음</td><td>꽃보다 길고 깃털 모양</td><td>물속의 잎과 같음</td></tr><tr><td>겨울눈</td><td>만들지 않음</td><td>만듦</td><td>줄기 끝이 뭉침</td></tr><tr><td>뿌리</td><td>있음</td><td>있음</td><td>없음</td></tr></table>
-<p>꽃이 없을 때 물수세미와 구별하기는 쉽지 않습니다. 여름에 물 위로 나온 이삭을 보면 분명해집니다. 이삭물수세미는 꽃만 층층이 달린 것처럼 보이고, 물수세미는 꽃 사이로 초록색 잎이 길게 나와 있습니다.</p>
+<p>꽃이 없을 때 <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a>와 구별하기는 쉽지 않습니다. 여름에 물 위로 나온 이삭을 보면 분명해집니다. 이삭물수세미는 꽃만 층층이 달린 것처럼 보이고, 물수세미는 꽃 사이로 초록색 잎이 길게 나와 있습니다.</p>
 
 <h2>이삭물수세미의 꽃</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 올라온 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_spicatum-kr5-spike.jpg" width="1100" height="1100"/></figure>

@@ -12,7 +12,7 @@
 <p>잎의 밑동은 줄기를 대롱처럼 감쌉니다. 턱잎이 잎과 붙어 만들어진 부분입니다. 잎을 잡아당기면 이 대롱이 함께 벗겨집니다.</p>
 
 <h2>비슷한 가래와 구별하기</h2>
-<table><tr><th>이름</th><th>잎의 너비</th><th>잎 가장자리</th><th>잎의 밑동</th></tr><tr><td>새우가래</td><td>2~4mm</td><td>잔톱니</td><td>줄기를 대롱처럼 감쌈</td></tr><tr><td>말즘</td><td>4~7mm</td><td>톱니가 있고 물결처럼 주름짐</td><td>감싸지 않음</td></tr><tr><td><a href="/2026/10/potamogeton-pusillus.html">실말</a></td><td>1~2mm</td><td>매끈함</td><td>감싸지 않음</td></tr><tr><td><a href="/2026/10/stuckenia-pectinata.html">솔잎가래</a></td><td>1mm 안팎</td><td>매끈함</td><td>긴 잎집이 있음</td></tr></table>
+<table><tr><th>이름</th><th>잎의 너비</th><th>잎 가장자리</th><th>잎의 밑동</th></tr><tr><td>새우가래</td><td>2~4mm</td><td>잔톱니</td><td>줄기를 대롱처럼 감쌈</td></tr><tr><td><a href="/2026/12/potamogeton-crispus.html">말즘</a></td><td>4~7mm</td><td>톱니가 있고 물결처럼 주름짐</td><td>감싸지 않음</td></tr><tr><td><a href="/2026/10/potamogeton-pusillus.html">실말</a></td><td>1~2mm</td><td>매끈함</td><td>감싸지 않음</td></tr><tr><td><a href="/2026/10/stuckenia-pectinata.html">솔잎가래</a></td><td>1mm 안팎</td><td>매끈함</td><td>긴 잎집이 있음</td></tr></table>
 <p>말즘은 여름이 되면 삭아 없어집니다. 한여름이나 한겨울에 물속에 남아 있는 톱니 달린 가래라면 새우가래일 가능성이 높습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속 돌 틈에서 자라는 새우가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_maackianus-kr6-stone.jpg" width="1400" height="1050"/></figure>
 

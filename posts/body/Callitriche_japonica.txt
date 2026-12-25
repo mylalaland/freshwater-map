@@ -14,7 +14,7 @@
 
 <h2>물별이끼와 구별하기</h2>
 <p>가까운 친척인 <a href="/2026/10/callitriche-palustris.html">물별이끼</a>는 물속과 물 위에서 자랍니다.</p>
-<table><tr><th></th><th>별이끼</th><th>물별이끼</th></tr><tr><td>사는 곳</td><td>젖은 땅 위</td><td>얕은 물, 논, 도랑</td></tr><tr><td>잎</td><td>모두 둥근 주걱 모양</td><td>물속잎은 가는 줄 모양, 물 위의 잎은 주걱 모양</td></tr><tr><td>줄기</td><td>땅을 김</td><td>물속에서 길게 자라 물 위에 뜸</td></tr><tr><td>꽃의 작은 잎</td><td>없음</td><td>초승달 모양의 투명한 것이 두 장 있음</td></tr></table>
+<table><tr><th></th><th>별이끼</th><th><a href="/2026/10/callitriche-palustris.html">물별이끼</a></th></tr><tr><td>사는 곳</td><td>젖은 땅 위</td><td>얕은 물, 논, 도랑</td></tr><tr><td>잎</td><td>모두 둥근 주걱 모양</td><td>물속잎은 가는 줄 모양, 물 위의 잎은 주걱 모양</td></tr><tr><td>줄기</td><td>땅을 김</td><td>물속에서 길게 자라 물 위에 뜸</td></tr><tr><td>꽃의 작은 잎</td><td>없음</td><td>초승달 모양의 투명한 것이 두 장 있음</td></tr></table>
 <p>물이 빠진 논바닥에서는 물별이끼도 땅 위에 눌러붙어 별이끼와 비슷해집니다. 이때는 돋보기로 꽃 둘레의 투명한 작은 잎을 찾아봅니다. 있으면 물별이끼입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="젖은 흙 위의 별이끼" src="https://mylalaland.github.io/freshwater-map/posts/img/Callitriche_japonica-kr6-ground.jpg" width="1400" height="1023"/></figure>
 

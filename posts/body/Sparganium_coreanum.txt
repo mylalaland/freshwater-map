@@ -19,7 +19,7 @@
 <p>맨 아래에 난 꽃가지를 보면 됩니다. 조선흑삼릉은 이 가지에 암꽃 송이만 한 개, 많아야 두 개 달립니다. 흑삼릉은 같은 자리에 암꽃 송이와 수꽃 송이가 함께 달립니다.</p>
 <p>열매가 익으면 더 분명합니다. 조선흑삼릉의 열매는 길이 8~10mm, 너비 5~8mm로 크고 넓적합니다. 위아래가 좁은 마름모꼴입니다. 흑삼릉의 열매는 너비가 2.5~5mm로 더 갸름합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="마름모꼴인 열매 한 알" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_coreanum-kr6-nut.jpg" width="704" height="1100"/></figure>
-<table><tr><th></th><th>조선흑삼릉</th><th>흑삼릉</th></tr><tr><td>맨 아래 꽃가지</td><td>암꽃 송이만 1~2개</td><td>암꽃과 수꽃 송이가 함께</td></tr><tr><td>열매의 너비</td><td>5~8mm</td><td>2.5~5mm</td></tr><tr><td>열매의 모양</td><td>넓적한 마름모꼴</td><td>갸름하거나 둥긂</td></tr></table>
+<table><tr><th></th><th>조선흑삼릉</th><th><a href="/2026/11/sparganium-erectum.html">흑삼릉</a></th></tr><tr><td>맨 아래 꽃가지</td><td>암꽃 송이만 1~2개</td><td>암꽃과 수꽃 송이가 함께</td></tr><tr><td>열매의 너비</td><td>5~8mm</td><td>2.5~5mm</td></tr><tr><td>열매의 모양</td><td>넓적한 마름모꼴</td><td>갸름하거나 둥긂</td></tr></table>
 
 <h2>조선흑삼릉의 열매와 씨</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매가 다 자란 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_coreanum-kr6-burr.jpg" width="1147" height="1063"/></figure>

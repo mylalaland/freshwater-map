@@ -13,7 +13,7 @@
 <h2>비슷한 나자스말과 구별하기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="끝이 고르지 않게 갈라진 잎집" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_gracillima-kr6-sheath.jpg" width="453" height="825"/></figure>
 <p>나자스말 무리는 겉모습이 비슷해서 잎의 밑동을 봅니다. 잎의 밑동은 넓어져 줄기를 감싸는데 이 부분을 잎집이라고 합니다. 실나자스말의 잎집은 위쪽이 반듯하게 끊기거나 둥그스름하고, 거기에 잔 톱니가 몇 개 있습니다. 나자스말은 이 자리가 귀처럼 길고 뾰족하게 솟습니다.</p>
-<table><tr><th></th><th>실나자스말</th><th>나자스말</th><th><a href="/2026/10/najas-minor.html">가는가지나자스말</a></th></tr><tr><td>잎집 위쪽</td><td>끊긴 모양이거나 둥긂</td><td>귀처럼 뾰족하게 솟음</td><td>끊긴 모양</td></tr><tr><td>잎의 톱니</td><td>맨눈에 안 보임</td><td>맨눈에 안 보임</td><td>맨눈에 보임</td></tr><tr><td>잎</td><td>아주 가늘고 부드러움</td><td>부드럽고 곧음</td><td>뻣뻣하고 바깥으로 휨</td></tr></table>
+<table><tr><th></th><th>실나자스말</th><th><a href="/2026/11/najas-graminea.html">나자스말</a></th><th><a href="/2026/10/najas-minor.html">가는가지나자스말</a></th></tr><tr><td>잎집 위쪽</td><td>끊긴 모양이거나 둥긂</td><td>귀처럼 뾰족하게 솟음</td><td>끊긴 모양</td></tr><tr><td>잎의 톱니</td><td>맨눈에 안 보임</td><td>맨눈에 안 보임</td><td>맨눈에 보임</td></tr><tr><td>잎</td><td>아주 가늘고 부드러움</td><td>부드럽고 곧음</td><td>뻣뻣하고 바깥으로 휨</td></tr></table>
 
 <h2>실나자스말의 꽃과 씨</h2>
 <p>꽃은 6월에서 9월에 잎겨드랑이에 핍니다. 한 포기에 암꽃과 수꽃이 따로 달리고, 물속에서 핀 채로 꽃가루받이를 마칩니다. 꽃잎도 향기도 없습니다. 암꽃은 씨방 위에 암술머리만 솟은 모양입니다.</p>

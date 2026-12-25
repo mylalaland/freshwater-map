@@ -12,7 +12,7 @@
 <p>속 이름은 자료마다 다릅니다. 1999년에는 기름종개속(Cobitis)으로 발표했고, 2009년 무렵부터는 참종개속(Iksookimia)으로 옮겨 적은 논문이 많습니다. 두 이름이 함께 쓰이지만 같은 물고기입니다. 참종개속으로 보면 이 속에서 동해안 북부에 사는 것은 북방종개뿐입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 북방종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_pacifica-kr6-hand.jpg" width="1400" height="1050"/></figure>
 <p>동해안 남쪽의 형산강과 영덕 쪽에는 <a href="/2026/11/iksookimia-yongdokensis.html">동방종개</a>가 삽니다. 같은 동해안이라도 북쪽과 남쪽의 종이 다릅니다.</p>
-<table><tr><th>이름</th><th>사는 곳</th><th>다 자란 알의 지름</th></tr><tr><td>북방종개</td><td>강릉 남대천 북쪽</td><td>1.11mm</td></tr><tr><td>동방종개</td><td>형산강, 영덕 일대</td><td>1.46mm</td></tr></table>
+<table><tr><th>이름</th><th>사는 곳</th><th>다 자란 알의 지름</th></tr><tr><td>북방종개</td><td>강릉 남대천 북쪽</td><td>1.11mm</td></tr><tr><td><a href="/2026/11/iksookimia-yongdokensis.html">동방종개</a></td><td>형산강, 영덕 일대</td><td>1.46mm</td></tr></table>
 
 <h2>나이에 따라 다른 서식지</h2>
 <p>고성 북천에서 나이에 따라 사는 곳을 조사한 연구가 있습니다. 바닥은 어느 나이나 모래였지만 깊이는 크게 달랐습니다.</p>

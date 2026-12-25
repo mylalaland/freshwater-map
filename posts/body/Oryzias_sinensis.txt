@@ -13,7 +13,7 @@
 <p>1986년부터 1991년까지 우리나라 연구자들이 서해와 남해로 흐르는 물의 송사리를 모아 살폈습니다. 염색체가 46개였습니다. 동해 쪽 송사리는 48개입니다. 줄어든 두 개는 사라진 것이 아니라, 작은 염색체들이 둘씩 붙어 큰 염색체가 된 것이었습니다. 중국의 송사리와 같은 모양이어서 대륙송사리라는 이름을 붙였습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 대륙송사리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oryzias_sinensis-kr6-oblique.jpg" width="1400" height="481"/></figure>
 <p>등뼈의 수도 다릅니다. 두 종의 차이를 모으면 이렇습니다.</p>
-<table><tr><th></th><th>대륙송사리</th><th>송사리</th></tr><tr><td>염색체</td><td>46개</td><td>48개</td></tr><tr><td>등뼈</td><td>평균 30개</td><td>평균 31개</td></tr><tr><td>아가미의 갈퀴</td><td>평균 12개</td><td>평균 15개</td></tr><tr><td>옆구리의 점</td><td>없음</td><td>있음</td></tr><tr><td>산란기 수컷의 지느러미</td><td>검은색</td><td>노란색</td></tr><tr><td>사는 곳</td><td>서해 쪽과 그 안쪽</td><td>나머지 대부분</td></tr></table>
+<table><tr><th></th><th>대륙송사리</th><th><a href="/2026/11/oryzias-latipes.html">송사리</a></th></tr><tr><td>염색체</td><td>46개</td><td>48개</td></tr><tr><td>등뼈</td><td>평균 30개</td><td>평균 31개</td></tr><tr><td>아가미의 갈퀴</td><td>평균 12개</td><td>평균 15개</td></tr><tr><td>옆구리의 점</td><td>없음</td><td>있음</td></tr><tr><td>산란기 수컷의 지느러미</td><td>검은색</td><td>노란색</td></tr><tr><td>사는 곳</td><td>서해 쪽과 그 안쪽</td><td>나머지 대부분</td></tr></table>
 <p>집에서 살펴볼 수 있는 것은 옆구리의 점과 지느러미의 색입니다. 옆구리에 검은 점이 흩어져 있으면 송사리일 가능성이 큽니다.</p>
 
 <h2>두 송사리의 교배 실험</h2>

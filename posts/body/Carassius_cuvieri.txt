@@ -8,7 +8,7 @@
 <p>보통 30cm 안팎이고 크게 자라면 50cm를 넘습니다. 일본에서는 60cm까지 자란 기록이 있습니다.</p>
 
 <h2>떡붕어와 붕어 구별하기</h2>
-<table><tr><th></th><th>떡붕어</th><th>붕어</th></tr><tr><th>몸</th><td>등이 높이 솟고 납작함</td><td>등이 완만하고 통통함</td></tr><tr><th>눈의 자리</th><td>조금 아래쪽</td><td>조금 위쪽</td></tr><tr><th>아가미의 빗살</th><td>84~114개, 가늘고 촘촘함</td><td>그 절반 안팎, 굵고 성김</td></tr><tr><th>주로 먹는 것</th><td>물에 뜬 식물플랑크톤</td><td>바닥의 벌레와 물풀, 찌꺼기</td></tr></table>
+<table><tr><th></th><th>떡붕어</th><th><a href="/2026/12/carassius-auratus.html">붕어</a></th></tr><tr><th>몸</th><td>등이 높이 솟고 납작함</td><td>등이 완만하고 통통함</td></tr><tr><th>눈의 자리</th><td>조금 아래쪽</td><td>조금 위쪽</td></tr><tr><th>아가미의 빗살</th><td>84~114개, 가늘고 촘촘함</td><td>그 절반 안팎, 굵고 성김</td></tr><tr><th>주로 먹는 것</th><td>물에 뜬 식물플랑크톤</td><td>바닥의 벌레와 물풀, 찌꺼기</td></tr></table>
 <p>어린 것은 모습만으로 구별하기가 아주 어렵습니다. 두 물고기를 잘못 가르는 일이 많아서 2007년에는 유전자로 가려내는 방법까지 나왔습니다. 2023년에는 콧구멍 안의 주름 수가 다르다는 연구도 나왔습니다. 붕어는 14~20개, 떡붕어는 14~16개였습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜰채 위의 떡붕어" src="https://mylalaland.github.io/freshwater-map/posts/img/Carassius_cuvieri-kr6-net.jpg" width="1400" height="934"/></figure>
 

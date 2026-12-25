@@ -20,7 +20,7 @@
 <p>꽃은 초록 조각 네 장과 암술 네 개로 되어 있습니다. 꽃가루는 바람이 나릅니다. 열매는 2mm 안팎으로 작고 올리브빛이 도는 갈색입니다. 모서리는 흐릿합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="겉이 울퉁불퉁한 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_gramineus-kr6-fruit.jpg" width="444" height="568"/></figure>
 <table><tr><th></th><th>실가래</th><th><a href="/2026/10/potamogeton-octandrus.html">애기가래</a></th><th><a href="/2026/10/potamogeton-pusillus.html">실말</a></th></tr><tr><td>물속잎의 너비</td><td>5~12mm</td><td>1mm쯤, 실 같음</td><td>1~2mm</td></tr><tr><td>뜬 잎</td><td>있거나 없음, 2~7cm</td><td>있음, 2~3cm</td><td>없음</td></tr><tr><td>꽃대</td><td>위쪽이 굵음</td><td>가늚</td><td>가늚</td></tr></table>
-<p>이름에 '실'이 들어가지만 물속잎이 실처럼 가늘지는 않습니다. 실처럼 가는 잎은 오히려 애기가래와 실말에서 볼 수 있습니다.</p>
+<p>이름에 '실'이 들어가지만 물속잎이 실처럼 가늘지는 않습니다. 실처럼 가는 잎은 오히려 <a href="/2026/10/potamogeton-octandrus.html">애기가래</a>와 <a href="/2026/10/potamogeton-pusillus.html">실말</a>에서 볼 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_gramineus-kr6-ph2.jpg" width="815" height="1100"/></figure>
 
 <h2>실가래의 잡종</h2>

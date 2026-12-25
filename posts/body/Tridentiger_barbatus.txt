@@ -16,7 +16,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 아작망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Tridentiger_barbatus-kr6-hand.jpg" width="1400" height="965"/></figure>
 
 <h2>비슷한 망둑어와 구별하기</h2>
-<table><tr><th>이름</th><th>수염</th><th>몸의 무늬</th><th>주로 사는 곳</th></tr><tr><td>아작망둑</td><td>머리 아래쪽에 많음</td><td>비스듬한 세로띠</td><td>강어귀, 갯벌</td></tr><tr><td>민물두줄망둑</td><td>없음</td><td>몸 옆의 가로 줄</td><td>강 하류, 강어귀</td></tr><tr><td>두줄망둑</td><td>없음</td><td>검은 가로 줄 두 개</td><td>바닷가, 강어귀</td></tr><tr><td><a href="/2026/12/tridentiger-brevispinis.html">민물검정망둑</a></td><td>없음</td><td>온몸이 검고 뺨에 푸른 점</td><td>강과 호수</td></tr></table>
+<table><tr><th>이름</th><th>수염</th><th>몸의 무늬</th><th>주로 사는 곳</th></tr><tr><td>아작망둑</td><td>머리 아래쪽에 많음</td><td>비스듬한 세로띠</td><td>강어귀, 갯벌</td></tr><tr><td><a href="/2026/11/tridentiger-bifasciatus.html">민물두줄망둑</a></td><td>없음</td><td>몸 옆의 가로 줄</td><td>강 하류, 강어귀</td></tr><tr><td><a href="/2026/11/tridentiger-trigonocephalus.html">두줄망둑</a></td><td>없음</td><td>검은 가로 줄 두 개</td><td>바닷가, 강어귀</td></tr><tr><td><a href="/2026/12/tridentiger-brevispinis.html">민물검정망둑</a></td><td>없음</td><td>온몸이 검고 뺨에 푸른 점</td><td>강과 호수</td></tr></table>
 <p>네 종은 모두 같은 무리에 듭니다. 다만 수염이 있다는 점이 뚜렷해서 아작망둑만 다른 속으로 떼어 놓는 학자도 있습니다. 그때의 학명은 트리아이노포곤 바르바투스입니다.</p>
 
 <h2>아작망둑의 먹이</h2>

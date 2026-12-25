@@ -15,7 +15,7 @@
 
 <h2>돌상어, 흰수마자와 구별하기</h2>
 <p>꾸구리와 가까운 물고기로 <a href="/2026/11/gobiobotia-brevibarba.html">돌상어</a>와 <a href="/2026/10/gobiobotia-naktongensis.html">흰수마자</a>가 있습니다. 셋 다 수염이 네 쌍이고 멸종위기종입니다.</p>
-<table><tr><th>종</th><th>눈과 몸</th><th>사는 바닥</th></tr><tr><td>꾸구리</td><td>눈에 여닫는 막이 있다. 꼬리 쪽에 굵은 띠 세 개</td><td>자갈과 돌이 깔린 여울</td></tr><tr><td>돌상어</td><td>막이 없다. 몸이 더 길고 누렇다</td><td>물살이 아주 센 여울</td></tr><tr><td>흰수마자</td><td>수염이 희고 길다. 옆구리에 작은 점줄</td><td>가는 모래</td></tr></table>
+<table><tr><th>종</th><th>눈과 몸</th><th>사는 바닥</th></tr><tr><td>꾸구리</td><td>눈에 여닫는 막이 있다. 꼬리 쪽에 굵은 띠 세 개</td><td>자갈과 돌이 깔린 여울</td></tr><tr><td><a href="/2026/11/gobiobotia-brevibarba.html">돌상어</a></td><td>막이 없다. 몸이 더 길고 누렇다</td><td>물살이 아주 센 여울</td></tr><tr><td><a href="/2026/10/gobiobotia-naktongensis.html">흰수마자</a></td><td>수염이 희고 길다. 옆구리에 작은 점줄</td><td>가는 모래</td></tr></table>
 <p>꾸구리와 돌상어는 같은 여울에서 함께 나오기도 합니다. 눈의 막과 꼬리 쪽의 띠를 보면 가릴 수 있습니다.</p>
 
 <h2>밤에 찾는 먹이</h2>

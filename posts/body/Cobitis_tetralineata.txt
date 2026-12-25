@@ -16,7 +16,7 @@
 <h2>줄종개의 학명</h2>
 <p>줄종개는 오랫동안 유럽의 기름종개와 같은 이름(Cobitis taenia)으로 불렸습니다. 일본에 사는 줄무늬 종개와도 견주었지만 무늬가 달랐습니다. 1999년에 김익수와 동료들이 독립된 종으로 발표하면서 지금의 학명이 생겼습니다.</p>
 <p>섬진강에는 <a href="/2026/11/iksookimia-longicorpa.html">왕종개</a>도 삽니다. 이름이 비슷한 <a href="/2026/11/cobitis-nalbanti.html">점줄종개</a>는 한강, 금강, 동진강처럼 서해로 흐르는 강에 살고, 줄이 점으로 끊어져 있습니다.</p>
-<table><tr><th>이름</th><th>옆구리 무늬</th></tr><tr><td>줄종개</td><td>끊어지지 않은 갈색 줄</td></tr><tr><td>점줄종개</td><td>줄지어 있는 점</td></tr><tr><td>왕종개</td><td>아래로 뾰족한 굵은 막대무늬</td></tr></table>
+<table><tr><th>이름</th><th>옆구리 무늬</th></tr><tr><td>줄종개</td><td>끊어지지 않은 갈색 줄</td></tr><tr><td><a href="/2026/11/cobitis-nalbanti.html">점줄종개</a></td><td>줄지어 있는 점</td></tr><tr><td><a href="/2026/11/iksookimia-longicorpa.html">왕종개</a></td><td>아래로 뾰족한 굵은 막대무늬</td></tr></table>
 
 <h2>줄종개가 사는 곳과 먹이</h2>
 <p>2006년에 나온 연구는 섬진강 지류인 추령천에서 줄종개를 1년 내내 조사했습니다. 사는 곳은 모래 바닥이고 물살은 초속 10~20cm, 깊이는 30~150cm였습니다.</p>

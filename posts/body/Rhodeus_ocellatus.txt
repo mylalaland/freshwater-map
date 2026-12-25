@@ -9,7 +9,7 @@
 
 <h2>각시붕어와 구별하기</h2>
 <p><a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와 많이 닮았습니다. 흰줄납줄개가 조금 더 크고 등이 더 높습니다. 확실하게 가르려면 비늘과 지느러미를 셉니다. 납줄개 무리는 옆줄이 꼬리까지 이어지지 않고 아가미 바로 뒤에서 끊깁니다.</p>
-<table><tr><th></th><th>흰줄납줄개</th><th>각시붕어</th></tr><tr><td>옆줄 구멍이 뚫린 비늘</td><td>6~7개</td><td>3~5개</td></tr><tr><td>등지느러미의 갈라진 줄기</td><td>10~11개</td><td>9~10개</td></tr><tr><td>암컷의 산란관</td><td>1.9cm</td><td>3.3cm</td></tr></table>
+<table><tr><th></th><th>흰줄납줄개</th><th><a href="/2026/11/rhodeus-uyekii.html">각시붕어</a></th></tr><tr><td>옆줄 구멍이 뚫린 비늘</td><td>6~7개</td><td>3~5개</td></tr><tr><td>등지느러미의 갈라진 줄기</td><td>10~11개</td><td>9~10개</td></tr><tr><td>암컷의 산란관</td><td>1.9cm</td><td>3.3cm</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 흰줄납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_ocellatus-kr6-oblique.jpg" width="1400" height="1025"/></figure>
 <p>세어도 가려지지 않는 물고기가 있습니다. <a href="/2026/11/rhodeus-notatus.html">떡납줄갱이</a>와 흰줄납줄개 사이에서 태어난 잡종입니다. 2021년에 의심스러운 세 마리의 유전자를 조사했더니 두 종의 유전자를 반씩 가지고 있었습니다. 등의 색도 두 종의 중간이었습니다. 여러 종이 같은 조개에 알을 낳다 보면 이런 잡종이 생깁니다.</p>
 

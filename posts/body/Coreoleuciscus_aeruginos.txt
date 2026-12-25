@@ -8,7 +8,7 @@
 <p>옆구리를 따라 푸른빛이 도는 녹색 줄이 있습니다. 구리에 슨 녹의 색과 비슷합니다. 학명 aeruginos는 바로 이 구리 녹의 색을 가리키는 라틴어에서 왔습니다.</p>
 
 <h2>쉬리와 참쉬리의 구별</h2>
-<table><tr><th>보는 곳</th><th>참쉬리</th><th>쉬리</th></tr><tr><td>옆구리 노란 줄의 위쪽</td><td>청록색 줄</td><td>금색 줄</td></tr><tr><td>등지느러미의 검은 띠</td><td>가늘고 이어짐</td><td>바깥쪽 띠가 굵고 끊어짐</td></tr><tr><td>뒷지느러미</td><td>바깥쪽에 짧고 가는 띠만 있음</td><td>바깥쪽 띠가 굵고 길며 뿌리 쪽에도 짧은 띠가 있음</td></tr><tr><td>꼬리지느러미</td><td>세 겹의 굵은 띠</td><td>가는 띠가 일곱 갈래</td></tr><tr><td>사는 강</td><td>낙동강, 섬진강 등 남쪽으로 흐르는 강</td><td>한강, 금강, 만경강 등 서쪽으로 흐르는 강</td></tr></table>
+<table><tr><th>보는 곳</th><th>참쉬리</th><th><a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a></th></tr><tr><td>옆구리 노란 줄의 위쪽</td><td>청록색 줄</td><td>금색 줄</td></tr><tr><td>등지느러미의 검은 띠</td><td>가늘고 이어짐</td><td>바깥쪽 띠가 굵고 끊어짐</td></tr><tr><td>뒷지느러미</td><td>바깥쪽에 짧고 가는 띠만 있음</td><td>바깥쪽 띠가 굵고 길며 뿌리 쪽에도 짧은 띠가 있음</td></tr><tr><td>꼬리지느러미</td><td>세 겹의 굵은 띠</td><td>가는 띠가 일곱 갈래</td></tr><tr><td>사는 강</td><td>낙동강, 섬진강 등 남쪽으로 흐르는 강</td><td>한강, 금강, 만경강 등 서쪽으로 흐르는 강</td></tr></table>
 <p>물에서 막 건진 참쉬리는 투명한 통에 담아 옆에서 보면 가장 잘 보입니다. 녹색 줄과 지느러미의 검은 띠가 함께 드러납니다. 손에 올려놓으면 빛에 따라 줄의 색이 달라져 헷갈리기 쉽습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통에 담은 참쉬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreoleuciscus_aeruginos-kr6-tank.jpg" width="1400" height="693"/></figure>
 

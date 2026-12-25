@@ -9,7 +9,7 @@
 
 <h2>버들개와 버들치 구별하기</h2>
 <p>1988년에 고성의 한 하천에서 두 물고기를 함께 잡아 비교한 연구가 나왔습니다. 두 종이 같은 곳에 사는 것이 막 알려진 때였습니다. 가장 뚜렷한 차이는 옆줄에서 등지느러미 쪽으로 센 비늘 수였습니다.</p>
-<table><tr><th>견준 것</th><th>버들개</th><th>버들치</th></tr><tr><td>옆줄 위 비늘 수</td><td>평균 25개</td><td>평균 17개</td></tr><tr><td>많이 사는 자리</td><td>하천 본류</td><td>지류</td></tr></table>
+<table><tr><th>견준 것</th><th>버들개</th><th><a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a></th></tr><tr><td>옆줄 위 비늘 수</td><td>평균 25개</td><td>평균 17개</td></tr><tr><td>많이 사는 자리</td><td>하천 본류</td><td>지류</td></tr></table>
 <p>버들개의 비늘이 더 잘고 촘촘합니다. 눈으로 세기 어려우니 사진을 크게 찍어 등지느러미 앞에서 옆줄까지 세어 보면 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆구리가 은빛으로 빛나는 버들개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhynchocypris_steindachneri-kr6-silver.jpg" width="1400" height="659"/></figure>
 <p>연구자들은 유전자도 견주었습니다. 살펴본 유전자 26개 가운데 6개가 두 종 사이에 완전히 달랐습니다. 두 종의 특징이 섞인 잡종은 한 마리도 없었습니다. 한곳에 살면서도 서로 짝을 짓지 않는다는 뜻이니, 닮았어도 다른 종이라는 결론이 났습니다.</p>

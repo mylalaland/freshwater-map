@@ -19,7 +19,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부리가 없는 열매와 밑의 비늘 조각" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-fruit.jpg" width="737" height="900"/></figure>
 <p>열매 한 알은 길이 2~5mm이고 누런 갈색입니다. 송이 전체도 가시가 덜 뾰족해서 다른 흑삼릉보다 둥글둥글합니다. 열매가 익기 전이라면 암꽃의 암술머리가 짧은지를 봅니다. 길이가 0.5mm도 되지 않습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가 진흙에 놓인 열매 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-ph2.jpg" width="1400" height="933"/></figure>
-<table><tr><th></th><th>좁은잎흑삼릉</th><th>흑삼릉</th></tr><tr><td>키</td><td>10~40cm</td><td>1m 안팎</td></tr><tr><td>잎</td><td>너비 2~4mm, 물에 뜸</td><td>곧게 서고 뒷면이 튀어나옴</td></tr><tr><td>꽃줄기</td><td>가지가 없음</td><td>가지를 침</td></tr><tr><td>열매 끝</td><td>부리가 없음</td><td>뾰족한 부리가 있음</td></tr></table>
+<table><tr><th></th><th>좁은잎흑삼릉</th><th><a href="/2026/11/sparganium-erectum.html">흑삼릉</a></th></tr><tr><td>키</td><td>10~40cm</td><td>1m 안팎</td></tr><tr><td>잎</td><td>너비 2~4mm, 물에 뜸</td><td>곧게 서고 뒷면이 튀어나옴</td></tr><tr><td>꽃줄기</td><td>가지가 없음</td><td>가지를 침</td></tr><tr><td>열매 끝</td><td>부리가 없음</td><td>뾰족한 부리가 있음</td></tr></table>
 
 <h2>좁은잎흑삼릉의 학명</h2>
 <p>학명의 뒤에는 레스타디우스라는 이름이 붙습니다. 스웨덴 북쪽 라플란드의 목사이자 식물학자 라르스 레비 레스타디우스입니다. 사미족의 피를 이어받았고 사미말로 설교했습니다. 북유럽에서는 식물학자보다 그의 이름을 딴 신앙 운동으로 더 유명합니다. 교구를 돌아다니며 북쪽 산의 식물을 모았고, 이 작은 흑삼릉에 히페르보레움이라는 이름을 지었습니다. 북풍 너머라는 뜻으로, 옛 그리스 사람들이 북쪽 끝에 산다고 믿은 사람들의 이름과 같은 말입니다.</p>

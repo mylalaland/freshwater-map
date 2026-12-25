@@ -12,7 +12,7 @@
 
 <h2>문절망둑, 풀망둑과 구별하기</h2>
 <p>1992년에 우리나라의 문절망둑 무리를 정리한 논문이 나왔습니다. 문절망둑, 흰발망둑, 비늘흰발망둑, 왜풀망둑을 한 속으로 묶고 <a href="/2026/11/acanthogobius-hasta.html">풀망둑</a>은 다른 속으로 나누었습니다. 요즘은 풀망둑도 같은 속에 넣는 일이 많습니다.</p>
-<table><tr><th>이름</th><th>다 자란 길이</th><th>눈여겨볼 곳</th></tr><tr><td>흰발망둑</td><td>8~10cm</td><td>수컷의 실 같은 등지느러미 가시, 옆구리 흰 줄</td></tr><tr><td>문절망둑</td><td>20cm 안팎</td><td>머리와 비늘이 크고 꼬리에 점줄이 뚜렷함</td></tr><tr><td>풀망둑</td><td>30cm를 넘기도 함</td><td>몸이 아주 길고 둘째 등지느러미가 길다</td></tr></table>
+<table><tr><th>이름</th><th>다 자란 길이</th><th>눈여겨볼 곳</th></tr><tr><td>흰발망둑</td><td>8~10cm</td><td>수컷의 실 같은 등지느러미 가시, 옆구리 흰 줄</td></tr><tr><td><a href="/2026/11/acanthogobius-flavimanus.html">문절망둑</a></td><td>20cm 안팎</td><td>머리와 비늘이 크고 꼬리에 점줄이 뚜렷함</td></tr><tr><td><a href="/2026/11/acanthogobius-hasta.html">풀망둑</a></td><td>30cm를 넘기도 함</td><td>몸이 아주 길고 둘째 등지느러미가 길다</td></tr></table>
 <p>크기가 작은 때가 가장 어렵습니다. 문절망둑은 뺨과 아가미뚜껑에 비늘이 있고 흰발망둑에는 없습니다. 맨눈으로 보기 힘들면 사진을 크게 찍어 뺨을 살펴보면 됩니다.</p>
 <p>비늘흰발망둑은 더 까다롭습니다. 1992년 논문에서도 흰발망둑과 아주 비슷하다고 적었고, 몸 비율과 지느러미 살의 수처럼 재고 세는 값에서 조금 차이가 난다고 했습니다. 머리에 난 작은 감각 구멍도 살폈는데, 풀망둑은 구멍이 여러 줄이고 흰발망둑이 든 무리는 한 줄이었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손바닥에 올린 어린 흰발망둑" src="https://mylalaland.github.io/freshwater-map/posts/img/Acanthogobius_lactipes-kr6-hand.jpg" width="1400" height="520"/></figure>

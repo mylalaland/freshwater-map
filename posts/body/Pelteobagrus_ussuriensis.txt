@@ -9,7 +9,7 @@
 
 <h2>대농갱이와 동자개 구별하기</h2>
 <p>강에서 동자개와 대농갱이를 한 그물에 잡는 일이 많습니다. 꼬리지느러미의 가운데가 얼마나 파였는지 보면 쉽게 가려낼 수 있습니다.</p>
-<table><tr><th>이름</th><th>꼬리지느러미</th><th>몸</th></tr><tr><td>대농갱이</td><td>거의 곧거나 살짝 파임</td><td>길고 무늬가 없다</td></tr><tr><td>동자개</td><td>깊게 두 갈래</td><td>짧고 높으며 누런 바탕에 짙은 무늬</td></tr><tr><td><a href="/2026/12/pseudobagrus-koreanus.html">눈동자개</a></td><td>살짝 파임</td><td>길며 옆구리에 옅은 무늬, 전라도 쪽 강</td></tr><tr><td><a href="/2026/11/tachysurus-nitidus.html">밀자개</a></td><td>깊게 두 갈래</td><td>작고 옆으로 납작함</td></tr></table>
+<table><tr><th>이름</th><th>꼬리지느러미</th><th>몸</th></tr><tr><td>대농갱이</td><td>거의 곧거나 살짝 파임</td><td>길고 무늬가 없다</td></tr><tr><td><a href="/2026/12/tachysurus-fulvidraco.html">동자개</a></td><td>깊게 두 갈래</td><td>짧고 높으며 누런 바탕에 짙은 무늬</td></tr><tr><td><a href="/2026/12/pseudobagrus-koreanus.html">눈동자개</a></td><td>살짝 파임</td><td>길며 옆구리에 옅은 무늬, 전라도 쪽 강</td></tr><tr><td><a href="/2026/11/tachysurus-nitidus.html">밀자개</a></td><td>깊게 두 갈래</td><td>작고 옆으로 납작함</td></tr></table>
 <p>학명의 ussuriensis는 러시아와 중국 사이를 흐르는 우수리강에서 왔습니다. 1872년에 러시아 쪽에서 활동하던 디보프스키가 발표한 물고기입니다. 아무르강 물줄기와 중국, 우리나라 서쪽의 큰 강에 삽니다. 속 이름은 여러 번 바뀌었습니다. 우리나라 논문에는 Leiocassis로 적은 것이 많고, 외국 자료에는 Pseudobagrus나 Pelteobagrus로도 나옵니다. 논문을 찾을 때는 뒤에 붙는 ussuriensis로 찾는 편이 빠릅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 비스듬히 본 대농갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Pelteobagrus_ussuriensis-kr6-oblique.jpg" width="1400" height="693"/></figure>
 

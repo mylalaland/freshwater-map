@@ -16,7 +16,7 @@
 
 <h2>물속에서 이산화탄소를 모으는 방법</h2>
 <p>식물은 잎으로 이산화탄소를 받아들여 양분을 만듭니다. 물속에서는 이산화탄소가 아주 느리게 퍼집니다. 물풀이 많은 여름 한낮에는 물속의 이산화탄소가 거의 바닥납니다. 이때 많은 물풀은 해가 있어도 자라지 못합니다. 물질경이는 세 가지 방법을 함께 씁니다.</p>
-<table><tr><th>방법</th><th>쓰는 때</th><th>같은 방법을 쓰는 식물</th></tr><tr><td>물에 녹은 중탄산염을 이용함</td><td>낮</td><td>검정말, <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a></td></tr><tr><td>이산화탄소를 말산으로 바꾸어 모음(C4)</td><td>낮</td><td>옥수수, 억새</td></tr><tr><td>밤에 말산으로 모아 두었다가 낮에 씀(CAM)</td><td>밤, 이산화탄소가 모자랄 때</td><td>선인장, 돌나물</td></tr></table>
+<table><tr><th>방법</th><th>쓰는 때</th><th>같은 방법을 쓰는 식물</th></tr><tr><td>물에 녹은 중탄산염을 이용함</td><td>낮</td><td><a href="/2026/12/hydrilla-verticillata.html">검정말</a>, <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a></td></tr><tr><td>이산화탄소를 말산으로 바꾸어 모음(C4)</td><td>낮</td><td>옥수수, 억새</td></tr><tr><td>밤에 말산으로 모아 두었다가 낮에 씀(CAM)</td><td>밤, 이산화탄소가 모자랄 때</td><td>선인장, 돌나물</td></tr></table>
 <p>한 잎에서 세 가지를 모두 하는 식물은 물질경이가 처음으로 알려졌습니다. 옥수수는 두 종류의 세포가 일을 나누어 하지만 물질경이는 세포 하나 안에서 해냅니다. 이런 능력을 벼에 넣을 수 있는지 알아보려고 중국과 영국의 학자들이 물질경이의 유전체까지 분석했습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물길 바닥에서 자란 물질경이 포기" src="https://mylalaland.github.io/freshwater-map/posts/img/Ottelia_alismoides-kr6-channel.jpg" width="1120" height="1100"/></figure>
 

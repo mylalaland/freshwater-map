@@ -15,7 +15,7 @@
 <p>머리가 큰 까닭도 여기에 있습니다. 한 번에 많은 물을 거르려면 입안과 아가미가 넓어야 합니다. 머리의 대부분은 입과 아가미가 차지합니다.</p>
 
 <h2>백연어와 구별하기</h2>
-<table><tr><th></th><th>대두어</th><th>백연어</th></tr><tr><td>머리</td><td>몸길이의 3분의 1쯤</td><td>몸길이의 4분의 1쯤</td></tr><tr><td>몸빛</td><td>회갈색에 검은 얼룩</td><td>얼룩이 없는 은백색</td></tr><tr><td>배의 모난 줄</td><td>배지느러미 뒤에만 있음</td><td>목에서 항문까지 이어짐</td></tr><tr><td>가슴지느러미</td><td>길어서 배지느러미를 넘음</td><td>배지느러미에 닿거나 못 미침</td></tr><tr><td>놀랐을 때</td><td>물 밖으로 잘 뛰지 않음</td><td>물 위로 높이 뛰어오름</td></tr></table>
+<table><tr><th></th><th>대두어</th><th><a href="/2026/09/hypophthalmichthys-molitrix.html">백연어</a></th></tr><tr><td>머리</td><td>몸길이의 3분의 1쯤</td><td>몸길이의 4분의 1쯤</td></tr><tr><td>몸빛</td><td>회갈색에 검은 얼룩</td><td>얼룩이 없는 은백색</td></tr><tr><td>배의 모난 줄</td><td>배지느러미 뒤에만 있음</td><td>목에서 항문까지 이어짐</td></tr><tr><td>가슴지느러미</td><td>길어서 배지느러미를 넘음</td><td>배지느러미에 닿거나 못 미침</td></tr><tr><td>놀랐을 때</td><td>물 밖으로 잘 뛰지 않음</td><td>물 위로 높이 뛰어오름</td></tr></table>
 <p>어린 물고기는 얼룩이 뚜렷하지 않아 더 헷갈립니다. 이때는 배를 만져 모난 줄이 어디에서 시작하는지 봅니다. 두 종의 잡종도 있어서 아가미갈퀴가 뒤틀린 모양인 것은 잡종일 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 어린 대두어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_nobilis-kr6-young.jpg" width="1400" height="998"/></figure>
 

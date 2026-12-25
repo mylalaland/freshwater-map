@@ -9,11 +9,11 @@
 
 <h2>가는돌고기와 돌고기, 감돌고기 구별하기</h2>
 <p>세 물고기는 옆구리에 검은 줄이 있어서 헷갈리기 쉽습니다. 몸의 두께와 지느러미를 보면 나눌 수 있습니다.</p>
-<table><tr><th>이름</th><th>몸</th><th>지느러미</th><th>사는 강</th></tr><tr><td>가는돌고기</td><td>가늘고 곧음</td><td>등지느러미에만 검은 점</td><td>한강, 임진강 상류</td></tr><tr><td>돌고기</td><td>굵고 등이 높음</td><td>등지느러미에 검은 점</td><td>전국의 여러 강</td></tr><tr><td><a href="/2026/12/pseudopungtungia-nigra.html">감돌고기</a></td><td>돌고기보다 짙은 색</td><td>여러 지느러미에 검은 띠 두 줄</td><td>금강 등</td></tr></table>
+<table><tr><th>이름</th><th>몸</th><th>지느러미</th><th>사는 강</th></tr><tr><td>가는돌고기</td><td>가늘고 곧음</td><td>등지느러미에만 검은 점</td><td>한강, 임진강 상류</td></tr><tr><td><a href="/2026/12/pungtungia-herzi.html">돌고기</a></td><td>굵고 등이 높음</td><td>등지느러미에 검은 점</td><td>전국의 여러 강</td></tr><tr><td><a href="/2026/12/pseudopungtungia-nigra.html">감돌고기</a></td><td><a href="/2026/12/pungtungia-herzi.html">돌고기</a>보다 짙은 색</td><td>여러 지느러미에 검은 띠 두 줄</td><td>금강 등</td></tr></table>
 <p>돌고기와는 입으로도 구별합니다. 돌고기는 위턱 양쪽이 두툼하게 부풀었는데 가는돌고기에게는 그런 부분이 없습니다.</p>
 
 <h2>가는돌고기의 발견과 이름</h2>
-<p>전상린과 최기철이 한강 상류에서 찾아 1980년에 새로운 종으로 발표했습니다. 두 사람은 돌고기, 감돌고기, <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>와 머리 모양, 입술, 수염을 견주어 다른 종임을 밝히고 가는돌고기라는 우리 이름도 함께 붙였습니다. 학명 tenuicorpus도 가는 몸이라는 뜻입니다. 속 이름은 돌고기를 닮았다는 뜻으로, 감돌고기와 같은 속입니다.</p>
+<p>전상린과 최기철이 한강 상류에서 찾아 1980년에 새로운 종으로 발표했습니다. 두 사람은 돌고기, <a href="/2026/12/pseudopungtungia-nigra.html">감돌고기</a>, <a href="/2026/12/coreoleuciscus-splendidus.html">쉬리</a>와 머리 모양, 입술, 수염을 견주어 다른 종임을 밝히고 가는돌고기라는 우리 이름도 함께 붙였습니다. 학명 tenuicorpus도 가는 몸이라는 뜻입니다. 속 이름은 돌고기를 닮았다는 뜻으로, 감돌고기와 같은 속입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="두 손에 올린 가는돌고기" src="https://mylalaland.github.io/freshwater-map/posts/img/Pseudopungtungia_tenuicorpus-kr6-hand.jpg" width="1400" height="788"/></figure>
 
 <h2>가는돌고기의 산란</h2>

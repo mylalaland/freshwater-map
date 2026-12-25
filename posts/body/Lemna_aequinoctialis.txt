@@ -10,7 +10,7 @@
 <h2>개구리밥과 구별하는 방법</h2>
 <p>이름은 비슷하지만 <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>은 속이 다른 식물입니다. 뒤집어서 뿌리를 세어 보면 쉽게 알 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수면을 덮은 좀개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_aequinoctialis-kr6-whole.jpg" width="1400" height="1008"/></figure>
-<table><tr><th></th><th>좀개구리밥</th><th>개구리밥</th></tr><tr><td>길이</td><td>3~5mm</td><td>5~8mm</td></tr><tr><td>뿌리</td><td>한 가닥</td><td>5~11가닥</td></tr><tr><td>뒷면</td><td>연한 초록색</td><td>자주색</td></tr><tr><td>겨울</td><td>주로 씨로 남음</td><td>겨울눈이 바닥에 가라앉음</td></tr></table>
+<table><tr><th></th><th>좀개구리밥</th><th><a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a></th></tr><tr><td>길이</td><td>3~5mm</td><td>5~8mm</td></tr><tr><td>뿌리</td><td>한 가닥</td><td>5~11가닥</td></tr><tr><td>뒷면</td><td>연한 초록색</td><td>자주색</td></tr><tr><td>겨울</td><td>주로 씨로 남음</td><td>겨울눈이 바닥에 가라앉음</td></tr></table>
 <p>두 식물은 같은 논에서 섞여 자라는 일이 많습니다. 옛 책에서는 물에 뜨는 풀을 묶어 부평이라고 했습니다. 조선 후기의 『물명고』에는 부평, 『동의보감』에는 수평으로 나옵니다. 정한 곳 없이 떠도는 처지를 부평초 같다고 하는 말도 이 풀에서 왔습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="두세 개씩 붙어 떠 있는 모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_aequinoctialis-kr6-edge.jpg" width="1400" height="1004"/></figure>
 

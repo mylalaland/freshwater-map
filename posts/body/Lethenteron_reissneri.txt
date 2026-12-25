@@ -19,7 +19,7 @@
 <h2>다 자란 다묵장어와 산란</h2>
 <p>9월과 10월 무렵 새끼는 몸이 바뀌기 시작합니다. 눈이 겉으로 드러나고 입이 빨판이 됩니다. 대신 먹이를 더 먹지 않습니다. 그동안 모은 양분으로 겨울을 나고, 이듬해 봄에 여울의 자갈밭에 작은 무리로 모여 알을 낳은 뒤 죽습니다. 만 네 해쯤 되는 삶에서 어른으로 지내는 기간은 반년 남짓입니다.</p>
 <p>빨판이 있지만 다른 물고기에 붙어 피를 빨지 않습니다. 같은 과의 칠성장어는 바다로 내려가 다른 물고기의 체액을 먹으며 40~50cm까지 자란 뒤 강으로 돌아옵니다. 두 종의 차이는 아래와 같습니다.</p>
-<table><tr><th></th><th>다묵장어</th><th>칠성장어</th></tr><tr><td>다 자란 길이</td><td>14~20cm</td><td>40~50cm</td></tr><tr><td>사는 곳</td><td>평생 민물</td><td>강에서 태어나 바다에서 자람</td></tr><tr><td>어른의 먹이</td><td>먹지 않음</td><td>다른 물고기의 체액</td></tr><tr><td>알 낳는 때</td><td>봄, 냇물의 자갈밭</td><td>5~6월, 강의 자갈밭</td></tr></table>
+<table><tr><th></th><th>다묵장어</th><th><a href="/2026/09/lethenteron-camtschaticum.html">칠성장어</a></th></tr><tr><td>다 자란 길이</td><td>14~20cm</td><td>40~50cm</td></tr><tr><td>사는 곳</td><td>평생 민물</td><td>강에서 태어나 바다에서 자람</td></tr><tr><td>어른의 먹이</td><td>먹지 않음</td><td>다른 물고기의 체액</td></tr><tr><td>알 낳는 때</td><td>봄, 냇물의 자갈밭</td><td>5~6월, 강의 자갈밭</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="다묵장어의 등지느러미와 꼬리" src="https://mylalaland.github.io/freshwater-map/posts/img/Lethenteron_reissneri-kr6-tail.jpg" width="1400" height="750"/></figure>
 
 <h2>다묵장어가 사는 곳</h2>

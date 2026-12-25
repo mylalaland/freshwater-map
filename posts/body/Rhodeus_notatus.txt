@@ -11,7 +11,7 @@
 <h2>떡납줄갱이와 각시붕어 구별하기</h2>
 <p>크기가 비슷하고 사는 곳도 겹쳐서 자주 헷갈립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 떡납줄갱이" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_notatus-kr6-oblique.jpg" width="1400" height="974"/></figure>
-<table><tr><th>살펴볼 곳</th><th>떡납줄갱이</th><th>각시붕어</th></tr><tr><td>몸</td><td>낮고 길쭉하다</td><td>높고 둥글다</td></tr><tr><td>옆구리의 푸른 줄</td><td>몸 앞쪽까지 길게 뻗는다</td><td>몸 뒤쪽에 짧게 있다</td></tr><tr><td>노른자가 달린 새끼의 모양</td><td>닻처럼 양옆이 튀어나온다</td><td>콩깍지처럼 길다</td></tr></table>
+<table><tr><th>살펴볼 곳</th><th>떡납줄갱이</th><th><a href="/2026/11/rhodeus-uyekii.html">각시붕어</a></th></tr><tr><td>몸</td><td>낮고 길쭉하다</td><td>높고 둥글다</td></tr><tr><td>옆구리의 푸른 줄</td><td>몸 앞쪽까지 길게 뻗는다</td><td>몸 뒤쪽에 짧게 있다</td></tr><tr><td>노른자가 달린 새끼의 모양</td><td>닻처럼 양옆이 튀어나온다</td><td>콩깍지처럼 길다</td></tr></table>
 <p>셋째 줄은 실험실에서만 볼 수 있는 차이입니다. 2006년에 두 종의 알을 받아 서로 섞어 길러 본 연구에서 밝혀졌습니다. 겉모습이 닮은 두 종이 알에서 막 나온 때에는 오히려 뚜렷하게 다릅니다.</p>
 
 <h2>떡납줄갱이의 크기와 나이</h2>

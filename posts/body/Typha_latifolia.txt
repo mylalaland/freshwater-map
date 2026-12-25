@@ -9,12 +9,12 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="큰잎부들의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-spike.jpg" width="977" height="1100"/></figure>
 
 <h2>부들, 애기부들과 구별하기</h2>
-<table><tr><th></th><th>큰잎부들</th><th>부들</th><th><a href="/2026/12/typha-angustifolia.html">애기부들</a></th></tr><tr><th>잎 너비</th><td>2~4cm</td><td>1cm 안팎</td><td>1cm 안팎</td></tr><tr><th>수꽃과 암꽃 사이</th><td>붙어 있음</td><td>붙어 있음</td><td>몇 cm 떨어짐</td></tr><tr><th>익은 이삭</th><td>굵고 진한 갈색</td><td>중간 굵기</td><td>가늘고 긺</td></tr><tr><th>꽃가루</th><td>네 알씩 붙어 있음</td><td>한 알씩 떨어짐</td><td>한 알씩 떨어짐</td></tr></table>
+<table><tr><th></th><th>큰잎부들</th><th><a href="/2026/12/typha-orientalis.html">부들</a></th><th><a href="/2026/12/typha-angustifolia.html">애기부들</a></th></tr><tr><th>잎 너비</th><td>2~4cm</td><td>1cm 안팎</td><td>1cm 안팎</td></tr><tr><th>수꽃과 암꽃 사이</th><td>붙어 있음</td><td>붙어 있음</td><td>몇 cm 떨어짐</td></tr><tr><th>익은 이삭</th><td>굵고 진한 갈색</td><td>중간 굵기</td><td>가늘고 긺</td></tr><tr><th>꽃가루</th><td>네 알씩 붙어 있음</td><td>한 알씩 떨어짐</td><td>한 알씩 떨어짐</td></tr></table>
 <p>가장 헷갈리는 것은 부들입니다. 두 이삭이 붙어 있는 것까지 같기 때문입니다. 잎의 너비가 어중간하면 꽃가루를 현미경으로 봐야 확실합니다. 그래서 큰잎부들로 적힌 관찰 기록 가운데는 부들이 섞여 있을 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가의 큰잎부들" src="https://mylalaland.github.io/freshwater-map/posts/img/Typha_latifolia-kr6-field.jpg" width="1400" height="1050"/></figure>
 
 <h2>큰잎부들이 자라는 곳</h2>
-<p>물이 고이거나 천천히 흐르고 양분이 많은 곳을 좋아합니다. 물 깊이가 80cm를 넘으면 잘 자라지 못합니다. 넓은 잎은 얕은 곳에서 다른 풀을 가려 이기는 데 알맞습니다. 애기부들은 잎이 좁은 대신 더 깊은 물까지 들어갑니다. 두 풀이 함께 자라는 못에서는 물가 쪽에 큰잎부들, 안쪽에 애기부들이 서는 일이 많습니다.</p>
+<p>물이 고이거나 천천히 흐르고 양분이 많은 곳을 좋아합니다. 물 깊이가 80cm를 넘으면 잘 자라지 못합니다. 넓은 잎은 얕은 곳에서 다른 풀을 가려 이기는 데 알맞습니다. <a href="/2026/12/typha-angustifolia.html">애기부들</a>은 잎이 좁은 대신 더 깊은 물까지 들어갑니다. 두 풀이 함께 자라는 못에서는 물가 쪽에 큰잎부들, 안쪽에 애기부들이 서는 일이 많습니다.</p>
 <p>한 번 자리를 잡으면 땅속의 뿌리줄기로 해마다 넓어집니다. 추운 겨울에는 잎과 줄기가 말라도 뿌리줄기가 살아남습니다.</p>
 <p>북아메리카에서는 큰잎부들과 애기부들의 잡종이 문제가 되었습니다. 잡종은 두 부모보다 깊은 물에서도 얕은 물에서도 잘 자라며 오대호 둘레의 습지를 빽빽하게 덮었습니다. 다른 풀과 물새가 살 자리가 줄어 해마다 베어 내는 곳도 있습니다.</p>
 

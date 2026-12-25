@@ -9,7 +9,7 @@
 
 <h2>낙동납자루와 칼납자루 구별하기</h2>
 <p>두 물고기는 몸의 모양과 지느러미 색이 거의 같습니다. 아래의 점을 견주어 봅니다.</p>
-<table><tr><th>견준 것</th><th>낙동납자루</th><th>칼납자루</th></tr><tr><td>사는 강</td><td>낙동강과 가까운 하천</td><td>금강, 만경강, 섬진강, 탐진강 등</td></tr><tr><td>수컷 뒷지느러미의 검은 띠</td><td>눈동자의 지름보다 넓음</td><td>그보다 좁음</td></tr><tr><td>암컷의 산란관</td><td>연한 주황색</td><td>옅은 회색</td></tr><tr><td>21℃에서 부화하는 시간</td><td>126시간</td><td>79시간</td></tr></table>
+<table><tr><th>견준 것</th><th>낙동납자루</th><th><a href="/2026/12/tanakia-koreensis.html">칼납자루</a></th></tr><tr><td>사는 강</td><td>낙동강과 가까운 하천</td><td>금강, 만경강, 섬진강, 탐진강 등</td></tr><tr><td>수컷 뒷지느러미의 검은 띠</td><td>눈동자의 지름보다 넓음</td><td>그보다 좁음</td></tr><tr><td>암컷의 산란관</td><td>연한 주황색</td><td>옅은 회색</td></tr><tr><td>21℃에서 부화하는 시간</td><td>126시간</td><td>79시간</td></tr></table>
 <p>검은 띠의 너비는 다 자란 수컷의 뒷지느러미 뒤쪽 절반에서 봅니다. 암컷과 어린 물고기는 띠가 뚜렷하지 않아서 잡힌 강을 함께 확인해야 합니다. 머리뼈에도 차이가 있습니다. 눈 밑에 있는 다섯째 뼈의 모양이 고르지 않은데, 이것은 표본을 처리해야 볼 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뒷지느러미 끝이 검은 낙동납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_latimarginata-kr6-bowl.jpg" width="1400" height="794"/></figure>
 

@@ -12,7 +12,7 @@
 <h2>개통발의 잎</h2>
 <p>잎은 밑에서부터 여러 번 둘로 갈라집니다. 갈래는 실처럼 둥글지 않고 납작하며, 가장자리에 아주 작은 가시가 줄지어 있습니다. 영어로는 '납작한 잎의 통발'이라고도 합니다. 꽃이 없을 때 개통발을 알아보는 가장 좋은 특징입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="여러 번 갈라진 납작한 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-leaf.jpg" width="847" height="759"/></figure>
-<table><tr><th></th><th>개통발</th><th>통발, 참통발</th><th><a href="/2026/10/utricularia-minor.html">좀통발</a></th></tr><tr><td>초록 줄기의 주머니</td><td>없거나 드묾</td><td>많음</td><td>있음</td></tr><tr><td>흰 줄기</td><td>따로 있고 주머니가 모여 달림</td><td>뚜렷하지 않음</td><td>있음</td></tr><tr><td>잎 갈래</td><td>납작하고 가장자리에 가시</td><td>실처럼 가늚</td><td>납작하고 가시가 거의 없음</td></tr><tr><td>꽃</td><td>노란색, 1cm가 넘음</td><td>노란색, 1cm가 넘음</td><td>연노란색, 7mm쯤</td></tr></table>
+<table><tr><th></th><th>개통발</th><th><a href="/2026/10/utricularia-japonica.html">통발</a>, <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a></th><th><a href="/2026/10/utricularia-minor.html">좀통발</a></th></tr><tr><td>초록 줄기의 주머니</td><td>없거나 드묾</td><td>많음</td><td>있음</td></tr><tr><td>흰 줄기</td><td>따로 있고 주머니가 모여 달림</td><td>뚜렷하지 않음</td><td>있음</td></tr><tr><td>잎 갈래</td><td>납작하고 가장자리에 가시</td><td>실처럼 가늚</td><td>납작하고 가시가 거의 없음</td></tr><tr><td>꽃</td><td>노란색, 1cm가 넘음</td><td>노란색, 1cm가 넘음</td><td>연노란색, 7mm쯤</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속으로 뻗은 초록 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_intermedia-kr6-ph2.jpg" width="1385" height="1100"/></figure>
 
 <h2>개통발의 꽃과 겨울눈</h2>

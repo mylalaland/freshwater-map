@@ -6,12 +6,12 @@
 <p>몸은 길고 옆으로 몹시 납작합니다. 눈이 크고 입이 위를 향해 열립니다. 아래턱이 앞으로 튀어나와 거의 곧게 선 것처럼 보입니다. 물낯 가까이에서 위쪽의 먹이를 덮치기에 알맞은 입입니다. 영어로는 하늘을 쳐다보는 물고기라는 뜻의 이름으로 부릅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 강준치 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-oblique.jpg" width="937" height="932"/></figure>
 <p>비늘은 작고 은빛이 강합니다. 등은 푸른 갈색이고 배는 흽니다. 배지느러미 뒤쪽의 배에는 칼날처럼 날카로운 모서리가 있습니다.</p>
-<table><tr><th></th><th>강준치</th><th><a href="/2026/12/opsariichthys-uncirostris.html">끄리</a></th><th>살치</th></tr><tr><th>큰 것의 길이</th><td>1m 안팎</td><td>30cm 안팎</td><td>20cm 안팎</td></tr><tr><th>입</th><td>위로 거의 곧게 섬</td><td>옆에서 보면 갈고리처럼 굽음</td><td>작고 비스듬함</td></tr><tr><th>옆줄 비늘</th><td>82~93개</td><td>50개 안팎</td><td>50개 안팎</td></tr></table>
+<table><tr><th></th><th>강준치</th><th><a href="/2026/12/opsariichthys-uncirostris.html">끄리</a></th><th><a href="/2026/11/hemiculter-leucisculus.html">살치</a></th></tr><tr><th>큰 것의 길이</th><td>1m 안팎</td><td>30cm 안팎</td><td>20cm 안팎</td></tr><tr><th>입</th><td>위로 거의 곧게 섬</td><td>옆에서 보면 갈고리처럼 굽음</td><td>작고 비스듬함</td></tr><tr><th>옆줄 비늘</th><td>82~93개</td><td>50개 안팎</td><td>50개 안팎</td></tr></table>
 <p>어린 강준치는 살치와 닮아서 자주 섞입니다. 옆줄의 비늘이 훨씬 촘촘하면 강준치입니다.</p>
 
 <h2>강준치의 먹이</h2>
 <p>어릴 때는 물벼룩과 물벌레를 먹습니다. 자라면서 새우와 작은 물고기를 더 많이 먹습니다. 낙동강의 강준치 몸에 든 질소를 분석해 보니 먹이사슬에서의 자리가 약 3에서 3.6까지였습니다. 숫자가 클수록 위쪽의 포식자입니다. 몸이 클수록 높은 숫자가 나왔습니다.</p>
-<p>물가에서 보면 물낯이 갑자기 갈라지며 어린 물고기 떼가 튀어 오를 때가 있습니다. 강준치나 끄리가 아래에서 쫓는 것입니다.</p>
+<p>물가에서 보면 물낯이 갑자기 갈라지며 어린 물고기 떼가 튀어 오를 때가 있습니다. 강준치나 <a href="/2026/12/opsariichthys-uncirostris.html">끄리</a>가 아래에서 쫓는 것입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잉어와 함께 있는 강준치 떼" src="https://mylalaland.github.io/freshwater-map/posts/img/Chanodichthys_erythropterus-kr6-water.jpg" width="1400" height="914"/></figure>
 
 <h2>낙동강에 들어온 강준치</h2>

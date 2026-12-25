@@ -15,7 +15,7 @@
 
 <h2>꾸구리와 돌상어 구별하기</h2>
 <p>같은 속의 <a href="/2026/11/gobiobotia-macrocephala.html">꾸구리</a>도 여울에 살고 생김새가 비슷합니다. 꾸구리는 눈꺼풀이 있어서 밝은 곳에서 눈을 가늘게 닫습니다. 돌상어에는 그런 눈꺼풀이 없습니다. 꾸구리는 옆구리의 어두운 띠가 굵고 뚜렷하며 돌상어는 무늬가 잘게 흩어집니다.</p>
-<table><tr><th>보는 곳</th><th>돌상어</th><th>꾸구리</th></tr><tr><td>눈꺼풀</td><td>없음</td><td>있음</td></tr><tr><td>수염</td><td>아주 짧다</td><td>더 길다</td></tr><tr><td>알 지름</td><td>1.24mm</td><td>0.89mm</td></tr><tr><td>23℃ 안팎에서 깨는 시간</td><td>120시간</td><td>107시간</td></tr></table>
+<table><tr><th>보는 곳</th><th>돌상어</th><th><a href="/2026/11/gobiobotia-macrocephala.html">꾸구리</a></th></tr><tr><td>눈꺼풀</td><td>없음</td><td>있음</td></tr><tr><td>수염</td><td>아주 짧다</td><td>더 길다</td></tr><tr><td>알 지름</td><td>1.24mm</td><td>0.89mm</td></tr><tr><td>23℃ 안팎에서 깨는 시간</td><td>120시간</td><td>107시간</td></tr></table>
 <p><a href="/2026/10/gobiobotia-naktongensis.html">흰수마자</a>도 같은 속입니다. 흰수마자는 고운 모래가 깔린 곳에 살아서 돌상어와 자리가 겹치지 않습니다. 한 무리의 물고기가 돌과 모래로 나뉘어 산다고 볼 수 있습니다.</p>
 
 <h2>돌상어의 산란</h2>

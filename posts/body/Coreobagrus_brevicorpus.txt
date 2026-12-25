@@ -9,7 +9,7 @@
 
 <h2>동자개와 꼬치동자개 구별하기</h2>
 <p>낙동강에는 동자개도 삽니다. 어린 동자개는 꼬치동자개와 크기도 무늬도 비슷해서 꼬리를 보아야 합니다.</p>
-<table><tr><th>견준 것</th><th>꼬치동자개</th><th>동자개</th></tr><tr><td>다 자란 길이</td><td>10cm 안팎</td><td>15~20cm</td></tr><tr><td>꼬리지느러미</td><td>가운데가 얕게 파임</td><td>깊게 갈라짐</td></tr><tr><td>사는 곳</td><td>자갈과 큰 돌이 있는 맑은 하천</td><td>물이 느린 강과 저수지</td></tr><tr><td>분포</td><td>낙동강 물줄기</td><td>서해와 남해로 흐르는 강</td></tr></table>
+<table><tr><th>견준 것</th><th>꼬치동자개</th><th><a href="/2026/12/tachysurus-fulvidraco.html">동자개</a></th></tr><tr><td>다 자란 길이</td><td>10cm 안팎</td><td>15~20cm</td></tr><tr><td>꼬리지느러미</td><td>가운데가 얕게 파임</td><td>깊게 갈라짐</td></tr><tr><td>사는 곳</td><td>자갈과 큰 돌이 있는 맑은 하천</td><td>물이 느린 강과 저수지</td></tr><tr><td>분포</td><td>낙동강 물줄기</td><td>서해와 남해로 흐르는 강</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꼬리지느러미가 얕게 파인 꼬치동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Coreobagrus_brevicorpus-kr6-palm.jpg" width="937" height="1100"/></figure>
 <p>처음 이름을 붙인 사람은 일본의 모리 다메조로, 1936년의 일입니다. 속 이름은 여러 번 바뀌어 Coreobagrus, Pseudobagrus, Tachysurus로 적은 자료가 모두 있습니다. Coreobagrus는 한국의 동자개라는 뜻입니다.</p>
 

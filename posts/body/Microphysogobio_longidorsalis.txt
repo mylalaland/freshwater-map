@@ -9,7 +9,7 @@
 
 <h2>배가사리와 돌마자 구별하기</h2>
 <p>같은 속의 <a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a>와 자주 헷갈립니다. 한강에서는 두 물고기가 함께 나옵니다.</p>
-<table><tr><th></th><th>배가사리</th><th>돌마자</th></tr><tr><td>크기</td><td>8~12cm</td><td>5~7cm</td></tr><tr><td>등지느러미의 가장자리</td><td>둥글게 솟음</td><td>곧거나 조금 파임</td></tr><tr><td>주로 있는 곳</td><td>물살이 빠른 여울</td><td>물살이 느린 모래와 자갈</td></tr><tr><td>사는 강</td><td>주로 한강</td><td>서해와 남해로 흐르는 여러 강</td></tr></table>
+<table><tr><th></th><th>배가사리</th><th><a href="/2026/12/microphysogobio-yaluensis.html">돌마자</a></th></tr><tr><td>크기</td><td>8~12cm</td><td>5~7cm</td></tr><tr><td>등지느러미의 가장자리</td><td>둥글게 솟음</td><td>곧거나 조금 파임</td></tr><tr><td>주로 있는 곳</td><td>물살이 빠른 여울</td><td>물살이 느린 모래와 자갈</td></tr><tr><td>사는 강</td><td>주로 한강</td><td>서해와 남해로 흐르는 여러 강</td></tr></table>
 <p>등지느러미를 접고 있으면 차이가 잘 보이지 않습니다. 그럴 때는 몸의 굵기와 크기를 봅니다. 배가사리가 훨씬 통통합니다.</p>
 
 <h2>산란기의 수컷</h2>

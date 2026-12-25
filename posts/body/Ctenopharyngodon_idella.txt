@@ -9,7 +9,7 @@
 
 <h2>잉어와 구별하기</h2>
 <table><tr><th></th><th>초어</th><th><a href="/2026/12/cyprinus-carpio.html">잉어</a></th></tr><tr><td>수염</td><td>없음</td><td>두 쌍</td></tr><tr><td>등지느러미</td><td>짧고 몸 가운데에 있음</td><td>등을 따라 김</td></tr><tr><td>몸</td><td>원통 모양</td><td>높고 옆으로 납작함</td></tr><tr><td>주로 먹는 것</td><td>물풀과 물가의 풀</td><td>벌레, 조개, 풀을 두루 먹음</td></tr></table>
-<p>멀리서는 잉어로 보고 지나치기 쉽습니다. 물 위에서 내려다볼 때 등지느러미가 짧고 머리가 넓적하면 초어입니다. <a href="/2026/11/squaliobarbus-curriculus.html">눈불개</a>도 몸이 길쭉해 비슷하지만 눈에 붉은 점이 있고 훨씬 작습니다.</p>
+<p>멀리서는 <a href="/2026/12/cyprinus-carpio.html">잉어</a>로 보고 지나치기 쉽습니다. 물 위에서 내려다볼 때 등지느러미가 짧고 머리가 넓적하면 초어입니다. <a href="/2026/11/squaliobarbus-curriculus.html">눈불개</a>도 몸이 길쭉해 비슷하지만 눈에 붉은 점이 있고 훨씬 작습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초어의 넓적한 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-head.jpg" width="1400" height="841"/></figure>
 
 <h2>풀을 자르는 목니</h2>

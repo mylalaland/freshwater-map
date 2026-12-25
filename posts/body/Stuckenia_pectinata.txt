@@ -6,7 +6,7 @@
 <p>잎은 너비가 2mm도 되지 않습니다. 줄기가 위로 갈수록 여러 번 갈라져서 물속에서 보면 비를 거꾸로 세운 것 같습니다. 물 위에 뜨는 잎은 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 퍼진 줄기와 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Stuckenia_pectinata-kr6-stems.jpg" width="1400" height="945"/></figure>
 <p>구별할 때는 잎이 줄기에 붙은 자리를 봅니다. 솔잎가래는 턱잎이 잎의 밑과 한데 붙어 줄기를 감싸는 긴 칼집이 됩니다. 잎을 잡아당기면 칼집이 함께 벗겨집니다. <a href="/2026/10/potamogeton-pusillus.html">실말</a>과 <a href="/2026/10/potamogeton-octandrus.html">애기가래</a>는 턱잎이 잎과 떨어져 있습니다. 잎 속에는 공기가 드나드는 굵은 관이 두 개 있어 잎을 자르면 구멍 두 개가 보입니다.</p>
-<table><tr><th></th><th>솔잎가래</th><th>실말</th><th><a href="/2026/10/ruppia-maritima.html">줄말</a></th></tr><tr><td>잎의 밑</td><td>긴 칼집</td><td>턱잎이 잎과 떨어져 있음</td><td>칼집이 부풂</td></tr><tr><td>열매</td><td>마디마디 떨어진 이삭에 붙음</td><td>짧은 이삭에 모임</td><td>긴 자루 끝에 하나씩 달려 퍼짐</td></tr><tr><td>사는 물</td><td>민물과 조금 짠 물</td><td>민물</td><td>짠 물이 드는 곳</td></tr></table>
+<table><tr><th></th><th>솔잎가래</th><th><a href="/2026/10/potamogeton-pusillus.html">실말</a></th><th><a href="/2026/10/ruppia-maritima.html">줄말</a></th></tr><tr><td>잎의 밑</td><td>긴 칼집</td><td>턱잎이 잎과 떨어져 있음</td><td>칼집이 부풂</td></tr><tr><td>열매</td><td>마디마디 떨어진 이삭에 붙음</td><td>짧은 이삭에 모임</td><td>긴 자루 끝에 하나씩 달려 퍼짐</td></tr><tr><td>사는 물</td><td>민물과 조금 짠 물</td><td>민물</td><td>짠 물이 드는 곳</td></tr></table>
 
 <h2>솔잎가래의 꽃</h2>
 <p>여름에 가는 꽃줄기 끝에 이삭이 달립니다. 꽃은 몇 송이씩 층을 이루고 층과 층 사이가 벌어져 있습니다. 꽃잎이 없고 수수해서 물 위에 뜬 보푸라기처럼 보입니다.</p>
@@ -22,7 +22,7 @@
 <p>씨는 다른 일을 합니다. 가뭄으로 물이 마르거나 물이 너무 짜졌을 때 씨로 남아 버팁니다. 새가 삼킨 씨는 멀리 떨어진 호수까지 갈 수 있습니다. 유럽의 솔잎가래를 유전자로 조사했더니 가까운 곳은 덩이줄기로, 먼 곳은 씨로 퍼진 흔적이 나왔습니다.</p>
 
 <h2>솔잎가래가 자라는 물</h2>
-<p>다른 가래 무리가 살지 못하는 짠 호수와 하구, 양분이 많아 탁한 물에서도 자랍니다. 그래서 유럽과 북아메리카에서는 오염된 하천에 마지막까지 남는 물풀로 꼽습니다. 반대로 산성이거나 양분이 매우 적은 물에는 드뭅니다. 짠 정도가 자주 바뀌는 곳에서는 줄말과 섞여 자랍니다.</p>
+<p>다른 가래 무리가 살지 못하는 짠 호수와 하구, 양분이 많아 탁한 물에서도 자랍니다. 그래서 유럽과 북아메리카에서는 오염된 하천에 마지막까지 남는 물풀로 꼽습니다. 반대로 산성이거나 양분이 매우 적은 물에는 드뭅니다. 짠 정도가 자주 바뀌는 곳에서는 <a href="/2026/10/ruppia-maritima.html">줄말</a>과 섞여 자랍니다.</p>
 <p>흐르는 물에서는 길게 누워 물결을 따라 흔들립니다. 줄기 사이로는 어린 물고기와 새우가 드나듭니다. 농수로를 막을 만큼 불어나는 나라에서는 골칫거리가 되기도 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="흐르는 물에 누운 솔잎가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Stuckenia_pectinata-kr6-river.jpg" width="1400" height="945"/></figure>
 

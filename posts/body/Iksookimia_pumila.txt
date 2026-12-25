@@ -9,7 +9,7 @@
 
 <h2>참종개와 구별하기</h2>
 <p>부안종개는 <a href="/2026/12/iksookimia-koreensis.html">참종개</a>와 많이 닮았습니다. 1987년에 처음 발표할 때는 참종개의 아종이었습니다. 몸집이 작고 무늬와 등뼈의 수가 적다는 점을 근거로 들었습니다. 1993년에 루마니아의 어류학자 날반트가 독립된 종으로 올렸습니다. 날반트는 이때 참종개와 부안종개가 들어가는 무리에 익수키미아라는 이름을 붙였습니다. 우리나라 민물고기를 연구한 김익수 교수의 이름을 딴 것입니다.</p>
-<table><tr><th>구분</th><th>부안종개</th><th>참종개</th></tr><tr><td>다 자란 크기</td><td>6~8cm</td><td>10cm 안팎이 흔함</td></tr><tr><td>옆구리 무늬</td><td>5~10개, 굵고 간격이 넓음</td><td>10~18개, 가늘고 촘촘함</td></tr><tr><td>등의 무늬</td><td>폭이 넓은 띠</td><td>구름 모양의 얼룩이 섞임</td></tr><tr><td>사는 곳</td><td>부안의 냇물</td><td>금강과 한강을 비롯한 서쪽의 강</td></tr></table>
+<table><tr><th>구분</th><th>부안종개</th><th><a href="/2026/12/iksookimia-koreensis.html">참종개</a></th></tr><tr><td>다 자란 크기</td><td>6~8cm</td><td>10cm 안팎이 흔함</td></tr><tr><td>옆구리 무늬</td><td>5~10개, 굵고 간격이 넓음</td><td>10~18개, 가늘고 촘촘함</td></tr><tr><td>등의 무늬</td><td>폭이 넓은 띠</td><td>구름 모양의 얼룩이 섞임</td></tr><tr><td>사는 곳</td><td>부안의 냇물</td><td>금강과 한강을 비롯한 서쪽의 강</td></tr></table>
 <p>학명의 pumila는 작다는 뜻의 라틴어입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 사이로 지나가는 부안종개 두 마리" src="https://mylalaland.github.io/freshwater-map/posts/img/Iksookimia_pumila-kr6-two.jpg" width="1400" height="840"/></figure>
 

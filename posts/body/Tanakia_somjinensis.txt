@@ -9,7 +9,7 @@
 
 <h2>칼납자루와 구별하기</h2>
 <p>임실납자루는 <a href="/2026/12/tanakia-koreensis.html">칼납자루</a>와 아주 닮았습니다. 두 종이 섬진강에 함께 살기 때문에 오랫동안 같은 물고기로 여겼습니다. 1991년에 김익수와 김치홍이 알의 모양이 다르다는 점을 들어 새로운 종으로 발표했습니다.</p>
-<table><tr><th>구분</th><th>임실납자루</th><th>칼납자루</th></tr><tr><td>다 익은 알</td><td>둥근 타원형</td><td>길쭉한 타원형</td></tr><tr><td>산란관</td><td>긴 편</td><td>짧은 편</td></tr><tr><td>산란기</td><td>5~6월, 조금 늦음</td><td>조금 이름</td></tr><tr><td>사는 바닥</td><td>진흙이 깔리고 물풀이 많은 곳</td><td>돌과 자갈이 있는 곳</td></tr><tr><td>사는 강</td><td>섬진강 물줄기 중심</td><td>금강 아래의 여러 강</td></tr></table>
+<table><tr><th>구분</th><th>임실납자루</th><th><a href="/2026/12/tanakia-koreensis.html">칼납자루</a></th></tr><tr><td>다 익은 알</td><td>둥근 타원형</td><td>길쭉한 타원형</td></tr><tr><td>산란관</td><td>긴 편</td><td>짧은 편</td></tr><tr><td>산란기</td><td>5~6월, 조금 늦음</td><td>조금 이름</td></tr><tr><td>사는 바닥</td><td>진흙이 깔리고 물풀이 많은 곳</td><td>돌과 자갈이 있는 곳</td></tr><tr><td>사는 강</td><td>섬진강 물줄기 중심</td><td>금강 아래의 여러 강</td></tr></table>
 <p>몸집은 임실납자루가 조금 작습니다. 겉모습만으로는 전문가도 헷갈립니다. 알과 산란관은 산란기의 암컷에게서만 볼 수 있어서, 다른 때에는 유전자를 살펴 확인하기도 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에서 몸을 기울인 임실납자루" src="https://mylalaland.github.io/freshwater-map/posts/img/Tanakia_somjinensis-kr6-slant.jpg" width="1400" height="952"/></figure>
 

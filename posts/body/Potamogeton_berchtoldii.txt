@@ -11,7 +11,7 @@
 <h2>실말과 구별하기</h2>
 <p>잎이 붙은 자리에는 얇은 막으로 된 턱잎이 있습니다. 어린 턱잎을 바늘로 살살 벌려 보면 두 종이 갈립니다. 실말의 턱잎은 처음부터 이어 붙은 대롱입니다. 버크톨트실말의 턱잎은 종이를 말아 놓은 것처럼 한쪽이 열려 있습니다. 나이를 먹으면 실말의 대롱도 찢어지므로 줄기 끝의 어린 것을 보아야 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="확대한 잎끝" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_berchtoldii-kr6-ph2.jpg" width="1100" height="1100"/></figure>
-<table><tr><th></th><th>버크톨트실말</th><th>실말</th></tr><tr><td>어린 턱잎</td><td>한쪽이 열려 말려 있음</td><td>이어진 대롱</td></tr><tr><td>잎맥 옆의 밝은 띠</td><td>넓고 뚜렷함</td><td>없거나 아주 좁음</td></tr></table>
+<table><tr><th></th><th>버크톨트실말</th><th><a href="/2026/10/potamogeton-pusillus.html">실말</a></th></tr><tr><td>어린 턱잎</td><td>한쪽이 열려 말려 있음</td><td>이어진 대롱</td></tr><tr><td>잎맥 옆의 밝은 띠</td><td>넓고 뚜렷함</td><td>없거나 아주 좁음</td></tr></table>
 <p>차이가 이렇게 작아서 옛 식물지에는 버크톨트실말을 실말의 한 변종으로 적은 것이 많습니다. 지금은 대부분 따로 나눕니다. 체코의 카플란과 슈테파네크도 여러 곳에서 두 풀을 모을 때 턱잎의 모양만 보고 나누었습니다.</p>
 
 <h2>버크톨트실말의 꽃</h2>

@@ -22,7 +22,7 @@
 <p>학명의 키르호사는 덩굴손처럼 감긴다는 뜻이고, 요즘 쓰는 학명 스피랄리스도 나선이라는 뜻입니다. 그런데 물이 얕은 곳에서는 꽃자루가 길어질 필요가 없어 감기지 않은 포기도 많습니다. 감긴 것이 없다고 하여 줄말이라고 단정하지는 못합니다.</p>
 
 <h2>줄말과 구별하기</h2>
-<table><tr><th></th><th>나선줄말</th><th>줄말</th></tr><tr><td>꽃자루</td><td>4~30cm, 열매 자루보다 훨씬 긺</td><td>짧아서 열매 자루와 비슷함</td></tr><tr><td>열매</td><td>좌우가 거의 같은 병 모양</td><td>한쪽으로 기운 부리 모양</td></tr><tr><td>잎끝</td><td>뭉툭함</td><td>뾰족함</td></tr></table>
+<table><tr><th></th><th>나선줄말</th><th><a href="/2026/10/ruppia-maritima.html">줄말</a></th></tr><tr><td>꽃자루</td><td>4~30cm, 열매 자루보다 훨씬 긺</td><td>짧아서 열매 자루와 비슷함</td></tr><tr><td>열매</td><td>좌우가 거의 같은 병 모양</td><td>한쪽으로 기운 부리 모양</td></tr><tr><td>잎끝</td><td>뭉툭함</td><td>뾰족함</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="좌우가 고른 나선줄말의 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Ruppia_cirrhosa-kr6-fruit.jpg" width="519" height="900"/></figure>
 <p>열매가 있으면 쉽게 나눌 수 있습니다. 나선줄말의 열매는 목이 있는 작은 병처럼 생겼고 길이가 3.5mm쯤 됩니다. 줄말의 열매는 한쪽 배가 불룩합니다. 잎만 남은 표본은 전문가도 확실하게 말하기 어렵습니다.</p>
 <p>유럽 연구자들은 2020년에 프랑스 카마르그 습지에서 두 종의 유전자를 견주었습니다. 두 종은 유전으로 뚜렷이 나뉘었고, 번식하는 방법과 좋아하는 물도 달랐습니다. 최근에 생긴 잡종은 없었지만, 오래전에 섞인 자취를 가진 무리는 여러 곳에서 나왔습니다.</p>

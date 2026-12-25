@@ -13,7 +13,7 @@
 <p>잎은 지름 25~48cm로 큽니다. 새잎의 앞면은 구릿빛이고 자라면서 짙은 초록색이 됩니다. 뒷면은 어두운 자주색이고 굵은 잎맥이 그물처럼 튀어나와 있습니다. 가장자리에는 뾰족한 톱니가 줄지어 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉은 잎 뒷면과 꽃을 그린 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_rubra-kr6-draw.jpg" width="1104" height="1500"/></figure>
 <p>꽃이 없을 때에도 이 톱니를 보면 온대 수련과 나눌 수 있습니다.</p>
-<table><tr><th></th><th>붉은수련</th><th>붉은 꽃의 온대 수련 품종</th><th>우리나라에 나는 수련</th></tr><tr><td>꽃이 열리는 때</td><td>저녁부터 이튿날 오전</td><td>낮</td><td>낮</td></tr><tr><td>꽃대</td><td>물 위로 높이 솟음</td><td>꽃이 물 가까이 뜸</td><td>꽃이 물에 뜸</td></tr><tr><td>잎 가장자리</td><td>뾰족한 톱니</td><td>매끈함</td><td>매끈함</td></tr><tr><td>겨울나기</td><td>바깥에서는 어려움</td><td>얼음 밑에서 겨울을 남</td><td>얼음 밑에서 겨울을 남</td></tr></table>
+<table><tr><th></th><th>붉은수련</th><th>붉은 꽃의 온대 <a href="/2026/11/nymphaea-tetragona.html">수련</a> 품종</th><th>우리나라에 나는 <a href="/2026/11/nymphaea-tetragona.html">수련</a></th></tr><tr><td>꽃이 열리는 때</td><td>저녁부터 이튿날 오전</td><td>낮</td><td>낮</td></tr><tr><td>꽃대</td><td>물 위로 높이 솟음</td><td>꽃이 물 가까이 뜸</td><td>꽃이 물에 뜸</td></tr><tr><td>잎 가장자리</td><td>뾰족한 톱니</td><td>매끈함</td><td>매끈함</td></tr><tr><td>겨울나기</td><td>바깥에서는 어려움</td><td>얼음 밑에서 겨울을 남</td><td>얼음 밑에서 겨울을 남</td></tr></table>
 <p>공원에 흔한 분홍색과 붉은색 수련은 대부분 추위에 강한 온대 수련을 교배한 품종입니다. 사진 기록에도 이 둘이 자주 섞입니다. 한낮에 물 위에 붙어 활짝 핀 붉은 수련이라면 온대 수련일 가능성이 높습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 솟은 꽃대와 톱니가 있는 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_rubra-kr6-buds.jpg" width="1400" height="1083"/></figure>
 

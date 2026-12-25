@@ -15,7 +15,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위와 옆에서 본 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-flower.jpg" width="972" height="800"/></figure>
 <p>아랫입술은 길쭉하고 가장자리가 아래로 말려 있습니다. 뒤쪽의 꿀주머니는 아주 짧고 뭉툭해서 없는 것처럼 보입니다. 통발과 <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a>, 개통발은 꿀주머니가 길게 튀어나옵니다. 꽃이 피었다면 이것만으로도 가릴 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옅은 노란색의 좀통발 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-ph1.jpg" width="1400" height="1001"/></figure>
-<table><tr><th></th><th>좀통발</th><th>참통발</th><th><a href="/2026/10/utricularia-bifida.html">땅귀개</a></th></tr><tr><td>꽃</td><td>연노란색, 7mm쯤</td><td>진한 노란색, 1.5cm쯤</td><td>노란색, 1cm가 안 됨</td></tr><tr><td>꿀주머니</td><td>짧고 뭉툭함</td><td>또렷하게 튀어나옴</td><td>아래로 뾰족함</td></tr><tr><td>몸</td><td>얕은 물속에 뜨거나 바닥에 붙음</td><td>물에 뜸</td><td>젖은 땅에 붙음</td></tr></table>
+<table><tr><th></th><th>좀통발</th><th><a href="/2026/10/utricularia-tenuicaulis.html">참통발</a></th><th><a href="/2026/10/utricularia-bifida.html">땅귀개</a></th></tr><tr><td>꽃</td><td>연노란색, 7mm쯤</td><td>진한 노란색, 1.5cm쯤</td><td>노란색, 1cm가 안 됨</td></tr><tr><td>꿀주머니</td><td>짧고 뭉툭함</td><td>또렷하게 튀어나옴</td><td>아래로 뾰족함</td></tr><tr><td>몸</td><td>얕은 물속에 뜨거나 바닥에 붙음</td><td>물에 뜸</td><td>젖은 땅에 붙음</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 줄기를 그린 옛 도감의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-draw.jpg" width="934" height="1500"/></figure>
 <p>꽃은 해마다 피는 것이 아니고 피는 양도 들쭉날쭉합니다. 스코틀랜드처럼 서늘한 곳에서 더 자주 핍니다.</p>
 

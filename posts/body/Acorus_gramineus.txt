@@ -9,7 +9,7 @@
 <p>이름은 돌 틈에 나는 창포라는 뜻입니다. 창포는 못이나 도랑의 진흙에서 자라고 석창포는 돌이 많은 골짜기에서 자랍니다.</p>
 
 <h2>창포와 구별하는 방법</h2>
-<table><tr><th></th><th>석창포</th><th>창포</th></tr><tr><th>잎의 길이</th><td>30cm 안팎</td><td>70cm 안팎</td></tr><tr><th>잎의 가운데 맥</th><td>도드라지지 않음</td><td>뚜렷하게 솟음</td></tr><tr><th>겨울의 잎</th><td>푸른 채로 남음</td><td>말라 없어짐</td></tr><tr><th>자라는 곳</th><td>골짜기의 바위와 자갈</td><td>못과 도랑의 진흙</td></tr></table>
+<table><tr><th></th><th>석창포</th><th><a href="/2026/12/acorus-calamus.html">창포</a></th></tr><tr><th>잎의 길이</th><td>30cm 안팎</td><td>70cm 안팎</td></tr><tr><th>잎의 가운데 맥</th><td>도드라지지 않음</td><td>뚜렷하게 솟음</td></tr><tr><th>겨울의 잎</th><td>푸른 채로 남음</td><td>말라 없어짐</td></tr><tr><th>자라는 곳</th><td>골짜기의 바위와 자갈</td><td>못과 도랑의 진흙</td></tr></table>
 <p>잎을 손끝으로 훑어보면 쉽게 알 수 있습니다. 가운데에 단단한 줄이 만져지면 창포이고, 매끈하면 석창포입니다. 맥문동도 비슷하게 생겼으나 잎을 비벼도 향이 없습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎 사이에서 나온 석창포 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Acorus_gramineus-kr6-spike.jpg" width="1027" height="1100"/></figure>
 

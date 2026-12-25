@@ -9,7 +9,7 @@
 
 <h2>우리나라의 송어와 다른 점</h2>
 <p>우리나라 동해안에는 본래 송어가 있습니다. 바다에 나갔다가 강으로 돌아오는 것이 송어이고, 강에 남아 사는 것이 산천어입니다. 둘은 같은 종입니다. 무지개송어는 이들과 다른 종입니다.</p>
-<table><tr><th></th><th>무지개송어</th><th>송어·산천어</th></tr><tr><th>본래 살던 곳</th><td>북아메리카 서부, 캄차카반도</td><td>우리나라 동해안, 일본, 러시아 극동</td></tr><tr><th>꼬리지느러미의 검은 점</th><td>빽빽하게 있음</td><td>없거나 드묾</td></tr><tr><th>옆구리</th><td>분홍 띠</td><td>산천어는 타원 무늬가 줄지어 있음</td></tr><tr><th>알을 낳은 뒤</th><td>살아남아 여러 해 낳음</td><td>바다에서 돌아온 송어는 대부분 죽음</td></tr></table>
+<table><tr><th></th><th>무지개송어</th><th><a href="/2026/10/oncorhynchus-masou.html">송어</a>·<a href="/2026/10/oncorhynchus-masou.html">산천어</a></th></tr><tr><th>본래 살던 곳</th><td>북아메리카 서부, 캄차카반도</td><td>우리나라 동해안, 일본, 러시아 극동</td></tr><tr><th>꼬리지느러미의 검은 점</th><td>빽빽하게 있음</td><td>없거나 드묾</td></tr><tr><th>옆구리</th><td>분홍 띠</td><td><a href="/2026/10/oncorhynchus-masou.html">산천어</a>는 타원 무늬가 줄지어 있음</td></tr><tr><th>알을 낳은 뒤</th><td>살아남아 여러 해 낳음</td><td>바다에서 돌아온 <a href="/2026/10/oncorhynchus-masou.html">송어</a>는 대부분 죽음</td></tr></table>
 <p>송어라는 말에 관해서는 서유구의 『난호어목지』에 재미있는 설명이 있습니다. 살이 붉고 선명해서 소나무의 마디 같으므로 송어(松魚)라고 한다는 것입니다. 이 책의 송어는 동해안의 토종 송어입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얼음 위의 무지개송어" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_mykiss-kr6-slant.jpg" width="1270" height="1100"/></figure>
 

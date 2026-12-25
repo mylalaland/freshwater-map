@@ -11,7 +11,7 @@
 <h2>우리나라 물수세미와 다른 점</h2>
 <p>앵무새깃은 <a href="/2026/11/haloragis-micrantha.html">개미탑</a>과 물수세미속입니다. <a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a>와 <a href="/2026/10/myriophyllum-verticillatum.html">물수세미</a>도 같은 속이라 잎이 닮았습니다. 이삭물수세미는 거의 온몸이 물에 잠기고 꽃이삭만 물 위로 나옵니다. 앵무새깃은 잎이 달린 줄기가 물 위로 높이 올라옵니다. 수목원의 이름표가 물수세미로 잘못 적혀 있던 일도 있을 만큼 헷갈리기 쉽습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가를 빽빽하게 덮은 앵무새깃" src="https://mylalaland.github.io/freshwater-map/posts/img/Myriophyllum_aquaticum-kr6-whole.jpg" width="1400" height="930"/></figure>
-<table><tr><th>구분</th><th>앵무새깃</th><th>이삭물수세미</th></tr><tr><td>고향</td><td>남아메리카</td><td>우리나라를 비롯한 북반구</td></tr><tr><td>물 위의 모습</td><td>잎줄기가 30cm쯤 올라옴</td><td>꽃이삭만 올라옴</td></tr><tr><td>잎 빛깔</td><td>회색이 도는 연두색</td><td>짙은 녹색이나 갈색</td></tr><tr><td>번식</td><td>줄기 조각</td><td>씨와 줄기 조각</td></tr></table>
+<table><tr><th>구분</th><th>앵무새깃</th><th><a href="/2026/11/myriophyllum-spicatum.html">이삭물수세미</a></th></tr><tr><td>고향</td><td>남아메리카</td><td>우리나라를 비롯한 북반구</td></tr><tr><td>물 위의 모습</td><td>잎줄기가 30cm쯤 올라옴</td><td>꽃이삭만 올라옴</td></tr><tr><td>잎 빛깔</td><td>회색이 도는 연두색</td><td>짙은 녹색이나 갈색</td></tr><tr><td>번식</td><td>줄기 조각</td><td>씨와 줄기 조각</td></tr></table>
 
 <h2>앵무새깃의 번식</h2>
 <p>앵무새깃은 암그루와 수그루가 따로 있습니다. 그런데 남아메리카 밖에서는 수그루가 발견된 적이 없습니다. 북아메리카와 일본에 퍼진 것은 모두 암그루라서 꽃이 피어도 씨가 생기지 않습니다. 꽃은 잎겨드랑이에 달리는데 크기가 2mm도 안 됩니다. 꽃잎은 거의 없고 하얀 암술머리만 보입니다.</p>

@@ -15,7 +15,7 @@
 
 <h2>점줄종개와 참종개 구별하기</h2>
 <p><a href="/2026/12/iksookimia-koreensis.html">참종개</a>는 점줄종개와 같은 강에 살고 크기도 비슷합니다. 만경강 상류의 삼천에서는 두 물고기가 모두 나왔지만 머무는 자리가 달랐습니다.</p>
-<table><tr><th></th><th>점줄종개</th><th>참종개</th></tr><tr><td>바닥</td><td>모래</td><td>자갈과 돌</td></tr><tr><td>물살</td><td>느림</td><td>비교적 빠름</td></tr><tr><td>물 깊이</td><td>30~100cm</td><td>30~60cm</td></tr><tr><td>겨울을 나는 곳</td><td>모래 속</td><td>자갈과 돌 틈</td></tr></table>
+<table><tr><th></th><th>점줄종개</th><th><a href="/2026/12/iksookimia-koreensis.html">참종개</a></th></tr><tr><td>바닥</td><td>모래</td><td>자갈과 돌</td></tr><tr><td>물살</td><td>느림</td><td>비교적 빠름</td></tr><tr><td>물 깊이</td><td>30~100cm</td><td>30~60cm</td></tr><tr><td>겨울을 나는 곳</td><td>모래 속</td><td>자갈과 돌 틈</td></tr></table>
 <p>모래가 깔린 곳에서는 1제곱미터에 점줄종개가 여덟 마리꼴로 나왔습니다. 돌이 깔린 곳에는 참종개만 있었습니다. 다만 참종개의 새끼는 모래가 있는 곳에서도 나왔으니, 어린 물고기를 볼 때는 자리만 보고 정하지 않습니다. 무늬를 보면 참종개는 옆구리에 세로로 긴 얼룩이 줄지어 있고, 점줄종개는 둥근 점이 줄을 이룹니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비스듬히 본 점줄종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Cobitis_nalbanti-kr6-oblique.jpg" width="1400" height="483"/></figure>
 

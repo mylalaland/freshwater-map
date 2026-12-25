@@ -12,7 +12,7 @@
 <h2>큰가래의 물속잎</h2>
 <p>봄에 먼저 나오는 물속잎은 길이 12~30cm인데 너비는 2mm를 넘지 않습니다. 잎처럼 보이지만 잎몸이 생기지 않고 잎자루만 길어진 것입니다. 뜬잎이 수면을 덮고 꽃이 필 무렵이면 물속잎은 거의 삭아 없어집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가는 물속잎과 좁은 뜬잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_natans-kr6-water.jpg" width="1129" height="1500"/></figure>
-<table><tr><th></th><th>큰가래</th><th>가래</th></tr><tr><td>물속잎</td><td>바늘처럼 가늘고 잎몸이 없음</td><td>좁고 길지만 잎몸과 잎자루가 있음</td></tr><tr><td>뜬잎의 밑</td><td>둥글거나 조금 파임</td><td>좁아지며 잎자루로 이어짐</td></tr><tr><td>잎자루 끝</td><td>색이 옅은 마디가 있음</td><td>마디가 없음</td></tr><tr><td>주로 사는 곳</td><td>산지의 늪, 북부의 못과 강</td><td>논, 둠벙, 저수지</td></tr></table>
+<table><tr><th></th><th>큰가래</th><th><a href="/2026/11/potamogeton-distinctus.html">가래</a></th></tr><tr><td>물속잎</td><td>바늘처럼 가늘고 잎몸이 없음</td><td>좁고 길지만 잎몸과 잎자루가 있음</td></tr><tr><td>뜬잎의 밑</td><td>둥글거나 조금 파임</td><td>좁아지며 잎자루로 이어짐</td></tr><tr><td>잎자루 끝</td><td>색이 옅은 마디가 있음</td><td>마디가 없음</td></tr><tr><td>주로 사는 곳</td><td>산지의 늪, 북부의 못과 강</td><td>논, 둠벙, 저수지</td></tr></table>
 <p>뜬잎만 보고는 틀리기 쉽습니다. 6월쯤 물속을 들여다보아 가는 물속잎이 남아 있는지 확인하는 것이 가장 확실합니다.</p>
 
 <h2>큰가래의 꽃</h2>

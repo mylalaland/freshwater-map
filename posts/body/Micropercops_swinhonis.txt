@@ -6,7 +6,7 @@
 <p>머리가 크고 몸은 옆으로 조금 납작합니다. 누런 갈색 바탕에 짙은 가로무늬가 여러 개 있고, 눈 밑으로 검은 줄이 하나 내려옵니다. 등지느러미는 앞뒤 두 장이며 꼬리지느러미는 부채처럼 둥급니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="등지느러미 두 장을 편 좀구굴치" src="https://mylalaland.github.io/freshwater-map/posts/img/Micropercops_swinhonis-kr6-spread.jpg" width="1400" height="834"/></figure>
 <p>망둑어와 닮았지만 배를 보면 다릅니다. 망둑어는 배지느러미 두 개가 붙어 빨판이 되었고, 좀구굴치는 두 개가 따로 떨어져 있습니다. 그래서 좀구굴치는 <a href="/2026/12/odontobutis-platycephala.html">동사리</a>, 얼룩동사리와 함께 동사리과에 넣습니다. 바닥에 붙어 있기보다 물풀 사이에 떠서 천천히 헤엄치는 때가 많습니다.</p>
-<table><tr><th>이름</th><th>다 자란 길이</th><th>사는 곳</th></tr><tr><td>좀구굴치</td><td>4~5cm</td><td>물풀이 많은 수로와 저수지</td></tr><tr><td>동사리</td><td>10~15cm</td><td>강과 하천의 돌 밑</td></tr></table>
+<table><tr><th>이름</th><th>다 자란 길이</th><th>사는 곳</th></tr><tr><td>좀구굴치</td><td>4~5cm</td><td>물풀이 많은 수로와 저수지</td></tr><tr><td><a href="/2026/12/odontobutis-platycephala.html">동사리</a></td><td>10~15cm</td><td>강과 하천의 돌 밑</td></tr></table>
 
 <h2>좀구굴치라는 이름과 학명</h2>
 <p>동사리를 구구리나 구굴무치라고 부르는 곳이 있습니다. 구굴치도 여기서 나온 말로 보입니다. 앞에 붙은 좀은 작다는 뜻입니다. 동사리를 닮은 작은 물고기라는 이름입니다. 학명 swinhonis는 영국 사람 로버트 스윈호에서 왔습니다. 스윈호는 19세기 중국에서 외교관으로 일하면서 새와 물고기를 모아 영국에 보낸 사람입니다. 1873년에 귄터가 중국에서 온 표본을 보고 이 이름을 붙였습니다. 새 이름에도 스윈호가 여럿 남아 있습니다.</p>

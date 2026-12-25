@@ -18,7 +18,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌기와 뿔이 있는 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-fruit.jpg" width="330" height="882"/></figure>
 <p>가는 물풀은 잎만 보면 서로 비슷합니다. 열매가 달린 모양을 보면 나눌 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎겨드랑이에 달린 뿔말의 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-ph1.jpg" width="1167" height="1100"/></figure>
-<table><tr><th></th><th>열매가 달리는 모양</th><th>잎이 나는 모양</th></tr><tr><td>뿔말</td><td>잎겨드랑이에 두 개에서 다섯 개, 뿔이 있음</td><td>두세 장이 마주남</td></tr><tr><td>줄말</td><td>긴 자루 끝에 하나씩 달려 우산살처럼 퍼짐</td><td>어긋남</td></tr><tr><td>솔잎가래</td><td>긴 꽃대의 이삭에 층층이 붙음</td><td>어긋남, 밑이 긴 칼집</td></tr><tr><td>나자스말</td><td>잎겨드랑이에 하나, 뿔이 없음</td><td>세 장쯤 모여 나고 톱니가 있음</td></tr></table>
+<table><tr><th></th><th>열매가 달리는 모양</th><th>잎이 나는 모양</th></tr><tr><td>뿔말</td><td>잎겨드랑이에 두 개에서 다섯 개, 뿔이 있음</td><td>두세 장이 마주남</td></tr><tr><td><a href="/2026/10/ruppia-maritima.html">줄말</a></td><td>긴 자루 끝에 하나씩 달려 우산살처럼 퍼짐</td><td>어긋남</td></tr><tr><td><a href="/2026/10/stuckenia-pectinata.html">솔잎가래</a></td><td>긴 꽃대의 이삭에 층층이 붙음</td><td>어긋남, 밑이 긴 칼집</td></tr><tr><td><a href="/2026/11/najas-graminea.html">나자스말</a></td><td>잎겨드랑이에 하나, 뿔이 없음</td><td>세 장쯤 모여 나고 톱니가 있음</td></tr></table>
 
 <h2>뿔말의 씨가 싹트는 조건</h2>
 <p>오스트레일리아에서 뿔말의 씨를 여러 조건에 두고 싹을 틔운 연구가 있습니다. 찬 물에서 싹이 잘 텄고, 미리 추위를 겪게 하면 더 잘 텄습니다. 소금기가 6‰, 바닷물의 6분의 1쯤 되면 싹이 트지 않았습니다. 다 자란 뿔말은 조금 짠 물을 견디지만 씨에서 깨어날 때는 민물에 가까운 물이 필요합니다. 겨울비와 눈 녹은 물로 소금기가 묽어지는 이른 봄이 알맞은 때입니다.</p>

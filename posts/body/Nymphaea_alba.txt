@@ -21,7 +21,7 @@
 <h2>원예 품종이 된 유럽수련</h2>
 <p>19세기 끝 무렵 프랑스의 조제프 라투르 마를리아크가 추위에 강한 수련끼리 꽃가루를 옮겨 분홍색, 노란색, 붉은색 품종을 만들었습니다. 그때까지 유럽의 연못에는 흰 수련뿐이었습니다. 화가 모네가 지베르니의 연못에 심어 그린 수련도 그에게서 산 것이 많습니다. 스웨덴의 학자들은 모네의 붉은 수련이 파예르테른의 핏줄인지를 다룬 논문도 썼습니다.</p>
 <p>우리나라 공원의 수련도 대부분 이런 품종입니다. 꽃이 희다고 모두 유럽수련은 아닙니다. 우리 땅에 저절로 나는 수련은 꽃 지름이 5cm 안팎으로 훨씬 작습니다. 꽃이 손바닥만 하면 심은 수련으로 보면 됩니다.</p>
-<table><tr><th>구분</th><th>유럽수련</th><th>수련(자생)</th></tr><tr><td>꽃 지름</td><td>8~20cm</td><td>5cm 안팎</td></tr><tr><td>잎 지름</td><td>35cm까지</td><td>대개 5~15cm</td></tr><tr><td>꽃이 열리는 때</td><td>낮</td><td>주로 한낮부터 저녁 전</td></tr></table>
+<table><tr><th>구분</th><th>유럽수련</th><th><a href="/2026/11/nymphaea-tetragona.html">수련</a>(자생)</th></tr><tr><td>꽃 지름</td><td>8~20cm</td><td>5cm 안팎</td></tr><tr><td>잎 지름</td><td>35cm까지</td><td>대개 5~15cm</td></tr><tr><td>꽃이 열리는 때</td><td>낮</td><td>주로 한낮부터 저녁 전</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 유럽수련의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_alba-kr6-side.jpg" width="1400" height="980"/></figure>
 
 <h2>유럽수련의 씨</h2>

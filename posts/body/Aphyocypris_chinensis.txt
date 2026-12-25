@@ -10,7 +10,7 @@
 
 <h2>송사리와 구별하기</h2>
 <p>사는 곳과 크기가 비슷해서 한 뜰채에 함께 들기도 합니다. 등지느러미의 자리를 보면 쉽게 알 수 있습니다.</p>
-<table><tr><th></th><th>왜몰개</th><th>송사리</th></tr><tr><th>등지느러미</th><td>몸 가운데쯤</td><td>꼬리 가까이</td></tr><tr><th>꼬리지느러미</th><td>둘로 갈라짐</td><td>끝이 반듯함</td></tr><tr><th>크기</th><td>4~6cm</td><td>3~4cm</td></tr><tr><th>옆구리의 비늘</th><td>크고 반짝임</td><td>빛이 덜함</td></tr></table>
+<table><tr><th></th><th>왜몰개</th><th><a href="/2026/11/oryzias-latipes.html">송사리</a></th></tr><tr><th>등지느러미</th><td>몸 가운데쯤</td><td>꼬리 가까이</td></tr><tr><th>꼬리지느러미</th><td>둘로 갈라짐</td><td>끝이 반듯함</td></tr><tr><th>크기</th><td>4~6cm</td><td>3~4cm</td></tr><tr><th>옆구리의 비늘</th><td>크고 반짝임</td><td>빛이 덜함</td></tr></table>
 <p>이름에 '<a href="/2026/11/squalidus-japonicus.html">몰개</a>'가 들어 있어도 몰개나 <a href="/2026/12/squalidus-gracilis.html">긴몰개</a>와는 다른 무리입니다. 몰개 무리는 입가에 수염이 한 쌍 있고 흐르는 물을 좋아합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속의 왜몰개" src="https://mylalaland.github.io/freshwater-map/posts/img/Aphyocypris_chinensis-kr6-water.jpg" width="1400" height="766"/></figure>
 

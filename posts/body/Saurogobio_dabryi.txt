@@ -22,7 +22,7 @@
 
 <h2>모래무지, 누치와 구별하는 방법</h2>
 <p>한강 하류에서 바닥에 사는 긴 물고기로는 모래무지와 <a href="/2026/12/hemibarbus-labeo.html">누치</a>가 있습니다. 생김새의 차이는 아래와 같습니다.</p>
-<table><tr><th></th><th>두우쟁이</th><th>모래무지</th><th>누치</th></tr><tr><td>몸</td><td>아주 길고 둥긂</td><td>앞이 굵고 뒤가 가늚</td><td>높이가 있고 옆으로 납작함</td></tr><tr><td>옆구리 무늬</td><td>흐린 점이 줄지어 있음</td><td>크고 검은 점이 뚜렷함</td><td>어릴 때만 검은 점</td></tr><tr><td>다 자란 크기</td><td>20cm 안팎</td><td>15~20cm</td><td>50cm 안팎</td></tr></table>
+<table><tr><th></th><th>두우쟁이</th><th><a href="/2026/12/pseudogobio-esocinus.html">모래무지</a></th><th><a href="/2026/12/hemibarbus-labeo.html">누치</a></th></tr><tr><td>몸</td><td>아주 길고 둥긂</td><td>앞이 굵고 뒤가 가늚</td><td>높이가 있고 옆으로 납작함</td></tr><tr><td>옆구리 무늬</td><td>흐린 점이 줄지어 있음</td><td>크고 검은 점이 뚜렷함</td><td>어릴 때만 검은 점</td></tr><tr><td>다 자란 크기</td><td>20cm 안팎</td><td>15~20cm</td><td>50cm 안팎</td></tr></table>
 <p>어린 누치는 두우쟁이와 크기가 비슷해서 함께 잡히면 헷갈립니다. 누치는 등지느러미 앞에 단단한 가시가 있고 두우쟁이에는 이런 가시가 없습니다. 만져 보면 금방 알 수 있습니다.</p>
 
 <h2>두우쟁이 요리</h2>

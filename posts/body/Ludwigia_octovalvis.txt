@@ -19,7 +19,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="둥근 암술머리와 수술 하나" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-pistil.jpg" width="517" height="638"/></figure>
 <p>가운데의 암술은 짧고 굵으며 머리가 둥급니다. 수술은 여덟 개입니다. 꽃가루는 네 알씩 한 덩어리로 붙어 있습니다. 여뀌바늘 무리에서 꽃잎과 수술의 수는 종을 가르는 좋은 기준입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="활짝 핀 털여뀌바늘의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-ph1.jpg" width="1400" height="1050"/></figure>
-<table><tr><th></th><th>털여뀌바늘</th><th>여뀌바늘</th></tr><tr><td>키</td><td>1~2m</td><td>30~60cm</td></tr><tr><td>꽃잎</td><td>네 장</td><td>네 장이나 다섯 장</td></tr><tr><td>수술</td><td>꽃잎 수의 두 배</td><td>꽃잎 수와 같음</td></tr><tr><td>열매</td><td>2~4.5cm, 세로줄 여덟 개</td><td>1.5~3cm</td></tr><tr><td>털</td><td>줄기와 잎에 많음</td><td>거의 없음</td></tr></table>
+<table><tr><th></th><th>털여뀌바늘</th><th><a href="/2026/12/ludwigia-epilobioides.html">여뀌바늘</a></th></tr><tr><td>키</td><td>1~2m</td><td>30~60cm</td></tr><tr><td>꽃잎</td><td>네 장</td><td>네 장이나 다섯 장</td></tr><tr><td>수술</td><td>꽃잎 수의 두 배</td><td>꽃잎 수와 같음</td></tr><tr><td>열매</td><td>2~4.5cm, 세로줄 여덟 개</td><td>1.5~3cm</td></tr><tr><td>털</td><td>줄기와 잎에 많음</td><td>거의 없음</td></tr></table>
 
 <h2>옛 책에 나오는 털여뀌바늘</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="『말라바르 식물지』에 실린 털여뀌바늘" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-draw.jpg" width="1500" height="1126"/></figure>

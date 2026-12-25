@@ -8,7 +8,7 @@
 
 <h2>밀자개와 동자개 구별하기</h2>
 <p>두 물고기는 같은 강에서 함께 잡힙니다. 수염과 무늬를 보면 나눌 수 있습니다.</p>
-<table><tr><th>견준 것</th><th>밀자개</th><th>동자개</th></tr><tr><td>수염</td><td>짧고 가늚</td><td>길어서 눈에 잘 띔</td></tr><tr><td>옆구리</td><td>길게 이어지는 띠와 밝은 줄</td><td>노란 바탕에 끊어진 갈색 무늬</td></tr><tr><td>다 자란 길이</td><td>10~15cm</td><td>15~20cm</td></tr></table>
+<table><tr><th>견준 것</th><th>밀자개</th><th><a href="/2026/12/tachysurus-fulvidraco.html">동자개</a></th></tr><tr><td>수염</td><td>짧고 가늚</td><td>길어서 눈에 잘 띔</td></tr><tr><td>옆구리</td><td>길게 이어지는 띠와 밝은 줄</td><td>노란 바탕에 끊어진 갈색 무늬</td></tr><tr><td>다 자란 길이</td><td>10~15cm</td><td>15~20cm</td></tr></table>
 <p>빠가사리라고 부르는 물고기에는 동자개와 <a href="/2026/12/pseudobagrus-koreanus.html">눈동자개</a>뿐 아니라 밀자개도 섞여 있습니다. 하류의 어부가 잡은 작은 빠가사리 가운데 몸빛이 옅은 것이 있으면 수염부터 보면 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="밀자개를 문 가마우지" src="https://mylalaland.github.io/freshwater-map/posts/img/Tachysurus_nitidus-kr6-bird.jpg" width="1294" height="1100"/></figure>
 

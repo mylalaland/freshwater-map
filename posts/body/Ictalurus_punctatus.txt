@@ -9,8 +9,8 @@
 <p>등지느러미와 가슴지느러미의 맨 앞에는 단단한 가시가 있습니다. 손으로 잡을 때 가장 많이 다치는 곳입니다. 놀라면 가시를 세워 고정하므로 큰 새나 물고기도 쉽게 삼키지 못합니다.</p>
 
 <h2>메기, 동자개와 구별하기</h2>
-<table><tr><th></th><th>찬넬동자개</th><th>메기</th><th><a href="/2026/12/tachysurus-fulvidraco.html">동자개</a></th></tr><tr><td>꼬리지느러미</td><td>깊게 갈라짐</td><td>끝이 거의 곧음</td><td>깊게 갈라짐</td></tr><tr><td>등지느러미</td><td>뾰족하게 섬, 가시 있음</td><td>아주 작음, 가시 없음</td><td>뾰족하게 섬, 가시 있음</td></tr><tr><td>기름지느러미</td><td>있음</td><td>없음</td><td>있음</td></tr><tr><td>몸의 무늬</td><td>작은 검은 점</td><td>구름 같은 얼룩</td><td>누런 바탕에 큰 갈색 무늬</td></tr><tr><td>수염</td><td>네 쌍</td><td>두 쌍</td><td>네 쌍</td></tr></table>
-<p>어린 것은 동자개와 닮았습니다. 동자개는 몸에 누런 무늬가 있고 30cm를 넘는 일이 드뭅니다. 30cm가 넘고 몸이 푸른 잿빛이면 찬넬동자개를 떠올려 볼 만합니다.</p>
+<table><tr><th></th><th>찬넬동자개</th><th><a href="/2026/11/silurus-asotus.html">메기</a></th><th><a href="/2026/12/tachysurus-fulvidraco.html">동자개</a></th></tr><tr><td>꼬리지느러미</td><td>깊게 갈라짐</td><td>끝이 거의 곧음</td><td>깊게 갈라짐</td></tr><tr><td>등지느러미</td><td>뾰족하게 섬, 가시 있음</td><td>아주 작음, 가시 없음</td><td>뾰족하게 섬, 가시 있음</td></tr><tr><td>기름지느러미</td><td>있음</td><td>없음</td><td>있음</td></tr><tr><td>몸의 무늬</td><td>작은 검은 점</td><td>구름 같은 얼룩</td><td>누런 바탕에 큰 갈색 무늬</td></tr><tr><td>수염</td><td>네 쌍</td><td>두 쌍</td><td>네 쌍</td></tr></table>
+<p>어린 것은 <a href="/2026/12/tachysurus-fulvidraco.html">동자개</a>와 닮았습니다. 동자개는 몸에 누런 무늬가 있고 30cm를 넘는 일이 드뭅니다. 30cm가 넘고 몸이 푸른 잿빛이면 찬넬동자개를 떠올려 볼 만합니다.</p>
 
 <h2>온몸으로 맛을 보는 물고기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="뜰채에 담긴 큰 찬넬동자개" src="https://mylalaland.github.io/freshwater-map/posts/img/Ictalurus_punctatus-kr6-net.jpg" width="1210" height="1100"/></figure>

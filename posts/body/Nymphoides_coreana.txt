@@ -10,7 +10,7 @@
 <h2>어리연꽃, 노랑어리연꽃과 다른 점</h2>
 <p>우리나라의 어리연꽃속에는 세 종이 있습니다. 잎만 보면 비슷하지만 꽃의 색과 크기로 구별할 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="골풀 사이에 뜬 애기어리연의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_coreana-kr6-whole.jpg" width="1400" height="1050"/></figure>
-<table><tr><th></th><th>애기어리연</th><th>어리연꽃</th><th><a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a></th></tr><tr><td>꽃 색</td><td>흰색</td><td>흰색, 가운데 노란색</td><td>노란색</td></tr><tr><td>꽃 지름</td><td>1cm쯤</td><td>1.5~2cm</td><td>3~4cm</td></tr><tr><td>꽃잎의 털</td><td>가장자리에만 짧게</td><td>안쪽까지 길고 빽빽함</td><td>가장자리가 잘게 갈라짐</td></tr><tr><td>잎 길이</td><td>2~6cm</td><td>7~20cm</td><td>5~10cm</td></tr></table>
+<table><tr><th></th><th>애기어리연</th><th><a href="/2026/12/nymphoides-indica.html">어리연꽃</a></th><th><a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a></th></tr><tr><td>꽃 색</td><td>흰색</td><td>흰색, 가운데 노란색</td><td>노란색</td></tr><tr><td>꽃 지름</td><td>1cm쯤</td><td>1.5~2cm</td><td>3~4cm</td></tr><tr><td>꽃잎의 털</td><td>가장자리에만 짧게</td><td>안쪽까지 길고 빽빽함</td><td>가장자리가 잘게 갈라짐</td></tr><tr><td>잎 길이</td><td>2~6cm</td><td>7~20cm</td><td>5~10cm</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="크기가 다른 잎이 모인 수면" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphoides_coreana-kr6-leaves.jpg" width="1174" height="1100"/></figure>
 
 <h2>애기어리연의 꽃</h2>

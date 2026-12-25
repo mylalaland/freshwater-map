@@ -11,7 +11,7 @@
 <h2>왜개연꽃의 잎</h2>
 <p>물에 뜨는 잎은 넓은 달걀 모양이고 길이 5~13cm입니다. 밑이 깊게 갈라졌고 윗면은 반들거립니다. 물속에는 얇고 쭈글쭈글한 둥근 잎이 따로 있습니다. 물속 잎은 겨울에도 남는 일이 많습니다. 물이 얕아지면 뜨는 잎이 물 밖으로 비스듬히 서기도 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="반들거리는 왜개연꽃의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Nuphar_pumila-kr6-leaf.jpg" width="619" height="1100"/></figure>
-<table><tr><th>구분</th><th>왜개연꽃</th><th>개연꽃</th></tr><tr><td>잎</td><td>대부분 물 위에 뜸</td><td>물 위로 곧게 섬</td></tr><tr><td>잎 길이</td><td>5~13cm</td><td>20~30cm</td></tr><tr><td>꽃 지름</td><td>1~4.5cm</td><td>5cm 안팎</td></tr></table>
+<table><tr><th>구분</th><th>왜개연꽃</th><th><a href="/2026/11/nuphar-japonica.html">개연꽃</a></th></tr><tr><td>잎</td><td>대부분 물 위에 뜸</td><td>물 위로 곧게 섬</td></tr><tr><td>잎 길이</td><td>5~13cm</td><td>20~30cm</td></tr><tr><td>꽃 지름</td><td>1~4.5cm</td><td>5cm 안팎</td></tr></table>
 <p>바닥에는 길이 20~70cm의 굵은 뿌리줄기가 누워 있습니다. 개연꽃 종류의 흰 뿌리줄기는 잘라 말리면 마디 자국이 뼈처럼 보입니다. 일본에서 이 무리를 강뼈라는 뜻의 이름으로 부르고, 한방에서 약재로 쓸 때 천골이라고 하는 것은 이 모습 때문입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="못을 덮은 왜개연꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Nuphar_pumila-kr6-whole.jpg" width="1400" height="1029"/></figure>
 

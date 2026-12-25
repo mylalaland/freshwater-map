@@ -13,7 +13,7 @@
 
 <h2>눈불개와 숭어, 초어 구별하기</h2>
 <p>강 하류에서는 몸이 둥근 세 물고기를 헷갈리기 쉽습니다.</p>
-<table><tr><th>이름</th><th>눈</th><th>등지느러미</th><th>비늘의 검은 점</th></tr><tr><td>눈불개</td><td>위쪽이 붉음</td><td>한 장</td><td>있음</td></tr><tr><td>숭어</td><td>붉지 않음</td><td>앞뒤로 두 장</td><td>없음</td></tr><tr><td>초어</td><td>붉지 않음</td><td>한 장</td><td>없음. 비늘 가장자리만 어두움</td></tr></table>
+<table><tr><th>이름</th><th>눈</th><th>등지느러미</th><th>비늘의 검은 점</th></tr><tr><td>눈불개</td><td>위쪽이 붉음</td><td>한 장</td><td>있음</td></tr><tr><td>숭어</td><td>붉지 않음</td><td>앞뒤로 두 장</td><td>없음</td></tr><tr><td><a href="/2026/09/ctenopharyngodon-idella.html">초어</a></td><td>붉지 않음</td><td>한 장</td><td>없음. 비늘 가장자리만 어두움</td></tr></table>
 <p>등지느러미를 먼저 세면 숭어가 빠지고, 눈과 비늘을 보면 초어와 나눌 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비늘의 점이 줄지어 보이는 눈불개" src="https://mylalaland.github.io/freshwater-map/posts/img/Squaliobarbus_curriculus-kr6-hang.jpg" width="611" height="1100"/></figure>
 
