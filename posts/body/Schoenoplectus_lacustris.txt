@@ -5,6 +5,7 @@
 <h2>유럽큰고랭이의 줄기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="구멍이 보이는 줄기의 단면" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_lacustris-kr6-stem.jpg" width="359" height="1139"/></figure>
 <p>줄기는 높이 1~3m이고 큰 것은 4m 가까이 자랍니다. 굵기는 위쪽이 0.3~1.5cm, 밑동은 5cm까지 됩니다. 겉이 매끈하고 짙은 녹색이며 마디가 없습니다. 자른 자리를 보면 작은 구멍이 가득합니다. 이 구멍으로 공기가 뿌리까지 내려갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살에 누운 물속잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_lacustris-kr6-ph3.jpg" width="1400" height="1050"/></figure>
 <p>잎은 대부분 줄기 밑을 감싼 갈색 껍질로 줄어들었습니다. 그런데 물속에서는 띠처럼 긴 잎을 따로 내기도 합니다. 길이가 80cm를 넘고 1.5m까지 자란 것도 있습니다. 흐르는 물에서 이 잎이 길게 나부끼면 전혀 다른 물풀처럼 보입니다.</p>
 
 <h2>유럽큰고랭이의 꽃이삭</h2>
@@ -12,6 +13,7 @@
 <p>꽃은 줄기 끝 바로 아래에서 핍니다. 가지가 우산살처럼 갈라지고, 가지 끝마다 길이 6~15mm의 이삭이 달립니다. 많을 때는 이삭이 백 개가 넘습니다. 이삭 위로 솟은 뾰족한 부분은 줄기가 이어진 것처럼 보이지만 꽃을 받치는 잎입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="비늘 조각과 씨방, 밑의 털, 익은 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_lacustris-kr6-fruit.jpg" width="900" height="290"/></figure>
 <p>비늘 조각 하나를 들추면 수술 세 개와 암술 하나가 있습니다. 씨방 밑에는 거친 털이 네 개에서 여섯 개 있고, 털에는 아래로 향한 작은 가시가 있습니다. 열매는 3mm가 안 되는 작은 알갱이입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 핀 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_lacustris-kr6-ph2.jpg" width="1400" height="933"/></figure>
 
 <h2>큰고랭이와 구별하기</h2>
 <table><tr><th></th><th>유럽큰고랭이</th><th>큰고랭이</th></tr><tr><td>키</td><td>1~3.5m</td><td>0.8~2m</td></tr><tr><td>줄기의 색</td><td>짙은 녹색</td><td>흰빛이 도는 회녹색</td></tr><tr><td>암술머리</td><td>대개 세 갈래</td><td>두 갈래</td></tr></table>
@@ -21,6 +23,7 @@
 <h2>유럽큰고랭이가 자라는 곳</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="굵은 뿌리줄기에서 올라온 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_lacustris-kr6-root.jpg" width="684" height="1266"/></figure>
 <p>유럽큰고랭이는 <a href="/2026/12/phragmites-australis.html">갈대</a>보다 깊은 곳까지 들어가 무리의 맨 앞에 서는 일이 많습니다. 0.3~1.5m 깊이에서 잘 자라고 더 깊은 곳에서도 삽니다. 진흙 속의 굵은 뿌리줄기가 옆으로 뻗으며 줄기를 한 줄로 올립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="호숫가를 채운 유럽큰고랭이" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_lacustris-kr6-ph1.jpg" width="1400" height="933"/></figure>
 <p>하지만 파도가 센 곳에는 살지 못합니다. 네덜란드의 1996년 실험에서 깊이 0.5m의 물에 갈대와 유럽큰고랭이를 심고 인공 파도를 보냈습니다. 유럽큰고랭이 쪽은 줄기의 키와 수가 크게 줄었습니다. 줄기의 단단하기를 재니 갈대는 4.93기가파스칼, 유럽큰고랭이는 0.25기가파스칼로 스무 배 차이가 났습니다. 바람이 잔잔한 만에는 유럽큰고랭이가, 물결이 치는 기슭에는 갈대가 남는 까닭을 여기에서 알 수 있습니다.</p>
 
 <h2>유럽큰고랭이의 쓰임새</h2>

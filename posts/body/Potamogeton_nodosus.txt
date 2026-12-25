@@ -6,6 +6,7 @@
 <p>물에 뜬 잎은 길이 10~15cm, 너비 4cm쯤입니다. 큰 것은 25cm까지 자랍니다. 두껍고 매끈하며 긴 타원 모양입니다. 물속의 잎은 더 좁고 얇아서 빛이 비칩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="긴 잎자루로 줄기에 붙은 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_nodosus-kr6-leaf.jpg" width="664" height="900"/></figure>
 <p>가래 무리의 물속잎은 자루가 없거나 짧은 종이 많습니다. 긴잎가래는 물속잎의 자루가 5~13cm나 됩니다. 북미의 가래 무리 가운데서 가장 깁니다. 물에 뜬 잎이 아직 나오지 않은 봄에도 이 자루를 보고 알아볼 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 긴잎가래의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_nodosus-kr6-ph1.jpg" width="1375" height="1100"/></figure>
 <p>줄기는 1~3m로 길고 가지를 적게 칩니다. 땅속줄기가 자갈과 모래 속을 기면서 마디마다 뿌리와 새 줄기를 냅니다. 이름의 노도수스는 마디가 많다는 뜻입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="땅속줄기와 잎, 이삭을 나누어 그린 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_nodosus-kr6-draw.jpg" width="1074" height="1500"/></figure>
 
@@ -25,11 +26,13 @@
 
 <h2>뜬 잎과 물속잎의 차이</h2>
 <p>한 포기에 달린 잎이라도 뜬 잎과 물속잎은 하는 일이 다릅니다. 뜬 잎은 공기와 닿아 센 볕을 받고, 물속잎은 약한 빛에서 삽니다. 인도 델리대학교의 연구자들은 이 차이를 보려고 긴잎가래를 길러 여러 가지 실험을 했습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물낯에 뜬 잎과 물에 잠긴 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_nodosus-kr6-ph3.jpg" width="1400" height="998"/></figure>
 <p>2017년에 나온 논문에서는 두 잎을 은이 녹은 물에 하루 동안 담갔습니다. 맑던 물이 갈색으로 변했습니다. 잎이 해로운 은 이온을 아주 작은 은 알갱이로 바꾼 것입니다. 물속의 중금속을 식물이 어떻게 견디는지 알아보는 데 이 물풀이 쓰인 예입니다.</p>
 <p>땅속에 생기는 굵은 덩이는 물새의 먹이가 됩니다. 강바닥이 자갈이나 모래여도 뿌리를 내려서 흐르는 물에서도 잘 자랍니다.</p>
 
 <h2>우리나라의 긴잎가래</h2>
 <p>민물고기 분포 지도에는 52건이 있습니다. 2004년에서 2018년 사이의 하천 조사가 36건으로 가장 많습니다. 영동 심천의 금강, 영월과 제천의 평창강, 합천 황강, 창녕 토평천에서 여러 번 적혔습니다. 2019년에는 심천에서 표본도 만들었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살을 따라 누운 긴잎가래" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_nodosus-kr6-ph2.jpg" width="1031" height="1100"/></figure>
 <p>옛 표본은 1901년부터 있습니다. 평양의 대동강 가에서 1902년과 1906년에, 광릉에서 1912년에, 이리와 수원에서 1913년과 1915년에 모았습니다. 1912년에는 제주도 서귀포 토평에서도 한 점을 얻었습니다.</p>
 <p>이 가운데 얼마나 정말 긴잎가래인지는 더 살펴야 합니다. 국제 식물 이름 자료에는 2014년 우리나라 식물 목록의 노도수스를 대가래에 넣은 항목이 있습니다. 가래와 대가래, 긴잎가래에 저마다의 잡종까지 있어 이름이 자주 뒤바뀌었습니다. 이삭이 달린 표본부터 암술과 유전자를 다시 보면 풀릴 문제입니다.</p>
 <p>강가에서 찾는다면 8월의 여울 아래, 물이 무릎 깊이로 느려지는 자리가 알맞습니다. 손바닥보다 긴 잎이 물살 방향으로 나란히 누워 있으면 이삭을 살펴보십시오. 꽃 한 송이에 암술 네 개가 십자로 모여 있고 뜬 잎까지 있으면 긴잎가래일 가능성이 높습니다.</p>

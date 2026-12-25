@@ -6,11 +6,13 @@
 <p>줄기는 높이 50~100cm로 곧게 섭니다. 큰 것은 어른 가슴 높이까지 자랍니다. 줄기에 마디가 없고 겉이 매끈합니다. 잎은 거의 눈에 띄지 않습니다. 줄기 밑동을 잎집 두세 개가 감싸고, 맨 위의 잎집 끝에만 몇 센티미터짜리 잎이 달립니다. 광합성은 초록색 줄기가 맡습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="세모난 줄기의 단면과 밑동을 감싼 잎집" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_triqueter-kr6-stem.jpg" width="396" height="1500"/></figure>
 <p>단면을 보면 스펀지처럼 구멍이 많습니다. 이 구멍으로 공기가 내려가 물에 잠긴 진흙 속의 뿌리가 숨을 쉽니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자른 자리가 세모난 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_triqueter-kr6-ph2.jpg" width="1247" height="1100"/></figure>
 <p>학명의 triqueter는 모서리가 셋이라는 뜻이고, 우리말 이름도 줄기 모양에서 왔습니다. 일본에서는 세모난 골풀, 중국에서는 세모난 파라고 부릅니다.</p>
 
 <h2>줄기 옆에 달리는 꽃이삭</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈색 꽃이삭이 달린 세모고랭이 줄기 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_triqueter-kr6-draw.jpg" width="487" height="1500"/></figure>
 <p>여름부터 가을까지 갈색 꽃이삭이 줄기 옆에 붙은 것처럼 달립니다. 사실은 줄기의 끝에 달린 것입니다. 이삭 밑에서 나온 잎이 줄기와 똑같이 세모나고 곧게 서 있어서 줄기가 이어지는 듯 보입니다. 이 잎을 꽃싸개잎이라고 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 옆에 달린 갈색 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_triqueter-kr6-ph3.jpg" width="1100" height="1100"/></figure>
 <p>작은 이삭은 길이 6~12mm의 긴 달걀 모양입니다. 자루가 없는 것과 길이가 몇 센티미터인 자루에 달린 것이 섞여 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수술 세 개와 암술, 비늘 조각에 싸인 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_triqueter-kr6-detail.jpg" width="577" height="1106"/></figure>
 <p>꽃에는 꽃잎이 없습니다. 비늘 조각 하나에 수술 세 개와 암술 한 개가 들어 있고, 암술머리는 두 갈래입니다. 꽃잎 대신 가시 같은 털이 열매를 둘러쌉니다. 털에는 아래쪽으로 난 잔가시가 있습니다. 꽃가루는 바람이 옮깁니다. 열매는 길이 2~3mm이고 익으면 갈색으로 반들거립니다.</p>
@@ -26,6 +28,7 @@
 
 <h2>세모고랭이가 자라는 시기</h2>
 <p>낙동강 하구의 갯벌에서 달마다 세모고랭이를 캐서 무게를 잰 연구가 2006년에 나왔습니다. 4월에 덩이에서 새 줄기가 나왔고 8월까지 빠르게 자랐습니다. 다 자란 줄기는 60cm, 뿌리는 9.4cm였습니다. 7~8월에는 말린 무게가 1제곱미터에 186g으로 한 해 가운데 가장 무거웠습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 무리 지은 세모고랭이" src="https://mylalaland.github.io/freshwater-map/posts/img/Schoenoplectus_triqueter-kr6-ph1.jpg" width="1400" height="1050"/></figure>
 <p>10월이면 줄기가 땅 위에서 사라집니다. 죽은 줄기는 갯벌에 묻혀 겨우내 천천히 썩으면서 갯벌 생물의 먹이가 됩니다. 뿌리와 덩이의 무게는 겨울에도 줄지 않았습니다.</p>
 <p>이 풀은 소금기를 잘 견딥니다. 소금기가 2퍼밀인 물에서는 민물에서보다 줄기가 오히려 21% 더 컸습니다. 10퍼밀이 되면 눈에 띄게 작아집니다. 바닷물의 소금기는 35퍼밀쯤입니다. 강물이 바닷물을 묽게 하는 강어귀가 세모고랭이에게 알맞은 까닭입니다.</p>
 

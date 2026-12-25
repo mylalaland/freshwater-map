@@ -6,6 +6,7 @@
 <p>줄기는 실처럼 가늘고 물속에서 옆으로 뻗습니다. 잎은 길이 1cm 안팎이며 여러 번 갈라집니다. 갈래는 납작하고 끝이 뾰족합니다. 벌레잡이주머니는 2mm를 잘 넘지 않습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="초록 줄기와 바닥으로 내려간 흰 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-habit.jpg" width="876" height="667"/></figure>
 <p>줄기는 두 가지가 납니다. 초록 줄기는 물에 떠서 볕을 받고, 색이 없는 줄기는 바닥으로 내려가 포기를 붙잡아 둡니다. <a href="/2026/10/utricularia-intermedia.html">개통발</a>과 닮은 점입니다. 다만 개통발은 주머니가 흰 줄기에 몰려 있고, 좀통발은 두 줄기 모두에 주머니가 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="벌레잡이주머니가 달린 가는 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-ph2.jpg" width="1400" height="933"/></figure>
 <p>주머니는 물벼룩보다 작은 동물을 빨아들입니다. 문 앞의 털에 무엇이 닿으면 문이 안쪽으로 열리고, 눌려 있던 벽이 펴지면서 물이 밀려듭니다. 문이 닫히면 주머니는 다시 물을 퍼내고 다음 먹이를 기다립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가는 잎 갈래에 달린 주머니" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-trap.jpg" width="900" height="675"/></figure>
 
@@ -13,6 +14,7 @@
 <p>6월부터 9월 사이에 물 위로 8cm쯤 되는 꽃줄기가 섭니다. 꽃은 두 송이에서 여섯 송이까지 달립니다. 길이는 7mm쯤으로 통발의 절반입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위와 옆에서 본 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-flower.jpg" width="972" height="800"/></figure>
 <p>아랫입술은 길쭉하고 가장자리가 아래로 말려 있습니다. 뒤쪽의 꿀주머니는 아주 짧고 뭉툭해서 없는 것처럼 보입니다. 통발과 <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a>, 개통발은 꿀주머니가 길게 튀어나옵니다. 꽃이 피었다면 이것만으로도 가릴 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옅은 노란색의 좀통발 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-ph1.jpg" width="1400" height="1001"/></figure>
 <table><tr><th></th><th>좀통발</th><th>참통발</th><th><a href="/2026/10/utricularia-bifida.html">땅귀개</a></th></tr><tr><td>꽃</td><td>연노란색, 7mm쯤</td><td>진한 노란색, 1.5cm쯤</td><td>노란색, 1cm가 안 됨</td></tr><tr><td>꿀주머니</td><td>짧고 뭉툭함</td><td>또렷하게 튀어나옴</td><td>아래로 뾰족함</td></tr><tr><td>몸</td><td>얕은 물속에 뜨거나 바닥에 붙음</td><td>물에 뜸</td><td>젖은 땅에 붙음</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 줄기를 그린 옛 도감의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-draw.jpg" width="934" height="1500"/></figure>
 <p>꽃은 해마다 피는 것이 아니고 피는 양도 들쭉날쭉합니다. 스코틀랜드처럼 서늘한 곳에서 더 자주 핍니다.</p>
@@ -23,6 +25,7 @@
 
 <h2>유럽에서 줄어든 좀통발</h2>
 <p>영국과 아일랜드에서는 남쪽과 동쪽의 여러 지역에서 좀통발이 사라졌습니다. 낮은 땅의 이탄 늪을 말려 농사를 짓거나 이탄을 파낸 것이 가장 큰 까닭입니다. 비료와 매연에서 나온 질소가 물에 녹아들면 말무리가 늘어 좀통발을 덮습니다. 늪을 내버려 두어 나무가 자라면 그늘이 져서 또 줄어듭니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="습지에 무리 지어 핀 좀통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_minor-kr6-ph3.jpg" width="1400" height="933"/></figure>
 <p>눈에 잘 띄지 않아 실제보다 적게 기록된다는 지적도 있습니다. 꽃이 없으면 물속의 가는 풀 한 가닥이라 식물을 조사하는 사람도 지나치기 쉽습니다.</p>
 <p>학명의 미노르(minor)는 더 작다는 뜻입니다. 린네가 1753년에 통발속의 이름을 정할 때, 큰 통발에는 흔하다는 뜻의 이름을 주고 이 종에는 작다는 뜻의 이름을 주었습니다. 속 이름 우트리쿨라리아는 작은 가죽 주머니라는 라틴말에서 왔습니다.</p>
 

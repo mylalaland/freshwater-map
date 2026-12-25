@@ -8,6 +8,7 @@
 <p>잎의 밑동은 넓어져 줄기를 감쌉니다. 이 부분을 잎집이라고 합니다. 가는가지나자스말의 잎집은 위쪽이 반듯하게 잘린 모양이고 가장자리에도 잔 톱니가 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="가지가 빽빽하게 갈라진 가는가지나자스말 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-draw.jpg" width="900" height="877"/></figure>
 <p>속 이름 Najas는 그리스 신화에 나오는 물의 요정 나이아스에서 왔습니다. 우리말 이름 <a href="/2026/11/najas-graminea.html">나자스말</a>도 이 학명을 그대로 읽은 것입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈고리처럼 휜 가는가지나자스말의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph1.jpg" width="1055" height="1100"/></figure>
 
 <h2>우리나라의 나자스말 종류</h2>
 <p>오랫동안 우리나라에는 나자스말 무리가 세 종만 있는 것으로 알았습니다. 2009년에 표본을 다시 살피면서 동아나자스말과 큰톱니나자스말이 새로 확인되었고, <a href="/2026/10/najas-gracillima.html">실나자스말</a>까지 모두 여섯 종이 되었습니다.</p>
@@ -26,6 +27,7 @@
 
 <h2>씨와 줄기 조각으로 퍼지는 방법</h2>
 <p>씨는 길이가 2~3mm인 긴 타원 모양입니다. 겉에 가로로 넓은 그물눈이 사다리처럼 줄지어 있습니다. 한 줄에 그물눈이 60개가 넘어 실나자스말의 세 배쯤 됩니다. 씨 하나로도 종을 가늠할 수 있는 드문 물풀입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에서 건진 줄기 끝" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph2.jpg" width="1357" height="1100"/></figure>
 <p>가을이 되면 포기는 죽고 씨가 바닥에 남아 이듬해 싹이 틉니다. 여름 동안에는 부러진 줄기도 새 포기가 됩니다. 물결에 끊긴 가지가 씨를 단 채 떠내려가면 새 자리에 씨까지 함께 옮겨 갑니다.</p>
 
 <h2>북아메리카와 일본의 가는가지나자스말</h2>
@@ -34,5 +36,6 @@
 
 <h2>우리나라에서 자라는 곳</h2>
 <p>기록은 많지 않지만 전국에 흩어져 있습니다. 한강 위쪽의 골지천과 조양강, 평창강, 금강 물줄기의 보청천과 봉황천, 낙동강과 형산강, 담양 하천 습지에서 확인되었습니다. 1910년대에는 북한 강원도의 장전과 온정리, 서울 청량리에서도 채집되었습니다. 큰 못뿐 아니라 물살이 느려지는 보 위쪽과 하천의 웅덩이에서도 자랍니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속을 채운 가는가지나자스말" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph3.jpg" width="1400" height="1050"/></figure>
 <p><a href="/p/freshwater-map.html#sp=Najas_minor">가는가지나자스말이 자라는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">우리나라 나자스말 무리의 구별(2009, 2012)과 미국 오하이오주의 나자스말 변화(1971)를 다룬 논문을 읽고 썼습니다.</p>

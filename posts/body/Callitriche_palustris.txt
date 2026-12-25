@@ -9,6 +9,7 @@
 
 <h2>물속의 잎과 물 밖의 잎</h2>
 <p>물별이끼는 물에 잠겨도, 물이 빠진 진흙에서도 삽니다. 대신 자리에 따라 잎의 모양이 달라집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 별처럼 뜬 물별이끼의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Callitriche_palustris-kr6-ph1.jpg" width="860" height="1100"/></figure>
 <table><tr><th></th><th>물 밖의 잎</th><th>물속의 잎</th></tr><tr><td>모양</td><td>달걀 모양</td><td>좁고 긴 리본 모양</td></tr><tr><td>잎맥</td><td>대부분 세 줄</td><td>대부분 한 줄</td></tr><tr><td>두께</td><td>두꺼움</td><td>얇음</td></tr><tr><td>숨구멍</td><td>많음</td><td>아주 드묾</td></tr></table>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물이 얕은 곳과 진흙에서 짧게 자란 물별이끼" src="https://mylalaland.github.io/freshwater-map/posts/img/Callitriche_palustris-kr6-forms.jpg" width="488" height="1096"/></figure>
 <p>2020년에 일본 연구자들이 나가노현에서 캔 한 포기를 여러 개로 나누어 길렀습니다. 유전자가 같은 줄기를 공기 중과 물속에 따로 심었더니 새로 난 가지에서 서로 다른 잎이 나왔습니다. 잎맥을 세어 보니 물 밖의 잎은 184장 가운데 176장이 세 줄이었고, 물속의 잎은 146장 가운데 130장이 한 줄이었습니다.</p>
@@ -28,10 +29,12 @@
 <h2>물별이끼의 열매</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="네 조각으로 나뉘는 물별이끼의 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Callitriche_palustris-kr6-fruit.jpg" width="398" height="532"/></figure>
 <p>열매는 길이와 너비가 1mm 안팎입니다. 익으면 네 조각으로 갈라지고 조각마다 씨가 하나씩 들어 있습니다. 조각의 위쪽 가장자리에는 좁은 날개가 있습니다. 날개의 너비와 열매의 모양은 비슷한 종을 가르는 기준이 됩니다. 일본에는 열매가 더 둥글고 날개가 가장자리를 빙 두른 외국 종이 들어와 자랍니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎겨드랑이에 열매가 달린 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Callitriche_palustris-kr6-ph3.jpg" width="917" height="1100"/></figure>
 <p>연구실에서 씨를 민물에 담그면 싹이 텄고, 싹이 튼 지 두 달 만에 첫 열매가 익었습니다. 논에 물이 들어와 있는 동안 한살이를 마치기에 넉넉한 속도입니다.</p>
 
 <h2>우리나라에서 자라는 곳</h2>
 <p>물별이끼는 북반구에 널리 퍼져 있습니다. 우리나라에서는 창녕 우포늪과 토평천, 합천 정양늪, 함안 질날늪, 태안 두웅습지, 고창 인천강 하구에서 자랍니다. 과천의 갈현천이나 성남의 운중천처럼 도시 가까운 하천에도 기록이 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="진흙 위를 기며 자라는 물별이끼" src="https://mylalaland.github.io/freshwater-map/posts/img/Callitriche_palustris-kr6-ph2.jpg" width="1400" height="1050"/></figure>
 <p>옛 표본도 많습니다. 1890년대에 압록강 가와 함경도의 허천강 둘레에서 채집되었고, 1900년대에는 제주의 논에서 채집한 표본에 라틴어로 논에서 땄다는 쪽지가 붙었습니다. 백 년이 넘은 지금도 얕은 물이 고인 논과 도랑이 이 풀을 만나기 좋은 곳입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Callitriche_palustris">물별이끼가 자라는 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">물별이끼의 잎 모양(2020), 별이끼 무리의 꽃가루받이(1994)를 다룬 논문과 미카와의 식물 관찰 자료를 읽고 썼습니다.</p>

@@ -11,12 +11,14 @@
 <p>꽃은 한여름에 핍니다. 꽃줄기에 옅은 노란색의 둥근 꽃송이가 띄엄띄엄 달려서 실에 구슬을 꿴 것처럼 보입니다. 맨 위에는 수꽃 송이가 대개 하나 있고, 그 아래에 암꽃 송이가 두 개에서 네 개 있습니다. 수꽃 송이는 바로 아래의 암꽃 송이와 붙어 있어 언뜻 하나로 보입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수꽃 송이를 펼친 모습과 수술 세 개" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-flower.jpg" width="900" height="647"/></figure>
 <p>수꽃 송이에는 꽃 여러 송이가 뭉쳐 있습니다. 꽃 하나는 수술 두세 개와 얇은 비늘 조각으로 되어 있습니다. 꽃잎이 없고 꽃가루는 바람이 옮깁니다. 비늘 조각은 주걱처럼 끝이 넓습니다. 옛 도감의 확대 그림에는 수술대가 꽃밥보다 훨씬 길게 그려져 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 잎과 둥근 꽃송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-ph1.jpg" width="1400" height="993"/></figure>
 
 <h2>좁은잎흑삼릉의 열매</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매가 익은 두 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-heads.jpg" width="665" height="900"/></figure>
 <p>열매를 보면 좁은잎흑삼릉을 확실하게 알 수 있습니다. 흑삼릉 무리의 열매는 대부분 끝에 뾰족한 부리가 있습니다. 암술대가 남아 굳은 것입니다. 좁은잎흑삼릉의 열매에는 부리가 없고, 검은 암술머리가 열매 끝에 바로 붙어 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="부리가 없는 열매와 밑의 비늘 조각" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-fruit.jpg" width="737" height="900"/></figure>
 <p>열매 한 알은 길이 2~5mm이고 누런 갈색입니다. 송이 전체도 가시가 덜 뾰족해서 다른 흑삼릉보다 둥글둥글합니다. 열매가 익기 전이라면 암꽃의 암술머리가 짧은지를 봅니다. 길이가 0.5mm도 되지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가 진흙에 놓인 열매 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-ph2.jpg" width="1400" height="933"/></figure>
 <table><tr><th></th><th>좁은잎흑삼릉</th><th>흑삼릉</th></tr><tr><td>키</td><td>10~40cm</td><td>1m 안팎</td></tr><tr><td>잎</td><td>너비 2~4mm, 물에 뜸</td><td>곧게 서고 뒷면이 튀어나옴</td></tr><tr><td>꽃줄기</td><td>가지가 없음</td><td>가지를 침</td></tr><tr><td>열매 끝</td><td>부리가 없음</td><td>뾰족한 부리가 있음</td></tr></table>
 
 <h2>좁은잎흑삼릉의 학명</h2>
@@ -26,6 +28,7 @@
 
 <h2>좁은잎흑삼릉이 자라는 곳</h2>
 <p>북유럽의 라플란드와 시베리아, 알래스카, 캐나다, 그린란드처럼 북극을 둘러싼 땅에 널리 삽니다. 양분이 적고 맑으며 물살이 없는 얕은 못을 좋아합니다. 아시아에서는 사할린과 쿠릴 열도, 일본 북쪽으로 내려오고 한반도의 북부가 남쪽 끝에 가깝습니다. 일본 이름은 쿠릴 열도의 흑삼릉이라는 뜻의 지시마미쿠리입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="북쪽 호수에 떠 있는 좁은잎흑삼릉" src="https://mylalaland.github.io/freshwater-map/posts/img/Sparganium_hyperboreum-kr6-ph3.jpg" width="1400" height="945"/></figure>
 <p>지도에는 여섯 건이 있습니다. 세 건은 옛 표본입니다. 1930년 8월과 1937년 8월에 함경북도의 대택에서, 1940년 9월에 장지에서 채집했습니다. 둘 다 백두산 동쪽 높은 땅에 있는 늪입니다. 물이끼가 쌓인 늪과 못이 이어져 있어 북쪽 식물이 많이 남은 곳입니다.</p>
 <p>나머지 세 건은 2022년 경북의 금호강과 자호천에서 한 수생태 조사입니다. 여름에 물이 뜨거워지는 낮은 지대의 하천이라 북극의 못과는 환경이 전혀 다릅니다. 금호강 둘레에서는 <a href="/2026/10/sparganium-coreanum.html">조선흑삼릉</a>이 확인된 적이 있습니다. 물에 잠긴 어린 흑삼릉은 어느 종이나 잎이 띠처럼 길고 얇습니다. 꽃과 열매가 없으면 이름을 정하기 어려우니, 이 세 건은 다른 흑삼릉일 가능성을 열어 두고 보아야 합니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Sparganium_hyperboreum">좁은잎흑삼릉이 기록된 늪을 지도에서 보기 →</a></p>

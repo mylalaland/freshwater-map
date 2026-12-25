@@ -4,11 +4,13 @@
 
 <h2>털여뀌바늘의 생김새</h2>
 <p>줄기는 곧게 서고 가지를 많이 칩니다. 키는 1m 안팎이지만 더운 곳에서는 2m까지 자랍니다. 밑동은 굵기가 1cm쯤 되고 나무처럼 단단해집니다. 줄기와 잎에 짧은 털이 있어서 털여뀌바늘이라고 부릅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 열매가 함께 달린 가지" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-ph2.jpg" width="1158" height="1100"/></figure>
 <p>잎은 좁고 길며 어긋나게 달립니다. 길이는 짧은 것이 1cm 남짓, 긴 것이 16cm로 차이가 큽니다. 물에 잠긴 진흙에서도 살고, 물이 빠진 둑에서도 삽니다.</p>
 
 <h2>털여뀌바늘의 열매</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃받침이 남아 있는 긴 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-fruit.jpg" width="509" height="900"/></figure>
 <p>꽃 밑에 달린 긴 부분은 꽃자루처럼 보이지만 씨방입니다. 꽃잎이 떨어지면 씨방이 2~4.5cm의 가느다란 열매로 자랍니다. 끝에는 꽃받침 네 장이 왕관처럼 남습니다. 열매에는 세로줄 여덟 개가 있고, 익으면 이 줄을 따라 갈라집니다. 학명의 옥토발비스는 여덟 조각이라는 뜻입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉게 익는 긴 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-ph3.jpg" width="1031" height="1100"/></figure>
 <p>열매의 모양이 작은 바나나 같다고 하여 중국말로 수향초(水香蕉), 곧 물바나나라고도 부릅니다. 마른 열매는 붉은 갈색이고 속에는 0.7mm가 안 되는 씨가 수백 알 들어 있습니다. 씨는 물에 실려 퍼집니다. 다 자란 풀 1kg이 씨 5,400만 알을 만든다는 계산도 있습니다. 싹 트기 실험에서는 열나흘 만에 28%가 싹이 텄습니다.</p>
 
 <h2>털여뀌바늘의 꽃</h2>
@@ -16,6 +18,7 @@
 <p>꽃은 잎겨드랑이마다 한 송이씩 핍니다. 노란 꽃잎이 네 장이고 끝이 오목하게 들어가 하트처럼 보입니다. 꽃잎에 잎맥 같은 줄이 패어 겉이 물결처럼 울퉁불퉁합니다. 일본 남쪽 섬에서는 7월에서 10월까지, 겨울이 없는 곳에서는 한 해 내내 핍니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="둥근 암술머리와 수술 하나" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-pistil.jpg" width="517" height="638"/></figure>
 <p>가운데의 암술은 짧고 굵으며 머리가 둥급니다. 수술은 여덟 개입니다. 꽃가루는 네 알씩 한 덩어리로 붙어 있습니다. 여뀌바늘 무리에서 꽃잎과 수술의 수는 종을 가르는 좋은 기준입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="활짝 핀 털여뀌바늘의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Ludwigia_octovalvis-kr6-ph1.jpg" width="1400" height="1050"/></figure>
 <table><tr><th></th><th>털여뀌바늘</th><th>여뀌바늘</th></tr><tr><td>키</td><td>1~2m</td><td>30~60cm</td></tr><tr><td>꽃잎</td><td>네 장</td><td>네 장이나 다섯 장</td></tr><tr><td>수술</td><td>꽃잎 수의 두 배</td><td>꽃잎 수와 같음</td></tr><tr><td>열매</td><td>2~4.5cm, 세로줄 여덟 개</td><td>1.5~3cm</td></tr><tr><td>털</td><td>줄기와 잎에 많음</td><td>거의 없음</td></tr></table>
 
 <h2>옛 책에 나오는 털여뀌바늘</h2>

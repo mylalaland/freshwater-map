@@ -6,11 +6,13 @@
 <p>물에 뜬 초록 조각은 엽상체라고 합니다. 길이는 2~5mm이고 둥근 타원 모양입니다. 속에 작은 공기 방이 있어 물에 뜹니다. 위쪽에는 흐린 맥이 세 줄 있습니다. 밑에는 뿌리가 꼭 한 가닥 달립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="엽상체 하나와 뿌리 한 가닥" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_minor-kr6-frond.jpg" width="406" height="1128"/></figure>
 <p>뿌리는 몸이 뒤집히지 않게 무게를 잡습니다. 배의 바닥에 댄 용골과 비슷합니다. 양분은 뿌리보다 엽상체의 밑면으로 더 많이 들어옵니다. 몸속에는 바늘 모양의 옥살산 결정이 든 세포가 있습니다. 달팽이가 뜯어 먹지 못하게 막는 것으로 짐작합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="확대한 엽상체와 뿌리" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_minor-kr6-ph2.jpg" width="1069" height="1100"/></figure>
 <p>새 엽상체는 옆쪽 주머니에서 나옵니다. 두세 장이 붙어 있다가 떨어져 나가 따로 자랍니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="크게 그린 엽상체와 물에 뜬 무리" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_minor-kr6-draw.jpg" width="1151" height="517"/></figure>
 
 <h2>유럽좀개구리밥이 늘어나는 속도</h2>
 <p>개구리밥 무리는 꽃식물 가운데 가장 빨리 늘어납니다. 유럽좀개구리밥도 조건이 좋으면 하루에 0.31의 비율로 늘어난다는 측정이 있습니다. 이틀이 조금 넘으면 두 배가 되는 속도입니다. 한 장이 3주 뒤에는 이론으로 500장이 넘습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 떠서 늘어나는 유럽좀개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_minor-kr6-ph1.jpg" width="1101" height="1100"/></figure>
 <p>실제 연못에서는 그렇게 되지 않습니다. 물을 다 덮으면 서로 겹쳐 볕을 받지 못하고, 물속의 질소와 인도 모자라게 됩니다. 바람이 한쪽으로 몰면 두껍게 쌓여 아래쪽이 썩습니다.</p>
 <p>이 성질을 쓰는 곳이 많습니다. 더러운 물에서 질소와 인을 빼내고, 건져서 오리와 물고기에게 먹입니다. 마른 무게의 40%까지 단백질이 되기도 해서 사람이 먹을 음식으로 기르는 연구도 활발합니다. 화학 물질의 독성을 재는 국제 시험에서는 이 종을 표준 식물의 하나로 씁니다.</p>
 
@@ -31,6 +33,7 @@
 
 <h2>우리나라의 유럽좀개구리밥</h2>
 <p>1911년에 일본 학자 나카이가 우리나라 식물을 정리하면서 이 학명을 썼습니다. 뒤의 학자들은 다른 이름을 썼고, 우리나라의 좀개구리밥은 한 종으로 알려졌습니다. 2017년에 전국 37곳의 것을 비교한 연구에서 두 종 이상이 확인되었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손끝에 놓인 유럽좀개구리밥" src="https://mylalaland.github.io/freshwater-map/posts/img/Lemna_minor-kr6-ph3.jpg" width="1400" height="935"/></figure>
 <p>민물고기 분포 지도에는 13건이 있습니다. 1897년 6월 30일 함경도 오산리에서 모은 것이 가장 오래되었습니다. 2021년 뒤로는 울산과 정읍, 제주 대정, 함안 질날늪, 성남, 부산 낙동강, 대전 갑천에서 적혔습니다. 사진만 보고 이름을 붙인 것이 많아서 좀개구리밥이 섞였을 수 있습니다.</p>
 <p>확실히 가리려면 뿌리가 붙은 자리를 현미경으로 봅니다. 뿌리 밑동을 감싼 얇은 막에 날개가 있으면 좀개구리밥입니다. 집에서도 해 볼 수 있는 방법이 하나 있습니다. 엽상체 몇 장을 물그릇에 담아 추운 베란다에 두고 겨울을 넘기는지 보는 것입니다. 봄에 다시 새 엽상체를 내면 유럽좀개구리밥 쪽에 가깝습니다. 다 본 뒤에는 도랑이나 연못에 쏟지 말고 말려서 버립니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Lemna_minor">유럽좀개구리밥이 기록된 곳을 지도에서 보기 →</a></p>

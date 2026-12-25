@@ -1,0 +1,38 @@
+<p>대두어는 머리가 몸길이의 3분의 1이나 되는 큰 민물고기입니다. 이름도 큰 머리 물고기라는 뜻입니다. 고향은 중국이고, 물속의 작은 동물을 아가미로 걸러 먹습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="대두어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_nobilis-kr6-side.jpg" width="1510" height="563"/></figure>
+<!--more-->
+
+<h2>대두어의 생김새</h2>
+<p>몸은 굵고 옆으로 조금 납작합니다. 등은 짙은 회갈색이고 옆구리에 검은 얼룩이 구름처럼 흩어져 있습니다. 배는 희거나 누런빛이 돕니다. 비늘은 아주 잘고 머리에는 비늘이 없습니다.</p>
+<p>눈이 특별히 낮은 곳에 있습니다. 입꼬리보다 아래에 붙어 있어서, 옆에서 보면 머리를 거꾸로 붙인 것 같습니다. 입은 크고 위를 향해 벌어집니다. 턱에는 이가 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="낚시로 잡은 큰 대두어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_nobilis-kr6-catch.jpg" width="1400" height="826"/></figure>
+<p>흔히 보는 크기는 60cm쯤입니다. 큰 것은 길이 146cm, 몸무게 40kg까지 자란 기록이 있습니다.</p>
+
+<h2>물을 걸러 먹는 아가미</h2>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아가미덮개를 열어 본 대두어의 아가미" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_nobilis-kr6-gill.jpg" width="1400" height="1050"/></figure>
+<p>대두어는 입을 벌리고 헤엄치면서 물을 삼킵니다. 물은 아가미를 지나 밖으로 나가고, 먹이는 아가미 안쪽에 남습니다. 아가미 안쪽에 아가미갈퀴라고 하는 가늘고 긴 돌기가 빗살처럼 빽빽하게 늘어서 있기 때문입니다.</p>
+<p>대두어의 아가미갈퀴는 서로 떨어져 있습니다. <a href="/2026/09/hypophthalmichthys-molitrix.html">백연어</a>의 것은 서로 붙어 스펀지처럼 되어 있습니다. 그래서 백연어는 아주 작은 말까지 걸러 내고, 대두어는 그보다 큰 물벼룩과 윤충을 주로 먹습니다. 먹이가 모자라면 덩어리진 남조류도 먹습니다.</p>
+<p>머리가 큰 까닭도 여기에 있습니다. 한 번에 많은 물을 거르려면 입안과 아가미가 넓어야 합니다. 머리의 대부분은 입과 아가미가 차지합니다.</p>
+
+<h2>백연어와 구별하기</h2>
+<table><tr><th></th><th>대두어</th><th>백연어</th></tr><tr><td>머리</td><td>몸길이의 3분의 1쯤</td><td>몸길이의 4분의 1쯤</td></tr><tr><td>몸빛</td><td>회갈색에 검은 얼룩</td><td>얼룩이 없는 은백색</td></tr><tr><td>배의 모난 줄</td><td>배지느러미 뒤에만 있음</td><td>목에서 항문까지 이어짐</td></tr><tr><td>가슴지느러미</td><td>길어서 배지느러미를 넘음</td><td>배지느러미에 닿거나 못 미침</td></tr><tr><td>놀랐을 때</td><td>물 밖으로 잘 뛰지 않음</td><td>물 위로 높이 뛰어오름</td></tr></table>
+<p>어린 물고기는 얼룩이 뚜렷하지 않아 더 헷갈립니다. 이때는 배를 만져 모난 줄이 어디에서 시작하는지 봅니다. 두 종의 잡종도 있어서 아가미갈퀴가 뒤틀린 모양인 것은 잡종일 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 어린 대두어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_nobilis-kr6-young.jpg" width="1400" height="998"/></figure>
+
+<h2>대두어의 산란</h2>
+<p>중국의 창장강과 주장강 같은 큰 강이 고향입니다. 다 자란 대두어는 강과 이어진 호수에서 지내다가, 늦봄과 초여름에 비가 와서 강물이 불어나면 상류로 올라가 알을 낳습니다. 물의 온도가 18℃를 넘어야 합니다.</p>
+<p>알은 물을 머금어 부풀고 물살에 떠내려가면서 하루나 이틀 만에 깹니다. 새끼는 떠내려가다가 물가의 얕은 호수로 들어가 자랍니다. 물살이 약해 알이 바닥에 가라앉으면 살지 못합니다. 그래서 호수나 못에 풀어놓은 대두어는 새끼를 치지 못하고, 기르는 곳에서는 호르몬을 놓아 알을 받습니다.</p>
+
+<h2>세계에서 많이 기르는 물고기</h2>
+<p>중국에서는 <a href="/2026/09/ctenopharyngodon-idella.html">초어</a>, 백연어, 대두어, 청어를 한 못에서 기르는 방법이 천 년 넘게 이어졌습니다. 세계의 양식 생산량은 1950년에 1만 5천 톤이었는데 2013년에는 306만 톤이 되었습니다. 대부분이 중국에서 나옵니다.</p>
+<p>중국에서는 머리를 가장 맛있는 부위로 칩니다. 머리를 반으로 갈라 다진 고추를 얹어 찐 요리가 후난성의 이름난 음식입니다. 2026년에는 대두어의 머리를 얼리는 방법만 따로 견준 논문도 나왔습니다. 아가미 둘레와 목덜미 살의 맛을 지키는 방법을 찾은 연구입니다.</p>
+
+<h2>미국의 강으로 퍼진 대두어</h2>
+<p>미국에서는 1970년대에 못의 물을 맑게 하려고 들여왔습니다. 큰물이 났을 때 못에서 빠져나가 미시시피강을 따라 퍼졌습니다. 물벼룩을 많이 먹어 치워서 같은 먹이를 먹는 토박이 물고기가 줄었습니다. 오대호로 들어가지 못하도록 물길에 전기를 흘리는 울타리도 세웠습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 입을 내민 대두어 떼" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_nobilis-kr6-crowd.jpg" width="1400" height="788"/></figure>
+
+<h2>우리나라의 대두어</h2>
+<p>우리나라에는 1960년대부터 먹을거리를 늘리려고 중국 원산의 큰 <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리를 들여왔습니다. 대두어도 그 가운데 하나입니다. 초어와 백연어보다 적게 들어왔고, 지금은 드물게 보입니다.</p>
+<p>지도에 있는 기록은 두 건입니다. 2004년 9월 28일에 대청호 둘레의 금강 물줄기에서 채집된 표본입니다. 강에서 새끼를 쳤다는 기록은 없습니다. 보와 댐으로 막힌 우리나라의 강에는 알이 이틀 동안 떠내려갈 긴 물길이 드물기 때문입니다. 넓은 호수에서 머리가 유난히 크고 얼룩진 물고기가 낚였다면 풀어놓은 대두어가 오래 살아남은 것입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Hypophthalmichthys_nobilis">대두어가 나온 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">대두어의 머리 살을 얼리는 방법을 견준 논문(2026)과 영어 위키백과의 대두어 항목, 금강 표본 자료를 읽고 썼습니다.</p>

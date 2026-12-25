@@ -6,6 +6,7 @@
 <p>잎은 달걀 모양이고 길이가 2~11cm, 너비가 1~4cm입니다. 잎자루가 없습니다. 잎의 밑이 하트처럼 파여 양쪽 귀가 줄기를 둘러쌉니다. 줄기가 잎을 뚫고 지나간 것처럼 보여서 학명도 '잎을 꿰뚫은'이라는 뜻의 페르폴리아투스입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기를 감싼 잎과 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-draw.jpg" width="820" height="1250"/></figure>
 <p>잎은 얇고 반투명합니다. 가운데 잎맥 양쪽으로 가는 잎맥이 5~12개씩 나란합니다. 색은 사는 곳에 따라 밝은 초록색, 누런색, 갈색으로 달라집니다. 잎이 새로 날 때 싸고 있던 턱잎은 얇아서 금방 떨어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기를 감싼 넓은잎말의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-ph1.jpg" width="916" height="1100"/></figure>
 <p>잎이 넓은 다른 물풀과는 잎의 밑을 보고 나눕니다.</p>
 <table><tr><th></th><th>넓은잎말</th><th><a href="/2026/12/potamogeton-crispus.html">말즘</a></th><th><a href="/2026/10/potamogeton-wrightii.html">대가래</a></th></tr><tr><td>잎의 밑</td><td>줄기를 감쌈</td><td>줄기에 붙지만 감싸지 않음</td><td>긴 잎자루가 있음</td></tr><tr><td>잎의 모양</td><td>달걀 모양</td><td>좁고 길며 물결처럼 주름짐</td><td>길고 끝이 바늘처럼 뾰족함</td></tr><tr><td>자라는 때</td><td>봄에서 가을</td><td>겨울에서 초여름</td><td>봄에서 가을</td></tr></table>
 
@@ -19,6 +20,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 본 꽃 한 송이" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-flower.jpg" width="651" height="535"/></figure>
 <p>꽃 하나에서 열매가 네 개까지 맺힙니다. 열매는 4mm쯤이고 올리브색입니다. 끝에 짧은 부리가 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="한 꽃에서 자란 열매 네 개" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-fruit.jpg" width="873" height="781"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 올라온 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-ph2.jpg" width="1400" height="932"/></figure>
 
 <h2>넓은잎말의 잡종</h2>
 <p>넓은잎말은 가래속의 다른 종과 잡종을 잘 만듭니다. 말즘, 대가래, <a href="/2026/11/potamogeton-maackianus.html">새우가래</a>를 비롯해 열 종이 넘는 상대가 알려져 있습니다. 어떤 잡종은 씨를 맺지 못해도 땅속줄기로 늘어나 부모가 없는 곳까지 퍼집니다.</p>
@@ -31,6 +33,7 @@
 
 <h2>우리나라의 넓은잎말</h2>
 <p>민물고기 분포 지도에는 6건이 있습니다. 1897년에 압록강과 장진강이 만나는 곳에서 두 점을 모았습니다. 남한에서는 2016년에 문경 영강, 2018년에 평창강에서 나왔습니다. 양평 서종면의 표본과 무주 구천계곡의 기록도 있습니다. 석회암 지대를 지나는 평창강과 영월의 하천은 물이 맑고 바닥이 돌과 모래라 물속 풀이 자라기 좋습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에서 자라는 넓은잎말" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_perfoliatus-kr6-ph3.jpg" width="1294" height="1100"/></figure>
 <p>얼치기대가래가 나온 영월 연당천도 평창강에서 멀지 않습니다. 잡종이 있으면 부모도 가까이 살았을 가능성이 있으므로, 이 둘레의 하천을 더 찾아볼 만합니다. 여름에 물이 맑은 날 다리 위에서 내려다보면 긴 줄기가 물살을 따라 누워 있습니다. 떠내려온 줄기를 주웠을 때는 잎 한 장을 떼어 밑의 양쪽 귀가 줄기를 둘러싸고 있었는지 봅니다. 귀가 서로 닿을 만큼 감쌌으면 넓은잎말이고, 짧은 자루가 있으면 대가래나 얼치기대가래입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Potamogeton_perfoliatus">넓은잎말이 나온 강을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">얼치기대가래의 첫 보고(2020)를 다룬 논문, 미국 농무부와 어류야생동물국의 넓은잎말 자료를 읽고 썼습니다.</p>

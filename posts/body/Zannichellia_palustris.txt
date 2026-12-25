@@ -17,10 +17,12 @@
 <p>열매는 두 개에서 다섯 개씩 모여 달립니다. 하나의 길이는 2~3mm이고 조금 휘어 있습니다. 등에는 톱니 같은 돌기가 있고 끝에는 암술대가 남아 뿔이 됩니다. 돌기가 있어 물새의 깃이나 다른 물풀에 잘 걸립니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌기와 뿔이 있는 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-fruit.jpg" width="330" height="882"/></figure>
 <p>가는 물풀은 잎만 보면 서로 비슷합니다. 열매가 달린 모양을 보면 나눌 수 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎겨드랑이에 달린 뿔말의 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-ph1.jpg" width="1167" height="1100"/></figure>
 <table><tr><th></th><th>열매가 달리는 모양</th><th>잎이 나는 모양</th></tr><tr><td>뿔말</td><td>잎겨드랑이에 두 개에서 다섯 개, 뿔이 있음</td><td>두세 장이 마주남</td></tr><tr><td>줄말</td><td>긴 자루 끝에 하나씩 달려 우산살처럼 퍼짐</td><td>어긋남</td></tr><tr><td>솔잎가래</td><td>긴 꽃대의 이삭에 층층이 붙음</td><td>어긋남, 밑이 긴 칼집</td></tr><tr><td>나자스말</td><td>잎겨드랑이에 하나, 뿔이 없음</td><td>세 장쯤 모여 나고 톱니가 있음</td></tr></table>
 
 <h2>뿔말의 씨가 싹트는 조건</h2>
 <p>오스트레일리아에서 뿔말의 씨를 여러 조건에 두고 싹을 틔운 연구가 있습니다. 찬 물에서 싹이 잘 텄고, 미리 추위를 겪게 하면 더 잘 텄습니다. 소금기가 6‰, 바닷물의 6분의 1쯤 되면 싹이 트지 않았습니다. 다 자란 뿔말은 조금 짠 물을 견디지만 씨에서 깨어날 때는 민물에 가까운 물이 필요합니다. 겨울비와 눈 녹은 물로 소금기가 묽어지는 이른 봄이 알맞은 때입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얕은 물에 우거진 뿔말" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-ph3.jpg" width="1400" height="1050"/></figure>
 <p>오래 진흙에 묻혀 있던 씨가 새로 딴 씨보다 싹이 잘 텄습니다. 묻힌 씨는 49%, 새 씨는 36%였습니다. 물이 마르는 해가 있어도 진흙 속의 씨로 이어 갈 수 있습니다.</p>
 <p>미국 동부의 체서피크만에서는 봄 일찍 자라 씨를 떨구고 6월이면 스러집니다. 다른 물풀이 우거지기 전에 한살이를 마치는 것입니다. 물새는 열매뿐 아니라 줄기와 잎도 모두 먹습니다.</p>
 
@@ -29,6 +31,7 @@
 
 <h2>우리나라의 뿔말</h2>
 <p>민물고기 분포 지도에는 9건이 있습니다. 가장 오래된 것은 1901년 9월 서울에서 모은 표본이고, 1930년에는 함경북도 길주군에서 모았습니다. 최근의 것은 2020년 양양 포매호의 표본입니다. 동해안의 석호 17곳을 조사한 2017년의 논문은 식물 720가지를 적었습니다. 바닷물과 민물이 섞여 식물이 다양한 곳입니다. 포매호도 바닷물이 드나들던 만이 모래로 막혀 생긴 석호입니다. 물이 얕고 소금기가 조금 있어 뿔말이 살기 좋습니다. 태안과 제주에도 기록이 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물살에 누운 뿔말" src="https://mylalaland.github.io/freshwater-map/posts/img/Zannichellia_palustris-kr6-ph2.jpg" width="1400" height="1050"/></figure>
 <p>드문 데다 물속에 잠겨 있어 못 보고 지나치기 쉽습니다. 봄부터 초여름까지 석호나 하구 가까운 웅덩이에서 가는 물풀을 보면 잎겨드랑이를 살펴봅니다. 뿔이 난 작은 열매가 손톱만 한 자리에 모여 있으면 뿔말입니다. 확대경이 있으면 등에 난 돌기까지 보입니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Zannichellia_palustris">뿔말이 나온 곳을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">오스트레일리아 뿔말의 발아 연구, 미국 메릴랜드주와 워싱턴주의 물풀 자료, 독일의 옛 식물 도감을 읽고 썼습니다.</p>

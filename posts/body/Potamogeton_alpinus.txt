@@ -6,11 +6,13 @@
 <p>뿌리줄기가 진흙 속을 기고, 거기에서 가지를 치지 않는 둥근 줄기가 올라옵니다. 물이 깊으면 2.8m까지 자란 것도 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎자루 없이 줄기에 붙은 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_alpinus-kr6-leaf.jpg" width="1500" height="786"/></figure>
 <p>물속잎은 길이 7~18cm, 너비 1~2.5cm의 긴 버들잎 모양입니다. 잎자루가 없이 밑동이 좁아지며 줄기에 바로 붙습니다. 가장자리는 톱니 없이 매끈하고, 잎끝은 살짝 오므라들어 배의 앞머리처럼 보입니다. 가운데 굵은 잎맥 양쪽으로 가는 잎맥이 4~7줄씩 나란히 지나갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉은빛이 도는 물속잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_alpinus-kr6-ph2.jpg" width="1400" height="1050"/></figure>
 <p>살아 있을 때는 붉은빛이 잘 보이지 않는 포기도 있습니다. 표본으로 말리면 거의 모두 붉은 갈색이 됩니다. 다만 다른 가래에도 붉게 변하는 것이 있어서 색만 보고 이름을 정하지는 않습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="이삭과 잎을 함께 그린 좁은잎말" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_alpinus-kr6-draw.jpg" width="975" height="1500"/></figure>
 
 <h2>좁은잎말의 뜬 잎</h2>
 <p>좁은잎말은 물에 뜨는 잎을 내기도 하고 내지 않기도 합니다. 2015년에 폴란드 연구자들이 물살이 빠른 개울과 느린 개울의 포기를 견주어 그 까닭을 살폈습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물에 뜬 잎과 꽃이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_alpinus-kr6-ph1.jpg" width="728" height="1100"/></figure>
 <ul><li><b>물살이 빠른 곳:</b> 뜨는 잎이 나옵니다. 줄기를 곧게 세워 주고 꽃이삭이 물에 잠기지 않게 붙듭니다. 물속잎은 더 길어지고 줄기는 가늘어지며 포기가 빽빽해집니다.</li><li><b>물살이 느리고 밝은 곳:</b> 뜨는 잎이 나오지 않습니다. 물속잎만으로 햇빛이 넉넉하기 때문입니다.</li><li><b>물살이 느리고 어두운 곳:</b> 뜨는 잎이 나옵니다. 모자란 햇빛을 물 위에서 더 받습니다.</li></ul>
 <p>가늘고 잘 휘는 줄기는 물의 힘을 덜 받습니다. 버티는 힘을 키우는 대신 물살을 흘려보내는 쪽으로 자라는 것입니다. 이런 성질 때문에 같은 종이라도 개울마다 모습이 달라, 예전에는 여러 이름으로 나뉘어 있었습니다.</p>
 
@@ -19,6 +21,7 @@
 <p>꽃은 여름에 핍니다. 길이 몇 센티미터의 이삭이 물 위로 올라옵니다. 꽃잎은 없고 작은 초록 꽃이 이삭을 빙 둘러 붙습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃 한 송이와 꽃밥, 열매 그림" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_alpinus-kr6-flower.jpg" width="900" height="261"/></figure>
 <p>그림의 왼쪽이 꽃 한 송이입니다. 둥근 조각 네 장이 둘러싸고 그 안쪽에 노란 꽃밥이 붙어 있습니다. 이 조각은 꽃잎처럼 보이지만 수술에 달린 부분입니다. 가운데에는 암술이 넷 있어서 열매도 네 알씩 맺힙니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열매가 맺힌 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Potamogeton_alpinus-kr6-ph3.jpg" width="1400" height="1050"/></figure>
 
 <h2>좁은잎말의 겨울나기</h2>
 <p><a href="/2026/12/potamogeton-crispus.html">말즘</a> 같은 물풀은 겨울이 되기 전에 단단한 겨울눈을 만들어 떨어뜨립니다. 좁은잎말은 그런 겨울눈을 만들지 않습니다. 줄기가 시들면서 밑동에 짧은 뿌리가 달린 눈이 남고, 이 눈이 진흙에서 겨울을 납니다. 하는 일은 겨울눈과 같습니다. 뿌리가 이미 달려 있어서 봄에 바로 자랄 수 있습니다.</p>

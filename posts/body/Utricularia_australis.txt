@@ -4,6 +4,7 @@
 
 <h2>남방통발의 줄기와 잎</h2>
 <p>줄기는 물낯 가까이에서 옆으로 뻗습니다. 잎은 둘로 갈라지기를 거듭해서 다 자란 잎 하나의 끝이 스무 갈래에서 서른 갈래가 됩니다. 잎 하나에 주머니가 적게는 8개, 많게는 75개까지 달립니다. 물에 떠서 살기 때문에 싹이 튼 직후에도 뿌리를 내리지 않습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에 뜬 남방통발" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-ph2.jpg" width="1320" height="1100"/></figure>
 <p>노란 꽃은 여름에 물 위로 올라온 꽃줄기에 핍니다. 꽃의 너비는 1.1~1.7cm입니다. 아래 꽃잎이 치마처럼 거의 평평하게 펼쳐지는 점이 <a href="/2026/10/utricularia-vulgaris.html">유럽통발</a>과 다릅니다. 유럽통발은 아래 꽃잎의 양옆이 밑으로 말립니다. 꽃이 없으면 전문가도 두 종을 나누기 어렵습니다.</p>
 
 <h2>벌레잡이주머니</h2>
@@ -22,6 +23,7 @@
 
 <h2>남방통발과 잡종</h2>
 <p>남방통발은 꽃이 피어도 씨를 거의 맺지 않습니다. 영국과 아일랜드에서는 씨를 맺은 기록이 하나도 없습니다. 유럽의 남방통발을 <a href="/2026/10/utricularia-tenuicaulis.html">참통발</a>과 유럽통발 사이에서 생긴 잡종으로 보는 학자가 많습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="노란 남방통발의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_australis-kr6-ph1.jpg" width="1178" height="1100"/></figure>
 <p>일본에서는 씨를 맺는 참통발과 맺지 못하는 통발을 모두 남방통발의 학명으로 불렀습니다. 2005년에 유전자를 견주어 보니 씨를 맺지 못하는 쪽은 참통발과 북쪽에 사는 다른 종 사이에서 생긴 첫 대의 잡종이었습니다.</p>
 <p>2006년에는 일본의 못 33곳에서 397포기를 모아 유전자를 견주었습니다. 한 못에 사는 통발은 거의 모두 한 포기에서 나뉜 것이었습니다. 잡종이 부모 종과 함께 사는 못은 드물었습니다. 연구팀은 오래전에 생긴 잡종이 부모 없이 줄기와 겨울눈만으로 이어져 왔다고 보았습니다.</p>
 

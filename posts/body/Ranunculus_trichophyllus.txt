@@ -10,6 +10,7 @@
 
 <h2>물속과 땅 위에서 다르게 자라는 잎</h2>
 <p>물이 빠져 진흙 위에서 자라게 되면 잎이 달라집니다. 땅 위의 잎은 두껍고 넓으며 갈래가 짧습니다. 물속 잎은 가늘고 길어서 길이가 너비의 50배가 넘습니다. 땅 위의 잎은 5배쯤입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위에 핀 실잎매화마름" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-ph1.jpg" width="1400" height="787"/></figure>
 <p>2018년에 우리나라 연구자들이 이 차이를 만드는 물질을 밝혔습니다. 물속에서는 에틸렌이라는 기체 호르몬이 많아집니다. 식물이 늘 조금씩 내는 기체인데, 물속에서는 밖으로 빠져나가지 못해 잎 속에 쌓입니다. 에틸렌이 많으면 잎이 가늘어지고 숨구멍이 생기지 않습니다. 땅 위에서는 <a href="/2026/12/trapa-natans.html">마름</a>을 견디게 하는 호르몬이 늘어 잎이 넓어지고 숨구멍이 납니다.</p>
 <p>숫자로도 뚜렷합니다. 땅 위의 잎 겉면에는 1㎟에 숨구멍이 50개가 넘었지만 물속 잎에는 하나도 없었습니다. 물속에서는 숨구멍을 여닫을 일이 없습니다. 이산화탄소를 얇은 겉껍질로 바로 받아들입니다.</p>
 <table><tr><th></th><th>땅 위의 잎</th><th>물속의 잎</th></tr><tr><td>모양</td><td>두껍고 넓음</td><td>가늘고 긺</td></tr><tr><td>길이와 너비의 비</td><td>5배쯤</td><td>50배 넘음</td></tr><tr><td>숨구멍</td><td>있음</td><td>없음</td></tr><tr><td>물을 나르는 관</td><td>많음</td><td>적음</td></tr></table>
@@ -20,9 +21,11 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃잎 하나와 수술, 둥글게 모인 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-flower.jpg" width="240" height="348"/></figure>
 <p>비가 와서 물이 불면 꽃이 물속에 잠깁니다. 꽃봉오리가 잠긴 채로 제 꽃가루를 받아 씨를 맺는 일도 있습니다. 꽃이 지면 꽃자루가 굽어 열매를 물속으로 내립니다. 작은 열매 16~33개가 둥근 공처럼 모입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃이 지고 열매가 익는 가지" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-fruit.jpg" width="447" height="900"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="흰 꽃잎과 노란 수술" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-ph2.jpg" width="1400" height="1050"/></figure>
 
 <h2>높은 산 호수의 실잎매화마름</h2>
 <p>유럽과 시베리아, 몽골, 캄차카, 북아메리카까지 북반구의 거의 모든 곳에 삽니다. 히말라야 에베레스트 산 둘레의 높은 호수와 웅덩이에서도 자랍니다. 물풀 가운데 가장 높은 데 사는 무리에 듭니다. 물이 얼어붙는 때가 길어도 짧은 여름 동안 꽃을 피우고 씨를 남깁니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물낯을 덮은 흰 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Ranunculus_trichophyllus-kr6-ph3.jpg" width="1400" height="913"/></figure>
 <p>느린 개울과 연못, 도랑을 좋아합니다. 물이 마르기도 하고 불기도 하는 곳에서는 두 가지 잎을 번갈아 내며 버팁니다.</p>
 
 <h2>매화마름과 구별하기</h2>

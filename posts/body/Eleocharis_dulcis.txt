@@ -6,10 +6,12 @@
 <p>키는 40~80cm이고, 밭처럼 가꾸는 곳에서는 1m를 넘기도 합니다. 줄기는 둥글고 속이 비어 있으며, 안에 얇은 가로막이 층층이 있습니다. 손가락으로 누르면 마디마디 막힌 것이 느껴지고, 마른 줄기에는 가로줄이 뚜렷합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="붉은 갈색 잎집이 감싼 줄기 밑동" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_dulcis-kr6-base.jpg" width="717" height="900"/></figure>
 <p>잎은 줄기 밑동을 감싸는 얇은 잎집으로만 남았습니다. 길이가 5~20cm이고 붉은빛이 돕니다. 넓은 잎이 없으므로 햇빛을 받아 양분을 만드는 일은 초록색 줄기가 맡습니다. 속이 빈 줄기는 물 위의 공기를 진흙 속의 뿌리까지 보내는 통로도 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="속이 보이는 줄기의 단면" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_dulcis-kr6-ph3.jpg" width="1400" height="886"/></figure>
 
 <h2>남방개의 이삭</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 끝에 하나씩 달린 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_dulcis-kr6-spike.jpg" width="427" height="900"/></figure>
 <p>꽃은 줄기 끝에 이삭 하나로 핍니다. 이삭은 길이 2~4cm, 너비 3~4mm의 원기둥 모양입니다. 굵기가 줄기와 비슷해서 멀리서 보면 줄기가 그대로 이어진 것 같습니다. 이삭에는 비늘 조각이 겹겹이 붙고, 조각마다 꽃이 하나씩 들어 있습니다. 열매는 2mm쯤 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기 끝에 선 남방개의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_dulcis-kr6-ph2.jpg" width="774" height="1100"/></figure>
 
 <h2>올방개와 구별하기</h2>
 <p>가장 닮은 풀은 논에 흔한 <a href="/2026/10/eleocharis-kuroguwai.html">올방개</a>입니다. 둘 다 줄기 속에 가로막이 있고 땅속에 덩이를 답니다.</p>
@@ -34,6 +36,7 @@
 
 <h2>우리나라의 남방개</h2>
 <p>인도와 동남아시아, 오스트레일리아, 아프리카의 더운 곳에 널리 삽니다. 우리나라는 북쪽 끝에 가깝습니다. 지도에는 스무 건 가까운 기록이 있고 제주에 많습니다. 물영아리오름의 분화구 습지와 조천읍의 숲속 습지에 있습니다. 육지에서는 전남과 경남 양산에서 나왔습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가에 무리 지은 남방개" src="https://mylalaland.github.io/freshwater-map/posts/img/Eleocharis_dulcis-kr6-ph1.jpg" width="1400" height="965"/></figure>
 <p>2026년 9월에는 대전에서도 기록이 올라왔습니다. 남쪽 습지와 멀리 떨어진 도시의 하천 둘레입니다. 사람이 심은 것이 퍼졌거나 올방개를 잘못 보았을 수 있어서 이삭을 다시 확인해야 합니다.</p>
 <p>이 글의 그림은 19세기에 에스파냐의 수도사 블랑코가 쓴 『필리핀 식물지』의 큰 그림판에 실린 것입니다. 필리핀에서도 흔한 풀이라 덩이까지 그려 넣었습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Eleocharis_dulcis">남방개가 기록된 곳을 지도에서 보기 →</a></p>

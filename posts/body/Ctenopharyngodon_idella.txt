@@ -20,7 +20,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손에 올린 어린 초어" src="https://mylalaland.github.io/freshwater-map/posts/img/Ctenopharyngodon_idella-kr6-young.jpg" width="1400" height="638"/></figure>
 
 <h2>네 가지 집 물고기</h2>
-<p>중국에서는 초어와 <a href="/2026/09/hypophthalmichthys-molitrix.html">백연어</a>, 대두어, 청어를 사대가어라고 부릅니다. 집에서 기르는 네 가지 큰 물고기라는 뜻입니다. 여기에서 청어는 바다의 청어가 아니라 고둥을 먹는 큰 민물고기입니다.</p>
+<p>중국에서는 초어와 <a href="/2026/09/hypophthalmichthys-molitrix.html">백연어</a>, <a href="/2026/09/hypophthalmichthys-nobilis.html">대두어</a>, 청어를 사대가어라고 부릅니다. 집에서 기르는 네 가지 큰 물고기라는 뜻입니다. 여기에서 청어는 바다의 청어가 아니라 고둥을 먹는 큰 민물고기입니다.</p>
 <p>네 물고기를 한 못에서 함께 기릅니다. 초어는 풀을 먹고, 그 똥이 거름이 되어 물속에 작은 말이 늘어납니다. 백연어는 말을, 대두어는 작은 동물을 걸러 먹습니다. 청어는 바닥의 고둥을 먹습니다. 먹이가 겹치지 않아 한 못에서 많은 고기를 얻습니다. 지금도 초어는 세계에서 가장 많이 기르는 물고기 가운데 하나입니다.</p>
 
 <h2>우리나라에 들어온 초어</h2>

@@ -14,6 +14,7 @@
 <p>6월부터 9월까지 줄기 끝에 길이 2~7cm인 이삭이 두 개씩 달립니다. 드물게 세 개가 달리기도 합니다. 납작한 작은 이삭이 이삭 줄기의 한쪽에 두 줄로 붙습니다. 작은 이삭은 길이 3mm쯤으로 달걀 모양이고 끝이 뾰족합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수술 세 개와 붓 같은 암술머리 두 개" src="https://mylalaland.github.io/freshwater-map/posts/img/Paspalum_distichum-kr6-flower.jpg" width="705" height="900"/></figure>
 <p>꽃 하나에는 수술 세 개와 암술 한 개가 있습니다. 암술머리는 붓처럼 털이 많고 짙은 자주색입니다. 바람에 날려 온 꽃가루를 붙잡기에 알맞습니다. 꽃이 필 때 이삭을 가까이 보면 자주색 털이 점점이 나와 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="두 갈래로 갈라진 물참새피의 이삭" src="https://mylalaland.github.io/freshwater-map/posts/img/Paspalum_distichum-kr6-ph1.jpg" width="1031" height="1100"/></figure>
 
 <h2>참새피, 털물참새피와 구별하기</h2>
 <table><tr><th></th><th>물참새피</th><th>털물참새피</th><th>참새피</th></tr><tr><td>이삭의 수</td><td>주로 두 개</td><td>두세 개</td><td>세 개에서 다섯 개</td></tr><tr><td>잎집의 털</td><td>거의 없음</td><td>많음</td><td>많음</td></tr><tr><td>사는 곳</td><td>물가와 물 위</td><td>물가와 물 위</td><td>마른 풀밭과 길가</td></tr><tr><td>들어온 풀인가</td><td>아메리카에서 들어옴</td><td>아메리카에서 들어옴</td><td>본래 자라던 풀</td></tr></table>
@@ -21,6 +22,7 @@
 
 <h2>줄기 조각으로 늘어나는 방법</h2>
 <p>물참새피는 씨보다 줄기 조각으로 많이 늘어납니다. 마디 하나가 든 조각이면 뿌리와 싹이 나옵니다. 큰물에 뜯긴 조각이 떠내려가다 닿은 물가에서 다시 자라므로 강 아래쪽으로 갈수록 풀밭이 넓어집니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가의 진흙으로 뻗는 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Paspalum_distichum-kr6-ph2.jpg" width="1400" height="933"/></figure>
 <p>약점도 있습니다. 2022년에 나온 논문을 보면 줄기 조각이 흙 속 3cm보다 깊이 묻히면 싹이 올라오지 못합니다. 논에서는 이 성질을 이용해 흙을 깊이 갈아엎고 써레질을 해서 줄기를 묻습니다. 반대로 물가에서 풀을 베기만 하고 조각을 치우지 않으면 오히려 더 퍼집니다.</p>
 
 <h2>낙동강 하구 생태공원의 물참새피</h2>
@@ -30,6 +32,7 @@
 
 <h2>물참새피가 자라는 곳</h2>
 <p>2000년 이전의 기록은 지도에 하나도 없습니다. 2010년대에 185건, 2020년대에 127건이 쌓였습니다. 영산강 물줄기에 가장 많고 섬진강과 낙동강, 제주의 하천이 뒤를 잇습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물가를 덮은 물참새피" src="https://mylalaland.github.io/freshwater-map/posts/img/Paspalum_distichum-kr6-ph3.jpg" width="1400" height="788"/></figure>
 <p>2016년에 기후로 퍼질 곳을 예측한 연구에서는 한 해 평균 기온과 가장 추운 석 달의 기온이 이 풀의 분포를 좌우했습니다. 줄기가 얼어 죽으면 봄에 늘어날 밑천이 줄기 때문에 겨울이 따뜻한 남쪽에 많습니다. 당진과 횡성에서도 기록이 나와 북쪽으로 올라오는 중입니다.</p>
 <p>생태계교란 식물은 허가 없이 옮겨 심거나 기를 수 없습니다. 물가에서 뽑은 줄기를 다른 물에 버리는 것도 퍼뜨리는 일이 됩니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Paspalum_distichum">물참새피가 자라는 곳을 지도에서 보기 →</a></p>

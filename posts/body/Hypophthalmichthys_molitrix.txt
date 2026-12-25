@@ -13,7 +13,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="그물 위에 놓인 백연어" src="https://mylalaland.github.io/freshwater-map/posts/img/Hypophthalmichthys_molitrix-kr6-net.jpg" width="1400" height="685"/></figure>
 
 <h2>백연어와 대두어 구별하기</h2>
-<table><tr><th></th><th>백연어</th><th>대두어</th></tr><tr><td>몸빛</td><td>은백색</td><td>짙은 갈색에 검은 얼룩</td></tr><tr><td>머리</td><td>몸길이의 4분의 1쯤</td><td>몸길이의 3분의 1쯤으로 더 큼</td></tr><tr><td>배의 모난 줄</td><td>목에서 항문까지</td><td>배지느러미 뒤에만 있음</td></tr><tr><td>주로 먹는 것</td><td>작은 말</td><td>물벼룩 같은 작은 동물</td></tr></table>
+<table><tr><th></th><th>백연어</th><th><a href="/2026/09/hypophthalmichthys-nobilis.html">대두어</a></th></tr><tr><td>몸빛</td><td>은백색</td><td>짙은 갈색에 검은 얼룩</td></tr><tr><td>머리</td><td>몸길이의 4분의 1쯤</td><td>몸길이의 3분의 1쯤으로 더 큼</td></tr><tr><td>배의 모난 줄</td><td>목에서 항문까지</td><td>배지느러미 뒤에만 있음</td></tr><tr><td>주로 먹는 것</td><td>작은 말</td><td>물벼룩 같은 작은 동물</td></tr></table>
 <p>두 물고기는 중국에서 예부터 <a href="/2026/09/ctenopharyngodon-idella.html">초어</a>, 청어와 함께 한 못에서 길렀습니다. 빛깔을 따서 백연어를 백련, 대두어를 흑련이라고도 부릅니다. 낚시하는 사람들은 백련어라고도 합니다.</p>
 
 <h2>물 위로 뛰어오르는 백연어</h2>

@@ -6,6 +6,7 @@
 <p>줄기는 한 철에 1m가 넘게 자랍니다. 물속에서 옆으로 뻗고 좌우로 잎을 냅니다. 잎은 길이 1~8cm이고 실처럼 가늘게 갈라집니다. 꽃이 피지 않을 때는 물속에 잠겨 있어 못가에서 보아도 알기 어렵습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기와 꽃대를 그린 옛 도감의 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-draw.jpg" width="750" height="1500"/></figure>
 <p>뿌리는 싹이 틀 때부터 나지 않습니다. 바닥의 흙에서 양분을 얻을 길이 없으니 물에 녹은 것과 주머니로 잡은 것에 기댑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="실처럼 갈라진 잎과 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-ph3.jpg" width="868" height="1100"/></figure>
 
 <h2>벌레잡이주머니</h2>
 <p>잎 하나에 주머니가 20개쯤 달리고 많으면 200개까지 달립니다. 큰 포기 하나에서 주머니 26,000개를 센 기록이 있습니다. 주머니 하나는 4~5mm로 통발 무리 가운데서 큰 편입니다.</p>
@@ -19,11 +20,13 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="앞에서 본 꽃과 펼친 아랫입술" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-flower.jpg" width="900" height="540"/></figure>
 <p>꽃등에가 많이 찾아옵니다. 아랫입술에 내려앉아 머리를 밀어 넣으면 등에 꽃가루가 묻습니다. 꽃이 지면 둥근 열매가 달리고 익으면 갈라져 모난 씨가 쏟아집니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃받침에 싸여 갈라진 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-fruit.jpg" width="695" height="810"/></figure>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 올라온 꽃대" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-ph1.jpg" width="1400" height="1050"/></figure>
 
 <h2>유럽통발의 겨울나기</h2>
 <p>가을이 되면 줄기 끝에 어린잎이 겹겹이 뭉쳐 개암만 한 둥근 눈이 생깁니다. 줄기가 삭으면 눈이 떨어져 바닥에 가라앉습니다. 봄에 물이 따뜻해지면 떠올라 펴지면서 새 줄기가 됩니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="잎이 뭉쳐 가는 줄기 끝과 다 자란 겨울눈" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-bud.jpg" width="948" height="728"/></figure>
 <p>겨울눈은 물새의 발에 붙어 다른 못으로 옮겨지기도 합니다. <a href="/2026/12/spirodela-polyrhiza.html">개구리밥</a>과 <a href="/2026/12/hydrocharis-dubia.html">자라풀</a>, <a href="/2026/12/salvinia-natans.html">생이가래</a>도 가을에 눈이나 홀씨주머니를 만들어 바닥에서 겨울을 납니다. 물에 떠서 사는 풀이 추운 곳에서 살아남는 흔한 방법입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="유럽통발이 자라는 습지" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_vulgaris-kr6-ph2.jpg" width="1031" height="1100"/></figure>
 
 <h2>우리나라 통발과 구별하기</h2>
 <p>동아시아에서 유럽통발의 자리는 큰뿌리통발이라는 뜻의 마크로리자가 차지합니다. 러시아 동쪽과 중국 북부, 일본 북쪽, 북아메리카에 삽니다. 예전에는 유럽통발에 넣었고 지금은 따로 나눕니다.</p>
