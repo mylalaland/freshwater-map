@@ -1,0 +1,34 @@
+<p>동아나자스말은 논과 도랑, 얕은 연못의 물속에서 자라는 한해살이풀입니다. 잎이 실처럼 가늘고 가지가 많이 갈라집니다. 우리나라에서는 다른 <a href="/2026/11/najas-graminea.html">나자스말</a>과 섞여 불리다가 2009년에야 따로 이름을 얻었습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="동아나자스말 두 줄기" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_chinensis-kr6-art.jpg" width="1249" height="1410"/></figure>
+<!--more-->
+
+<h2>동아나자스말의 생김새</h2>
+<p>줄기는 20cm 안팎이고 마디마다 가지를 칩니다. 잎은 세 장씩 모여 나며 너비가 1mm도 되지 않습니다. 가장자리에는 눈에 잘 보이지 않는 작은 톱니가 있습니다. 가지 끝에는 잎이 빽빽하게 모여 붓 모양이 됩니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="돌 위에 건져 놓은 가지" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_chinensis-kr6-stone.jpg" width="1400" height="904"/></figure>
+<p>잎의 아랫부분은 넓어져서 줄기를 감쌉니다. 이 부분을 잎집이라고 합니다. 나자스말 무리는 잎집의 위쪽 모양이 종마다 달라, 이름을 알려면 여기를 먼저 봅니다. 동아나자스말의 잎집은 귀처럼 튀어나오지 않고 어깨가 비스듬히 흘러내립니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄기를 감싼 잎집" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_chinensis-kr6-sheath.jpg" width="1400" height="933"/></figure>
+
+<h2>동아나자스말의 꽃과 씨</h2>
+<p>암꽃과 수꽃이 한 그루에 핍니다. 꽃은 잎집 안에 숨어 있어 돋보기로 보아야 찾을 수 있습니다. 수꽃은 얇은 막에 싸여 있고, 줄기 아래쪽 마디에는 암꽃만 달리는 일이 많습니다. 꽃가루는 물속에서 떠다니다가 암술머리에 닿습니다. 꽃잎도 향기도 없습니다.</p>
+<p>열매마다 길쭉한 씨가 하나 듭니다. 씨는 2~3mm이고 겉에 그물 무늬가 있습니다. 이 그물눈의 모양이 종을 가르는 가장 확실한 표지입니다. 동아나자스말은 그물눈의 가로와 세로 길이가 거의 같고, 눈을 두른 벽이 겉으로 튀어나옵니다.</p>
+
+<h2>나자스말 무리와 구별하기</h2>
+<table><tr><th>이름</th><th>잎집의 위쪽</th><th>씨의 그물눈</th></tr><tr><td>동아나자스말</td><td>비스듬히 흘러내림</td><td>가로와 세로가 비슷하고 벽이 튀어나옴</td></tr><tr><td><a href="/2026/10/najas-gracillima.html">실나자스말</a></td><td>자른 듯 평평함</td><td>세로로 긺</td></tr><tr><td><a href="/2026/11/najas-graminea.html">나자스말</a></td><td>귀처럼 뾰족하게 나옴</td><td>세로로 조금 긺</td></tr><tr><td>톱니나자스말</td><td>둥근 어깨에 톱니</td><td>가로로 긺</td></tr></table>
+<p>민나자스말은 줄기와 잎이 굵고 큰 톱니가 있어 맨눈으로도 가려냅니다. 나머지 가는 종들은 꽃이나 씨가 없으면 이름을 정하기 어렵습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물속에서 자라는 동아나자스말" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_chinensis-kr6-water.jpg" width="1400" height="934"/></figure>
+
+<h2>동아나자스말이 우리 식물이 된 과정</h2>
+<p>아주대학교의 나혜련과 최홍근은 전국의 나자스말을 모아 씨의 겉면을 전자현미경으로 견주었습니다. 그러다가 1984년에 김해에서 뜯어 둔 것과 2006년에 전남 강진의 탐진강에서 뜯은 것이 그동안 알려진 종과 다르다는 것을 알아냈습니다. 2009년 논문에서 새로 확인한 종으로 발표하고 동아나자스말이라고 이름 붙였습니다. 동아시아에 사는 나자스말이라는 뜻입니다.</p>
+<p>그때 쓴 학명은 Najas orientalis였습니다. 1986년에 핀란드와 벨기에의 학자가 일본 나가사키에서 모은 식물로 발표한 이름입니다. 그 뒤 중국에서 1985년에 먼저 붙인 Najas chinensis와 같은 종임이 알려져, 지금은 이 이름을 씁니다. 나가사키의 식물을 모은 올덤은 1863년에 거문도에도 들러 우리나라 식물을 모은 영국 사람입니다.</p>
+
+<h2>논과 도랑의 동아나자스말</h2>
+<p>모내기를 한 뒤 물이 따뜻해지면 싹이 트고, 여름 동안 빠르게 자라 8~9월에 씨를 맺습니다. 가을에 논물을 빼면 줄기는 말라 죽고 씨만 흙에 남습니다. 한 해 가운데 물이 있는 몇 달만으로 살아가므로 논에 잘 맞습니다. 제초제를 많이 쓰면 사라지고, 유기농 논에서는 다시 나타나기도 합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="무리 지어 자란 동아나자스말" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_chinensis-kr6-clump.jpg" width="1100" height="1100"/></figure>
+<p>유럽에는 본디 없던 풀입니다. 이탈리아 북부의 논에서 2004년에 뜯은 것을 여러 해 뒤 유전자로 확인하여 알게 되었습니다. 2024~2025년에 논을 다시 살펴보니 조사한 곳의 절반이 넘는 데서 나왔습니다. 볍씨에 섞여 온 것으로 보입니다. 드문 풀이 아니라 알아보는 사람이 드물었던 것입니다.</p>
+<p>나자스말의 덤불은 물벼룩과 어린 물고기가 숨는 곳이 됩니다. 씨는 오리 무리가 즐겨 먹습니다. 소화되지 않고 나온 씨가 다른 논에서 싹트기도 합니다.</p>
+
+<h2>우리나라의 동아나자스말</h2>
+<p>지도에는 두 건이 있습니다. 하나는 2018년 9월에 강원도의 주천강에서, 하나는 경기도와 충남의 경계에 가까운 평택 쪽에서 나왔습니다. 논문에는 이 밖에도 김해, 하동, 강진, 평창이 나옵니다. 남쪽의 논에서 강원도의 강까지 자라므로 실제로는 더 넓게 퍼져 있을 것입니다.</p>
+<p>가는 나자스말을 만나면 씨가 달린 9월에 한 줄기를 건져 보십시오. 물을 채운 흰 접시에 펴 놓으면 잎집의 모양이 잘 보입니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Najas_chinensis">동아나자스말이 기록된 곳을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">나혜련·최홍근의 2009년과 2012년 식물분류학회지 논문, 이탈리아 논의 나자스말을 다룬 2026년 논문을 읽고 썼습니다.</p>

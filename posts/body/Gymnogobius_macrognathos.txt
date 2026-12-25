@@ -1,0 +1,38 @@
+<p>왜꾹저구는 바닷물이 드나드는 갯벌에 사는 작은 망둑엇과 물고기입니다. 다 자라도 5cm 안팎입니다. 스스로 굴을 파지 않고 쏙이나 새우 무리가 판 구멍에 들어가 살고, 그 안에서 알을 돌봅니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="왜꾹저구의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-side.jpg" width="1510" height="527"/></figure>
+<!--more-->
+
+<h2>왜꾹저구의 생김새</h2>
+<p>몸은 가늘고 길며 머리가 조금 납작합니다. 살은 반쯤 비쳐 보이고 누런빛을 띱니다. 옆구리에는 어두운 가로띠가 여덟 개 안팎 있습니다. 등지느러미는 둘로 나뉘며, 지느러미마다 작은 검은 점이 줄지어 있습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="투명한 통에 담은 왜꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-glass.jpg" width="1400" height="795"/></figure>
+<p>입이 큰 것이 특징입니다. 위턱의 끝이 눈의 뒤 가장자리를 지나 뒤로 길게 뻗습니다. 눈은 머리 위쪽에 붙어 있어 바닥에 엎드린 채 위를 볼 수 있습니다. 배지느러미는 둘이 붙어 빨판 모양입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="눈 뒤까지 이어지는 큰 입" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-jaw.jpg" width="1400" height="701"/></figure>
+
+<h2>꾹저구 무리와 구별하기</h2>
+<p><a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a> 무리는 서로 닮아 전문가도 머리의 감각관 구멍과 비늘을 살펴 종을 나눕니다. 눈으로 볼 수 있는 차이는 다음과 같습니다.</p>
+<table><tr><th>이름</th><th>사는 곳</th><th>눈에 띄는 점</th></tr><tr><td>왜꾹저구</td><td>강어귀와 바닷가의 갯벌</td><td>몸이 작고 입이 눈 뒤까지 찢어짐</td></tr><tr><td><a href="/2026/11/gymnogobius-urotaenia.html">꾹저구</a></td><td>하천 중류와 하류</td><td>몸이 굵고 첫째 등지느러미 뒤에 검은 점</td></tr><tr><td><a href="/2026/09/gymnogobius-opperiens.html">무늬꾹저구</a></td><td>동해로 흐르는 하천의 여울</td><td>알 낳을 때 암컷의 배가 노란 띠를 띰</td></tr><tr><td><a href="/2026/11/gymnogobius-breunigii.html">날망둑</a></td><td>강어귀와 바닷가 호수</td><td>몸이 가늘고 알 낳을 때 암컷이 검어짐</td></tr></table>
+<p>일본에는 치쿠젠망둑이라는 아주 닮은 종이 있습니다. 그 종은 아래턱에 수염 같은 돌기가 있고, 왜꾹저구에는 없습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="턱 아래에 돌기가 없는 왜꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-two.jpg" width="1400" height="748"/></figure>
+
+<h2>왜꾹저구가 사는 곳</h2>
+<p>모래와 펄이 섞인 갯벌에 삽니다. 물이 빠지면 많은 물고기가 바다로 나가지만, 왜꾹저구는 갯벌에 뚫린 구멍으로 들어갑니다. 구멍의 주인은 쏙과 쏙붙이입니다. 굴이 깊어 물이 빠진 뒤에도 바닥에 물이 고여 있고, 한여름에도 바깥보다 서늘합니다. 겨울의 찬 바람도 막아 줍니다.</p>
+<p>물이 들어오면 굴 밖으로 나와 바닥 가까이에서 작은 새우 무리와 갯지렁이를 먹습니다. 위험을 느끼면 가까운 구멍으로 재빨리 들어갑니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="통 벽을 따라 오르는 왜꾹저구" src="https://mylalaland.github.io/freshwater-map/posts/img/Gymnogobius_macrognathos-kr6-up.jpg" width="1400" height="935"/></figure>
+
+<h2>왜꾹저구의 산란</h2>
+<p>봄에 알을 낳습니다. 일본 이바라키현에서는 3~5월입니다. 일본 연구자들이 쏙붙이의 굴에 굳는 재료를 부어 모양을 떠 보니, 굴의 한쪽이 넓혀지고 그 벽과 천장에 알이 붙어 있었습니다. 왜꾹저구가 남의 굴을 조금 고쳐 알 낳는 방으로 쓴 것입니다.</p>
+<p>알은 수컷이 지킵니다. 지느러미를 흔들어 새 물을 보내고 다른 물고기를 막습니다. 새끼는 알에서 깨어나면 바다로 떠내려가 물에 떠서 지내다가, 몸이 커지면 갯벌에 내려앉습니다. 수명은 한두 해로 짧습니다.</p>
+<p>남의 굴을 빌리면 스스로 굴을 파는 힘을 아낄 수 있습니다. 대신 주인이 굴을 고치거나 버리면 따라 옮겨야 합니다. 갯벌에는 왜꾹저구 말고도 쏙의 굴에 드나드는 작은 망둑어와 게, 새우가 여럿 있습니다. 물이 빠졌을 때 굴 하나에 여러 동물이 함께 들어 있기도 합니다.</p>
+
+<h2>왜꾹저구가 줄어드는 원인</h2>
+<p>쏙이 없으면 왜꾹저구도 살 수 없습니다. 갯벌을 메우거나 모래를 파내면 굴이 함께 사라집니다. 물이 더러워져 펄이 썩어도 마찬가지입니다. 일본 환경성은 왜꾹저구를 멸종위기 등급에 올렸습니다. 북쪽 끝의 무리는 홋카이도 앗케시 갯벌에 있는데, 다른 무리와 500km나 떨어져 있습니다.</p>
+<p>우리나라에서는 쏙이 바지락 양식장에 굴을 파서 어민의 골칫거리가 되기도 합니다. 그 굴을 집으로 쓰는 물고기가 있다는 사실은 덜 알려져 있습니다.</p>
+
+<h2>왜꾹저구의 이름과 학명</h2>
+<p>네덜란드의 어류학자 블레이커르가 1860년에 이름을 붙였습니다. macrognathos는 큰 턱이라는 뜻입니다. 일본 이름 에도하제는 도쿄의 옛 이름 에도에 망둑을 붙인 것입니다. 우리 이름의 왜는 일본에서 먼저 알려진 종이라는 뜻으로 보이며, 작다는 뜻도 겹칩니다.</p>
+
+<h2>우리나라의 왜꾹저구</h2>
+<p>지도에는 여섯 건이 있습니다. 2019년 6월에 충남 서천의 판교천과 비인천 어귀에서 사흘 동안 세 번 확인되었고, 2021년에는 전남 신안의 도초도, 2009년에는 경기도 안산천에서 나왔습니다. 모두 서해의 갯벌과 이어진 곳입니다.</p>
+<p>경북 영덕의 덕곡천 것은 날짜가 없고, 동해 쪽에는 갯벌이 거의 없어 다시 살펴볼 필요가 있습니다. 서천의 갯벌은 2021년에 세계유산으로 지정된 한국의 갯벌에 들어 있습니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Gymnogobius_macrognathos">왜꾹저구가 기록된 갯벌과 하천을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">일본어류학잡지에 실린 앗케시의 왜꾹저구 논문과 일본 효고현의 멸종위기종 자료를 읽고 썼습니다.</p>
