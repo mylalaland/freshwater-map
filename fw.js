@@ -79,8 +79,15 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(n) { return Number(n || 0).toLocaleString(LANG === 'ko' ? 'ko-KR' : 'en-US'); }
   var cache = {};
+  function stale() {
+    if (!D || !D.dir || stale.on) return; stale.on = true;
+    fetch(BASE + 'index.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (n) { if (n.dir && n.dir !== D.dir) location.reload(); else stale.on = false; }).catch(function () { stale.on = false; });
+  }
   function getJSON(name) {
-    if (!cache[name]) cache[name] = fetch(BASE + name).then(function (r) { if (!r.ok) throw new Error(name + ' ' + r.status); return r.json(); });
+    // 지점 파일은 종·출처·하천을 index.json 의 순번으로 적으므로 반드시 같은 묶음끼리 읽어야 함. 묶음마다 폴더(D.dir)가 다르고,
+    // 열어 둔 화면이 옛 묶음을 찾으면(404) 새 목록이 나왔는지 보고 화면을 다시 읽음 (2026-12-25: 옛 목록과 새 지점 파일이 섞여 이름이 밀렸음)
+    var top = name === 'index.json' || name === 'posts.json';
+    if (!cache[name]) cache[name] = fetch(BASE + (!top && D && D.dir ? D.dir + '/' : '') + name, top ? { cache: 'no-cache' } : {}).then(function (r) { if (!r.ok) { if (r.status === 404 && !top) stale(); throw new Error(name + ' ' + r.status); } return r.json(); });
     return cache[name];
   }
 
@@ -821,7 +828,7 @@
     var root = document.getElementById('fw'); if (!root) return;
     frame(root);
     busy(true);
-    Promise.all([getJSON('index.json'), getJSON('posts.json').catch(function () { return {}; }), getJSON('reaches.json').catch(function () { return []; })]).then(function (r) {
+    getJSON('index.json').then(function (d) { D = d; return Promise.all([d, getJSON('posts.json').catch(function () { return {}; }), getJSON('reaches.json').catch(function () { return []; })]); }).then(function (r) {
       REACH = r[2] || [];
       var d = r[0]; POSTS = r[1];
       D = d; if (!D.eras) D.eras = [[0, 0, '해 모름']]; prepare(); foot(); eraMenu(); busy(false);
