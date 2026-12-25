@@ -1,0 +1,37 @@
+<p>이른 봄 동진강과 영산강 어귀에서는 <a href="/2026/11/anguilla-japonica.html">뱀장어</a> 새끼를 잡느라 그물을 칩니다. 실뱀장어는 한 마리씩 세어 팔 만큼 귀합니다. 어부가 그물을 털어 실뱀장어를 골라낼 때, 옆에서 함께 꿈틀거리는 더 짧고 납작한 물고기가 있습니다. 젓뱅어입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="옆에서 본 젓뱅어 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Neosalanx_jordani-kr6-side.jpg" width="1664" height="477"/></figure>
+<!--more-->
+
+<h2>실뱀장어와 구별하기</h2>
+<p>둘 다 몸이 비쳐서 물에 넣으면 눈만 보입니다. 그러나 가까이에서 보면 지느러미가 전혀 다릅니다.</p>
+<table><tr><th>보는 곳</th><th>젓뱅어</th><th>실뱀장어</th></tr><tr><td>무엇인가</td><td>다 자란 <a href="/2026/09/salangichthys-microdon.html">뱅어</a>의 한 종</td><td><a href="/2026/11/anguilla-japonica.html">뱀장어</a>의 새끼</td></tr><tr><td>길이</td><td>6cm쯤</td><td>6cm쯤</td></tr><tr><td>등지느러미</td><td>몸 뒤쪽에 짧게 따로 있음</td><td>꼬리까지 길게 이어짐</td></tr><tr><td>꼬리지느러미</td><td>두 갈래로 갈라짐</td><td>갈라지지 않고 뾰족함</td></tr><tr><td>배지느러미</td><td>있음</td><td>없음</td></tr></table>
+<p>길이가 비슷해도 하나는 이미 어른이고 하나는 이제 막 강에 닿은 새끼입니다. 실뱀장어는 강에서 몇 해를 자라 1m 가까운 뱀장어가 되지만, 젓뱅어는 그 크기로 알을 낳고 한살이를 마칩니다.</p>
+
+<h2>젓뱅어의 생김새</h2>
+<p>우리나라 <a href="/2026/09/salangichthys-microdon.html">뱅어</a> 무리 가운데 작은 편입니다. 몸은 옆으로 납작하고 머리는 짧습니다. 위턱 끝이 둥글어서 다른 뱅어처럼 주둥이가 뾰족하지 않습니다. 위턱의 이빨은 서른 개쯤이고 아주 작습니다. 배지느러미는 머리보다 훨씬 짧습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="주둥이가 짧은 젓뱅어의 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Neosalanx_jordani-kr6-head.jpg" width="1200" height="708"/></figure>
+<p>살아 있을 때는 등뼈와 부레, 창자가 그대로 비칩니다. 알코올에 넣으면 하얗거나 옅은 노란빛으로 변합니다. 아래 사진은 전북에서 만난 젓뱅어입니다. 물통에 담아 놓으니 까만 눈과 배의 작은 점만 떠 있는 것처럼 보입니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물통에 담긴 살아 있는 젓뱅어" src="https://mylalaland.github.io/freshwater-map/posts/img/Neosalanx_jordani-kr6-bowl.jpg" width="1400" height="821"/></figure>
+<p>등지느러미의 살은 11~14개, 뒷지느러미의 살은 23~29개입니다. 등뼈는 48~54마디로 <a href="/2026/09/neosalanx-anderssoni.html">도화뱅어</a>보다 적습니다. 비슷하게 생긴 뱅어들을 가를 때 학자들은 이렇게 지느러미 살과 등뼈를 셉니다. 맑은 몸에서 눈으로 볼 수 있는 무늬가 거의 없기 때문입니다.</p>
+
+<h2>암컷과 수컷</h2>
+<p>뱅어 무리는 온몸에 비늘이 없습니다. 다만 수컷은 뒷지느러미 위쪽에 큰 비늘이 한 줄로 붙어 있습니다. 뒷지느러미도 암컷보다 넓고 휘어 있습니다. 알을 낳을 때 암컷 곁에 붙어 있는 데 쓰는 것으로 짐작합니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="수컷의 뒷지느러미와 비늘" src="https://mylalaland.github.io/freshwater-map/posts/img/Neosalanx_jordani-kr6-male.jpg" width="1200" height="1029"/></figure>
+
+<h2>젓뱅어의 산란과 사는 강</h2>
+<p>알을 낳는 때는 3월에서 5월입니다. 대부분 강 하구에서 낳습니다. 먹이는 물에 떠다니는 작은 동물 플랑크톤입니다. 2월부터 5월 사이에 동진강과 영산강 어귀의 실뱀장어 그물에 잘 드는 것도, 이때 어미들이 하구로 모이기 때문으로 보입니다.</p>
+<p>사는 강은 압록강, 금강, 만경강, 동진강, 낙동강, 영산강입니다. 대체로 서해와 남해로 천천히 흐르고 넓은 갯벌을 만나는 강입니다. 물이 맑고 급하게 떨어지는 동해안의 강에서는 기록을 찾기 어렵습니다.</p>
+<figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="젓뱅어와 실뱅어, 도화뱅어를 견준 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Neosalanx_jordani-kr6-compare.jpg" width="1300" height="1057"/></figure>
+
+<h2>젓으로 담근 작은 물고기</h2>
+<p>젓뱅어라는 이름은 젓을 담그는 뱅어라는 말로 읽힙니다. 언제 누가 붙였는지는 적힌 것을 찾지 못했습니다. 크기가 작아 국이나 회로 쓰기보다 소금에 절이기에 알맞은 물고기인 것은 맞습니다.</p>
+<p>옛글에서는 이런 투명한 물고기를 종류를 나누지 않고 백어라고 했습니다. 난호어목지에는 백어가 금강의 위아래 물과 전라도 함열, 경상도 김해에서도 난다고 적혀 있습니다. 함열은 금강과 만경강 사이의 고을이고 김해는 낙동강 어귀입니다. 모두 지금 젓뱅어가 사는 강가입니다. 옛사람이 백어라고 적은 물고기 속에는 젓뱅어도 들어 있었을 것입니다.</p>
+
+<h2>조던의 이름을 받은 뱅어</h2>
+<p>1937년에 일본의 와키야 요지로와 다카하시 니스케가 뱅어 무리를 정리하면서 새 이름을 여럿 붙였습니다. 젓뱅어의 학명은 미국의 물고기 학자 데이비드 스타 조던을 기린 것입니다. 조던은 스탠퍼드 대학교의 첫 총장이었고, 우리나라 민물고기도 20세기 초에 여러 종 발표했습니다. 이때 본보기로 삼은 젓뱅어가 압록강 물줄기에서 나온 것입니다.</p>
+
+<h2>지금도 만날 수 있는 곳</h2>
+<p>젓뱅어는 뱅어 무리 가운데 요즘 기록이 이어지는 드문 종입니다. 2017년에는 부여의 금강 지류에서, 2018년에는 전북 신평천에서, 2021년에는 서천 장항에서 나왔습니다. 2022년에는 서울 반포의 한강에서도 확인되었습니다. 군산의 은파호수처럼 바다와 떨어진 저수지에 갇혀 사는 무리도 있었습니다.</p>
+<p>짠물과 민물을 가리지 않고 견디는 힘이 있어 하굿둑이 생긴 뒤에도 남을 수 있었던 것으로 보입니다. 한 해를 사는 물고기는 봄 한 철만 산란을 그르쳐도 수가 크게 줄어듭니다. 해마다 봄이면 실뱀장어 그물에 젓뱅어가 든다는 말은, 그 강어귀에서 지난해의 산란이 무사히 끝났다는 소식이기도 합니다.</p>
+<p><a href="/p/freshwater-map.html#sp=Neosalanx_jordani">젓뱅어가 나온 강을 지도에서 보기 →</a></p>
+<p style="font-size:.85em;opacity:.75">한국민족문화대백과사전의 젓뱅어 항목과 FishBase를 읽고 썼습니다.</p>
