@@ -1,10 +1,10 @@
-<p>열목어는 여름에도 물이 차가운 산골짜기에 사는 연어과의 민물고기입니다. 멸종위기 야생생물 II급입니다. <a href="/2026/10/oncorhynchus-keta.html">연어</a>와 달리 바다에 나가지 않고 평생을 강 상류에서 보냅니다. 우리나라에서는 강원도와 경상북도 북부의 깊은 계곡에 남아 있습니다.</p>
+<p>열목어는 여름에도 물이 차가운 산골짜기에 사는 <a href="/2026/10/oncorhynchus-keta.html">연어</a>과의 민물고기입니다. 멸종위기 야생생물 II급입니다. 연어와 달리 바다에 나가지 않고 평생을 강 상류에서 보냅니다. 우리나라에서는 강원도와 경상북도 북부의 깊은 계곡에 남아 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="열목어의 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Brachymystax_lenok-kr6-side.jpg" width="1400" height="593"/></figure>
 <!--more-->
 
 <h2>열목어의 생김새</h2>
 <p>몸은 길고 조금 납작합니다. 누런 갈색 바탕에 눈동자만 한 검은 점이 머리 뒤에서 꼬리까지 흩어져 있습니다. 등지느러미와 꼬리 사이에는 살로 된 작은 기름지느러미가 있습니다. 연어 무리에게 공통으로 있는 지느러미입니다.</p>
-<p>입은 주둥이 끝보다 조금 아래에 열리고 크기가 작습니다. 산천어의 입이 눈 뒤까지 찢어진 것과 다릅니다. 어린 열목어의 옆구리에는 짙은 무늬가 세로로 늘어서 있다가 자라면서 흐려집니다. 다 자라면 보통 30~40cm이고, 70cm까지 큰 기록도 있습니다. 강원도에서는 어린 것을 팽팽이라고 불렀습니다.</p>
+<p>입은 주둥이 끝보다 조금 아래에 열리고 크기가 작습니다. <a href="/2026/10/oncorhynchus-masou.html">산천어</a>의 입이 눈 뒤까지 찢어진 것과 다릅니다. 어린 열목어의 옆구리에는 짙은 무늬가 세로로 늘어서 있다가 자라면서 흐려집니다. 다 자라면 보통 30~40cm이고, 70cm까지 큰 기록도 있습니다. 강원도에서는 어린 것을 팽팽이라고 불렀습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 비스듬히 본 열목어" src="https://mylalaland.github.io/freshwater-map/posts/img/Brachymystax_lenok-kr6-slant.jpg" width="1400" height="800"/></figure>
 
 <h2>열목어라는 이름과 옛 기록</h2>

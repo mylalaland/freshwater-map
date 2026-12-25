@@ -10,7 +10,7 @@
 <h2>칠성장어의 입</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="빨판처럼 생긴 입과 이" src="https://mylalaland.github.io/freshwater-map/posts/img/Lethenteron_camtschaticum-kr6-mouth.jpg" width="1400" height="1059"/></figure>
 <p>입은 턱이 없는 둥근 빨판입니다. 안쪽에 노란 이가 둥글게 돋아 있고 혀에도 이가 있습니다. 이는 뼈가 아니라 손톱과 같은 물질로 되어 있습니다.</p>
-<p>바다에서는 <a href="/2026/10/oncorhynchus-keta.html">연어</a>나 송어, 대구 같은 물고기의 몸에 입을 붙입니다. 혀의 이로 살갗을 긁어 피와 살을 먹습니다. 2023년에 나온 연구에서는 칠성장어의 입 옆 샘에서 나오는 물질을 살폈습니다. 핏줄을 넓히고 피가 굳지 않게 하는 물질이 들어 있었습니다. 물린 물고기의 피가 멎지 않는 까닭입니다.</p>
+<p>바다에서는 <a href="/2026/10/oncorhynchus-keta.html">연어</a>나 <a href="/2026/10/oncorhynchus-masou.html">송어</a>, 대구 같은 물고기의 몸에 입을 붙입니다. 혀의 이로 살갗을 긁어 피와 살을 먹습니다. 2023년에 나온 연구에서는 칠성장어의 입 옆 샘에서 나오는 물질을 살폈습니다. 핏줄을 넓히고 피가 굳지 않게 하는 물질이 들어 있었습니다. 물린 물고기의 피가 멎지 않는 까닭입니다.</p>
 
 <h2>칠성장어의 한살이</h2>
 <table><tr><th>때</th><th>사는 곳</th><th>하는 일</th></tr><tr><td>애벌레, 몇 해</td><td>강바닥의 고운 진흙</td><td>눈이 덮인 채 유기물과 작은 말을 걸러 먹음</td></tr><tr><td>가을과 겨울</td><td>강</td><td>몸이 바뀌어 눈과 빨판이 생김</td></tr><tr><td>이듬해 봄</td><td>강에서 바다로</td><td>바다로 내려가 다른 물고기에 붙어 자람</td></tr><tr><td>다 자란 뒤</td><td>바다에서 강으로</td><td>먹지 않고 올라와 알을 낳고 죽음</td></tr></table>

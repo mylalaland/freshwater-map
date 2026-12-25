@@ -21,7 +21,7 @@
 
 <h2>줄공치의 산란</h2>
 <p>봄에서 여름 사이에 알을 낳습니다. 알의 겉에는 끈끈하고 긴 실이 여러 가닥 달려 있습니다. 이 실이 물속의 풀에 감겨 알이 떠내려가지 않습니다. 강어귀의 거머리말밭이나 강 하류의 수초가 알을 낳는 곳입니다.</p>
-<p>실이 달린 알은 동갈치와 꽁치, 송사리에게서도 볼 수 있습니다. 바닥에 가라앉으면 진흙에 묻히기 쉬운 곳에서 알을 물속에 띄워 두는 방법입니다.</p>
+<p>실이 달린 알은 동갈치와 꽁치, <a href="/2026/11/oryzias-latipes.html">송사리</a>에게서도 볼 수 있습니다. 바닥에 가라앉으면 진흙에 묻히기 쉬운 곳에서 알을 물속에 띄워 두는 방법입니다.</p>
 <p>갓 깬 새끼는 아래턱이 짧습니다. 자라면서 아래턱이 앞으로 뻗어 나와 줄공치다운 모습이 됩니다. 학공치의 새끼도 같은 순서로 자랍니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="작은 게와 함께 담긴 줄공치" src="https://mylalaland.github.io/freshwater-map/posts/img/Hyporhamphus_intermedius-kr6-crab.jpg" width="1252" height="1100"/></figure>
 

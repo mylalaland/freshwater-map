@@ -4,7 +4,7 @@
 
 <h2>가시납지리의 생김새</h2>
 <p>몸은 옆에서 보면 타원형이고 옆으로 아주 납작합니다. 주둥이가 짧고 입가에 수염이 없습니다. 비늘은 은색이고 빛을 받으면 푸른빛이나 보랏빛이 돕니다. 등지느러미와 뒷지느러미는 밑변이 길고, 펴면 어두운 띠가 보입니다.</p>
-<p>학명의 앞부분 Acanthorhodeus는 가시가 있는 납줄개라는 뜻입니다. 등지느러미와 뒷지느러미의 앞쪽에 굵고 단단한 줄기가 있기 때문입니다. 뒷부분은 러시아와 중국의 국경에 있는 한카호에서 왔습니다.</p>
+<p>학명의 앞부분 Acanthorhodeus는 가시가 있는 <a href="/2026/09/rhodeus-sericeus.html">납줄개</a>라는 뜻입니다. 등지느러미와 뒷지느러미의 앞쪽에 굵고 단단한 줄기가 있기 때문입니다. 뒷부분은 러시아와 중국의 국경에 있는 한카호에서 왔습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="지느러미가 노란 가시납지리" src="https://mylalaland.github.io/freshwater-map/posts/img/Acanthorhodeus_chankaensis-kr4-fin.jpg" width="1400" height="486"/></figure>
 <p>다 자란 것은 꼬리지느러미를 빼고 6~7cm쯤입니다. 전북 순창의 추령천에서 잰 기록으로는 한 살이 3~4.6cm, 두 살이 4.7~5.8cm, 세 살이 5.9~6.8cm였고, 그보다 큰 것은 네 살이 넘었다고 보았습니다.</p>
 

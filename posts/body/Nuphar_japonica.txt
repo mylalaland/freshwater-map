@@ -1,4 +1,4 @@
-<p>개연꽃은 잎을 물 위로 세우고 노란 꽃을 피우는 물풀입니다. <a href="/2026/12/nelumbo-nucifera.html">연꽃</a>과 이름이 비슷하지만 수련에 더 가깝습니다. 꽃은 지름 3~5cm로 작고, 꽃잎처럼 보이는 노란 조각은 사실 꽃받침입니다.</p>
+<p>개연꽃은 잎을 물 위로 세우고 노란 꽃을 피우는 물풀입니다. <a href="/2026/12/nelumbo-nucifera.html">연꽃</a>과 이름이 비슷하지만 <a href="/2026/11/nymphaea-tetragona.html">수련</a>에 더 가깝습니다. 꽃은 지름 3~5cm로 작고, 꽃잎처럼 보이는 노란 조각은 사실 꽃받침입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="개연꽃 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Nuphar_japonica-kr6-draw.jpg" width="1103" height="1494"/></figure>
 <!--more-->
 

@@ -1,4 +1,4 @@
-<p>푸른수련은 하늘색 꽃이 피는 열대 수련입니다. 인도와 스리랑카, 동남아시아, 오스트레일리아에 삽니다. 우리나라에서는 여름 연못과 절 마당의 큰 그릇에 심어 놓은 것을 볼 수 있습니다. 공식으로 정한 우리말 이름을 찾지 못해 꽃빛을 따라 적었습니다.</p>
+<p>푸른수련은 하늘색 꽃이 피는 열대 <a href="/2026/11/nymphaea-tetragona.html">수련</a>입니다. 인도와 스리랑카, 동남아시아, 오스트레일리아에 삽니다. 우리나라에서는 여름 연못과 절 마당의 큰 그릇에 심어 놓은 것을 볼 수 있습니다. 공식으로 정한 우리말 이름을 찾지 못해 꽃빛을 따라 적었습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃과 봉오리, 잎이 긴 자루로 이어진 푸른수련" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_nouchali-kr6-whole.jpg" width="1144" height="1487"/></figure>
 <!--more-->
 

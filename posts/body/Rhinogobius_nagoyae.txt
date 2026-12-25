@@ -1,4 +1,4 @@
-<p>줄밀어는 동해안과 남해안의 짧은 하천에 사는 작은 망둑어입니다. 뺨에 붉은 갈색 줄이 여러 개 있어 줄밀어라고 부릅니다. 예전에는 밀어와 나누지 않아 이름이 알려진 지 얼마 되지 않았습니다.</p>
+<p>줄밀어는 동해안과 남해안의 짧은 하천에 사는 작은 망둑어입니다. 뺨에 붉은 갈색 줄이 여러 개 있어 줄밀어라고 부릅니다. 예전에는 <a href="/2026/12/rhinogobius-brunneus.html">밀어</a>와 나누지 않아 이름이 알려진 지 얼마 되지 않았습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="줄밀어 옆모습" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhinogobius_nagoyae-kr6-side.jpg" width="1400" height="332"/></figure>
 <!--more-->
 

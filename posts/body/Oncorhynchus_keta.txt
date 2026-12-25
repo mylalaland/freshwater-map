@@ -3,7 +3,7 @@
 <!--more-->
 
 <h2>연어의 생김새</h2>
-<p>몸길이는 70cm까지 자랍니다. 몸은 길고 둥근 통 모양이며 머리는 원뿔처럼 뾰족합니다. 등지느러미와 꼬리지느러미 사이에 작은 기름지느러미가 있습니다. 송어, 산천어, <a href="/2026/11/brachymystax-lenok.html">열목어</a>도 가지고 있는 연어 무리의 특징입니다.</p>
+<p>몸길이는 70cm까지 자랍니다. 몸은 길고 둥근 통 모양이며 머리는 원뿔처럼 뾰족합니다. 등지느러미와 꼬리지느러미 사이에 작은 기름지느러미가 있습니다. <a href="/2026/10/oncorhynchus-masou.html">송어</a>, 산천어, <a href="/2026/11/brachymystax-lenok.html">열목어</a>도 가지고 있는 연어 무리의 특징입니다.</p>
 <p>바다에서는 등이 검푸르고 배가 은빛입니다. 강에 들어오면 은빛이 없어지고 검은색, 노란색, 붉은색이 섞인 구름 모양의 세로무늬가 나타납니다. 수컷은 위턱과 아래턱이 갈고리처럼 굽고 이빨이 커집니다. 학명의 앞부분인 Oncorhynchus는 갈고리 주둥이라는 뜻입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="아직 은빛이 남아 있는 연어의 머리" src="https://mylalaland.github.io/freshwater-map/posts/img/Oncorhynchus_keta-kr6-head.jpg" width="1400" height="788"/></figure>
 

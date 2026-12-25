@@ -1,4 +1,4 @@
-<p>곤들매기는 연어과의 물고기로, 우리나라에서는 북녘의 두만강과 압록강 상류처럼 아주 찬 물에만 삽니다. 몸에 흰 점과 붉은 점이 흩어져 있고 지느러미의 앞 가장자리가 희게 빛납니다.</p>
+<p>곤들매기는 <a href="/2026/10/oncorhynchus-keta.html">연어</a>과의 물고기로, 우리나라에서는 북녘의 두만강과 압록강 상류처럼 아주 찬 물에만 삽니다. 몸에 흰 점과 붉은 점이 흩어져 있고 지느러미의 앞 가장자리가 희게 빛납니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="곤들매기 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvelinus_malma-kr6-side.jpg" width="1510" height="446"/></figure>
 <!--more-->
 
@@ -10,8 +10,8 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="얼룩무늬가 있는 어린 곤들매기" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvelinus_malma-kr6-oblique.jpg" width="1510" height="1093"/></figure>
 
 <h2>산천어, 열목어와 구별하기</h2>
-<table><tr><th>이름</th><th>몸의 점</th><th>배 쪽 지느러미</th><th>사는 곳</th></tr><tr><td>곤들매기</td><td>짙은 바탕에 밝은 점</td><td>주황색, 앞 가장자리가 흰색</td><td>북녘의 찬 상류</td></tr><tr><td>산천어</td><td>밝은 바탕에 검은 점과 짙은 얼룩</td><td>옅은 노란빛</td><td>동해로 흐르는 내</td></tr><tr><td><a href="/2026/11/brachymystax-lenok.html">열목어</a></td><td>누런 바탕에 작은 자주색 점</td><td>옅은 색</td><td>한강과 낙동강의 상류</td></tr></table>
-<p>가장 쉬운 방법은 점의 밝기를 보는 것입니다. 송어와 <a href="/2026/10/oncorhynchus-keta.html">연어</a> 무리는 밝은 몸에 어두운 점이 있습니다. 곤들매기 무리는 어두운 몸에 밝은 점이 있습니다.</p>
+<table><tr><th>이름</th><th>몸의 점</th><th>배 쪽 지느러미</th><th>사는 곳</th></tr><tr><td>곤들매기</td><td>짙은 바탕에 밝은 점</td><td>주황색, 앞 가장자리가 흰색</td><td>북녘의 찬 상류</td></tr><tr><td><a href="/2026/10/oncorhynchus-masou.html">산천어</a></td><td>밝은 바탕에 검은 점과 짙은 얼룩</td><td>옅은 노란빛</td><td>동해로 흐르는 내</td></tr><tr><td><a href="/2026/11/brachymystax-lenok.html">열목어</a></td><td>누런 바탕에 작은 자주색 점</td><td>옅은 색</td><td>한강과 낙동강의 상류</td></tr></table>
+<p>가장 쉬운 방법은 점의 밝기를 보는 것입니다. 송어와 연어 무리는 밝은 몸에 어두운 점이 있습니다. 곤들매기 무리는 어두운 몸에 밝은 점이 있습니다.</p>
 
 <h2>산란기의 곤들매기</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="배가 붉게 물든 산란기의 곤들매기" src="https://mylalaland.github.io/freshwater-map/posts/img/Salvelinus_malma-kr6-red.jpg" width="1400" height="932"/></figure>

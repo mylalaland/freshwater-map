@@ -10,12 +10,12 @@
 <h2>올챙이솔의 꽃과 열매</h2>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="물 위로 내민 올챙이솔의 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Blyxa_japonica-kr6-flower.jpg" width="1400" height="834"/></figure>
 <p>꽃은 여름부터 가을 사이에 잎겨드랑이에서 한 송이씩 핍니다. 꽃 아래의 가는 대롱이 물의 깊이에 맞추어 길어지면서 꽃을 물낯까지 밀어 올립니다. 꽃잎은 석 장이고 실처럼 가늘고 흽니다. 너비가 1mm도 되지 않아 꽃잎이라고 알아보기 어렵습니다. 수술도 석 개입니다.</p>
-<p>2002년에 중국의 연구자들이 전자현미경으로 이 꽃이 만들어지는 차례를 살폈습니다. 꽃받침이 먼저 생기고 꽃잎과 수술, 암술이 석 개씩 돌아가며 생겼습니다. 암술과 수술이 한 꽃에 함께 있고 씨가 될 밑씨가 많았습니다. 연구자들은 자라풀과의 다른 식물보다 옛 모습을 많이 지닌 꽃이라고 했습니다.</p>
+<p>2002년에 중국의 연구자들이 전자현미경으로 이 꽃이 만들어지는 차례를 살폈습니다. 꽃받침이 먼저 생기고 꽃잎과 수술, 암술이 석 개씩 돌아가며 생겼습니다. 암술과 수술이 한 꽃에 함께 있고 씨가 될 밑씨가 많았습니다. 연구자들은 <a href="/2026/12/hydrocharis-dubia.html">자라풀</a>과의 다른 식물보다 옛 모습을 많이 지닌 꽃이라고 했습니다.</p>
 <p>열매는 길이 1.5~3cm의 가는 원기둥 모양입니다. 안에 1.5~2mm의 길쭉한 씨가 한 줄로 들어 있습니다. 씨의 겉은 매끈하고 끝에 꼬리가 없습니다.</p>
 
 <h2>올챙이자리, 올챙이풀과 구별하기</h2>
 <p>이름이 비슷한 세 풀은 모두 올챙이자리속입니다. 줄기와 씨를 보면 나눌 수 있습니다.</p>
-<table><tr><th>이름</th><th>줄기</th><th>씨의 겉</th><th>씨 끝의 꼬리</th></tr><tr><td>올챙이솔</td><td>길게 자라고 가지를 침</td><td>매끈함</td><td>없음</td></tr><tr><td>올챙이자리</td><td>아주 짧아 잎이 뿌리에서 모여 남</td><td>우툴두툴함</td><td>없음</td></tr><tr><td>올챙이풀</td><td>아주 짧아 잎이 뿌리에서 모여 남</td><td>가시 같은 돌기가 있음</td><td>양쪽에 긴 꼬리가 있음</td></tr></table>
+<table><tr><th>이름</th><th>줄기</th><th>씨의 겉</th><th>씨 끝의 꼬리</th></tr><tr><td>올챙이솔</td><td>길게 자라고 가지를 침</td><td>매끈함</td><td>없음</td></tr><tr><td><a href="/2026/09/blyxa-aubertii.html">올챙이자리</a></td><td>아주 짧아 잎이 뿌리에서 모여 남</td><td>우툴두툴함</td><td>없음</td></tr><tr><td><a href="/2026/09/blyxa-echinosperma.html">올챙이풀</a></td><td>아주 짧아 잎이 뿌리에서 모여 남</td><td>가시 같은 돌기가 있음</td><td>양쪽에 긴 꼬리가 있음</td></tr></table>
 <p><a href="/2026/12/hydrilla-verticillata.html">검정말</a>도 물속에서 가는 잎이 돌려나 비슷해 보입니다. 검정말은 한 마디에 잎이 3~8장씩 둘러 납니다. 올챙이솔은 한 장씩 어긋나게 붙는데 마디 사이가 짧아 돌려난 것처럼 보일 뿐입니다. 줄기를 살짝 당겨 마디를 벌려 보면 알 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="위에서 내려다본 올챙이솔" src="https://mylalaland.github.io/freshwater-map/posts/img/Blyxa_japonica-kr6-stand.jpg" width="1400" height="977"/></figure>
 

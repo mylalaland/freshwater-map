@@ -35,6 +35,6 @@
 <p>한강과 임진강, 금강 위쪽, 낙동강 위쪽과 동해안의 하천에 삽니다. 물이 맑고 여름에도 차가운 산골 냇물에 많습니다. <a href="/2026/12/nipponocypris-temminckii.html">갈겨니</a>와 <a href="/2026/12/rhynchocypris-oxycephalus.html">버들치</a>, <a href="/2026/12/liobagrus-andersoni.html">퉁가리</a>를 만나는 곳이면 대륙종개도 있을 가능성이 큽니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="자갈 위의 대륙종개" src="https://mylalaland.github.io/freshwater-map/posts/img/Barbatula_nuda-kr6-gravel.jpg" width="1400" height="788"/></figure>
 <p>이름의 대륙은 중국과 러시아에도 이 물고기가 살기 때문에 붙었습니다. 학명의 앞부분 Barbatula는 작은 수염이라는 뜻이고, 뒤의 nuda는 벌거벗었다는 뜻입니다. 1865년에 블레이커가 비늘이 거의 없는 것을 보고 이름을 지었습니다.</p>
-<p>경기도 포천과 남양주에서는 종개 무리를 수수미꾸라지라고 불렀습니다. 동두천에서는 수수종개라고 했습니다. 강원도에서는 산천어나 버들치를 잡으려고 돌을 들추다가 함께 만나는 일이 많습니다.</p>
+<p>경기도 포천과 남양주에서는 종개 무리를 수수미꾸라지라고 불렀습니다. 동두천에서는 수수종개라고 했습니다. 강원도에서는 <a href="/2026/10/oncorhynchus-masou.html">산천어</a>나 버들치를 잡으려고 돌을 들추다가 함께 만나는 일이 많습니다.</p>
 <p><a href="/p/freshwater-map.html#sp=Barbatula_nuda">대륙종개가 사는 냇물을 지도에서 보기 →</a></p>
 <p style="font-size:.85em;opacity:.75">어론천 대륙종개의 생태(2010), 상천천의 알과 새끼(2022), 산란 행동(2023), 종개와 대륙종개의 구별과 분포(2021)를 다룬 논문, 경상북도 민물고기연구센터의 방언과 이름 유래 글을 읽고 썼습니다.</p>

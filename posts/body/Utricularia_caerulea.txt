@@ -1,4 +1,4 @@
-<p>이삭귀개는 햇볕이 잘 드는 습지에 사는 통발과의 작은 식충식물입니다. 8~10월에 5~15cm의 가는 꽃대를 세우고 연보라색 꽃을 피웁니다. 벌레를 잡는 주머니는 땅속에 있습니다.</p>
+<p>이삭귀개는 햇볕이 잘 드는 습지에 사는 <a href="/2026/10/utricularia-japonica.html">통발</a>과의 작은 식충식물입니다. 8~10월에 5~15cm의 가는 꽃대를 세우고 연보라색 꽃을 피웁니다. 벌레를 잡는 주머니는 땅속에 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="이삭귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr5-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 
@@ -9,7 +9,7 @@
 <h2>이삭귀개의 꽃</h2>
 <p>꽃은 3~4mm로 아주 작습니다. 위아래 두 갈래로 갈라진 입술 모양이고 아래쪽이 더 넓습니다. 아래 꽃잎의 가운데는 볼록하고 흰 무늬가 있습니다. 꽃 뒤에는 뾰족한 꿀주머니가 앞쪽으로 뻗습니다. 꽃자루가 거의 없어 꽃이 꽃대에 바짝 붙어 있는 것이 특징입니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="꽃대에 바짝 붙은 연보라색 꽃" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_caerulea-kr6-close.jpg" width="647" height="1100"/></figure>
-<p>땅귀개와 자주땅귀개는 꽃자루가 뚜렷합니다. 세 종은 같은 습지에서 함께 자라기도 합니다.</p>
+<p>땅귀개와 <a href="/2026/09/utricularia-uliginosa.html">자주땅귀개</a>는 꽃자루가 뚜렷합니다. 세 종은 같은 습지에서 함께 자라기도 합니다.</p>
 <table><tr><th></th><th>이삭귀개</th><th>땅귀개</th><th>자주땅귀개</th></tr><tr><td>꽃 색</td><td>연보라색</td><td>노란색</td><td>옅은 푸른 보라색</td></tr><tr><td>꽃자루</td><td>거의 없음</td><td>있음</td><td>있음</td></tr></table>
 
 <h2>벌레잡이주머니</h2>

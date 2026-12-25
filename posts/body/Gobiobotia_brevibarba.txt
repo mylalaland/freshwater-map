@@ -4,7 +4,7 @@
 
 <h2>돌상어의 생김새</h2>
 <p>머리와 배가 납작하고 등은 살짝 솟았습니다. 옆에서 보면 바닥에 닿는 쪽이 거의 평평합니다. 주둥이는 길고 뾰족하며 입은 아래로 열립니다. 몸은 누런 갈색이고 등과 옆구리에 어두운 얼룩이 줄지어 있습니다. 지느러미는 노랗거나 주황빛이 돕니다.</p>
-<p>수염은 네 쌍인데 아주 짧습니다. 학명 brevibarba가 짧은 수염이라는 뜻입니다. 입가에 한 쌍, 턱 밑에 세 쌍이 있습니다. 배에는 비늘이 없습니다. 속 이름 Gobiobotia는 모샘치 무리의 이름 Gobio와 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>를 닮은 물고기 Botia를 합친 말입니다. 돌상어는 미꾸리가 아니라 <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리에 들어가며, <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>나 모샘치와 가깝습니다.</p>
+<p>수염은 네 쌍인데 아주 짧습니다. 학명 brevibarba가 짧은 수염이라는 뜻입니다. 입가에 한 쌍, 턱 밑에 세 쌍이 있습니다. 배에는 비늘이 없습니다. 속 이름 Gobiobotia는 <a href="/2026/09/gobio-cynocephalus.html">모샘치</a> 무리의 이름 Gobio와 <a href="/2026/12/misgurnus-anguillicaudatus.html">미꾸리</a>를 닮은 물고기 Botia를 합친 말입니다. 돌상어는 미꾸리가 아니라 <a href="/2026/12/cyprinus-carpio.html">잉어</a> 무리에 들어가며, <a href="/2026/12/pseudogobio-esocinus.html">모래무지</a>나 모샘치와 가깝습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="손 위에 올린 돌상어의 노란 지느러미" src="https://mylalaland.github.io/freshwater-map/posts/img/Gobiobotia_brevibarba-kr6-hand.jpg" width="1400" height="576"/></figure>
 
 <h2>센 물살에 맞는 몸</h2>

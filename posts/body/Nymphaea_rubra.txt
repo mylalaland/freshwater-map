@@ -1,4 +1,4 @@
-<p>붉은수련은 인도와 동남아시아의 연못에 사는 열대 수련입니다. 꽃과 꽃대, 잎까지 붉은빛이 돌고 꽃은 밤에 활짝 핍니다. 우리나라에서는 여름에 연못과 식물원에 심어 놓고 봅니다.</p>
+<p>붉은수련은 인도와 동남아시아의 연못에 사는 열대 <a href="/2026/11/nymphaea-tetragona.html">수련</a>입니다. 꽃과 꽃대, 잎까지 붉은빛이 돌고 꽃은 밤에 활짝 핍니다. 우리나라에서는 여름에 연못과 식물원에 심어 놓고 봅니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="활짝 핀 꽃과 봉오리" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_rubra-kr6-whole.jpg" width="1250" height="1500"/></figure>
 <!--more-->
 

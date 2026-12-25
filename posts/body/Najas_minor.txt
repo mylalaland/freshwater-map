@@ -11,7 +11,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="갈고리처럼 휜 가는가지나자스말의 잎" src="https://mylalaland.github.io/freshwater-map/posts/img/Najas_minor-kr6-ph1.jpg" width="1055" height="1100"/></figure>
 
 <h2>우리나라의 나자스말 종류</h2>
-<p>오랫동안 우리나라에는 나자스말 무리가 세 종만 있는 것으로 알았습니다. 2009년에 표본을 다시 살피면서 동아나자스말과 큰톱니나자스말이 새로 확인되었고, <a href="/2026/10/najas-gracillima.html">실나자스말</a>까지 모두 여섯 종이 되었습니다.</p>
+<p>오랫동안 우리나라에는 나자스말 무리가 세 종만 있는 것으로 알았습니다. 2009년에 표본을 다시 살피면서 <a href="/2026/09/najas-chinensis.html">동아나자스말</a>과 큰톱니나자스말이 새로 확인되었고, <a href="/2026/10/najas-gracillima.html">실나자스말</a>까지 모두 여섯 종이 되었습니다.</p>
 <table><tr><th>종</th><th>암수 포기</th><th>꽃밥의 방</th><th>눈에 띄는 점</th></tr><tr><td><a href="/2026/10/najas-marina.html">큰나자스말</a></td><td>따로</td><td>4개</td><td>잎과 열매가 가장 큼</td></tr><tr><td>나자스말</td><td>같음</td><td>1개 또는 4개</td><td>잎집 끝이 귀처럼 뾰족함</td></tr><tr><td>실나자스말</td><td>같음</td><td>1개</td><td>씨의 그물눈이 세로로 긺</td></tr><tr><td>동아나자스말</td><td>같음</td><td>4개</td><td>잎집이 둥긂</td></tr><tr><td>가는가지나자스말</td><td>같음</td><td>1개</td><td>잎이 바깥으로 휨</td></tr><tr><td>큰톱니나자스말</td><td>같음</td><td>4개</td><td>가는가지나자스말과 거의 같음</td></tr></table>
 <p>가장 어려운 짝은 가는가지나자스말과 큰톱니나자스말입니다. 2012년에 여섯 종의 잎과 꽃, 씨에서 서른두 가지를 재어 통계로 견준 연구가 있습니다. 다른 종은 잎으로 나뉘었지만 이 둘은 겹쳤습니다. 분명한 차이는 수꽃의 꽃밥 안에 있는 방의 수뿐이었습니다. 가는가지나자스말은 한 개, 큰톱니나자스말은 네 개입니다. 꽃밥을 가로로 잘라 현미경으로 보아야 이름을 정할 수 있습니다.</p>
 

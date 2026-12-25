@@ -15,7 +15,7 @@
 
 <h2>수련, 어리연꽃과 다른 점</h2>
 <p>연못에 함께 심는 물풀 가운데 잎이 비슷한 것이 있습니다. 잎이 파인 깊이와 꽃잎의 수를 보면 됩니다.</p>
-<table><tr><th></th><th>물양귀비</th><th>수련</th><th><a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a></th></tr><tr><td>꽃잎</td><td>세 장</td><td>여러 장이 겹침</td><td>다섯 갈래, 가장자리가 잘게 갈라짐</td></tr><tr><td>꽃의 가운데</td><td>자주색 수술</td><td>노란 수술</td><td>노란색</td></tr><tr><td>잎의 밑</td><td>조금 파임</td><td>깊게 갈라짐</td><td>깊게 갈라짐</td></tr><tr><td>잎의 뒷면</td><td>가운데가 해면처럼 폭신함</td><td>편평함</td><td>편평함</td></tr></table>
+<table><tr><th></th><th>물양귀비</th><th><a href="/2026/11/nymphaea-tetragona.html">수련</a></th><th><a href="/2026/12/nymphoides-peltata.html">노랑어리연꽃</a></th></tr><tr><td>꽃잎</td><td>세 장</td><td>여러 장이 겹침</td><td>다섯 갈래, 가장자리가 잘게 갈라짐</td></tr><tr><td>꽃의 가운데</td><td>자주색 수술</td><td>노란 수술</td><td>노란색</td></tr><tr><td>잎의 밑</td><td>조금 파임</td><td>깊게 갈라짐</td><td>깊게 갈라짐</td></tr><tr><td>잎의 뒷면</td><td>가운데가 해면처럼 폭신함</td><td>편평함</td><td>편평함</td></tr></table>
 <p>같은 집안인 택사와 <a href="/2026/12/sagittaria-trifolia.html">벗풀</a>, <a href="/2026/10/sagittaria-aginashi.html">보풀</a>도 꽃잎이 세 장입니다. 물양귀비는 예전에 따로 떼어 리므노카리스과에 넣었습니다. 유전자를 견준 뒤에는 택사과로 합쳤습니다.</p>
 
 <h2>물양귀비의 번식</h2>

@@ -1,4 +1,4 @@
-<p>유럽수련은 유럽과 북아프리카, 서아시아의 호수에서 자라는 흰 수련입니다. 우리나라에는 꽃을 보려고 들여와 공원 연못에 많이 심었습니다. 1753년 린네가 수련속에 이름을 붙일 때 기준이 된 종이며, 지금 연못에서 보는 여러 빛깔의 추위에 강한 수련을 만드는 데도 쓰였습니다.</p>
+<p>유럽수련은 유럽과 북아프리카, 서아시아의 호수에서 자라는 흰 <a href="/2026/11/nymphaea-tetragona.html">수련</a>입니다. 우리나라에는 꽃을 보려고 들여와 공원 연못에 많이 심었습니다. 1753년 린네가 수련속에 이름을 붙일 때 기준이 된 종이며, 지금 연못에서 보는 여러 빛깔의 추위에 강한 수련을 만드는 데도 쓰였습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="유럽수련 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Nymphaea_alba-kr6-draw.jpg" width="1143" height="1500"/></figure>
 <!--more-->
 

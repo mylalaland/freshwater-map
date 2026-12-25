@@ -1,4 +1,4 @@
-<p>나사말은 물이 천천히 흐르는 맑은 내와 호수의 바닥에 뿌리를 내리고 사는 자라풀과의 물풀입니다. 띠처럼 긴 잎이 물속에서 물결을 따라 흔들립니다. 암그루와 수그루가 따로 있고 물 위에서 꽃가루받이를 합니다.</p>
+<p>나사말은 물이 천천히 흐르는 맑은 내와 호수의 바닥에 뿌리를 내리고 사는 <a href="/2026/12/hydrocharis-dubia.html">자라풀</a>과의 물풀입니다. 띠처럼 긴 잎이 물속에서 물결을 따라 흔들립니다. 암그루와 수그루가 따로 있고 물 위에서 꽃가루받이를 합니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="나사말 세밀화" src="https://mylalaland.github.io/freshwater-map/posts/img/Vallisneria_natans-kr6-art.jpg" width="1150" height="1410"/></figure>
 <!--more-->
 

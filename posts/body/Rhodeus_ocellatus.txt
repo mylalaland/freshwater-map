@@ -5,7 +5,7 @@
 <h2>흰줄납줄개의 생김새</h2>
 <p>등이 높이 솟고 몸은 옆으로 납작합니다. 입에는 수염이 없고 눈이 큽니다. 몸 가운데에서 꼬리 쪽으로 청록색 줄이 이어지는데 앞뒤 끝이 뾰족합니다. 이름에는 '흰줄'이 들어 있지만 살아 있을 때 이 줄은 푸른색에 가깝습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="흰줄납줄개" src="https://mylalaland.github.io/freshwater-map/posts/img/Rhodeus_ocellatus-kr3-photo.jpg" width="1600" height="840"/></figure>
-<p>봄이 되면 수컷은 눈이 붉어지고 뺨과 가슴과 배가 장밋빛으로 물듭니다. 어깨 언저리의 비늘은 빛을 받는 쪽에 따라 연두색에서 파란색으로 바뀝니다. 영어로는 장밋빛 납줄개라는 뜻으로 rosy bitterling이라고 합니다.</p>
+<p>봄이 되면 수컷은 눈이 붉어지고 뺨과 가슴과 배가 장밋빛으로 물듭니다. 어깨 언저리의 비늘은 빛을 받는 쪽에 따라 연두색에서 파란색으로 바뀝니다. 영어로는 장밋빛 <a href="/2026/09/rhodeus-sericeus.html">납줄개</a>라는 뜻으로 rosy bitterling이라고 합니다.</p>
 
 <h2>각시붕어와 구별하기</h2>
 <p><a href="/2026/11/rhodeus-uyekii.html">각시붕어</a>와 많이 닮았습니다. 흰줄납줄개가 조금 더 크고 등이 더 높습니다. 확실하게 가르려면 비늘과 지느러미를 셉니다. 납줄개 무리는 옆줄이 꼬리까지 이어지지 않고 아가미 바로 뒤에서 끊깁니다.</p>
