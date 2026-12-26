@@ -135,8 +135,8 @@
       '<div class="fw-foot"></div>';
     ui.map = $('.fw-map', root); ui.side = $('.fw-side', root); ui.busy = $('.fw-busy', root); ui.hint = $('.fw-hint', root); ui.foot = $('.fw-foot', root);
     ui.old = $('.fw-old', root); ui.box = $('.fw-mapbox', root);
-    // 블로그 쪽 제목과 같은 제목이 두 번 나오지 않게
-    var h1 = $('h1', root); Array.prototype.forEach.call(document.querySelectorAll('h1'), function (h) { if (h !== h1 && h.textContent.trim() === h1.textContent.trim()) h1.hidden = true; });
+    // 블로그 쪽 제목과 같은 제목이 두 번 나오지 않게(다른 언어에서는 블로그 제목 안에 숨은 한국어가 앞에 붙어 있음)
+    var h1 = $('h1', root); Array.prototype.forEach.call(document.querySelectorAll('h1'), function (h) { var t = h.textContent.trim(); if (h !== h1 && (t === h1.textContent.trim() || t.indexOf('민물고기 수초 분포 지도') === 0)) h1.hidden = true; });
     $('.fw-kind select', root).onchange = function () { setKind(this.value); };
     // 고르기 칸 접고 펴기 (2026-12-26 mia). 처음에는 펼쳐 있고, 접으면 고른 값만 작게 보임. 같은 창에서는 접은 상태를 기억
     try { st.fold = sessionStorage.getItem('fw-fold') === '1'; } catch (e) {}
