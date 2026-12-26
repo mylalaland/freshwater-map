@@ -18,6 +18,9 @@
     '종 이름이나 하천 이름 (예: 쉬리, 내성천, 함포천)': ['Species or stream name', '種名または川の名前', '物种或河流名称'],
     '고유종': ['Endemic', '固有種', '特有种'], '멸종위기': ['Endangered', '絶滅危惧', '濒危'], '천연기념물': ['Natural monument', '天然記念物', '天然纪念物'],
     '외래·교란': ['Introduced', '外来', '外来'], '회유': ['Migratory', '回遊', '洄游'], '기수역': ['Brackish', '汽水域', '咸淡水'],
+    '점 색깔은 그 지점을 마지막으로 조사한 때(몇 차 조사)입니다.': ['Dot colour shows the most recent survey round at each site.', '点の色は、その地点を最後に調査した回(何次調査)を示します。', '圆点颜色表示该地点最近一次调查的轮次。'],
+    '종류': ['Show', '表示', '显示'], '물고기와 수초': ['Fish and plants', '魚と水草', '鱼和水草'], '물고기만': ['Fish only', '魚だけ', '只看鱼'], '수초만': ['Plants only', '水草だけ', '只看水草'],
+    '멸종위기종 지점': ['Endangered-species sites', '絶滅危惧種の地点', '濒危物种地点'], '멸종위기종 지점 (암호)': ['Endangered-species sites (password)', '絶滅危惧種の地点(パスワード)', '濒危物种地点(需密码)'], '북한': ['North Korea', '北朝鮮', '朝鲜'], '비공개 자료': ['Private data', '非公開資料', '非公开资料'],
     '북한 기록': ['North Korea', '北朝鮮の記録', '朝鲜记录'], '방류 기록': ['Released', '放流記録', '放流记录'],
     '종': ['species', '種', '种'], '기록': ['records', '記録', '记录'], '지점': ['sites', '地点', '地点'], '하천': ['Streams', '河川', '河流'],
     '더 보기': ['More', 'もっと見る', '更多'], '← 목록': ['← List', '← 一覧', '← 列表'],
@@ -32,9 +35,7 @@
     '지도에서 점을 누르면 그곳의 기록이 보입니다.': ['Tap a point to see its records.', '点を押すとその場所の記録が見られます。', '点击地点查看记录。'],
     '지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.': ['Tap a point to see what lives there, or choose a species to map it.', '点を押すとそこにいる種が、種を選ぶとその種の地点が見られます。', '点击地点查看那里的物种，选择物种查看其分布。'],
     '옛 이름': ['Former name', '旧名', '旧名'], '불러오는 중…': ['Loading…', '読み込み中…', '加载中…'],
-    '네이처링 관찰 기록 (비공개)': ['NATURING observations (private)', 'NATURING 観察記録(非公開)', 'NATURING 观察记录(不公开)'],
-    '네이처링 관찰 기록은 암호를 넣어야 보입니다.': ['NATURING observations are shown only with the password.', 'NATURING の観察記録はパスワードを入れると表示されます。', 'NATURING 观察记录需输入密码才能查看。'],
-    '공개 기록': ['public records', '公開記録', '公开记录'], '네이처링 관찰 기록': ['NATURING observations', 'NATURING 観察記録', 'NATURING 观察记录'], '암호로 연 비공개 자료': ['private, opened with the password', 'パスワードで開いた非公開資料', '用密码打开的不公开资料'],
+    '공개 기록': ['public records', '公開記録', '公开记录'], '암호로 연 비공개 자료': ['private, opened with the password', 'パスワードで開いた非公開資料', '用密码打开的不公开资料'],
     '강 이름까지만 알려진 기록': ['Known only to the river', '川の名前までしか分からない記録', '仅知河流名称的记录'], '전체': ['whole course', '全体', '全程'], '상류': ['upper course', '上流', '上游'], '중류': ['middle course', '中流', '中游'], '하류': ['lower course', '下流', '下游'],
     '넓은 범위 기록(정확한 지점 아님)': ['Approximate record (not an exact site)', '広い範囲の記録(正確な地点ではない)', '大致范围记录(非精确地点)'],
     '카카오맵': ['Kakao Map', 'Kakao Map', 'Kakao 地图'], '네이버 지도': ['Naver Map', 'Naver 地図', 'Naver 地图'], '구글 지도': ['Google Maps', 'Google マップ', 'Google 地图'],
@@ -95,7 +96,7 @@
   var KIND_COLOR = { survey: '#997643', specimen: '#8a8a8a', citizen: '#3f7f95', doc: '#6b4f9a', release: '#c0392b', own: '#2f7d32' };
   var KIND_PRI = [4, 3, 0, 5, 1, 2]; // 점 색을 정할 때 앞선 것: 방류 > 문헌 > 조사 > 직접 > 표본 > 시민
   var D, KINDS, ui = {}, map, popup;
-  var st = { g: 'fish', q: '', f: {}, sel: -1, water: -1, ymin: 0, old: false, koff: {}, unlocked: null, shown: 60, pts: null,
+  var st = { g: 'fish', kind: '', q: '', f: {}, sel: -1, water: -1, ymin: 0, old: false, koff: {}, unlocked: null, shown: 60, pts: null,
     nq: '', nr: { 2: 1, 3: 1, 4: 1, 5: 1, 6: 1 }, ny: 0, nshown: 80, nsite: -1, pass: '' };
 
   function badges(s) {
@@ -129,12 +130,13 @@
       '<p class="fw-lead">' + T('어느 하천의 어느 지점에 어떤 민물고기와 수초가 사는지, 조사 보고서·논문·관찰 기록을 모아 지점으로 보여 줍니다.') + '</p>' +
       '<div class="fw-body"><div class="fw-mapbox"><div class="fw-map"></div><div class="fw-busy">' + T('불러오는 중…') + '</div>' +
       '<div class="fw-top"><div class="fw-old"><label><span>' + T('시기') + '</span> <select></select></label>' +
-      '<span class="fw-rng" hidden><input type="number" inputmode="numeric" min="1800" step="1" class="y0"> ' + T('년부터') + ' <input type="number" inputmode="numeric" min="1800" step="1" class="y1"> ' + T('년까지') + ' <button type="button" class="chip">' + T('보기') + '</button></span></div><div class="fw-hint"></div></div></div><div class="fw-side"></div></div>' +
+      '<span class="fw-rng" hidden><input type="number" inputmode="numeric" min="1800" step="1" class="y0"> ' + T('년부터') + ' <input type="number" inputmode="numeric" min="1800" step="1" class="y1"> ' + T('년까지') + ' <button type="button" class="chip">' + T('보기') + '</button></span><label class="fw-kind"><span>' + T('종류') + '</span> <select><option value="">' + T('물고기와 수초') + '</option><option value="fish">' + T('물고기만') + '</option><option value="plants">' + T('수초만') + '</option></select></label></div><div class="fw-hint"></div></div></div><div class="fw-side"></div></div>' +
       '<div class="fw-foot"></div>';
     ui.map = $('.fw-map', root); ui.side = $('.fw-side', root); ui.busy = $('.fw-busy', root); ui.hint = $('.fw-hint', root); ui.foot = $('.fw-foot', root);
     ui.old = $('.fw-old', root); ui.box = $('.fw-mapbox', root);
     // 블로그 쪽 제목과 같은 제목이 두 번 나오지 않게
     var h1 = $('h1', root); Array.prototype.forEach.call(document.querySelectorAll('h1'), function (h) { if (h !== h1 && h.textContent.trim() === h1.textContent.trim()) h1.hidden = true; });
+    $('.fw-kind select', root).onchange = function () { setKind(this.value); };
     try { st.era = sessionStorage.getItem('fw-era') || 'new'; } catch (e) { st.era = 'new'; }
   }
   // 시기 고르기: 'new'(2000년 이후, 기본), 'all'(전체), 또는 D.eras 번호(연대). 해를 모르는 기록은 늘 보임
@@ -153,7 +155,7 @@
   }
   function setEra(v) {
     st.era = v; $('select', ui.old).value = rng() ? 'range' : v; try { sessionStorage.setItem('fw-era', v); } catch (e) {}
-    if (map && map.getSource('sites')) { map.getSource('sites').setData(siteFeats()); natDraw(); } if (st.pts) drawPts(); if (st.water >= 0) drawWater(st.water); if (popup) popup.remove();
+    drawSites(); if (st.pts) drawPts(); if (st.water >= 0) drawWater(st.water); if (popup) popup.remove();
     if (st.sel >= 0) eraChips();
   }
   function eraOf(y) { if (!y) return 0; for (var i = 1; i < D.eras.length; i++) if (y <= D.eras[i][1]) return i; return D.eras.length - 1; }
@@ -171,25 +173,63 @@
   var SEG_KO = { all: '전체', up: '상류', mid: '중류', low: '하류' };
   function reachName(i) { var r = D.reaches[i]; return r[0] + ' ' + T(SEG_KO[r[1]]); }
   function siteFeats() {
-    var f = [];
+    var f = [], flt = filterOn();
     D.sites.forEach(function (s, i) {
+      if (flt) { var c = siteCount(i); if (c) push(s, i, c); return; }
       var r = rng();
       var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? (D.ysets[D.sy[i]].some(function (y) { return !y || (y >= r[0] && y <= r[1]); }) ? s[2] : 0) : ((s[4] & (1 << +st.era)) || (s[4] & 1) ? s[2] : 0);
-      if (n > 0) f.push({ type: 'Feature', id: i, properties: { n: n, v: s[5] ? 1 : 0, la: s[0], lo: s[1] }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } });
+      if (n > 0) push(s, i, n);
     });
+    function push(s, i, n) { f.push({ type: 'Feature', id: i, properties: { n: n, v: s[5] ? 1 : 0, la: s[0], lo: s[1] }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }
     return { type: 'FeatureCollection', features: f };
   }
-  // 네이처링 기록(비공개)을 한꺼번에: 암호를 연 뒤에만 지도와 말풍선에 보임 (2026-12-26 mia)
-  // st.natAll: [위도, 경도, 종 번호, 점], st.nv: 고른 보기 {on: 네이처링, pub: 공개 기록, fish, plants}
-  function natInit() {
-    var o = st.unlocked; if (!o || !o._nat || st.natAll) return;
-    var ns = {}, A = []; (o._natsrc || []).forEach(function (i) { ns[i] = 1; });
-    Object.keys(o._nat).forEach(function (id) { var s = D.byId[id]; if (s) o._nat[id].forEach(function (p) { A.push([p[0], p[1], s.i, p]); }); });
-    // 멸종위기종은 암호 자료 안에 섞여 있어 출처로 고름
-    D.species.forEach(function (s) { if (s.lock) (o[s.id] || []).forEach(function (p) { if (p[7].some(function (x) { return ns[Array.isArray(x) ? x[0] : x]; })) A.push([p[0], p[1], s.i, p]); }); });
-    st.natAll = A; st.nv = { on: true, pub: true, fish: true, plants: true };
+  // 지도 거르기: st.kind(물고기만·수초만)와 목록 위 단추(고유종·멸종위기·외래·북한·방류)를 지도의 점에도 적용 (2026-12-26 mia)
+  function filterOn() { if (st.kind) return true; for (var k in st.f) if (st.f[k]) return true; return false; }
+  function tagOk(s) { // 종에 붙은 갈래
+    var t = ' ' + s.tag + ' ', f = st.f;
+    return !((f.e && !/ E /.test(t)) || (f.d && !/ (I|II) /.test(t)) || (f.m && !/ M /.test(t)) || (f.a && !/ (A|X) /.test(t)));
   }
-  function natOn(a) { return st.nv.on && st.nv[D.species[a[2]].g] && ptOk(a[3]); }
+  function siteCount(i, one) { // 지점 i 에서 고른 조건에 맞는 종 수. 북한·방류는 기록마다 봄. one: 그 종 번호들을 돌려줌
+    var a = D.ssp && D.ssp[i], seen = {}, n = 0; if (!a) return 0;
+    for (var j = 0; j < a.length; j += 3) { var s = D.species[a[j]], ys = D.ysets[a[j + 1]], fl = a[j + 2];
+      if (seen[a[j]] || (st.kind && s.g !== st.kind) || (st.f.kp && !(fl & 1)) || (st.f.rel && !(fl & 2)) || !tagOk(s) || !eraOk(ys[ys.length - 1], ys[0], ys)) continue;
+      seen[a[j]] = 1; n++; }
+    return one ? seen : n;
+  }
+  function needSsp() { return !filterOn() || D.ssp ? Promise.resolve() : (busy(true), getJSON('sitesp.json').then(function (x) { D.ssp = x; busy(false); })); }
+  function drawSites(fit) {
+    if (!map || !map.getSource('sites')) return Promise.resolve();
+    return needSsp().then(function () {
+      var F = siteFeats(); map.getSource('sites').setData(F); natDraw(); if (st.sel < 0 && st.water < 0) siteHint(F.features);
+      if (fit && F.features.length && F.features.length < 3000) { var b = new maplibregl.LngLatBounds(); F.features.forEach(function (x) { b.extend(x.geometry.coordinates); }); map.fitBounds(b, { padding: 50, maxZoom: 9, duration: 600 }); }
+    }).catch(function (e) { busy(false); console.error(e); });
+  }
+  // 거르기를 켰을 때 무엇을 보고 있는지와 몇 곳인지 알려 줌
+  function siteHint(feats) {
+    if (!filterOn()) { ui.hint.textContent = T('지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.'); ui.hint.style.display = 'block'; ui.hint.classList.add('intro'); return; }
+    var names = CHIPS.filter(function (c) { return st.f[c[0]]; }).map(function (c) { return T(c[1]); }); if (st.kind) names.unshift(T(st.kind === 'fish' ? '물고기만' : '수초만'));
+    var extra = st.f.d || st.f.rel ? (st.unlocked ? '' : T('멸종위기종 지점은 암호를 넣어야 보입니다.')) : '';
+    if (!extra && st.era !== 'all') { var e = st.era; st.era = 'all'; var all = siteFeats().features.length; st.era = e; if (all > feats.length) extra = T('전체 시기') + ' ' + fmt(all); }
+    var cntN = feats.length; if (st.f.d && st.natAll) { cntN = natFeats().features.length; extra = ''; } // 멸종위기종은 암호로 연 지점을 셈
+    ui.hint.textContent = names.join(' · ') + ' — ' + eraLabel() + ' ' + fmt(cntN) + ' ' + T('지점') + (extra ? ' (' + extra + ')' : '');
+    ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
+  }
+  function setKind(g) {
+    st.kind = g; $('.fw-kind select', ui.old).value = g; if (popup) popup.remove();
+    if (g && st.g !== g && st.sel < 0 && st.water < 0) { st.g = g; st.shown = 60; listView(); return; }
+    drawSites(); if (st.water >= 0) waterView(st.water);
+  }
+  var CHIPS = [['e', '고유종'], ['d', '멸종위기'], ['m', '천연기념물'], ['a', '외래·교란'], ['kp', '북한 기록'], ['rel', '방류 기록']];
+  // 암호를 연 뒤에만: 멸종위기종 지점과 비공개 자료('private:')를 한꺼번에 지도와 말풍선에 보임 (2026-12-26 mia)
+  // st.natAll: [위도, 경도, 종 번호, 점], st.nv: 고른 보기 {on: 잠긴 지점, pub: 공개 기록}
+  function natInit() {
+    var o = st.unlocked; if (!o || st.natAll) return;
+    var A = [];
+    Object.keys(o._nat || {}).forEach(function (id) { var s = D.byId[id]; if (s) o._nat[id].forEach(function (p) { A.push([p[0], p[1], s.i, p]); }); });
+    D.species.forEach(function (s) { if (s.lock) (o[s.id] || []).forEach(function (p) { if (!p[8] || p[11]) A.push([p[0], p[1], s.i, p]); }); });
+    st.natAll = A; st.nv = { on: true, pub: true };
+  }
+  function natOn(a) { var s = D.species[a[2]]; return st.nv.on && (!st.kind || s.g === st.kind) && tagOk(s) && (!st.f.kp || a[3][11] === 2) && (!st.f.rel || (a[3][6] & (1 << KINDS.indexOf('release')))) && ptOk(a[3]); }
   function natFeats() {
     var m = {}, f = [];
     if (st.natAll) st.natAll.forEach(function (a) { if (!natOn(a)) return; var k = a[0] + ',' + a[1], c = m[k] || (m[k] = { la: a[0], lo: a[1], sp: {}, p: 1 }); c.sp[a[2]] = 1; if (D.species[a[2]].g === 'fish') c.p = 0; });
@@ -199,11 +239,10 @@
   function natDraw() { natInit(); if (map && map.getSource('nat')) map.getSource('nat').setData(natFeats()); }
   function natBox() {
     var box = $('.fw-natall', ui.side); if (!box) return;
-    if (!st.unlocked) { box.innerHTML = '<details class="fw-nat"><summary>' + T('네이처링 관찰 기록 (비공개)') + '</summary>' + passBox('네이처링 관찰 기록은 암호를 넣어야 보입니다.') + '</details>'; wirePass(function () { natBox(); }); return; }
+    if (!st.unlocked) { box.innerHTML = '<details class="fw-nat"><summary>' + T('멸종위기종 지점 (암호)') + '</summary>' + passBox('멸종위기종 지점은 암호를 넣어야 보입니다.') + '</details>'; wirePass(function () { natBox(); drawSites(); }); return; }
     natDraw(); if (!st.natAll) return;
-    var n = { fish: 0, plants: 0 }; st.natAll.forEach(function (a) { n[D.species[a[2]].g] += a[3][5]; });
-    box.innerHTML = '<p class="fw-note" style="margin:14px 0 6px"><b>' + T('네이처링 관찰 기록') + '</b> · ' + T('암호로 연 비공개 자료') + '</p><div class="fw-chips">' +
-      [['on', T('네이처링 관찰 기록')], ['fish', T('물고기') + ' ' + fmt(n.fish)], ['plants', T('수초') + ' ' + fmt(n.plants)], ['pub', T('공개 기록')]].map(function (c) { return '<button class="chip" data-nv="' + c[0] + '" aria-pressed="' + st.nv[c[0]] + '">' + c[1] + '</button>'; }).join('') + '</div>';
+    box.innerHTML = '<p class="fw-note" style="margin:14px 0 6px"><b>' + T('멸종위기종 지점') + '</b> · ' + T('암호로 연 비공개 자료') + '</p><div class="fw-chips">' +
+      [['on', T('멸종위기종 지점') + ' ' + fmt(st.natAll.length)], ['pub', T('공개 기록')]].map(function (c) { return '<button class="chip" data-nv="' + c[0] + '" aria-pressed="' + st.nv[c[0]] + '">' + c[1] + '</button>'; }).join('') + '</div>';
     Array.prototype.forEach.call(box.querySelectorAll('[data-nv]'), function (b) { b.onclick = function () { var k = b.getAttribute('data-nv'); st.nv[k] = !st.nv[k]; b.setAttribute('aria-pressed', st.nv[k]); if (popup) popup.remove(); if (st.sel < 0 && st.water < 0) showSites(true); natDraw(); }; });
     if (st.sel < 0 && st.water < 0) showSites(true);
   }
@@ -244,7 +283,7 @@
         paint: { 'circle-color': ['interpolate', ['linear'], ['get', 'n'], 1, '#d9c7a1', 8, '#b39a6b', 20, '#7a5a1d'],
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, ['case', ['==', ['get', 'v'], 1], 7, 3.5], 13, ['case', ['==', ['get', 'v'], 1], 16, 7]],
           'circle-opacity': ['case', ['==', ['get', 'v'], 1], .35, 1], 'circle-stroke-color': ['case', ['==', ['get', 'v'], 1], '#7a5a1d', '#fff'], 'circle-stroke-width': 1 } });
-      // 네이처링(비공개): 암호를 넣기 전에는 빈 자료
+      // 잠긴 지점(멸종위기종): 암호를 넣기 전에는 빈 자료
       map.addSource('nat', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, cluster: true, clusterRadius: 34, clusterMaxZoom: 10 });
       map.addLayer({ id: 'nat-cl', type: 'circle', source: 'nat', filter: ['has', 'point_count'],
         paint: { 'circle-color': '#3f7f95', 'circle-opacity': .85, 'circle-stroke-color': '#fff', 'circle-stroke-width': 1.5, 'circle-radius': ['step', ['get', 'point_count'], 10, 30, 14, 200, 18, 1000, 23] } });
@@ -397,12 +436,12 @@
           var exact = d < 0.06;
           if (s[4] && !exact) return; if (exact && s[4]) { if (s[5] >= 0) river[reachName(s[5])] = 1; else wide = Math.max(wide, s[4]); }
           if (exact && s[2] >= 0) wn[D.waters[s[2]]] = 1;
-          s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5])) return; var o = exact ? here : near;
+          s[3].forEach(function (x) { if (!eraOk(x[1], x[4], x[5]) || (st.kind && D.species[x[0]].g !== st.kind)) return; var o = exact ? here : near;
             if (exact) (x[7] || []).forEach(function (n) { (srcs[x[0]] = srcs[x[0]] || {})[n] = 1; }); if (!o[x[0]] || o[x[0]] < x[1]) o[x[0]] = x[1]; });
         });
       });
       Object.keys(here).forEach(function (k) { delete near[k]; });
-      // 네이처링(비공개): 같은 자리와 1km 안
+      // 암호로 연 지점(멸종위기종): 같은 자리와 1km 안
       var nh = {}, nn = {}, np = {};
       if (st.natAll) st.natAll.forEach(function (a) { var dy = (a[0] / 1000 - lat) * 111, dx = (a[1] / 1000 - lon) * 88, d = Math.sqrt(dx * dx + dy * dy), p = a[3]; if (d > 1 || !natOn(a)) return; var o = d < .06 ? nh : nn;
         if (d < .06) { if (p[2] >= 0) wn[D.waters[p[2]]] = 1; if (p[9]) np[p[9]] = 1; } if (o[a[2]] == null || o[a[2]] < p[4]) o[a[2]] = p[4]; });
@@ -422,7 +461,7 @@
       var h = '<h4>' + esc(line ? rn : Object.keys(wn).join(', ') || T('이 지점에서 기록된 종')) + '</h4><div class="s">' + T('이 지점에서 기록된 종') + ' (' + Object.keys(Object.assign({}, here, nh)).length + ')</div>' + (line ? '<div class="s">' + T('강 이름까지만 알려진 기록') + '</div>' : '') + (wide ? '<div class="s">' + T('넓은 범위 기록(정확한 지점 아님)') + ' ±' + fmt(Math.round(wide / 1000)) + 'km</div>' : '') + grp(here) +
         (cites.length ? '<div class="s" style="margin-top:6px">' + T('출처') + '</div><ol style="margin:2px 0 0;padding-left:1.6em">' + cites.map(function (n) { return '<li>' + srcLine(n) + '</li>'; }).join('') + '</ol>' : '') +
         (Object.keys(near).length ? '<div class="s" style="margin-top:6px">' + T('1km 안') + ' (' + Object.keys(near).length + ')</div>' + grp(near) : '') +
-        (Object.keys(nh).length || Object.keys(nn).length ? '<div class="s" style="margin-top:8px;padding-top:6px;border-top:1px solid #ccc"><b>' + T('네이처링 관찰 기록 (비공개)') + '</b>' + (Object.keys(np).length ? '<br>' + Object.keys(np).slice(0, 3).map(esc).join('<br>') : '') + '</div>' + grp(nh) + (Object.keys(nn).length ? '<div class="s" style="margin-top:4px">' + T('1km 안') + ' (' + Object.keys(nn).length + ')</div>' + grp(nn) : '') : '') +
+        (Object.keys(nh).length || Object.keys(nn).length ? '<div class="s" style="margin-top:8px;padding-top:6px;border-top:1px solid #ccc"><b>' + T('멸종위기종 지점') + '</b>' + (Object.keys(np).length ? '<br>' + Object.keys(np).slice(0, 3).map(esc).join('<br>') : '') + '</div>' + grp(nh) + (Object.keys(nn).length ? '<div class="s" style="margin-top:4px">' + T('1km 안') + ' (' + Object.keys(nn).length + ')</div>' + grp(nn) : '') : '') +
         (wide || line ? '' : goLinks(lat.toFixed(4), lon.toFixed(4), Object.keys(wn)[0] || ''));
       popup.setLngLat(c).setHTML(h).addTo(map); popTop();
       Array.prototype.forEach.call(popup.getElement().querySelectorAll('[data-sp]'), function (a) { a.onclick = function () { popup.remove(); go('sp=' + a.getAttribute('data-sp')); }; });
@@ -432,11 +471,7 @@
   // ---------- 목록 화면 ----------
   function match(s) {
     if (s.g !== st.g) return false;
-    var t = ' ' + s.tag + ' ', f = st.f;
-    if (f.e && !/ E /.test(t)) return false;
-    if (f.d && !/ (I|II) /.test(t)) return false;
-    if (f.m && !/ M /.test(t)) return false;
-    if (f.a && !/ (A|X) /.test(t)) return false;
+    var f = st.f; if (!tagOk(s)) return false;
     if (f.kp && !s.kp) return false;
     if (f.rel && !s.rel) return false;
     if (st.q) { var q = st.q.toLowerCase(); if ((s.ko || '').indexOf(st.q) < 0 && s.sci.toLowerCase().indexOf(q) < 0) return false; }
@@ -456,8 +491,8 @@
   function listView() {
     clearW(); st.water = -1;
     st.sel = -1; st.water = -1; st.pts = null;
-    if (map && map.getSource('pts')) { map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true); ui.hint.textContent = T('지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.'); ui.hint.style.display = 'block'; ui.hint.classList.add('intro'); }
-    var chips = [['e', '고유종'], ['d', '멸종위기'], ['m', '천연기념물'], ['a', '외래·교란'], ['kp', '북한 기록'], ['rel', '방류 기록']];
+    if (map && map.getSource('pts')) { map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true); ui.old.querySelector('.fw-kind').hidden = false; drawSites(); }
+    var chips = CHIPS;
     ui.side.innerHTML =
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('종 이름이나 하천 이름 (예: 쉬리, 내성천, 함포천)')) + '" value="' + esc(st.q) + '">' +
       '<div class="fw-seg"><button data-g="fish" aria-pressed="' + (st.g === 'fish') + '">' + T('물고기') + '</button><button data-g="plants" aria-pressed="' + (st.g === 'plants') + '">' + T('수초') + '</button><button data-g="nes" aria-pressed="false">' + T('전국자연환경조사') + '</button></div></div>' +
@@ -468,8 +503,8 @@
     inp.addEventListener('input', function () { st.q = inp.value.trim(); st.shown = 60; fill(); });
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-g]'), function (b) { b.onclick = function () {
       if (b.getAttribute('data-g') === 'nes') { go('nes' + (st.nq ? '=' + encodeURIComponent(st.nq) : '')); return; }
-      st.g = b.getAttribute('data-g'); st.shown = 60; listView(); }; });
-    Array.prototype.forEach.call(ui.side.querySelectorAll('[data-f]'), function (b) { b.onclick = function () { var k = b.getAttribute('data-f'); st.f[k] = !st.f[k]; b.setAttribute('aria-pressed', !!st.f[k]); st.shown = 60; fill(); }; });
+      st.g = b.getAttribute('data-g'); st.shown = 60; if (st.kind) { st.kind = st.g; $('.fw-kind select', ui.old).value = st.g; if (popup) popup.remove(); } listView(); }; });
+    Array.prototype.forEach.call(ui.side.querySelectorAll('[data-f]'), function (b) { b.onclick = function () { var k = b.getAttribute('data-f'); st.f[k] = !st.f[k]; b.setAttribute('aria-pressed', !!st.f[k]); st.shown = 60; if (popup) popup.remove(); fill(); drawSites(st.f[k] && (k === 'kp' || k === 'rel')); }; });
     $('.fw-more', ui.side).onclick = function () { st.shown += 100; fill(); };
     fill();
   }
@@ -480,12 +515,14 @@
       return '<li data-w="' + r[0] + '"><span class="nm"><b>' + esc(D.waters[r[0]]) + '</b>' + (r[1] ? '<i>' + T('옛 이름') + ' ' + esc(r[1]) + '</i>' : '') + '</span><span class="ct">' + n + ' ' + T('종') + '</span></li>';
     }).join('') + '</ul>' : '';
     Array.prototype.forEach.call(wr.querySelectorAll('[data-w]'), function (li) { li.onclick = function () { go('w=' + encodeURIComponent(D.waters[+li.getAttribute('data-w')])); }; });
-    var L = D.species.filter(match).sort(function (a, b) { return b.n - a.n; });
+    // 북한·방류를 고르면 그 기록 수로 세고 많은 것부터
+    var cn = st.f.rel ? function (s) { return s.rel; } : st.f.kp ? function (s) { return s.kp; } : function (s) { return s.n; }, cl = st.f.rel ? T('방류') + ' ' : st.f.kp ? T('북한') + ' ' : '';
+    var L = D.species.filter(match).sort(function (a, b) { return cn(b) - cn(a); });
     var heads = ui.side.querySelectorAll('.fw-head'), hd = heads[heads.length - 1];
     $('b', hd).textContent = st.g === 'fish' ? T('물고기') : T('수초'); $('span', hd).textContent = L.length + ' ' + T('종');
     var uls = ui.side.querySelectorAll('ul.fw-list'), ul = uls[uls.length - 1];
     ul.innerHTML = L.length ? L.slice(0, st.shown).map(function (s) {
-      return '<li data-sp="' + s.id + '"><span class="nm"><b>' + esc(spName(s)) + '</b><i>' + esc(s.sci) + '</i><br>' + badges(s) + '</span><span class="ct">' + fmt(s.n) + ' ' + T('기록') + '<br>' + (s.years[0] ? s.years[0] + '–' + s.years[1] : '') + '</span></li>';
+      return '<li data-sp="' + s.id + '"><span class="nm"><b>' + esc(spName(s)) + '</b><i>' + esc(s.sci) + '</i><br>' + badges(s) + '</span><span class="ct">' + cl + fmt(cn(s)) + ' ' + T('기록') + '<br>' + (s.years[0] ? s.years[0] + '–' + s.years[1] : '') + '</span></li>';
     }).join('') : (W.length ? '' : '<li>' + T('찾는 것이 없습니다.') + '</li>');
     Array.prototype.forEach.call(ul.querySelectorAll('[data-sp]'), function (li) { li.onclick = function () { go('sp=' + li.getAttribute('data-sp')); }; });
     $('.fw-more', ui.side).hidden = L.length <= st.shown;
@@ -495,9 +532,9 @@
   function spView(s) {
     clearW(); st.water = -1;
     st.sel = s.i; st.water = -1; st.pts = null; st.koff = {}; popup && popup.remove();
-    showSites(false);
+    showSites(false); ui.old.querySelector('.fw-kind').hidden = true;
     var locked = !!s.lock;
-    // 네이처링 기록(암호를 넣으면 보임, 2026-12-23 mia)
+    // 비공개 자료(출처 'private:', 암호를 넣으면 보임)
     var NATA = { Pontederia_vaginalis: 'Pontederia_plantaginea' }, natU = s.nat && st.unlocked && st.unlocked._nat, natP = natU ? (natU[s.id] || []).concat(natU[NATA[s.id]] || []) : [], natN = natP.reduce(function (a, p) { return a + p[5]; }, 0);
     var sk = {}; Object.keys(s.kinds || {}).forEach(function (k) { sk[k] = s.kinds[k]; }); if (natN) sk.citizen = (sk.citizen || 0) + natN;
     var kinds = Object.keys(sk).sort(function (a, b) { return sk[b] - sk[a]; });
@@ -509,8 +546,7 @@
       (s.g === 'fish' ? '<p class="fw-note"><a href="#nes=' + encodeURIComponent(s.ko || s.sci) + '">' + T('전국자연환경조사에서 보기') + ' →</a></p>' : '') +
       (locked && !st.unlocked ? '<div class="fw-pass">' + T('정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.') +
         '<label>' + T('암호') + ' <input type="password" autocapitalize="none" spellcheck="false" autocomplete="off"></label><button>' + T('보기') + '</button><span class="msg"></span></div>' : '') +
-      (s.nat && !st.unlocked ? '<details class="fw-nat"><summary>' + T('네이처링 관찰 기록 (비공개)') + '</summary>' + passBox('네이처링 관찰 기록은 암호를 넣어야 보입니다.') + '</details>' : '') +
-      (natN ? '<p class="fw-note">' + T('네이처링 관찰 기록') + ' ' + fmt(natN) + ' ' + T('기록') + ' · ' + fmt(natP.length) + ' ' + T('지점') + ' (' + T('암호로 연 비공개 자료') + ')</p>' : '') +
+      (natN ? '<p class="fw-note">' + T('비공개 자료') + ' ' + fmt(natN) + ' ' + T('기록') + ' · ' + fmt(natP.length) + ' ' + T('지점') + ' (' + T('암호로 연 비공개 자료') + ')</p>' : '') +
       '<div class="fw-legend">' + kinds.map(function (k) { return '<span data-k="' + k + '"><i class="dot" style="background:' + KIND_COLOR[k] + '"></i>' + T(KIND_KO[k] || k) + ' ' + fmt(sk[k]) + '</span>'; }).join('') + '</div>' +
       '<div class="fw-eras"></div>' +
       '<div class="fw-head"><b>' + T('사는 하천') + '</b><span class="nw">' + s.waters.length + '</span></div><ul class="fw-list fw-wl"></ul><button class="fw-more" hidden>' + T('더 보기') + '</button>' +
@@ -528,7 +564,6 @@
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-k]'), function (sp) {
       sp.onclick = function () { var k = sp.getAttribute('data-k'); st.koff[k] = !st.koff[k]; sp.classList.toggle('off', !!st.koff[k]); if (st.pts) drawPts(); };
     });
-    if (s.nat && !locked && !st.unlocked) wirePass(function () { spView(s); });
     if (locked && !st.unlocked) {
       var pin = $('.fw-pass input', ui.side), pb = $('.fw-pass button', ui.side);
       var tryOpen = function () { unlock(pin.value).then(function (ok) { if (ok) spView(s); else $('.fw-pass .msg', ui.side).textContent = T('암호가 맞지 않습니다.'); }); };
@@ -656,9 +691,10 @@
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('하천·지명·종 이름 (예: 내성천, 영주, 쉬리)')) + '" value="' + esc(st.nq) + '">' +
       '<div class="fw-seg"><button data-g="fish" aria-pressed="false">' + T('물고기') + '</button><button data-g="plants" aria-pressed="false">' + T('수초') + '</button><button aria-pressed="true">' + T('전국자연환경조사') + '</button></div></div>' +
       '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 보고서에 좌표가 없어 위치는 약 4km 도엽 격자 안에서 하천과 동·리로 정한 대략의 자리이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.') + '</p>' +
+      '<p class="fw-note" style="margin:0 0 6px">' + T('점 색깔은 그 지점을 마지막으로 조사한 때(몇 차 조사)입니다.') + '</p>' +
       '<div class="fw-chips">' + NES.rounds.map(function (r) { return '<button class="chip" data-r="' + r[0] + '" aria-pressed="' + !!st.nr[r[0]] + '"><i class="dot" style="background:' + RC[r[0]] + ';width:9px;height:9px;margin-right:4px;vertical-align:0"></i>' + (LANG === 'ko' ? r[0] + '차 ' : 'R' + r[0] + ' ') + r[1] + '–' + r[2] + '</button>'; }).join('') + '</div>' +
       '<div class="fw-years"><select><option value="0">' + T('전체 연도') + '</option>' + years.map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join('') + '</select>' +
-      '<button class="chip fw-csv">' + T('CSV 받기') + '</button></div>' +
+      '<button class="chip fw-csv" hidden>' + T('CSV 받기') + '</button></div>' +
       '<div class="fw-nsum"></div><div class="fw-head"><b>' + T('조사 지점') + '</b><span></span></div><ul class="fw-list fw-nl"></ul><button class="fw-more" hidden>' + T('더 보기') + '</button>' +
       '<p class="fw-note">' + T('종 이름이 db 목록에 없는 것(바닷물고기 등)도 원문대로 둡니다. 2차 조사는 조사 기간만 있어 날짜 대신 해를 적습니다.') + ' ' +
       (LANG === 'ko' ? '원자료 ' + fmt(NES.rows) + '줄, 이용허락범위 제한 없음. ' : fmt(NES.rows) + ' rows. ') + '<a href="' + esc(NES.url) + '" target="_blank" rel="noopener">' + esc(NES.cite) + '</a></p>';
@@ -669,7 +705,7 @@
     var sel = $('.fw-years select', ui.side); sel.value = String(st.ny);
     sel.onchange = function () { st.ny = +sel.value; st.nshown = 80; nesFill(true); };
     $('.fw-more', ui.side).onclick = function () { st.nshown += 150; nesFill(false); };
-    $('.fw-csv', ui.side).onclick = function () { nesCsv(nesFilter()); };
+    $('.fw-csv', ui.side).onclick = function () { if (NES.unlocked) nesCsv(nesFilter()); };
     nesFill(true);
   }
   // 6차 연차 보고서의 요약(지점 자료는 build-nes.mjs 가 유역 보고서에서 넣음) (db/fish/nes6.json). 멸종위기종 유역은 nes-lock.json 의 _r6
@@ -685,6 +721,7 @@
   function nesFill(fit) {
     var F = nesFilter(), sum = $('.fw-nsum', ui.side);
     // 종을 찾았으면: 잡힌 조사 수, 지점 수, 잡힌 해
+    $('.fw-csv', ui.side).hidden = !NES.unlocked; // 받기는 암호를 넣은 뒤에만 (2026-12-26 mia)
     var hidden = F.spT.some(function (t) { return Object.keys(t.sp).some(function (i) { return NES.locked[i]; }); }) && !NES.unlocked;
     sum.innerHTML = F.spT.map(function (t) {
       if (t.none) return '<div class="fw-pass" style="background:var(--soft);border-color:var(--line2)">' + esc(t.t) + ': ' + T('전국자연환경조사 공개 자료에 이 종의 기록이 없습니다. 공개 자료에는 멸종위기종이 대부분 빠져 있습니다.') + ' <a href="#sp=' + esc(t.none.id) + '">' + T('이 종의 지도') + ' →</a> ' + aboutLink(t.none.id, spName(t.none)) + '</div>';
@@ -780,7 +817,7 @@
 
   // ---------- 하천 화면 ----------
   function waterView(w) {
-    st.sel = -1; st.water = w; st.pts = null; popup && popup.remove();
+    st.sel = -1; st.water = w; st.pts = null; popup && popup.remove(); ui.old.querySelector('.fw-kind').hidden = false;
     map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(false); clearW();
     var name = D.waters[w], al = D.alias[name];
     drawWater(w);
@@ -788,7 +825,7 @@
     ui.side.innerHTML = '<button class="fw-back">' + T('← 목록') + '</button><div class="fw-sp"><h2>' + esc(name) + '</h2>' +
       (al ? '<div class="fw-note">' + T('옛 이름') + ': ' + esc(al.old.join(', ')) + (al.where ? ' · ' + esc(al.where) : '') + (al.when ? ' · ' + esc(al.when) : '') + '</div>' : '') +
       '<p class="fw-note"><a href="#nes=' + encodeURIComponent(name) + '">' + T('전국자연환경조사에서 보기') + ' →</a></p>' +
-      ['fish', 'plants'].map(function (g) {
+      ['fish', 'plants'].filter(function (g) { return !st.kind || g === st.kind; }).map(function (g) {
         var G = L.filter(function (x) { return D.species[x[0]].g === g; }); if (!G.length) return '';
         return '<div class="fw-head" style="margin-top:10px"><b>' + T(g === 'fish' ? '물고기' : '수초') + '</b><span>' + G.length + ' ' + T('종') + '</span></div><ul class="fw-list">' +
           G.map(function (x) { var s = D.species[x[0]]; return '<li data-sp="' + s.id + '"><span class="nm"><b>' + esc(spName(s)) + '</b><i>' + esc(s.sci) + '</i><br>' + badges(s) + '</span><span class="ct">' + fmt(x[1]) + ' ' + T('기록') + '</span></li>'; }).join('') + '</ul>';
@@ -808,7 +845,7 @@
     Promise.all(keys.map(function (k) { return getJSON('at/' + k + '.json').catch(function () { return []; }); })).then(function (tiles) {
       busy(false); if (st.water !== w) return;
       var f = [];
-      tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return eraOk(x[1], x[4], x[5]); })) return;
+      tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return eraOk(x[1], x[4], x[5]) && (!st.kind || D.species[x[0]].g === st.kind); })) return;
         f.push({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }); });
       map.getSource('wsites').setData({ type: 'FeatureCollection', features: f });
       ui.hint.textContent = D.waters[w] + ' · ' + fmt(f.length) + ' ' + T('지점') + (f.length ? '' : ' — ' + T('이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.'));

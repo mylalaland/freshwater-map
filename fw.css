@@ -132,3 +132,7 @@
 
 #fw .fw-about{white-space:nowrap}
 #fw .b+.fw-about,#fw a+.fw-about{margin-left:10px}
+/* 종류 고르기 (2026-12-26) */
+#fw .fw-kind[hidden]{display:none}
+#fw .fw-kind{border-left:1px solid var(--line2);padding-left:8px;margin-left:4px}
+@media (max-width:900px){#fw .fw-kind{border-left:0;padding-left:0;margin-left:0}}
