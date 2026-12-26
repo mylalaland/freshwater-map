@@ -139,11 +139,11 @@
     $('.fw-kind select', root).onchange = function () { setKind(this.value); };
     try { st.era = sessionStorage.getItem('fw-era') || 'new'; } catch (e) { st.era = 'new'; }
   }
-  // 시기 고르기: 'new'(2000년 이후, 기본), 'all'(전체), 또는 D.eras 번호(연대). 해를 모르는 기록은 늘 보임
+  // 시기 고르기: 'new'(2000년 이후, 기본), 'all'(전체), 또는 D.eras 번호(연대). 해를 모르는 기록은 '전체 시기'와 '해 모름'에서만 보임
   function eraMenu() {
     var sel = $('select', ui.old);
     sel.innerHTML = '<option value="new">' + T('2000년 이후') + '</option><option value="all">' + T('전체 시기') + '</option><option value="range">' + T('해 정하기…') + '</option>' +
-      D.eras.slice(1).map(function (e, i) { return '<option value="' + (i + 1) + '">' + T(e[2]) + '</option>'; }).reverse().join('');
+      D.eras.slice(1).map(function (e, i) { return '<option value="' + (i + 1) + '">' + T(e[2]) + '</option>'; }).reverse().join('') + '<option value="0">' + T('해 모름') + '</option>';
     var box = $('.fw-rng', ui.old), i0 = $('.y0', box), i1 = $('.y1', box), NOW = new Date().getFullYear();
     i0.max = i1.max = NOW;
     function showRange(on) { box.hidden = !on; var r = rng() || [2005, Math.min(2014, NOW)]; i0.value = r[0]; i1.value = r[1]; }
@@ -161,9 +161,10 @@
   function eraOf(y) { if (!y) return 0; for (var i = 1; i < D.eras.length; i++) if (y <= D.eras[i][1]) return i; return D.eras.length - 1; }
   // 'r2005-2014' 처럼 해를 직접 정한 시기 (2026-12-23)
   function rng() { var m = /^r(\d{3,4})-(\d{3,4})$/.exec(st.era || ''); return m ? [+m[1], +m[2]] : null; }
-  // y1: 마지막 해, y0: 처음 해, ys: 기록이 있는 해들(있으면). 해를 모르는 기록은 늘 보임
+  // y1: 마지막 해, y0: 처음 해, ys: 기록이 있는 해들(있으면). 해를 모르는 기록은 '전체 시기'와 '해 모름'에서만 보임
   function eraOk(y1, y0, ys) {
-    if (!y1 || st.era === 'all') return true; if (st.era === 'new') return y1 >= (D.old || 2000); // 남북 똑같이 (2026-12-26 mia)
+    if (st.era === 'all') return true; if (!y1) return st.era === '0'; // 해를 모르는 기록은 '전체 시기'와 '해 모름'에서만 (2026-12-26 mia)
+    if (st.era === 'new') return y1 >= (D.old || 2000); // 남북 똑같이 (2026-12-26 mia)
     var r = rng(); if (r) { ys = ys || [y0 || y1, y1]; for (var i = 0; i < ys.length; i++) if (ys[i] >= r[0] && ys[i] <= r[1]) return true; return false; }
     return eraOf(y1) === +st.era;
   }
@@ -177,7 +178,7 @@
     D.sites.forEach(function (s, i) {
       if (flt) { var c = siteCount(i); if (c) push(s, i, c); return; }
       var r = rng();
-      var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? (D.ysets[D.sy[i]].some(function (y) { return !y || (y >= r[0] && y <= r[1]); }) ? s[2] : 0) : ((s[4] & (1 << +st.era)) || (s[4] & 1) ? s[2] : 0);
+      var n = st.era === 'all' ? s[2] : st.era === 'new' ? s[3] : r ? (D.ysets[D.sy[i]].some(function (y) { return y && y >= r[0] && y <= r[1]; }) ? s[2] : 0) : (s[4] & (1 << +st.era) ? s[2] : 0);
       if (n > 0) push(s, i, n);
     });
     function push(s, i, n) { f.push({ type: 'Feature', id: i, properties: { n: n, v: s[5] ? 1 : 0, la: s[0], lo: s[1] }, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }
@@ -598,8 +599,8 @@
     var box = $('.fw-eras', ui.side); if (!box || !st.pts) return;
     var c = {}; st.pts.forEach(function (p) { var e = eraOf(p[4]); c[e] = (c[e] || 0) + 1; });
     var nNew = st.pts.filter(function (p) { return p[4] >= (D.old || 2000); }).length;
-    var r = rng(), items = (r ? [[st.era, eraLabel(), st.pts.filter(ptOk).length]] : []).concat([['new', T('2000년 이후'), nNew], ['all', T('전체 시기'), st.pts.length]]).concat(D.eras.map(function (e, i) { return [String(i), T(e[2]), c[i] || 0]; }).slice(1).reverse().filter(function (x) { return x[2]; }));
-    box.innerHTML = '<div class="fw-head" style="margin-top:6px"><b>' + T('시기별 지점') + '</b><span>' + (c[0] ? T('해 모름') + ' ' + fmt(c[0]) : '') + '</span></div><div class="fw-chips" style="margin-top:8px">' +
+    var r = rng(), items = (r ? [[st.era, eraLabel(), st.pts.filter(ptOk).length]] : []).concat([['new', T('2000년 이후'), nNew], ['all', T('전체 시기'), st.pts.length]]).concat(D.eras.map(function (e, i) { return [String(i), T(e[2]), c[i] || 0]; }).reverse().filter(function (x) { return x[2]; }));
+    box.innerHTML = '<div class="fw-head" style="margin-top:6px"><b>' + T('시기별 지점') + '</b><span>' + '' + '</span></div><div class="fw-chips" style="margin-top:8px">' +
       items.map(function (x) { return '<button class="chip" data-era="' + x[0] + '" aria-pressed="' + (st.era === x[0]) + '">' + esc(x[1]) + ' ' + fmt(x[2]) + '</button>'; }).join('') + '</div>';
     Array.prototype.forEach.call(box.querySelectorAll('[data-era]'), function (b) { b.onclick = function () { setEra(b.getAttribute('data-era')); }; });
   }
