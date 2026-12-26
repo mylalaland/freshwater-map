@@ -52,8 +52,8 @@
     '이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.': ['Sites on this stream have only endangered-species records, or none in the chosen period.', 'この川の地点は絶滅危惧種の記録だけか、選んだ時期の記録がありません。', '这条河的地点只有濒危物种记录，或所选时期没有记录。'],
     '전국자연환경조사': ['National survey', '全国自然環境調査', '全国自然环境调查'],
     '하천·지명·종 이름 (예: 내성천, 영주, 쉬리)': ['Stream, place or species', '川・地名・種名', '河流、地名或物种'],
-    '6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 보고서에 좌표가 없어 위치는 약 4km 도엽 격자 안에서 하천과 동·리로 정한 대략의 자리이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.': ['Round 6 (2024–2028): site tables from 132 catchment fish reports of 2024 and 2025. The reports give no coordinates, so positions are approximate (placed by stream and village inside a map-grid cell of about 4 km). Counts add up two visits in the year.', '第6次調査(2024~2028)は2024・2025年の流域別魚類報告書132件の表を地点ごとに移しました。報告書に座標がないため、位置は約4kmの図葉格子内で河川と集落から定めたおよその場所です。個体数は年2回の調査の合計です。', '第6次调查(2024~2028)录入了2024、2025年132份流域鱼类报告的各地点表格。报告没有坐标，位置是在约4公里图幅网格内按河流和村庄确定的大致地点。数量为当年两次调查之和。'],
-    '위치는 대략': ['approximate position', 'およその位置', '大致位置'], '오차': ['error', '誤差', '误差'], '두 번 조사한 수를 더함': ['two visits added up', '2回の調査の合計', '两次调查合计'], '유역 보고서 보기': ['Catchment report', '流域報告書', '流域报告'], '유역': ['catchment', '流域', '流域'], '6차는 유역 보고서': ['Round 6: catchment reports', '第6次は流域報告書', '第6次为流域报告'],
+    '6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 위치는 보고서의 조사지점 지도에서 읽은 자리(오차 약 300m, 일부 1km)이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.': ['Round 6 (2024–2028): site tables from 132 catchment fish reports of 2024 and 2025. Positions are read from the survey-site maps in the reports (error about 300 m, up to 1 km for some). Counts add up two visits in the year.', '第6次調査(2024~2028)は2024・2025年の流域別魚類報告書132件の表を地点ごとに移しました。位置は報告書の調査地点地図から読み取ったもので、誤差は約300m(一部1km)です。個体数は年2回の調査の合計です。', '第6次调查(2024~2028)录入了2024、2025年132份流域鱼类报告的各地点表格。位置读自报告中的调查地点图，误差约300米(部分1公里)。数量为当年两次调查之和。'],
+    '위치는 보고서 지도에서 읽음': ['position read from the report map', '位置は報告書の地図から読み取り', '位置读自报告地图'], '오차': ['error', '誤差', '误差'], '두 번 조사한 수를 더함': ['two visits added up', '2回の調査の合計', '两次调查合计'], '유역 보고서 보기': ['Catchment report', '流域報告書', '流域报告'], '유역': ['catchment', '流域', '流域'], '6차는 유역 보고서': ['Round 6: catchment reports', '第6次は流域報告書', '第6次为流域报告'],
     '6차 조사 결과 (보고서)': ['Round 6 results (reports)', '第6次調査の結果(報告書)', '第6次调查结果(报告)'],
     '조사한 유역': ['catchments surveyed', '調査した流域', '调查流域'],
     '유역마다 평균': ['Average per catchment', '流域ごとの平均', '每个流域平均'],
@@ -705,7 +705,7 @@
     ui.side.innerHTML =
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('하천·지명·종 이름 (예: 내성천, 영주, 쉬리)')) + '" value="' + esc(st.nq) + '">' +
       '<div class="fw-seg"><button data-g="fish" aria-pressed="false">' + T('물고기') + '</button><button data-g="plants" aria-pressed="false">' + T('수초') + '</button><button aria-pressed="true">' + T('전국자연환경조사') + '</button></div></div>' +
-      '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 보고서에 좌표가 없어 위치는 약 4km 도엽 격자 안에서 하천과 동·리로 정한 대략의 자리이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.') + '</p>' +
+      '<p class="fw-note" style="margin-top:0">' + T('국립생태원 전국자연환경조사 담수어류 2~5차(1997~2023) 원자료를 그대로 보여 줍니다. 조사 지점마다 몇 년에 조사했고 그때 어떤 물고기가 몇 마리 잡혔는지 볼 수 있습니다.') + ' ' + T('6차 조사(2024~2028)는 2024·2025년 어류 유역 보고서 132건의 표를 지점마다 옮겼습니다. 위치는 보고서의 조사지점 지도에서 읽은 자리(오차 약 300m, 일부 1km)이고, 마릿수는 한 해 두 번 조사한 수를 더한 것입니다.') + '</p>' +
       '<p class="fw-note" style="margin:0 0 6px">' + T('점 색깔은 그 지점을 마지막으로 조사한 때(몇 차 조사)입니다.') + '</p>' +
       '<div class="fw-chips">' + NES.rounds.map(function (r) { return '<button class="chip" data-r="' + r[0] + '" aria-pressed="' + !!st.nr[r[0]] + '"><i class="dot" style="background:' + RC[r[0]] + ';width:9px;height:9px;margin-right:4px;vertical-align:0"></i>' + (LANG === 'ko' ? r[0] + '차 ' : 'R' + r[0] + ' ') + r[1] + '–' + r[2] + '</button>'; }).join('') + '</div>' +
       '<div class="fw-years"><select><option value="0">' + T('전체 연도') + '</option>' + years.map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join('') + '</select>' +
@@ -777,11 +777,11 @@
       map.fitBounds(b, { padding: 40, maxZoom: 12, duration: 600 });
     } else if (fit && !st.nq) map.fitBounds([[124.2, 33.0], [130.9, 38.9]], { padding: 10, duration: 600 });
   }
-  // 6차 지점: 보고서의 주소·유역·조사한 날, 위치가 대략이라는 것, 보고서 링크
+  // 6차 지점: 보고서의 주소·유역·조사한 날, 위치를 읽은 방법과 오차, 보고서 링크
   function nes6Note(x) {
     if (!x) return '';
     var d = x[3].split(' ').map(function (a) { return a.slice(0, 4) + '-' + a.slice(4, 6) + '-' + a.slice(6); }).join(', ');
-    return '<div class="fw-note" style="margin:2px 0 6px">' + esc(x[0]) + '<br>' + esc(x[1]) + ' ' + T('유역') + ' · ' + T('지점') + ' ' + x[2] + '<br>' + d + ' (' + T('두 번 조사한 수를 더함') + ')<br>' + T('위치는 대략') + ' (' + T('오차') + ' ~' + (x[4] / 1000) + 'km) · <a href="https://library.mcee.go.kr/#/search/detail/' + x[5] + '" target="_blank" rel="noopener">' + T('유역 보고서 보기') + '</a></div>';
+    return '<div class="fw-note" style="margin:2px 0 6px">' + esc(x[0]) + '<br>' + esc(x[1]) + ' ' + T('유역') + ' · ' + T('지점') + ' ' + x[2] + '<br>' + d + ' (' + T('두 번 조사한 수를 더함') + ')<br>' + T('위치는 보고서 지도에서 읽음') + ' (' + T('오차') + ' ~' + (x[4] < 1000 ? x[4] + 'm' : x[4] / 1000 + 'km') + ') · <a href="https://library.mcee.go.kr/#/search/detail/' + x[5] + '" target="_blank" rel="noopener">' + T('유역 보고서 보기') + '</a></div>';
   }
   function nesSiteView(i) {
     var s = NES.sites[i]; if (!s) { go('nes'); return; }
