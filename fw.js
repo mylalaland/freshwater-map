@@ -218,11 +218,12 @@
   }
   // 거르기를 켰을 때 무엇을 보고 있는지와 몇 곳인지 알려 줌
   function siteHint(feats) {
-    if (!filterOn()) { ui.hint.textContent = T('지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.'); ui.hint.style.display = 'block'; ui.hint.classList.add('intro'); return; }
+    if (!filterOn()) { ui.hint.classList.toggle('need', false); ui.hint.textContent = T('지도에서 점을 누르면 그곳에 사는 종이 보입니다. 종을 고르면 그 종의 지점만 보입니다.'); ui.hint.style.display = 'block'; ui.hint.classList.add('intro'); return; }
     var names = CHIPS.filter(function (c) { return st.f[c[0]]; }).map(function (c) { return T(c[1]); }); if (st.kind) names.unshift(T(st.kind === 'fish' ? '물고기만' : '수초만'));
     var extra = st.f.d || st.f.rel ? (st.unlocked ? '' : T('멸종위기종 지점은 암호를 넣어야 보입니다.')) : '';
     if (!extra && st.era !== 'all') { var e = st.era; st.era = 'all'; var all = siteFeats().features.length; st.era = e; if (all > feats.length) extra = T('전체 시기') + ' ' + fmt(all); }
     var cntN = feats.length; if (st.f.d && st.natAll) { cntN = natFeats().features.length; extra = ''; } // 멸종위기종은 암호로 연 지점을 셈
+    ui.hint.classList.toggle('need', !cntN);
     ui.hint.textContent = names.join(' · ') + ' — ' + eraLabel() + ' ' + fmt(cntN) + ' ' + T('지점') + (extra ? ' (' + extra + ')' : '');
     ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
   }
@@ -383,6 +384,7 @@
       feats.push({ type: 'Feature', properties: { i: i, c: KIND_COLOR[k], v: p[8] || 0 }, geometry: { type: 'Point', coordinates: [p[1] / 1000, p[0] / 1000] } });
     });
     map.getSource('pts').setData({ type: 'FeatureCollection', features: feats });
+    ui.hint.classList.toggle('need', !!s && !feats.length);
     ui.hint.textContent = s ? spName(s) + ' · ' + fmt(feats.length) + ' ' + T('지점') + (!feats.length && P.length && st.era !== 'all' ? ' — ' + T('이 시기에는 기록이 없습니다. 지도 왼쪽 위에서 시기를 바꿔 보세요.') : '') : '';
     ui.hint.style.display = s ? 'block' : 'none'; ui.hint.classList.remove('intro');
     return feats;
@@ -581,6 +583,7 @@
       var tryOpen = function () { unlock(pin.value).then(function (ok) { if (ok) spView(s); else $('.fw-pass .msg', ui.side).textContent = T('암호가 맞지 않습니다.'); }); };
       pb.onclick = tryOpen; pin.onkeydown = function (e) { if (e.key === 'Enter') tryOpen(); };
       map.getSource('pts').setData({ type: 'FeatureCollection', features: [] });
+      ui.hint.classList.toggle('need', true);
       ui.hint.textContent = spName(s) + ' · ' + T('정확한 지점은 암호를 넣어야 보입니다. 공개 화면에는 하천 이름만 보여 줍니다.'); ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
       if (s.waters[0]) { var b = null; s.waters.slice(0, 40).forEach(function (w) { var x = D.wbox[w[0]]; if (!x) return; b = b ? [Math.min(b[0], x[0]), Math.min(b[1], x[1]), Math.max(b[2], x[2]), Math.max(b[3], x[3])] : x.slice(); }); if (b) map.fitBounds([[b[1] / 1000, b[0] / 1000], [b[3] / 1000, b[2] / 1000]], { padding: 50, maxZoom: 10, duration: 600 }); }
       return;
@@ -767,6 +770,7 @@
     // 지도: 점 색은 맞는 조사 중 마지막 차수
     var feats = F.res.map(function (r) { var s = NES.sites[r[0]]; return { type: 'Feature', properties: { i: r[0], r: s[6][r[1][r[1].length - 1]][2] }, geometry: { type: 'Point', coordinates: [s[1] / 1e5, s[0] / 1e5] } }; });
     map.getSource('nes').setData({ type: 'FeatureCollection', features: feats }); st.nesMap = true;
+    ui.hint.classList.toggle('need', false);
     ui.hint.textContent = T('전국자연환경조사') + ' · ' + fmt(feats.length) + ' ' + T('지점'); ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
     if (fit && feats.length && st.nq) {
       var b = new maplibregl.LngLatBounds(); feats.forEach(function (f) { b.extend(f.geometry.coordinates); });
@@ -804,6 +808,7 @@
     $('.fw-back', ui.side).onclick = function () { go('nes' + (st.nq ? '=' + encodeURIComponent(st.nq) : '')); };
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-sp]'), function (li) { li.onclick = function () { go('sp=' + li.getAttribute('data-sp')); }; });
     if (!NES.unlocked) wirePass(function () { nesSiteView(i); });
+    ui.hint.classList.toggle('need', false);
     ui.hint.textContent = (nesRiv(s) || T('조사 지점')) + ' · ' + s[6].length + ' ' + T('조사'); ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
   }
   // 지점 화면으로 바로 들어왔을 때 지도에 지점들을 그림
@@ -860,6 +865,7 @@
       tiles.forEach(function (list) { list.forEach(function (s) { if (s[2] !== w) return; if (!s[3].some(function (x) { return eraOk(x[1], x[4], x[5]) && (!st.kind || D.species[x[0]].g === st.kind); })) return;
         f.push({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [s[1] / 1000, s[0] / 1000] } }); }); });
       map.getSource('wsites').setData({ type: 'FeatureCollection', features: f });
+      ui.hint.classList.toggle('need', !f.length);
       ui.hint.textContent = D.waters[w] + ' · ' + fmt(f.length) + ' ' + T('지점') + (f.length ? '' : ' — ' + T('이 하천의 지점은 멸종위기종 기록뿐이거나 고른 시기에 기록이 없습니다.'));
       ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
     });

@@ -146,3 +146,5 @@
 #fw .folded .fw-fold i{transform:translateY(-2px) rotate(135deg)}
 @media (max-width:900px){#fw .fw-fold{margin:-4px -9px -4px 4px;padding:9px 12px 9px 10px}#fw .folded .fw-fold{margin-left:-9px}}
 #fw .fw-hint:empty{display:none}
+/* 접으면 지점 수 줄도 함께 접음. 점이 없는 까닭을 알리는 말(need)은 남김 (2026-12-26 mia) */
+#fw .folded .fw-hint:not(.need){display:none!important}
