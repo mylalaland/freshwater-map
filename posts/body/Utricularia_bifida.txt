@@ -30,7 +30,7 @@
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="습지 가장자리에 무리 지어 핀 땅귀개" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-group.jpg" width="1400" height="758"/></figure>
 
 <h2>땅귀개를 볼 수 있는 곳</h2>
-<p>민물고기 수초 분포 지도에는 77건이 있습니다. 전남 신안의 섬에 가장 많고 진도, 완도, 고흥, 함평 같은 남서쪽 바닷가에도 있습니다. 울산의 무제치늪과 양산의 산지 습지, 제주도와 연천에도 기록이 있습니다. 1900년대 초의 표본에는 논에서 채집했다고 적힌 것도 있습니다.</p>
+<p>민물고기 수초 분포 지도에는 81건이 있습니다. 전남 신안의 섬에 가장 많고 진도, 완도, 고흥, 함평 같은 남서쪽 바닷가에도 있습니다. 울산의 무제치늪과 양산의 산지 습지, 제주도와 연천에도 기록이 있습니다. 1900년대 초의 표본에는 논에서 채집했다고 적힌 것도 있습니다.</p>
 <p>산속의 작은 습지는 물길을 돌리거나 임도를 내면 금방 마릅니다. 나무가 들어와 그늘이 져도 땅귀개가 사라집니다. 울산 무제치늪처럼 보호지역으로 정한 곳에는 나무 길이 놓여 있어, 습지를 밟지 않고 8월과 9월에 핀 꽃을 볼 수 있습니다.</p>
 <figure style="margin:1.8em 0"><img style="max-width:100%;height:auto" alt="귀이개를 닮은 땅귀개의 열매" src="https://mylalaland.github.io/freshwater-map/posts/img/Utricularia_bifida-kr6-fruit.jpg" width="1385" height="1100"/></figure>
 <p><a href="/p/freshwater-map.html#sp=Utricularia_bifida">땅귀개가 기록된 습지를 지도에서 보기 →</a></p>

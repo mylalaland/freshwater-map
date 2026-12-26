@@ -44,6 +44,7 @@
     '방류 기록도 서식지로 보고 따로 표시합니다. 같은 곳·같은 해 기록은 하나로 묶었습니다.': ['Release records are shown separately. Records at the same place and year are merged.', '放流記録も生息地として別に示します。同じ場所・同じ年の記録はまとめています。', '放流记录也视为栖息地并单独标示。同地同年的记录已合并。'],
     '지도': ['map', '地図', '地图'],
     '전국자연환경조사 공개 자료에 이 종의 기록이 없습니다. 공개 자료에는 멸종위기종이 대부분 빠져 있습니다.': ['The public national-survey data has no record of this species; most endangered species are left out of it.', '全国自然環境調査の公開資料にこの種の記録はありません。公開資料では絶滅危惧種がほぼ除かれています。', '全国自然环境调查公开数据中没有此物种记录，公开数据基本不含濒危物种。'],
+    '접기': ['Hide', 'たたむ', '收起'], '펼치기': ['Show options', '開く', '展开'],
     '시기': ['Period', '時期', '时期'], '2000년 이후': ['Since 2000', '2000年以降', '2000年以后'], '전체 시기': ['All periods', '全期間', '全部时期'], '해 정하기…': ['Choose years…', '年を指定…', '指定年份…'], '년부터': ['from', '年から', '年起'], '년까지': ['to', '年まで', '年止'], '보기': ['Show', '表示', '显示'], '해 모름': ['Year unknown', '年不明', '年份不详'],
     '1945년 이전': ['Before 1945', '1945年以前', '1945年以前'], '1945~1959': ['1945–1959', '1945~1959', '1945~1959'], '1960년대': ['1960s', '1960年代', '1960年代'], '1970년대': ['1970s', '1970年代', '1970年代'], '1980년대': ['1980s', '1980年代', '1980年代'],
     '1990년대': ['1990s', '1990年代', '1990年代'], '2000년대': ['2000s', '2000年代', '2000年代'], '2010년대': ['2010s', '2010年代', '2010年代'], '2020년대': ['2020s', '2020年代', '2020年代'], '시기별 지점': ['Sites by period', '時期別の地点', '各时期地点'],
@@ -129,14 +130,17 @@
       '<h1>' + T('민물고기 수초 분포 지도') + '</h1>' +
       '<p class="fw-lead">' + T('어느 하천의 어느 지점에 어떤 민물고기와 수초가 사는지, 조사 보고서·논문·관찰 기록을 모아 지점으로 보여 줍니다.') + '</p>' +
       '<div class="fw-body"><div class="fw-mapbox"><div class="fw-map"></div><div class="fw-busy">' + T('불러오는 중…') + '</div>' +
-      '<div class="fw-top"><div class="fw-old"><label><span>' + T('시기') + '</span> <select></select></label>' +
-      '<span class="fw-rng" hidden><input type="number" inputmode="numeric" min="1800" step="1" class="y0"> ' + T('년부터') + ' <input type="number" inputmode="numeric" min="1800" step="1" class="y1"> ' + T('년까지') + ' <button type="button" class="chip">' + T('보기') + '</button></span><label class="fw-kind"><span>' + T('종류') + '</span> <select><option value="">' + T('물고기와 수초') + '</option><option value="fish">' + T('물고기만') + '</option><option value="plants">' + T('수초만') + '</option></select></label></div><div class="fw-hint"></div></div></div><div class="fw-side"></div></div>' +
+      '<div class="fw-top"><div class="fw-old"><span class="fw-sel"><label><span>' + T('시기') + '</span> <select></select></label>' +
+      '<span class="fw-rng" hidden><input type="number" inputmode="numeric" min="1800" step="1" class="y0"> ' + T('년부터') + ' <input type="number" inputmode="numeric" min="1800" step="1" class="y1"> ' + T('년까지') + ' <button type="button" class="chip">' + T('보기') + '</button></span><label class="fw-kind"><span>' + T('종류') + '</span> <select><option value="">' + T('물고기와 수초') + '</option><option value="fish">' + T('물고기만') + '</option><option value="plants">' + T('수초만') + '</option></select></label></span><button type="button" class="fw-fold"><span></span><i></i></button></div><div class="fw-hint"></div></div></div><div class="fw-side"></div></div>' +
       '<div class="fw-foot"></div>';
     ui.map = $('.fw-map', root); ui.side = $('.fw-side', root); ui.busy = $('.fw-busy', root); ui.hint = $('.fw-hint', root); ui.foot = $('.fw-foot', root);
     ui.old = $('.fw-old', root); ui.box = $('.fw-mapbox', root);
     // 블로그 쪽 제목과 같은 제목이 두 번 나오지 않게
     var h1 = $('h1', root); Array.prototype.forEach.call(document.querySelectorAll('h1'), function (h) { if (h !== h1 && h.textContent.trim() === h1.textContent.trim()) h1.hidden = true; });
     $('.fw-kind select', root).onchange = function () { setKind(this.value); };
+    // 고르기 칸 접고 펴기 (2026-12-26 mia). 처음에는 펼쳐 있고, 접으면 고른 값만 작게 보임. 같은 창에서는 접은 상태를 기억
+    try { st.fold = sessionStorage.getItem('fw-fold') === '1'; } catch (e) {}
+    $('.fw-fold', root).onclick = function () { st.fold = !st.fold; try { sessionStorage.setItem('fw-fold', st.fold ? '1' : ''); } catch (e) {} foldView(); };
     try { st.era = sessionStorage.getItem('fw-era') || 'new'; } catch (e) { st.era = 'new'; }
   }
   // 시기 고르기: 'new'(2000년 이후, 기본), 'all'(전체), 또는 D.eras 번호(연대). 해를 모르는 기록은 '전체 시기'와 '해 모름'에서만 보임
@@ -150,11 +154,18 @@
     function apply() { var a = Math.round(+i0.value), b = Math.round(+i1.value); if (!a || !b) return; if (a > b) { var t = a; a = b; b = t; } setEra('r' + a + '-' + b); }
     $('button', box).onclick = apply;
     i0.onkeydown = i1.onkeydown = function (e) { if (e.key === 'Enter') apply(); };
-    sel.value = rng() ? 'range' : st.era; showRange(!!rng());
+    sel.value = rng() ? 'range' : st.era; showRange(!!rng()); foldView();
     sel.onchange = function () { if (sel.value === 'range') { showRange(true); i0.focus(); return; } showRange(false); setEra(sel.value); };
   }
+  function foldView() {
+    var b = $('.fw-fold', ui.old), sel = $('select', ui.old), k = $('.fw-kind', ui.old), ks = $('select', k), r = rng(), o = sel.options[sel.selectedIndex];
+    ui.box.classList.toggle('folded', !!st.fold);
+    var now = (r ? r[0] + '–' + r[1] : o ? o.textContent : '') + (!k.hidden && ks.value ? ' · ' + ks.options[ks.selectedIndex].textContent : '');
+    $('span', b).textContent = st.fold ? now : T('접기');
+    b.setAttribute('aria-expanded', String(!st.fold)); b.setAttribute('aria-label', st.fold ? now + ' · ' + T('펼치기') : T('접기')); b.title = st.fold ? T('펼치기') : T('접기');
+  }
   function setEra(v) {
-    st.era = v; $('select', ui.old).value = rng() ? 'range' : v; try { sessionStorage.setItem('fw-era', v); } catch (e) {}
+    st.era = v; $('select', ui.old).value = rng() ? 'range' : v; try { sessionStorage.setItem('fw-era', v); } catch (e) {} foldView();
     drawSites(); if (st.pts) drawPts(); if (st.water >= 0) drawWater(st.water); if (popup) popup.remove();
     if (st.sel >= 0) eraChips();
   }
@@ -216,7 +227,7 @@
     ui.hint.style.display = 'block'; ui.hint.classList.remove('intro');
   }
   function setKind(g) {
-    st.kind = g; $('.fw-kind select', ui.old).value = g; if (popup) popup.remove();
+    st.kind = g; $('.fw-kind select', ui.old).value = g; foldView(); if (popup) popup.remove();
     if (g && st.g !== g && st.sel < 0 && st.water < 0) { st.g = g; st.shown = 60; listView(); return; }
     drawSites(); if (st.water >= 0) waterView(st.water);
   }
@@ -492,7 +503,7 @@
   function listView() {
     clearW(); st.water = -1;
     st.sel = -1; st.water = -1; st.pts = null;
-    if (map && map.getSource('pts')) { map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true); ui.old.querySelector('.fw-kind').hidden = false; drawSites(); }
+    if (map && map.getSource('pts')) { map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(true); ui.old.querySelector('.fw-kind').hidden = false; foldView(); drawSites(); }
     var chips = CHIPS;
     ui.side.innerHTML =
       '<div class="fw-search"><input type="search" placeholder="' + esc(T('종 이름이나 하천 이름 (예: 쉬리, 내성천, 함포천)')) + '" value="' + esc(st.q) + '">' +
@@ -504,7 +515,7 @@
     inp.addEventListener('input', function () { st.q = inp.value.trim(); st.shown = 60; fill(); });
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-g]'), function (b) { b.onclick = function () {
       if (b.getAttribute('data-g') === 'nes') { go('nes' + (st.nq ? '=' + encodeURIComponent(st.nq) : '')); return; }
-      st.g = b.getAttribute('data-g'); st.shown = 60; if (st.kind) { st.kind = st.g; $('.fw-kind select', ui.old).value = st.g; if (popup) popup.remove(); } listView(); }; });
+      st.g = b.getAttribute('data-g'); st.shown = 60; if (st.kind) { st.kind = st.g; $('.fw-kind select', ui.old).value = st.g; foldView(); if (popup) popup.remove(); } listView(); }; });
     Array.prototype.forEach.call(ui.side.querySelectorAll('[data-f]'), function (b) { b.onclick = function () { var k = b.getAttribute('data-f'); st.f[k] = !st.f[k]; b.setAttribute('aria-pressed', !!st.f[k]); st.shown = 60; if (popup) popup.remove(); fill(); drawSites(st.f[k] && (k === 'kp' || k === 'rel')); }; });
     $('.fw-more', ui.side).onclick = function () { st.shown += 100; fill(); };
     fill();
@@ -533,7 +544,7 @@
   function spView(s) {
     clearW(); st.water = -1;
     st.sel = s.i; st.water = -1; st.pts = null; st.koff = {}; popup && popup.remove();
-    showSites(false); ui.old.querySelector('.fw-kind').hidden = true;
+    showSites(false); ui.old.querySelector('.fw-kind').hidden = true; foldView();
     var locked = !!s.lock;
     // 비공개 자료(출처 'private:', 암호를 넣으면 보임)
     var NATA = { Pontederia_vaginalis: 'Pontederia_plantaginea' }, natU = s.nat && st.unlocked && st.unlocked._nat, natP = natU ? (natU[s.id] || []).concat(natU[NATA[s.id]] || []) : [], natN = natP.reduce(function (a, p) { return a + p[5]; }, 0);
@@ -818,7 +829,7 @@
 
   // ---------- 하천 화면 ----------
   function waterView(w) {
-    st.sel = -1; st.water = w; st.pts = null; popup && popup.remove(); ui.old.querySelector('.fw-kind').hidden = false;
+    st.sel = -1; st.water = w; st.pts = null; popup && popup.remove(); ui.old.querySelector('.fw-kind').hidden = false; foldView();
     map.getSource('pts').setData({ type: 'FeatureCollection', features: [] }); showSites(false); clearW();
     var name = D.waters[w], al = D.alias[name];
     drawWater(w);

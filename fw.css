@@ -136,3 +136,13 @@
 #fw .fw-kind[hidden]{display:none}
 #fw .fw-kind{border-left:1px solid var(--line2);padding-left:8px;margin-left:4px}
 @media (max-width:900px){#fw .fw-kind{border-left:0;padding-left:0;margin-left:0}}
+/* 고르기 칸 접고 펴기 (2026-12-26) */
+#fw .fw-old{flex-wrap:nowrap}
+#fw .fw-sel{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+#fw .fw-fold{font:inherit;color:var(--ink2);background:none;border:0;border-left:1px solid var(--line2);margin:-5px -11px -5px 6px;padding:7px 12px 7px 10px;cursor:pointer;white-space:nowrap;align-self:stretch;display:inline-flex;align-items:center;gap:6px}
+#fw .fw-fold i{width:6px;height:6px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:translateY(2px) rotate(-45deg)}
+#fw .folded .fw-sel{display:none}
+#fw .folded .fw-fold{border-left:0;margin-left:-11px;padding-left:12px;color:var(--ink)}
+#fw .folded .fw-fold i{transform:translateY(-2px) rotate(135deg)}
+@media (max-width:900px){#fw .fw-fold{margin:-4px -9px -4px 4px;padding:9px 12px 9px 10px}#fw .folded .fw-fold{margin-left:-9px}}
+#fw .fw-hint:empty{display:none}
